@@ -1,30 +1,30 @@
 {
- "aktualisiert": "2026-11-28 22:00 UTC",
+ "aktualisiert": "2026-11-28 22:30 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
    "name": "BobBobinson007",
    "stats": {
-    "playtime_h": 360.8,
+    "playtime_h": 361.1,
     "deaths": 148,
-    "mob_kills": 54679,
-    "distance_km": 2872.4,
-    "mined": 189239,
-    "crafted": 166541,
+    "mob_kills": 54770,
+    "distance_km": 2875.7,
+    "mined": 189242,
+    "crafted": 166763,
     "distanz": {
-     "fuss": 777.4,
-     "elytra": 2055.2,
+     "fuss": 777.9,
+     "elytra": 2058.1,
      "schwimmen": 26.4,
      "boot": 11.8,
      "minecart": 1.1,
      "pferd": 0.5
     },
-    "jumps": 218205,
-    "damage_taken": 343327,
-    "damage_dealt": 1139354,
+    "jumps": 218273,
+    "damage_taken": 343500,
+    "damage_dealt": 1140282,
     "fish_caught": 129,
     "enchanted": 0,
-    "drops": 8806,
+    "drops": 8812,
     "trades": 0,
     "totems": 0,
     "player_kills": 42,
@@ -112,29 +112,29 @@
   {
    "name": "ZickZackBoss",
    "stats": {
-    "playtime_h": 327.9,
+    "playtime_h": 328.1,
     "deaths": 55,
     "mob_kills": 11358,
-    "distance_km": 1924.6,
-    "mined": 81447,
+    "distance_km": 1931.6,
+    "mined": 81466,
     "crafted": 41185,
     "distanz": {
-     "fuss": 435.0,
-     "elytra": 1429.4,
+     "fuss": 435.3,
+     "elytra": 1436.1,
      "schwimmen": 57.9,
      "boot": 0.4,
      "minecart": 1.9,
      "pferd": 0.0
     },
-    "jumps": 160838,
-    "damage_taken": 131341,
-    "damage_dealt": 674939,
+    "jumps": 160961,
+    "damage_taken": 132805,
+    "damage_dealt": 675828,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 5190,
+    "drops": 5192,
     "trades": 0,
     "totems": 0,
-    "player_kills": 62,
+    "player_kills": 63,
     "killed_by_player": 11,
     "top_killed_by": [
      [
@@ -185,7 +185,7 @@
      ],
      [
       "short grass",
-      2963
+      2964
      ]
     ],
     "top_crafted": [
@@ -219,34 +219,34 @@
   {
    "name": "TheRealDmseife",
    "stats": {
-    "playtime_h": 120.6,
-    "deaths": 41,
+    "playtime_h": 120.8,
+    "deaths": 43,
     "mob_kills": 19304,
-    "distance_km": 1340.1,
-    "mined": 53094,
+    "distance_km": 1348.2,
+    "mined": 53097,
     "crafted": 136749,
     "distanz": {
-     "fuss": 311.2,
-     "elytra": 1019.1,
-     "schwimmen": 6.6,
+     "fuss": 311.5,
+     "elytra": 1026.8,
+     "schwimmen": 6.8,
      "boot": 2.0,
      "minecart": 1.2,
      "pferd": 0.0
     },
-    "jumps": 75469,
-    "damage_taken": 142894,
-    "damage_dealt": 576595,
+    "jumps": 75597,
+    "damage_taken": 144694,
+    "damage_dealt": 577204,
     "fish_caught": 0,
     "enchanted": 0,
     "drops": 3265,
     "trades": 0,
     "totems": 0,
     "player_kills": 41,
-    "killed_by_player": 32,
+    "killed_by_player": 33,
     "top_killed_by": [
      [
       "Spieler",
-      32
+      33
      ],
      [
       "warden",
@@ -2410,6 +2410,12 @@
  ],
  "ereignisse": [
   {
+   "t": "2026-11-28T22:03:01Z",
+   "typ": "tod",
+   "spieler": "TheRealDmseife",
+   "text": "fell from a high place"
+  },
+  {
    "t": "2026-11-28T21:53:47Z",
    "typ": "tod",
    "spieler": "Qmatteo",
@@ -4202,12 +4208,6 @@
    "typ": "tod",
    "spieler": "ZickZackBoss",
    "text": "was slain by [SC] BobBobi..."
-  },
-  {
-   "t": "2026-11-20T16:04:17Z",
-   "typ": "tod",
-   "spieler": "BobBobinson007",
-   "text": "was smashed by [SC] ZickZack..."
   }
  ],
  "server": {
@@ -4215,6 +4215,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 7.1,
   "welt_alt_gb": 1.6,
-  "wann": "2026-11-28 22:00 UTC"
+  "wann": "2026-11-28 22:30 UTC"
  }
 }
