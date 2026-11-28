@@ -1,27 +1,27 @@
 {
- "aktualisiert": "2026-11-28 23:00 UTC",
+ "aktualisiert": "2026-11-28 23:30 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
    "name": "BobBobinson007",
    "stats": {
-    "playtime_h": 361.5,
+    "playtime_h": 361.7,
     "deaths": 148,
-    "mob_kills": 54771,
-    "distance_km": 2877.4,
-    "mined": 189242,
+    "mob_kills": 54779,
+    "distance_km": 2880.0,
+    "mined": 189247,
     "crafted": 166763,
     "distanz": {
-     "fuss": 778.2,
-     "elytra": 2059.4,
+     "fuss": 778.7,
+     "elytra": 2061.5,
      "schwimmen": 26.5,
      "boot": 11.8,
      "minecart": 1.1,
      "pferd": 0.5
     },
-    "jumps": 218433,
-    "damage_taken": 343601,
-    "damage_dealt": 1140462,
+    "jumps": 218572,
+    "damage_taken": 343789,
+    "damage_dealt": 1142031,
     "fish_caught": 129,
     "enchanted": 0,
     "drops": 8813,
@@ -112,22 +112,22 @@
   {
    "name": "ZickZackBoss",
    "stats": {
-    "playtime_h": 328.1,
+    "playtime_h": 328.3,
     "deaths": 55,
     "mob_kills": 11358,
-    "distance_km": 1931.6,
+    "distance_km": 1934.1,
     "mined": 81466,
-    "crafted": 41185,
+    "crafted": 41592,
     "distanz": {
-     "fuss": 435.3,
-     "elytra": 1436.1,
+     "fuss": 435.6,
+     "elytra": 1438.3,
      "schwimmen": 57.9,
      "boot": 0.4,
      "minecart": 1.9,
      "pferd": 0.0
     },
-    "jumps": 160961,
-    "damage_taken": 132805,
+    "jumps": 161113,
+    "damage_taken": 132951,
     "damage_dealt": 675828,
     "fish_caught": 0,
     "enchanted": 0,
@@ -207,7 +207,7 @@
      ],
      [
       "oak planks",
-      3748
+      3772
      ],
      [
       "acacia planks",
@@ -1380,24 +1380,24 @@
   {
    "name": "Qmatteo",
    "stats": {
-    "playtime_h": 9.6,
-    "deaths": 45,
-    "mob_kills": 125,
-    "distance_km": 97.9,
-    "mined": 1843,
-    "crafted": 350,
+    "playtime_h": 10.1,
+    "deaths": 46,
+    "mob_kills": 131,
+    "distance_km": 101.4,
+    "mined": 1940,
+    "crafted": 505,
     "distanz": {
-     "fuss": 53.1,
-     "elytra": 41.3,
+     "fuss": 55.2,
+     "elytra": 42.8,
      "schwimmen": 0.6,
      "minecart": 2.9
     },
-    "jumps": 11318,
-    "damage_taken": 24337,
-    "damage_dealt": 16489,
+    "jumps": 11696,
+    "damage_taken": 25266,
+    "damage_dealt": 17563,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 339,
+    "drops": 381,
     "trades": 0,
     "totems": 0,
     "player_kills": 0,
@@ -1427,7 +1427,7 @@
     "top_mined": [
      [
       "stone",
-      752
+      757
      ],
      [
       "short grass",
@@ -1435,45 +1435,45 @@
      ],
      [
       "dirt",
-      119
+      143
      ],
      [
       "grass block",
-      80
+      81
      ],
      [
       "sand",
       72
      ],
      [
-      "cobblestone",
-      54
+      "carrots",
+      55
      ]
     ],
     "top_crafted": [
      [
       "spruce planks",
-      80
+      108
+     ],
+     [
+      "stick",
+      78
      ],
      [
       "cobblestone slab",
       70
      ],
      [
-      "stick",
-      66
-     ],
-     [
       "stone",
       64
      ],
      [
-      "stone bricks",
-      34
+      "stone brick stairs",
+      60
      ],
      [
-      "ladder",
-      12
+      "glass",
+      48
      ]
     ]
    }
@@ -2409,6 +2409,18 @@
   }
  ],
  "ereignisse": [
+  {
+   "t": "2026-11-29T23:29:08Z",
+   "typ": "tod",
+   "spieler": "BobBobinson007",
+   "text": "fell from a high place"
+  },
+  {
+   "t": "2026-11-29T23:18:32Z",
+   "typ": "tod",
+   "spieler": "Qmatteo",
+   "text": "fell from a high place"
+  },
   {
    "t": "2026-11-28T22:03:01Z",
    "typ": "tod",
@@ -4196,18 +4208,6 @@
    "typ": "tod",
    "spieler": "ZickZackBoss",
    "text": "was slain by [SC] TheReal..."
-  },
-  {
-   "t": "2026-11-20T16:19:25Z",
-   "typ": "tod",
-   "spieler": "BobBobinson007",
-   "text": "was slain by [SC] TheRealD..."
-  },
-  {
-   "t": "2026-11-20T16:06:04Z",
-   "typ": "tod",
-   "spieler": "ZickZackBoss",
-   "text": "was slain by [SC] BobBobi..."
   }
  ],
  "server": {
@@ -4215,6 +4215,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 7.1,
   "welt_alt_gb": 1.6,
-  "wann": "2026-11-28 23:00 UTC"
+  "wann": "2026-11-28 23:30 UTC"
  }
 }
