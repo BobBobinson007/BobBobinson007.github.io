@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-11-28 18:30 UTC",
+ "aktualisiert": "2026-11-28 19:00 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -424,25 +424,25 @@
   {
    "name": "Wemmbuuufaker",
    "stats": {
-    "playtime_h": 87.4,
+    "playtime_h": 87.9,
     "deaths": 42,
-    "mob_kills": 10965,
-    "distance_km": 1021.2,
-    "mined": 37512,
-    "crafted": 33057,
+    "mob_kills": 10966,
+    "distance_km": 1024.7,
+    "mined": 37796,
+    "crafted": 33100,
     "distanz": {
-     "fuss": 267.6,
-     "elytra": 747.2,
+     "fuss": 270.2,
+     "elytra": 748.1,
      "schwimmen": 4.2,
      "boot": 2.2,
      "minecart": 0.0
     },
-    "jumps": 59049,
-    "damage_taken": 182835,
-    "damage_dealt": 655436,
+    "jumps": 59371,
+    "damage_taken": 182997,
+    "damage_dealt": 655636,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 3395,
+    "drops": 3404,
     "trades": 0,
     "totems": 0,
     "player_kills": 95,
@@ -480,15 +480,15 @@
      ],
      [
       "dirt",
-      5547
+      5560
      ],
      [
       "stone",
-      4282
+      4353
      ],
      [
       "grass block",
-      4152
+      4280
      ],
      [
       "deepslate",
@@ -1217,23 +1217,23 @@
   {
    "name": "Devolos2358",
    "stats": {
-    "playtime_h": 13.4,
+    "playtime_h": 13.5,
     "deaths": 3,
-    "mob_kills": 3367,
-    "distance_km": 250.4,
-    "mined": 18484,
+    "mob_kills": 3371,
+    "distance_km": 252.1,
+    "mined": 18485,
     "crafted": 10838,
     "distanz": {
-     "fuss": 41.4,
-     "elytra": 208.3,
+     "fuss": 41.6,
+     "elytra": 209.7,
      "schwimmen": 0.7
     },
-    "jumps": 12235,
-    "damage_taken": 41521,
-    "damage_dealt": 73685,
+    "jumps": 12291,
+    "damage_taken": 41712,
+    "damage_dealt": 74445,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 712,
+    "drops": 713,
     "trades": 0,
     "totems": 0,
     "player_kills": 8,
@@ -4215,6 +4215,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 7.1,
   "welt_alt_gb": 1.6,
-  "wann": "2026-11-28 18:30 UTC"
+  "wann": "2026-11-28 19:00 UTC"
  }
 }
