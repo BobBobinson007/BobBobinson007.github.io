@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-11-28 19:30 UTC",
+ "aktualisiert": "2026-11-28 20:00 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -112,26 +112,26 @@
   {
    "name": "ZickZackBoss",
    "stats": {
-    "playtime_h": 325.7,
+    "playtime_h": 325.9,
     "deaths": 55,
-    "mob_kills": 11223,
-    "distance_km": 1874.0,
-    "mined": 81314,
+    "mob_kills": 11290,
+    "distance_km": 1879.6,
+    "mined": 81330,
     "crafted": 39779,
     "distanz": {
-     "fuss": 428.5,
-     "elytra": 1385.6,
-     "schwimmen": 57.5,
+     "fuss": 429.0,
+     "elytra": 1390.7,
+     "schwimmen": 57.6,
      "boot": 0.4,
      "minecart": 1.9,
      "pferd": 0.0
     },
-    "jumps": 158197,
-    "damage_taken": 127895,
-    "damage_dealt": 667554,
+    "jumps": 158483,
+    "damage_taken": 127970,
+    "damage_dealt": 668564,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 5107,
+    "drops": 5150,
     "trades": 0,
     "totems": 0,
     "player_kills": 54,
@@ -165,7 +165,7 @@
     "top_mined": [
      [
       "stone",
-      31043
+      31045
      ],
      [
       "dirt",
@@ -173,11 +173,11 @@
      ],
      [
       "grass block",
-      8292
+      8302
      ],
      [
       "sand",
-      6667
+      6668
      ],
      [
       "netherrack",
@@ -185,7 +185,7 @@
      ],
      [
       "short grass",
-      2959
+      2961
      ]
     ],
     "top_crafted": [
@@ -219,26 +219,26 @@
   {
    "name": "TheRealDmseife",
    "stats": {
-    "playtime_h": 118.1,
+    "playtime_h": 118.6,
     "deaths": 40,
     "mob_kills": 18636,
-    "distance_km": 1299.2,
-    "mined": 50363,
+    "distance_km": 1307.4,
+    "mined": 53031,
     "crafted": 136025,
     "distanz": {
-     "fuss": 305.6,
-     "elytra": 983.8,
+     "fuss": 307.1,
+     "elytra": 990.5,
      "schwimmen": 6.6,
      "boot": 2.0,
      "minecart": 1.2,
      "pferd": 0.0
     },
-    "jumps": 74171,
-    "damage_taken": 136020,
-    "damage_dealt": 568244,
+    "jumps": 74370,
+    "damage_taken": 136434,
+    "damage_dealt": 568249,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 3195,
+    "drops": 3212,
     "trades": 0,
     "totems": 0,
     "player_kills": 40,
@@ -264,7 +264,7 @@
     "top_mined": [
      [
       "netherrack",
-      22113
+      24579
      ],
      [
       "stone",
@@ -280,7 +280,7 @@
      ],
      [
       "gravel",
-      1314
+      1354
      ],
      [
       "dark oak log",
@@ -424,25 +424,25 @@
   {
    "name": "Wemmbuuufaker",
    "stats": {
-    "playtime_h": 88.4,
+    "playtime_h": 88.7,
     "deaths": 42,
-    "mob_kills": 10967,
-    "distance_km": 1038.6,
-    "mined": 38199,
-    "crafted": 33100,
+    "mob_kills": 10978,
+    "distance_km": 1043.2,
+    "mined": 38492,
+    "crafted": 33314,
     "distanz": {
-     "fuss": 271.3,
-     "elytra": 760.5,
+     "fuss": 272.9,
+     "elytra": 763.4,
      "schwimmen": 4.7,
      "boot": 2.2,
      "minecart": 0.0
     },
-    "jumps": 59568,
-    "damage_taken": 183306,
-    "damage_dealt": 655816,
+    "jumps": 59875,
+    "damage_taken": 183843,
+    "damage_dealt": 657823,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 3405,
+    "drops": 3413,
     "trades": 0,
     "totems": 0,
     "player_kills": 95,
@@ -480,15 +480,15 @@
      ],
      [
       "dirt",
-      5560
+      5582
+     ],
+     [
+      "grass block",
+      4432
      ],
      [
       "stone",
       4353
-     ],
-     [
-      "grass block",
-      4280
      ],
      [
       "deepslate",
@@ -505,16 +505,16 @@
       4282
      ],
      [
+      "spruce planks",
+      2892
+     ],
+     [
       "stick",
       2748
      ],
      [
       "iron nugget",
       2710
-     ],
-     [
-      "spruce planks",
-      2684
      ],
      [
       "gold ingot",
@@ -742,25 +742,25 @@
   {
    "name": "Jaki_03",
    "stats": {
-    "playtime_h": 28.8,
+    "playtime_h": 29.0,
     "deaths": 18,
-    "mob_kills": 268,
-    "distance_km": 301.9,
-    "mined": 7587,
-    "crafted": 5538,
+    "mob_kills": 274,
+    "distance_km": 304.6,
+    "mined": 7639,
+    "crafted": 5540,
     "distanz": {
-     "fuss": 121.7,
-     "elytra": 169.8,
+     "fuss": 122.8,
+     "elytra": 171.4,
      "schwimmen": 0.8,
      "boot": 3.1,
      "minecart": 6.5
     },
-    "jumps": 12408,
-    "damage_taken": 17852,
-    "damage_dealt": 49263,
+    "jumps": 12575,
+    "damage_taken": 18000,
+    "damage_dealt": 50364,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 414,
+    "drops": 426,
     "trades": 0,
     "totems": 0,
     "player_kills": 0,
@@ -813,8 +813,8 @@
       482
      ],
      [
-      "stone brick slab",
-      259
+      "acacia log",
+      274
      ]
     ],
     "top_crafted": [
@@ -1217,26 +1217,26 @@
   {
    "name": "Devolos2358",
    "stats": {
-    "playtime_h": 13.7,
+    "playtime_h": 14.2,
     "deaths": 3,
-    "mob_kills": 3451,
-    "distance_km": 256.4,
-    "mined": 18680,
-    "crafted": 10839,
+    "mob_kills": 3473,
+    "distance_km": 267.1,
+    "mined": 20166,
+    "crafted": 11554,
     "distanz": {
-     "fuss": 42.1,
-     "elytra": 213.6,
-     "schwimmen": 0.7
+     "fuss": 43.8,
+     "elytra": 222.6,
+     "schwimmen": 0.8
     },
-    "jumps": 12429,
-    "damage_taken": 42222,
-    "damage_dealt": 74777,
+    "jumps": 13082,
+    "damage_taken": 43518,
+    "damage_dealt": 76911,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 721,
+    "drops": 792,
     "trades": 0,
     "totems": 0,
-    "player_kills": 8,
+    "player_kills": 9,
     "killed_by_player": 3,
     "top_killed_by": [
      [
@@ -1247,7 +1247,7 @@
     "top_mined": [
      [
       "netherrack",
-      14926
+      16219
      ],
      [
       "basalt",
@@ -1255,11 +1255,11 @@
      ],
      [
       "blackstone",
-      499
+      542
      ],
      [
       "nether quartz ore",
-      162
+      242
      ],
      [
       "stone",
@@ -1267,7 +1267,7 @@
      ],
      [
       "gravel",
-      129
+      142
      ]
     ],
     "top_crafted": [
@@ -1277,7 +1277,7 @@
      ],
      [
       "gold nugget",
-      1958
+      2522
      ],
      [
       "emerald",
@@ -1285,11 +1285,11 @@
      ],
      [
       "gold ingot",
-      261
+      333
      ],
      [
       "golden carrot",
-      239
+      303
      ],
      [
       "wind charge",
@@ -1458,32 +1458,32 @@
   {
    "name": "Qmatteo",
    "stats": {
-    "playtime_h": 7.4,
-    "deaths": 34,
-    "mob_kills": 81,
-    "distance_km": 71.8,
-    "mined": 1278,
+    "playtime_h": 7.6,
+    "deaths": 35,
+    "mob_kills": 114,
+    "distance_km": 73.4,
+    "mined": 1281,
     "crafted": 94,
     "distanz": {
-     "fuss": 42.5,
-     "elytra": 26.0,
-     "schwimmen": 0.4,
+     "fuss": 43.2,
+     "elytra": 26.9,
+     "schwimmen": 0.5,
      "minecart": 2.9
     },
-    "jumps": 9421,
-    "damage_taken": 18017,
-    "damage_dealt": 14356,
+    "jumps": 9577,
+    "damage_taken": 18349,
+    "damage_dealt": 14556,
     "fish_caught": 0,
     "enchanted": 0,
     "drops": 262,
     "trades": 0,
     "totems": 0,
     "player_kills": 0,
-    "killed_by_player": 22,
+    "killed_by_player": 23,
     "top_killed_by": [
      [
       "Spieler",
-      22
+      23
      ],
      [
       "zombie",
@@ -1509,7 +1509,7 @@
      ],
      [
       "short grass",
-      396
+      399
      ],
      [
       "dirt",
@@ -2409,6 +2409,30 @@
   }
  ],
  "ereignisse": [
+  {
+   "t": "2026-11-28T19:55:24Z",
+   "typ": "advancement",
+   "spieler": "Qmatteo",
+   "text": "adventure - hero of the village"
+  },
+  {
+   "t": "2026-11-28T19:52:42Z",
+   "typ": "advancement",
+   "spieler": "Qmatteo",
+   "text": "adventure - voluntary exile"
+  },
+  {
+   "t": "2026-11-28T19:47:48Z",
+   "typ": "tod",
+   "spieler": "Qmatteo",
+   "text": "was slain by Devolos2358"
+  },
+  {
+   "t": "2026-11-28T19:47:48Z",
+   "typ": "kill",
+   "spieler": "Devolos2358",
+   "text": "hat Qmatteo erledigt (was slain by Devolos2358)"
+  },
   {
    "t": "2026-11-28T16:52:52Z",
    "typ": "advancement",
@@ -4184,30 +4208,6 @@
    "typ": "advancement",
    "spieler": "Devolos2358",
    "text": "adventure - honey block slide"
-  },
-  {
-   "t": "2026-11-20T14:33:25Z",
-   "typ": "advancement",
-   "spieler": "TimotheToaster",
-   "text": "adventure - avoid vibration"
-  },
-  {
-   "t": "2026-11-20T14:28:35Z",
-   "typ": "advancement",
-   "spieler": "Devolos2358",
-   "text": "story - enter the nether"
-  },
-  {
-   "t": "2026-11-20T14:28:35Z",
-   "typ": "advancement",
-   "spieler": "Devolos2358",
-   "text": "nether - root"
-  },
-  {
-   "t": "2026-11-20T14:28:14Z",
-   "typ": "advancement",
-   "spieler": "Devolos2358",
-   "text": "nether - obtain blaze rod"
   }
  ],
  "server": {
@@ -4215,6 +4215,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 7.1,
   "welt_alt_gb": 1.6,
-  "wann": "2026-11-28 19:30 UTC"
+  "wann": "2026-11-28 20:00 UTC"
  }
 }
