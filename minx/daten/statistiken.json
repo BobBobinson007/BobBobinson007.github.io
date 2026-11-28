@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-11-28 20:00 UTC",
+ "aktualisiert": "2026-11-28 20:30 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -112,29 +112,29 @@
   {
    "name": "ZickZackBoss",
    "stats": {
-    "playtime_h": 325.9,
+    "playtime_h": 326.4,
     "deaths": 55,
-    "mob_kills": 11290,
-    "distance_km": 1879.6,
-    "mined": 81330,
-    "crafted": 39779,
+    "mob_kills": 11300,
+    "distance_km": 1895.3,
+    "mined": 81337,
+    "crafted": 39780,
     "distanz": {
-     "fuss": 429.0,
-     "elytra": 1390.7,
-     "schwimmen": 57.6,
+     "fuss": 430.0,
+     "elytra": 1405.3,
+     "schwimmen": 57.7,
      "boot": 0.4,
      "minecart": 1.9,
      "pferd": 0.0
     },
-    "jumps": 158483,
-    "damage_taken": 127970,
-    "damage_dealt": 668564,
+    "jumps": 158978,
+    "damage_taken": 128805,
+    "damage_dealt": 669789,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 5150,
+    "drops": 5156,
     "trades": 0,
     "totems": 0,
-    "player_kills": 54,
+    "player_kills": 55,
     "killed_by_player": 11,
     "top_killed_by": [
      [
@@ -173,7 +173,7 @@
      ],
      [
       "grass block",
-      8302
+      8303
      ],
      [
       "sand",
@@ -219,26 +219,26 @@
   {
    "name": "TheRealDmseife",
    "stats": {
-    "playtime_h": 118.6,
+    "playtime_h": 119.1,
     "deaths": 40,
-    "mob_kills": 18636,
-    "distance_km": 1307.4,
-    "mined": 53031,
+    "mob_kills": 18798,
+    "distance_km": 1308.4,
+    "mined": 53043,
     "crafted": 136025,
     "distanz": {
-     "fuss": 307.1,
-     "elytra": 990.5,
+     "fuss": 307.3,
+     "elytra": 991.3,
      "schwimmen": 6.6,
      "boot": 2.0,
      "minecart": 1.2,
      "pferd": 0.0
     },
-    "jumps": 74370,
-    "damage_taken": 136434,
-    "damage_dealt": 568249,
+    "jumps": 74398,
+    "damage_taken": 136616,
+    "damage_dealt": 569329,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 3212,
+    "drops": 3222,
     "trades": 0,
     "totems": 0,
     "player_kills": 40,
@@ -268,7 +268,7 @@
      ],
      [
       "stone",
-      4137
+      4140
      ],
      [
       "oak leaves",
@@ -742,41 +742,41 @@
   {
    "name": "Jaki_03",
    "stats": {
-    "playtime_h": 29.0,
-    "deaths": 18,
-    "mob_kills": 274,
-    "distance_km": 304.6,
-    "mined": 7639,
-    "crafted": 5540,
+    "playtime_h": 29.5,
+    "deaths": 19,
+    "mob_kills": 284,
+    "distance_km": 311.0,
+    "mined": 7868,
+    "crafted": 6110,
     "distanz": {
-     "fuss": 122.8,
-     "elytra": 171.4,
+     "fuss": 125.0,
+     "elytra": 175.6,
      "schwimmen": 0.8,
      "boot": 3.1,
      "minecart": 6.5
     },
-    "jumps": 12575,
-    "damage_taken": 18000,
-    "damage_dealt": 50364,
+    "jumps": 12932,
+    "damage_taken": 19910,
+    "damage_dealt": 52481,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 426,
+    "drops": 437,
     "trades": 0,
     "totems": 0,
     "player_kills": 0,
-    "killed_by_player": 3,
+    "killed_by_player": 4,
     "top_killed_by": [
      [
       "skeleton",
       4
      ],
      [
-      "creeper",
+      "Spieler",
       4
      ],
      [
-      "Spieler",
-      3
+      "creeper",
+      4
      ],
      [
       "drowned",
@@ -794,11 +794,11 @@
     "top_mined": [
      [
       "grass block",
-      2220
+      2248
      ],
      [
       "dirt",
-      1125
+      1131
      ],
      [
       "stone",
@@ -814,7 +814,7 @@
      ],
      [
       "acacia log",
-      274
+      293
      ]
     ],
     "top_crafted": [
@@ -827,6 +827,10 @@
       846
      ],
      [
+      "jungle planks",
+      704
+     ],
+     [
       "paper",
       576
      ],
@@ -835,12 +839,8 @@
       512
      ],
      [
-      "stone brick stairs",
-      352
-     ],
-     [
-      "stone brick wall",
-      336
+      "acacia planks",
+      432
      ]
     ]
    }
@@ -1126,6 +1126,90 @@
    }
   },
   {
+   "name": "Devolos2358",
+   "stats": {
+    "playtime_h": 14.7,
+    "deaths": 3,
+    "mob_kills": 3507,
+    "distance_km": 281.9,
+    "mined": 20268,
+    "crafted": 11704,
+    "distanz": {
+     "fuss": 44.6,
+     "elytra": 236.3,
+     "schwimmen": 1.1
+    },
+    "jumps": 13228,
+    "damage_taken": 44329,
+    "damage_dealt": 78800,
+    "fish_caught": 0,
+    "enchanted": 0,
+    "drops": 798,
+    "trades": 0,
+    "totems": 0,
+    "player_kills": 9,
+    "killed_by_player": 3,
+    "top_killed_by": [
+     [
+      "Spieler",
+      3
+     ]
+    ],
+    "top_mined": [
+     [
+      "netherrack",
+      16219
+     ],
+     [
+      "basalt",
+      2122
+     ],
+     [
+      "blackstone",
+      542
+     ],
+     [
+      "nether quartz ore",
+      242
+     ],
+     [
+      "stone",
+      144
+     ],
+     [
+      "gravel",
+      142
+     ]
+    ],
+    "top_crafted": [
+     [
+      "paper",
+      7222
+     ],
+     [
+      "gold nugget",
+      2522
+     ],
+     [
+      "emerald",
+      612
+     ],
+     [
+      "gold ingot",
+      333
+     ],
+     [
+      "golden carrot",
+      303
+     ],
+     [
+      "wind charge",
+      136
+     ]
+    ]
+   }
+  },
+  {
    "name": "TimotheToaster",
    "stats": {
     "playtime_h": 14.6,
@@ -1215,90 +1299,6 @@
    }
   },
   {
-   "name": "Devolos2358",
-   "stats": {
-    "playtime_h": 14.2,
-    "deaths": 3,
-    "mob_kills": 3473,
-    "distance_km": 267.1,
-    "mined": 20166,
-    "crafted": 11554,
-    "distanz": {
-     "fuss": 43.8,
-     "elytra": 222.6,
-     "schwimmen": 0.8
-    },
-    "jumps": 13082,
-    "damage_taken": 43518,
-    "damage_dealt": 76911,
-    "fish_caught": 0,
-    "enchanted": 0,
-    "drops": 792,
-    "trades": 0,
-    "totems": 0,
-    "player_kills": 9,
-    "killed_by_player": 3,
-    "top_killed_by": [
-     [
-      "Spieler",
-      3
-     ]
-    ],
-    "top_mined": [
-     [
-      "netherrack",
-      16219
-     ],
-     [
-      "basalt",
-      2122
-     ],
-     [
-      "blackstone",
-      542
-     ],
-     [
-      "nether quartz ore",
-      242
-     ],
-     [
-      "stone",
-      144
-     ],
-     [
-      "gravel",
-      142
-     ]
-    ],
-    "top_crafted": [
-     [
-      "paper",
-      7222
-     ],
-     [
-      "gold nugget",
-      2522
-     ],
-     [
-      "emerald",
-      594
-     ],
-     [
-      "gold ingot",
-      333
-     ],
-     [
-      "golden carrot",
-      303
-     ],
-     [
-      "wind charge",
-      136
-     ]
-    ]
-   }
-  },
-  {
    "name": "maxderbeste1234",
    "stats": {
     "playtime_h": 12.6,
@@ -1378,6 +1378,107 @@
    }
   },
   {
+   "name": "Qmatteo",
+   "stats": {
+    "playtime_h": 8.1,
+    "deaths": 35,
+    "mob_kills": 118,
+    "distance_km": 80.8,
+    "mined": 1333,
+    "crafted": 94,
+    "distanz": {
+     "fuss": 45.8,
+     "elytra": 31.7,
+     "schwimmen": 0.5,
+     "minecart": 2.9
+    },
+    "jumps": 9991,
+    "damage_taken": 19285,
+    "damage_dealt": 15325,
+    "fish_caught": 0,
+    "enchanted": 0,
+    "drops": 262,
+    "trades": 0,
+    "totems": 0,
+    "player_kills": 0,
+    "killed_by_player": 23,
+    "top_killed_by": [
+     [
+      "Spieler",
+      23
+     ],
+     [
+      "zombie",
+      3
+     ],
+     [
+      "skeleton",
+      1
+     ],
+     [
+      "guardian",
+      1
+     ],
+     [
+      "enderman",
+      1
+     ]
+    ],
+    "top_mined": [
+     [
+      "stone",
+      579
+     ],
+     [
+      "short grass",
+      399
+     ],
+     [
+      "dirt",
+      57
+     ],
+     [
+      "cobblestone",
+      53
+     ],
+     [
+      "carrots",
+      44
+     ],
+     [
+      "cherry log",
+      27
+     ]
+    ],
+    "top_crafted": [
+     [
+      "stone",
+      64
+     ],
+     [
+      "ladder",
+      12
+     ],
+     [
+      "birch planks",
+      12
+     ],
+     [
+      "birch door",
+      3
+     ],
+     [
+      "stone button",
+      1
+     ],
+     [
+      "stone pressure plate",
+      1
+     ]
+    ]
+   }
+  },
+  {
    "name": "fabsthreal",
    "stats": {
     "playtime_h": 8.0,
@@ -1451,107 +1552,6 @@
      [
       "crafting table",
       2
-     ]
-    ]
-   }
-  },
-  {
-   "name": "Qmatteo",
-   "stats": {
-    "playtime_h": 7.6,
-    "deaths": 35,
-    "mob_kills": 114,
-    "distance_km": 73.4,
-    "mined": 1281,
-    "crafted": 94,
-    "distanz": {
-     "fuss": 43.2,
-     "elytra": 26.9,
-     "schwimmen": 0.5,
-     "minecart": 2.9
-    },
-    "jumps": 9577,
-    "damage_taken": 18349,
-    "damage_dealt": 14556,
-    "fish_caught": 0,
-    "enchanted": 0,
-    "drops": 262,
-    "trades": 0,
-    "totems": 0,
-    "player_kills": 0,
-    "killed_by_player": 23,
-    "top_killed_by": [
-     [
-      "Spieler",
-      23
-     ],
-     [
-      "zombie",
-      3
-     ],
-     [
-      "skeleton",
-      1
-     ],
-     [
-      "guardian",
-      1
-     ],
-     [
-      "enderman",
-      1
-     ]
-    ],
-    "top_mined": [
-     [
-      "stone",
-      535
-     ],
-     [
-      "short grass",
-      399
-     ],
-     [
-      "dirt",
-      57
-     ],
-     [
-      "cobblestone",
-      53
-     ],
-     [
-      "carrots",
-      44
-     ],
-     [
-      "cherry log",
-      27
-     ]
-    ],
-    "top_crafted": [
-     [
-      "stone",
-      64
-     ],
-     [
-      "ladder",
-      12
-     ],
-     [
-      "birch planks",
-      12
-     ],
-     [
-      "birch door",
-      3
-     ],
-     [
-      "stone button",
-      1
-     ],
-     [
-      "stone pressure plate",
-      1
      ]
     ]
    }
@@ -2409,6 +2409,12 @@
   }
  ],
  "ereignisse": [
+  {
+   "t": "2026-11-28T20:20:00Z",
+   "typ": "tod",
+   "spieler": "Jaki_03",
+   "text": "was smashed by [SC] ZickZackBoss"
+  },
   {
    "t": "2026-11-28T19:55:24Z",
    "typ": "advancement",
@@ -4202,12 +4208,6 @@
    "typ": "advancement",
    "spieler": "Devolos2358",
    "text": "story - form obsidian"
-  },
-  {
-   "t": "2026-11-20T14:33:51Z",
-   "typ": "advancement",
-   "spieler": "Devolos2358",
-   "text": "adventure - honey block slide"
   }
  ],
  "server": {
@@ -4215,6 +4215,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 7.1,
   "welt_alt_gb": 1.6,
-  "wann": "2026-11-28 20:00 UTC"
+  "wann": "2026-11-28 20:30 UTC"
  }
 }
