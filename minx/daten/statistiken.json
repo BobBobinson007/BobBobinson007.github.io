@@ -1,33 +1,33 @@
 {
- "aktualisiert": "2026-11-29 13:30 UTC",
+ "aktualisiert": "2026-11-29 14:00 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
    "name": "BobBobinson007",
    "stats": {
-    "playtime_h": 363.7,
+    "playtime_h": 364.2,
     "deaths": 149,
     "mob_kills": 54794,
-    "distance_km": 2898.0,
-    "mined": 189251,
-    "crafted": 166763,
+    "distance_km": 2900.5,
+    "mined": 189271,
+    "crafted": 166793,
     "distanz": {
-     "fuss": 781.4,
-     "elytra": 2076.5,
+     "fuss": 782.5,
+     "elytra": 2077.9,
      "schwimmen": 26.7,
      "boot": 11.8,
      "minecart": 1.1,
      "pferd": 0.5
     },
-    "jumps": 219535,
-    "damage_taken": 344880,
-    "damage_dealt": 1144872,
+    "jumps": 219912,
+    "damage_taken": 345018,
+    "damage_dealt": 1145252,
     "fish_caught": 129,
     "enchanted": 0,
-    "drops": 8826,
+    "drops": 8845,
     "trades": 0,
     "totems": 0,
-    "player_kills": 42,
+    "player_kills": 43,
     "killed_by_player": 55,
     "top_killed_by": [
      [
@@ -318,21 +318,21 @@
   {
    "name": "Wemmbuuufaker",
    "stats": {
-    "playtime_h": 94.1,
+    "playtime_h": 94.2,
     "deaths": 42,
     "mob_kills": 11667,
-    "distance_km": 1154.7,
+    "distance_km": 1155.1,
     "mined": 41536,
     "crafted": 42407,
     "distanz": {
-     "fuss": 288.8,
-     "elytra": 857.5,
+     "fuss": 288.9,
+     "elytra": 857.8,
      "schwimmen": 6.2,
      "boot": 2.2,
      "minecart": 0.0
     },
-    "jumps": 62924,
-    "damage_taken": 194481,
+    "jumps": 62949,
+    "damage_taken": 194487,
     "damage_dealt": 680929,
     "fish_caught": 0,
     "enchanted": 0,
@@ -1380,24 +1380,24 @@
   {
    "name": "Qmatteo",
    "stats": {
-    "playtime_h": 11.6,
-    "deaths": 52,
-    "mob_kills": 133,
-    "distance_km": 118.8,
-    "mined": 2471,
-    "crafted": 751,
+    "playtime_h": 12.1,
+    "deaths": 55,
+    "mob_kills": 137,
+    "distance_km": 122.6,
+    "mined": 2561,
+    "crafted": 851,
     "distanz": {
-     "fuss": 62.1,
-     "elytra": 53.2,
-     "schwimmen": 0.7,
+     "fuss": 62.9,
+     "elytra": 55.8,
+     "schwimmen": 1.0,
      "minecart": 2.9
     },
-    "jumps": 12679,
-    "damage_taken": 28127,
-    "damage_dealt": 18084,
+    "jumps": 12833,
+    "damage_taken": 29407,
+    "damage_dealt": 18717,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 396,
+    "drops": 408,
     "trades": 0,
     "totems": 0,
     "player_kills": 0,
@@ -1422,6 +1422,10 @@
      [
       "enderman",
       1
+     ],
+     [
+      "drowned",
+      1
      ]
     ],
     "top_mined": [
@@ -1434,12 +1438,12 @@
       443
      ],
      [
-      "dirt",
-      198
+      "sand",
+      253
      ],
      [
-      "sand",
-      169
+      "dirt",
+      201
      ],
      [
       "grass block",
@@ -1451,6 +1455,10 @@
      ]
     ],
     "top_crafted": [
+     [
+      "glass",
+      137
+     ],
      [
       "stone",
       120
@@ -1470,10 +1478,6 @@
      [
       "cobblestone slab",
       70
-     ],
-     [
-      "stone brick stairs",
-      60
      ]
     ]
    }
@@ -1652,29 +1656,33 @@
   {
    "name": "BooklyTooCozy",
    "stats": {
-    "playtime_h": 4.2,
-    "deaths": 3,
+    "playtime_h": 4.4,
+    "deaths": 4,
     "mob_kills": 27,
-    "distance_km": 18.7,
-    "mined": 304,
+    "distance_km": 19.1,
+    "mined": 305,
     "crafted": 267,
     "distanz": {
-     "fuss": 10.6,
+     "fuss": 11.0,
      "elytra": 7.9,
      "schwimmen": 0.0,
      "minecart": 0.2
     },
-    "jumps": 4582,
-    "damage_taken": 5105,
-    "damage_dealt": 5806,
+    "jumps": 4774,
+    "damage_taken": 5565,
+    "damage_dealt": 5817,
     "fish_caught": 0,
     "enchanted": 0,
     "drops": 130,
     "trades": 0,
     "totems": 0,
     "player_kills": 0,
-    "killed_by_player": 0,
+    "killed_by_player": 1,
     "top_killed_by": [
+     [
+      "Spieler",
+      1
+     ],
      [
       "zombie",
       1
@@ -2432,6 +2440,48 @@
    "typ": "tod",
    "spieler": "Qmatteo",
    "text": "fell from a high place"
+  },
+  {
+   "t": "2026-11-29T13:59:23Z",
+   "typ": "tod",
+   "spieler": "BooklyTooCozy",
+   "text": "was slain by Enderman"
+  },
+  {
+   "t": "2026-11-29T13:53:49Z",
+   "typ": "advancement",
+   "spieler": "BooklyTooCozy",
+   "text": "adventure - shoot arrow"
+  },
+  {
+   "t": "2026-11-29T13:51:41Z",
+   "typ": "tod",
+   "spieler": "BooklyTooCozy",
+   "text": "was slain by [SC] BobBobinson007"
+  },
+  {
+   "t": "2026-11-29T13:50:54Z",
+   "typ": "tod",
+   "spieler": "Qmatteo",
+   "text": "drowned"
+  },
+  {
+   "t": "2026-11-29T13:46:32Z",
+   "typ": "tod",
+   "spieler": "Qmatteo",
+   "text": "drowned"
+  },
+  {
+   "t": "2026-11-29T13:39:42Z",
+   "typ": "tod",
+   "spieler": "Qmatteo",
+   "text": "was slain by Drowned"
+  },
+  {
+   "t": "2026-11-29T13:32:06Z",
+   "typ": "advancement",
+   "spieler": "BobBobinson007",
+   "text": "adventure - honey block slide"
   },
   {
    "t": "2026-11-29T13:21:59Z",
@@ -4166,55 +4216,13 @@
    "typ": "advancement",
    "spieler": "Devolos2358",
    "text": "nether - find bastion"
-  },
-  {
-   "t": "2026-11-20T18:10:09Z",
-   "typ": "advancement",
-   "spieler": "Devolos2358",
-   "text": "nether - explore nether"
-  },
-  {
-   "t": "2026-11-20T18:07:38Z",
-   "typ": "advancement",
-   "spieler": "TimotheToaster",
-   "text": "nether - return to sender"
-  },
-  {
-   "t": "2026-11-20T18:05:38Z",
-   "typ": "advancement",
-   "spieler": "Devolos2358",
-   "text": "nether - find fortress"
-  },
-  {
-   "t": "2026-11-20T17:55:59Z",
-   "typ": "advancement",
-   "spieler": "TimotheToaster",
-   "text": "nether - find fortress"
-  },
-  {
-   "t": "2026-11-20T17:44:53Z",
-   "typ": "advancement",
-   "spieler": "TimotheToaster",
-   "text": "story - form obsidian"
-  },
-  {
-   "t": "2026-11-20T17:30:30Z",
-   "typ": "advancement",
-   "spieler": "TimotheToaster",
-   "text": "nether - obtain ancient debris"
-  },
-  {
-   "t": "2026-11-20T17:30:04Z",
-   "typ": "advancement",
-   "spieler": "TimotheToaster",
-   "text": "nether - loot bastion"
   }
  ],
  "server": {
   "cpu": "Intel Core i5-8500T CPU @ 2.10GHz",
   "ram_gb": 6.8,
-  "welt_aktuell_gb": 7.1,
+  "welt_aktuell_gb": 7.2,
   "welt_alt_gb": 1.6,
-  "wann": "2026-11-29 13:30 UTC"
+  "wann": "2026-11-29 14:00 UTC"
  }
 }
