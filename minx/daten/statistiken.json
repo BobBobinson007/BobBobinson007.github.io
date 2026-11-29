@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-11-29 09:00 UTC",
+ "aktualisiert": "2026-11-29 09:30 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -424,25 +424,25 @@
   {
    "name": "Wemmbuuufaker",
    "stats": {
-    "playtime_h": 90.9,
+    "playtime_h": 91.4,
     "deaths": 42,
-    "mob_kills": 11365,
-    "distance_km": 1082.8,
-    "mined": 40291,
-    "crafted": 40584,
+    "mob_kills": 11374,
+    "distance_km": 1094.6,
+    "mined": 40335,
+    "crafted": 41555,
     "distanz": {
-     "fuss": 278.5,
-     "elytra": 796.3,
-     "schwimmen": 5.8,
+     "fuss": 279.6,
+     "elytra": 806.9,
+     "schwimmen": 5.9,
      "boot": 2.2,
      "minecart": 0.0
     },
-    "jumps": 60845,
-    "damage_taken": 186578,
-    "damage_dealt": 663900,
+    "jumps": 61139,
+    "damage_taken": 187138,
+    "damage_dealt": 665218,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 3514,
+    "drops": 3541,
     "trades": 0,
     "totems": 0,
     "player_kills": 95,
@@ -483,12 +483,12 @@
       5583
      ],
      [
-      "stone",
-      4451
+      "grass block",
+      4455
      ],
      [
-      "grass block",
-      4434
+      "stone",
+      4451
      ],
      [
       "deepslate",
@@ -506,7 +506,7 @@
      ],
      [
       "spruce planks",
-      5000
+      5384
      ],
      [
       "iron nugget",
@@ -514,7 +514,7 @@
      ],
      [
       "stick",
-      2808
+      3196
      ],
      [
       "gold ingot",
@@ -4215,6 +4215,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 7.1,
   "welt_alt_gb": 1.6,
-  "wann": "2026-11-29 09:00 UTC"
+  "wann": "2026-11-29 09:30 UTC"
  }
 }
