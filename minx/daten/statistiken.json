@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-11-29 12:30 UTC",
+ "aktualisiert": "2026-11-29 13:00 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -112,23 +112,23 @@
   {
    "name": "ZickZackBoss",
    "stats": {
-    "playtime_h": 328.7,
+    "playtime_h": 328.9,
     "deaths": 55,
-    "mob_kills": 11414,
-    "distance_km": 1940.5,
-    "mined": 81482,
+    "mob_kills": 11415,
+    "distance_km": 1941.5,
+    "mined": 81484,
     "crafted": 41593,
     "distanz": {
-     "fuss": 436.6,
-     "elytra": 1443.6,
+     "fuss": 436.7,
+     "elytra": 1444.4,
      "schwimmen": 58.0,
      "boot": 0.4,
      "minecart": 1.9,
      "pferd": 0.0
     },
-    "jumps": 161489,
-    "damage_taken": 133455,
-    "damage_dealt": 677016,
+    "jumps": 161614,
+    "damage_taken": 133555,
+    "damage_dealt": 677176,
     "fish_caught": 0,
     "enchanted": 0,
     "drops": 5280,
@@ -185,7 +185,7 @@
      ],
      [
       "short grass",
-      2965
+      2966
      ]
     ],
     "top_crafted": [
@@ -318,25 +318,25 @@
   {
    "name": "Wemmbuuufaker",
    "stats": {
-    "playtime_h": 93.1,
+    "playtime_h": 93.6,
     "deaths": 42,
-    "mob_kills": 11438,
-    "distance_km": 1123.9,
-    "mined": 41111,
+    "mob_kills": 11618,
+    "distance_km": 1141.7,
+    "mined": 41141,
     "crafted": 42099,
     "distanz": {
-     "fuss": 285.7,
-     "elytra": 829.9,
+     "fuss": 287.3,
+     "elytra": 846.1,
      "schwimmen": 6.2,
      "boot": 2.2,
      "minecart": 0.0
     },
-    "jumps": 62135,
-    "damage_taken": 189631,
-    "damage_dealt": 669038,
+    "jumps": 62531,
+    "damage_taken": 191230,
+    "damage_dealt": 669828,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 3598,
+    "drops": 3621,
     "trades": 0,
     "totems": 0,
     "player_kills": 95,
@@ -370,7 +370,7 @@
     "top_mined": [
      [
       "netherrack",
-      8725
+      8727
      ],
      [
       "dirt",
@@ -382,7 +382,7 @@
      ],
      [
       "stone",
-      4570
+      4575
      ],
      [
       "deepslate",
@@ -1380,24 +1380,24 @@
   {
    "name": "Qmatteo",
    "stats": {
-    "playtime_h": 10.6,
-    "deaths": 48,
-    "mob_kills": 132,
-    "distance_km": 108.3,
-    "mined": 2037,
-    "crafted": 647,
+    "playtime_h": 11.1,
+    "deaths": 51,
+    "mob_kills": 133,
+    "distance_km": 115.3,
+    "mined": 2190,
+    "crafted": 740,
     "distanz": {
-     "fuss": 57.5,
-     "elytra": 47.3,
+     "fuss": 59.9,
+     "elytra": 51.9,
      "schwimmen": 0.6,
      "minecart": 2.9
     },
-    "jumps": 12043,
-    "damage_taken": 26384,
-    "damage_dealt": 17884,
+    "jumps": 12389,
+    "damage_taken": 27698,
+    "damage_dealt": 18084,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 392,
+    "drops": 395,
     "trades": 0,
     "totems": 0,
     "player_kills": 0,
@@ -1427,11 +1427,15 @@
     "top_mined": [
      [
       "stone",
-      771
+      802
      ],
      [
       "short grass",
-      436
+      443
+     ],
+     [
+      "sand",
+      169
      ],
      [
       "dirt",
@@ -1442,34 +1446,30 @@
       85
      ],
      [
-      "sand",
-      72
-     ],
-     [
       "carrots",
       55
      ]
     ],
     "top_crafted": [
      [
+      "stone",
+      120
+     ],
+     [
       "oak planks",
       120
+     ],
+     [
+      "stick",
+      110
      ],
      [
       "spruce planks",
       108
      ],
      [
-      "stick",
-      78
-     ],
-     [
       "cobblestone slab",
       70
-     ],
-     [
-      "stone",
-      64
      ],
      [
       "stone brick stairs",
@@ -2432,6 +2432,18 @@
    "typ": "tod",
    "spieler": "Qmatteo",
    "text": "fell from a high place"
+  },
+  {
+   "t": "2026-11-29T12:39:51Z",
+   "typ": "advancement",
+   "spieler": "Qmatteo",
+   "text": "story - form obsidian"
+  },
+  {
+   "t": "2026-11-29T12:29:46Z",
+   "typ": "advancement",
+   "spieler": "Qmatteo",
+   "text": "story - lava bucket"
   },
   {
    "t": "2026-11-29T10:59:54Z",
@@ -4196,18 +4208,6 @@
    "typ": "advancement",
    "spieler": "TimotheToaster",
    "text": "nether - explore nether"
-  },
-  {
-   "t": "2026-11-20T17:24:10Z",
-   "typ": "advancement",
-   "spieler": "TimotheToaster",
-   "text": "nether - find bastion"
-  },
-  {
-   "t": "2026-11-20T16:42:13Z",
-   "typ": "tod",
-   "spieler": "the_carlito_",
-   "text": "was smashed by [SC] TheRealDmseife  +"
   }
  ],
  "server": {
@@ -4215,6 +4215,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 7.1,
   "welt_alt_gb": 1.6,
-  "wann": "2026-11-29 12:30 UTC"
+  "wann": "2026-11-29 13:00 UTC"
  }
 }
