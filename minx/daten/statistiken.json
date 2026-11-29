@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-11-29 19:30 UTC",
+ "aktualisiert": "2026-11-29 20:00 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -8,19 +8,19 @@
     "playtime_h": 366.8,
     "deaths": 155,
     "mob_kills": 55342,
-    "distance_km": 2934.8,
+    "distance_km": 2936.6,
     "mined": 189353,
     "crafted": 167438,
     "distanz": {
-     "fuss": 786.3,
-     "elytra": 2107.9,
+     "fuss": 786.4,
+     "elytra": 2109.7,
      "schwimmen": 27.2,
      "boot": 11.8,
      "minecart": 1.1,
      "pferd": 0.5
     },
-    "jumps": 221922,
-    "damage_taken": 353458,
+    "jumps": 221932,
+    "damage_taken": 353468,
     "damage_dealt": 1150471,
     "fish_caught": 129,
     "enchanted": 0,
@@ -112,29 +112,29 @@
   {
    "name": "ZickZackBoss",
    "stats": {
-    "playtime_h": 331.9,
+    "playtime_h": 332.4,
     "deaths": 55,
-    "mob_kills": 11481,
-    "distance_km": 2015.5,
-    "mined": 81670,
+    "mob_kills": 11528,
+    "distance_km": 2017.7,
+    "mined": 81672,
     "crafted": 41594,
     "distanz": {
-     "fuss": 443.4,
-     "elytra": 1511.4,
+     "fuss": 444.3,
+     "elytra": 1512.7,
      "schwimmen": 58.3,
      "boot": 0.4,
      "minecart": 1.9,
      "pferd": 0.0
     },
-    "jumps": 163883,
-    "damage_taken": 138701,
-    "damage_dealt": 687983,
+    "jumps": 164173,
+    "damage_taken": 139140,
+    "damage_dealt": 689298,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 5348,
+    "drops": 5355,
     "trades": 0,
     "totems": 0,
-    "player_kills": 70,
+    "player_kills": 73,
     "killed_by_player": 11,
     "top_killed_by": [
      [
@@ -173,7 +173,7 @@
      ],
      [
       "grass block",
-      8326
+      8328
      ],
      [
       "sand",
@@ -219,26 +219,26 @@
   {
    "name": "TheRealDmseife",
    "stats": {
-    "playtime_h": 121.7,
+    "playtime_h": 122.2,
     "deaths": 43,
-    "mob_kills": 19488,
-    "distance_km": 1364.7,
-    "mined": 53270,
-    "crafted": 136835,
+    "mob_kills": 19600,
+    "distance_km": 1368.7,
+    "mined": 53361,
+    "crafted": 136883,
     "distanz": {
-     "fuss": 315.0,
-     "elytra": 1039.7,
+     "fuss": 317.4,
+     "elytra": 1041.4,
      "schwimmen": 6.8,
      "boot": 2.0,
      "minecart": 1.2,
      "pferd": 0.0
     },
-    "jumps": 76275,
-    "damage_taken": 145849,
-    "damage_dealt": 590377,
+    "jumps": 76904,
+    "damage_taken": 146872,
+    "damage_dealt": 604949,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 3318,
+    "drops": 3351,
     "trades": 0,
     "totems": 0,
     "player_kills": 41,
@@ -268,7 +268,7 @@
      ],
      [
       "stone",
-      4203
+      4249
      ],
      [
       "oak leaves",
@@ -276,7 +276,7 @@
      ],
      [
       "dirt",
-      1596
+      1598
      ],
      [
       "gravel",
@@ -318,25 +318,25 @@
   {
    "name": "Wemmbuuufaker",
    "stats": {
-    "playtime_h": 97.7,
+    "playtime_h": 97.8,
     "deaths": 47,
-    "mob_kills": 12057,
-    "distance_km": 1247.2,
-    "mined": 42318,
+    "mob_kills": 12058,
+    "distance_km": 1250.5,
+    "mined": 42498,
     "crafted": 42922,
     "distanz": {
-     "fuss": 302.7,
-     "elytra": 935.7,
+     "fuss": 303.5,
+     "elytra": 938.3,
      "schwimmen": 6.5,
      "boot": 2.2,
      "minecart": 0.0
     },
-    "jumps": 66065,
-    "damage_taken": 205544,
-    "damage_dealt": 705369,
+    "jumps": 66335,
+    "damage_taken": 206028,
+    "damage_dealt": 705816,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 3901,
+    "drops": 3924,
     "trades": 0,
     "totems": 0,
     "player_kills": 102,
@@ -374,19 +374,19 @@
      ],
      [
       "dirt",
-      5599
+      5610
      ],
      [
       "grass block",
-      4945
+      4946
      ],
      [
       "stone",
-      4624
+      4689
      ],
      [
       "deepslate",
-      2787
+      2798
      ],
      [
       "dark oak log",
@@ -846,6 +846,94 @@
    }
   },
   {
+   "name": "Manumel12",
+   "stats": {
+    "playtime_h": 24.2,
+    "deaths": 7,
+    "mob_kills": 10500,
+    "distance_km": 316.0,
+    "mined": 20993,
+    "crafted": 26400,
+    "distanz": {
+     "fuss": 77.0,
+     "elytra": 234.4,
+     "schwimmen": 4.6
+    },
+    "jumps": 12885,
+    "damage_taken": 44149,
+    "damage_dealt": 151742,
+    "fish_caught": 0,
+    "enchanted": 0,
+    "drops": 5981,
+    "trades": 0,
+    "totems": 0,
+    "player_kills": 3,
+    "killed_by_player": 6,
+    "top_killed_by": [
+     [
+      "Spieler",
+      6
+     ],
+     [
+      "piglin brute",
+      1
+     ]
+    ],
+    "top_mined": [
+     [
+      "netherrack",
+      8843
+     ],
+     [
+      "gravel",
+      2537
+     ],
+     [
+      "sand",
+      2466
+     ],
+     [
+      "blue concrete",
+      1203
+     ],
+     [
+      "stone",
+      996
+     ],
+     [
+      "carrots",
+      794
+     ]
+    ],
+    "top_crafted": [
+     [
+      "gold nugget",
+      10819
+     ],
+     [
+      "paper",
+      3027
+     ],
+     [
+      "blue concrete powder",
+      2896
+     ],
+     [
+      "golden carrot",
+      2590
+     ],
+     [
+      "gold ingot",
+      1958
+     ],
+     [
+      "blue stained glass",
+      1520
+     ]
+    ]
+   }
+  },
+  {
    "name": "Hagen13juhhuh",
    "stats": {
     "playtime_h": 23.9,
@@ -943,94 +1031,6 @@
      [
       "stick",
       264
-     ]
-    ]
-   }
-  },
-  {
-   "name": "Manumel12",
-   "stats": {
-    "playtime_h": 23.7,
-    "deaths": 7,
-    "mob_kills": 10408,
-    "distance_km": 311.3,
-    "mined": 20867,
-    "crafted": 26387,
-    "distanz": {
-     "fuss": 74.1,
-     "elytra": 232.7,
-     "schwimmen": 4.6
-    },
-    "jumps": 12489,
-    "damage_taken": 43225,
-    "damage_dealt": 137542,
-    "fish_caught": 0,
-    "enchanted": 0,
-    "drops": 5657,
-    "trades": 0,
-    "totems": 0,
-    "player_kills": 3,
-    "killed_by_player": 6,
-    "top_killed_by": [
-     [
-      "Spieler",
-      6
-     ],
-     [
-      "piglin brute",
-      1
-     ]
-    ],
-    "top_mined": [
-     [
-      "netherrack",
-      8843
-     ],
-     [
-      "gravel",
-      2537
-     ],
-     [
-      "sand",
-      2466
-     ],
-     [
-      "blue concrete",
-      1203
-     ],
-     [
-      "stone",
-      996
-     ],
-     [
-      "carrots",
-      794
-     ]
-    ],
-    "top_crafted": [
-     [
-      "gold nugget",
-      10819
-     ],
-     [
-      "paper",
-      3027
-     ],
-     [
-      "blue concrete powder",
-      2896
-     ],
-     [
-      "golden carrot",
-      2590
-     ],
-     [
-      "gold ingot",
-      1958
-     ],
-     [
-      "blue stained glass",
-      1520
      ]
     ]
    }
@@ -1212,32 +1212,32 @@
   {
    "name": "Qmatteo",
    "stats": {
-    "playtime_h": 15.6,
-    "deaths": 79,
+    "playtime_h": 16.1,
+    "deaths": 84,
     "mob_kills": 147,
-    "distance_km": 159.7,
-    "mined": 4479,
-    "crafted": 1162,
+    "distance_km": 165.9,
+    "mined": 4555,
+    "crafted": 2055,
     "distanz": {
-     "fuss": 80.8,
-     "elytra": 73.5,
+     "fuss": 83.5,
+     "elytra": 76.9,
      "schwimmen": 2.6,
      "minecart": 2.9
     },
-    "jumps": 14881,
-    "damage_taken": 37275,
-    "damage_dealt": 20913,
+    "jumps": 15375,
+    "damage_taken": 38953,
+    "damage_dealt": 21083,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 549,
+    "drops": 550,
     "trades": 0,
     "totems": 0,
     "player_kills": 0,
-    "killed_by_player": 36,
+    "killed_by_player": 39,
     "top_killed_by": [
      [
       "Spieler",
-      36
+      39
      ],
      [
       "zombie",
@@ -1267,19 +1267,19 @@
      ],
      [
       "short grass",
-      479
+      484
      ],
      [
       "sand",
       393
      ],
      [
-      "dirt",
-      262
+      "cobblestone",
+      273
      ],
      [
-      "cobblestone",
-      219
+      "dirt",
+      263
      ],
      [
       "andesite",
@@ -1289,11 +1289,15 @@
     "top_crafted": [
      [
       "stick",
-      230
+      592
      ],
      [
       "glass",
       213
+     ],
+     [
+      "pale oak planks",
+      192
      ],
      [
       "stone",
@@ -1304,12 +1308,8 @@
       120
      ],
      [
-      "spruce planks",
-      108
-     ],
-     [
-      "cobblestone slab",
-      70
+      "gold ingot",
+      117
      ]
     ]
    }
@@ -2523,6 +2523,54 @@
    "typ": "tod",
    "spieler": "Qmatteo",
    "text": "fell from a high place"
+  },
+  {
+   "t": "2026-11-29T19:54:03Z",
+   "typ": "tod",
+   "spieler": "Qmatteo",
+   "text": "experienced kinetic energy"
+  },
+  {
+   "t": "2026-11-29T19:50:22Z",
+   "typ": "tod",
+   "spieler": "Qmatteo",
+   "text": "was slain by [SC] ZickZackBoss"
+  },
+  {
+   "t": "2026-11-29T19:45:41Z",
+   "typ": "advancement",
+   "spieler": "Qmatteo",
+   "text": "story - smelt iron"
+  },
+  {
+   "t": "2026-11-29T19:34:26Z",
+   "typ": "advancement",
+   "spieler": "Wemmbuuufaker",
+   "text": "story - upgrade tools"
+  },
+  {
+   "t": "2026-11-29T19:34:24Z",
+   "typ": "tod",
+   "spieler": "Qmatteo",
+   "text": "was slain by [SC] ZickZackBoss"
+  },
+  {
+   "t": "2026-11-29T19:31:30Z",
+   "typ": "tod",
+   "spieler": "Qmatteo",
+   "text": "was slain by Spider"
+  },
+  {
+   "t": "2026-11-29T19:31:00Z",
+   "typ": "advancement",
+   "spieler": "Manumel12",
+   "text": "adventure - under lock and key"
+  },
+  {
+   "t": "2026-11-29T19:30:31Z",
+   "typ": "tod",
+   "spieler": "Qmatteo",
+   "text": "was slain by [SC] ZickZackBoss"
   },
   {
    "t": "2026-11-29T19:29:37Z",
@@ -4251,54 +4299,6 @@
    "typ": "kill",
    "spieler": "Wemmbuuufaker",
    "text": "hat BobBobinson007 erledigt (was slain by Wemmbuuufaker using [Crucible])"
-  },
-  {
-   "t": "2026-11-23T15:40:01Z",
-   "typ": "tod",
-   "spieler": "Manumel12",
-   "text": "was slain by Wemmbuuufaker using [Crucible]"
-  },
-  {
-   "t": "2026-11-23T15:40:01Z",
-   "typ": "kill",
-   "spieler": "Wemmbuuufaker",
-   "text": "hat Manumel12 erledigt (was slain by Wemmbuuufaker using [Crucible])"
-  },
-  {
-   "t": "2026-11-23T15:39:01Z",
-   "typ": "tod",
-   "spieler": "Manumel12",
-   "text": "was slain by Wemmbuuufaker using [Crucible]"
-  },
-  {
-   "t": "2026-11-23T15:39:01Z",
-   "typ": "kill",
-   "spieler": "Wemmbuuufaker",
-   "text": "hat Manumel12 erledigt (was slain by Wemmbuuufaker using [Crucible])"
-  },
-  {
-   "t": "2026-11-23T15:38:56Z",
-   "typ": "advancement",
-   "spieler": "Manumel12",
-   "text": "adventure - totem of undying"
-  },
-  {
-   "t": "2026-11-23T15:31:53Z",
-   "typ": "tod",
-   "spieler": "BobBobinson007",
-   "text": "was burned to a crisp while fighting Wemmbuuufaker"
-  },
-  {
-   "t": "2026-11-23T15:29:00Z",
-   "typ": "tod",
-   "spieler": "BobBobinson007",
-   "text": "was smashed by Wemmbuuufaker with [Crucible]"
-  },
-  {
-   "t": "2026-11-23T15:29:00Z",
-   "typ": "kill",
-   "spieler": "Wemmbuuufaker",
-   "text": "hat BobBobinson007 erledigt (was smashed by Wemmbuuufaker with [Crucible])"
   }
  ],
  "server": {
@@ -4306,6 +4306,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 7.2,
   "welt_alt_gb": 1.6,
-  "wann": "2026-11-29 19:30 UTC"
+  "wann": "2026-11-29 20:00 UTC"
  }
 }
