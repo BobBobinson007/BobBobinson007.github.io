@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-11-29 08:30 UTC",
+ "aktualisiert": "2026-11-29 09:00 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -424,25 +424,25 @@
   {
    "name": "Wemmbuuufaker",
    "stats": {
-    "playtime_h": 90.4,
+    "playtime_h": 90.9,
     "deaths": 42,
-    "mob_kills": 11163,
-    "distance_km": 1068.8,
-    "mined": 40126,
-    "crafted": 39403,
+    "mob_kills": 11365,
+    "distance_km": 1082.8,
+    "mined": 40291,
+    "crafted": 40584,
     "distanz": {
-     "fuss": 277.7,
-     "elytra": 784.1,
-     "schwimmen": 4.8,
+     "fuss": 278.5,
+     "elytra": 796.3,
+     "schwimmen": 5.8,
      "boot": 2.2,
      "minecart": 0.0
     },
-    "jumps": 60667,
-    "damage_taken": 185545,
-    "damage_dealt": 660270,
+    "jumps": 60845,
+    "damage_taken": 186578,
+    "damage_dealt": 663900,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 3485,
+    "drops": 3514,
     "trades": 0,
     "totems": 0,
     "player_kills": 95,
@@ -483,16 +483,16 @@
       5583
      ],
      [
+      "stone",
+      4451
+     ],
+     [
       "grass block",
       4434
      ],
      [
-      "stone",
-      4359
-     ],
-     [
       "deepslate",
-      2705
+      2748
      ],
      [
       "dark oak log",
@@ -509,12 +509,12 @@
       5000
      ],
      [
-      "stick",
-      2808
+      "iron nugget",
+      3601
      ],
      [
-      "iron nugget",
-      2710
+      "stick",
+      2808
      ],
      [
       "gold ingot",
@@ -4215,6 +4215,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 7.1,
   "welt_alt_gb": 1.6,
-  "wann": "2026-11-29 08:30 UTC"
+  "wann": "2026-11-29 09:00 UTC"
  }
 }
