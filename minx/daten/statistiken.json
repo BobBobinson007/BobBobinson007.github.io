@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-11-29 15:30 UTC",
+ "aktualisiert": "2026-11-29 16:00 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -318,25 +318,25 @@
   {
    "name": "Wemmbuuufaker",
    "stats": {
-    "playtime_h": 94.4,
+    "playtime_h": 94.9,
     "deaths": 42,
-    "mob_kills": 11720,
-    "distance_km": 1159.0,
-    "mined": 41538,
-    "crafted": 42411,
+    "mob_kills": 11772,
+    "distance_km": 1172.9,
+    "mined": 42185,
+    "crafted": 42650,
     "distanz": {
-     "fuss": 289.8,
-     "elytra": 860.9,
+     "fuss": 291.9,
+     "elytra": 872.7,
      "schwimmen": 6.2,
      "boot": 2.2,
      "minecart": 0.0
     },
-    "jumps": 63110,
-    "damage_taken": 194703,
-    "damage_dealt": 681218,
+    "jumps": 63453,
+    "damage_taken": 196380,
+    "damage_dealt": 689278,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 3663,
+    "drops": 3689,
     "trades": 0,
     "totems": 0,
     "player_kills": 95,
@@ -370,7 +370,7 @@
     "top_mined": [
      [
       "netherrack",
-      8936
+      9083
      ],
      [
       "dirt",
@@ -408,7 +408,7 @@
      ],
      [
       "stick",
-      3326
+      3330
      ],
      [
       "gold ingot",
@@ -4227,6 +4227,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 7.2,
   "welt_alt_gb": 1.6,
-  "wann": "2026-11-29 15:30 UTC"
+  "wann": "2026-11-29 16:00 UTC"
  }
 }
