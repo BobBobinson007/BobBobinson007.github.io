@@ -1,26 +1,26 @@
 {
- "aktualisiert": "2026-11-29 09:30 UTC",
+ "aktualisiert": "2026-11-29 10:00 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
    "name": "BobBobinson007",
    "stats": {
-    "playtime_h": 361.9,
+    "playtime_h": 362.2,
     "deaths": 149,
     "mob_kills": 54781,
-    "distance_km": 2883.6,
+    "distance_km": 2887.7,
     "mined": 189248,
     "crafted": 166763,
     "distanz": {
-     "fuss": 778.9,
-     "elytra": 2064.7,
+     "fuss": 779.4,
+     "elytra": 2068.3,
      "schwimmen": 26.6,
      "boot": 11.8,
      "minecart": 1.1,
      "pferd": 0.5
     },
-    "jumps": 218696,
-    "damage_taken": 344038,
+    "jumps": 218835,
+    "damage_taken": 344236,
     "damage_dealt": 1142431,
     "fish_caught": 129,
     "enchanted": 0,
@@ -424,25 +424,25 @@
   {
    "name": "Wemmbuuufaker",
    "stats": {
-    "playtime_h": 91.4,
+    "playtime_h": 91.9,
     "deaths": 42,
-    "mob_kills": 11374,
-    "distance_km": 1094.6,
-    "mined": 40335,
-    "crafted": 41555,
+    "mob_kills": 11375,
+    "distance_km": 1104.8,
+    "mined": 40556,
+    "crafted": 41662,
     "distanz": {
-     "fuss": 279.6,
-     "elytra": 806.9,
-     "schwimmen": 5.9,
+     "fuss": 280.6,
+     "elytra": 815.8,
+     "schwimmen": 6.1,
      "boot": 2.2,
      "minecart": 0.0
     },
-    "jumps": 61139,
-    "damage_taken": 187138,
-    "damage_dealt": 665218,
+    "jumps": 61318,
+    "damage_taken": 188133,
+    "damage_dealt": 665572,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 3541,
+    "drops": 3559,
     "trades": 0,
     "totems": 0,
     "player_kills": 95,
@@ -480,19 +480,19 @@
      ],
      [
       "dirt",
-      5583
-     ],
-     [
-      "grass block",
-      4455
+      5586
      ],
      [
       "stone",
-      4451
+      4570
+     ],
+     [
+      "grass block",
+      4456
      ],
      [
       "deepslate",
-      2748
+      2764
      ],
      [
       "dark oak log",
@@ -848,21 +848,21 @@
   {
    "name": "Hagen13juhhuh",
    "stats": {
-    "playtime_h": 23.2,
+    "playtime_h": 23.4,
     "deaths": 102,
     "mob_kills": 652,
-    "distance_km": 201.9,
-    "mined": 10917,
-    "crafted": 13020,
+    "distance_km": 203.0,
+    "mined": 10921,
+    "crafted": 13099,
     "distanz": {
-     "fuss": 71.2,
-     "elytra": 130.0,
+     "fuss": 71.5,
+     "elytra": 130.8,
      "schwimmen": 0.0,
      "boot": 0.1,
      "minecart": 0.5
     },
-    "jumps": 10253,
-    "damage_taken": 42901,
+    "jumps": 10380,
+    "damage_taken": 42905,
     "damage_dealt": 28590,
     "fish_caught": 0,
     "enchanted": 0,
@@ -904,7 +904,7 @@
      ],
      [
       "stone",
-      1946
+      1947
      ],
      [
       "grass block",
@@ -2432,6 +2432,12 @@
    "typ": "tod",
    "spieler": "Qmatteo",
    "text": "fell from a high place"
+  },
+  {
+   "t": "2026-11-29T09:53:26Z",
+   "typ": "advancement",
+   "spieler": "Wemmbuuufaker",
+   "text": "adventure - avoid vibration"
   },
   {
    "t": "2026-11-28T22:03:01Z",
@@ -4202,12 +4208,6 @@
    "typ": "tod",
    "spieler": "BobBobinson007",
    "text": "was slain by [SC] ZickZack..."
-  },
-  {
-   "t": "2026-11-20T16:38:25Z",
-   "typ": "tod",
-   "spieler": "BobBobinson007",
-   "text": "was slain by [SC] ZickZack..."
   }
  ],
  "server": {
@@ -4215,6 +4215,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 7.1,
   "welt_alt_gb": 1.6,
-  "wann": "2026-11-29 09:30 UTC"
+  "wann": "2026-11-29 10:00 UTC"
  }
 }
