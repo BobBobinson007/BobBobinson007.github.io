@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-11-29 07:30 UTC",
+ "aktualisiert": "2026-11-29 08:00 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -424,25 +424,25 @@
   {
    "name": "Wemmbuuufaker",
    "stats": {
-    "playtime_h": 89.4,
+    "playtime_h": 89.9,
     "deaths": 42,
-    "mob_kills": 11160,
-    "distance_km": 1054.4,
-    "mined": 39558,
-    "crafted": 36771,
+    "mob_kills": 11162,
+    "distance_km": 1061.9,
+    "mined": 39805,
+    "crafted": 38373,
     "distanz": {
-     "fuss": 274.7,
-     "elytra": 772.8,
-     "schwimmen": 4.7,
+     "fuss": 275.9,
+     "elytra": 779.0,
+     "schwimmen": 4.8,
      "boot": 2.2,
      "minecart": 0.0
     },
-    "jumps": 60260,
-    "damage_taken": 184389,
-    "damage_dealt": 659326,
+    "jumps": 60464,
+    "damage_taken": 185271,
+    "damage_dealt": 660136,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 3436,
+    "drops": 3456,
     "trades": 0,
     "totems": 0,
     "player_kills": 95,
@@ -488,7 +488,7 @@
      ],
      [
       "stone",
-      4353
+      4359
      ],
      [
       "deepslate",
@@ -501,12 +501,12 @@
     ],
     "top_crafted": [
      [
-      "spruce planks",
-      5000
+      "dark oak planks",
+      5962
      ],
      [
-      "dark oak planks",
-      4830
+      "spruce planks",
+      5000
      ],
      [
       "stick",
@@ -4215,6 +4215,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 7.1,
   "welt_alt_gb": 1.6,
-  "wann": "2026-11-29 07:30 UTC"
+  "wann": "2026-11-29 08:00 UTC"
  }
 }
