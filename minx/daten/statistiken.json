@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-11-30 12:00 UTC",
+ "aktualisiert": "2026-11-30 12:30 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -318,25 +318,25 @@
   {
    "name": "Wemmbuuufaker",
    "stats": {
-    "playtime_h": 97.8,
+    "playtime_h": 98.1,
     "deaths": 47,
-    "mob_kills": 12058,
-    "distance_km": 1250.5,
-    "mined": 42498,
-    "crafted": 42922,
+    "mob_kills": 12106,
+    "distance_km": 1256.7,
+    "mined": 42501,
+    "crafted": 42934,
     "distanz": {
-     "fuss": 303.5,
-     "elytra": 938.3,
+     "fuss": 304.4,
+     "elytra": 943.7,
      "schwimmen": 6.5,
      "boot": 2.2,
      "minecart": 0.0
     },
-    "jumps": 66335,
-    "damage_taken": 206028,
-    "damage_dealt": 705816,
+    "jumps": 66467,
+    "damage_taken": 206466,
+    "damage_dealt": 706166,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 3924,
+    "drops": 3950,
     "trades": 0,
     "totems": 0,
     "player_kills": 102,
@@ -416,7 +416,7 @@
      ],
      [
       "gold nugget",
-      2538
+      2547
      ]
     ]
    }
@@ -1837,24 +1837,24 @@
   {
    "name": "King313131",
    "stats": {
-    "playtime_h": 3.5,
-    "deaths": 2,
-    "mob_kills": 113,
-    "distance_km": 14.1,
-    "mined": 1490,
-    "crafted": 1354,
+    "playtime_h": 3.9,
+    "deaths": 3,
+    "mob_kills": 125,
+    "distance_km": 15.8,
+    "mined": 1515,
+    "crafted": 1720,
     "distanz": {
-     "fuss": 9.8,
-     "schwimmen": 1.4,
-     "boot": 2.8,
+     "fuss": 10.8,
+     "schwimmen": 1.7,
+     "boot": 3.1,
      "pferd": 0.1
     },
-    "jumps": 6563,
-    "damage_taken": 6345,
-    "damage_dealt": 21647,
+    "jumps": 7090,
+    "damage_taken": 7213,
+    "damage_dealt": 23117,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 77,
+    "drops": 81,
     "trades": 0,
     "totems": 0,
     "player_kills": 1,
@@ -1863,19 +1863,19 @@
     "top_mined": [
      [
       "deepslate",
-      586
+      589
      ],
      [
       "stone",
-      161
+      171
      ],
      [
       "deepslate diamond ore",
-      113
+      118
      ],
      [
       "tuff",
-      69
+      70
      ],
      [
       "nether wart",
@@ -1888,20 +1888,20 @@
     ],
     "top_crafted": [
      [
+      "firework rocket",
+      372
+     ],
+     [
       "oak slab",
       372
      ],
      [
       "oak planks",
-      300
-     ],
-     [
-      "firework rocket",
-      192
+      316
      ],
      [
       "paper",
-      192
+      255
      ],
      [
       "wheat",
@@ -2501,6 +2501,18 @@
   }
  ],
  "ereignisse": [
+  {
+   "t": "2026-11-30T12:17:00Z",
+   "typ": "advancement",
+   "spieler": "King313131",
+   "text": "adventure - ol betsy"
+  },
+  {
+   "t": "2026-11-30T12:11:53Z",
+   "typ": "tod",
+   "spieler": "King313131",
+   "text": "fell from a high place"
+  },
   {
    "t": "2026-11-30T10:18:58Z",
    "typ": "advancement",
@@ -4288,18 +4300,6 @@
    "typ": "kill",
    "spieler": "LuisCrafter92",
    "text": "hat Wemmbuuufaker erledigt (was slain by LuisCrafter92  +)"
-  },
-  {
-   "t": "2026-11-23T17:10:42Z",
-   "typ": "tod",
-   "spieler": "the_carlito_",
-   "text": "drowned"
-  },
-  {
-   "t": "2026-11-23T17:03:29Z",
-   "typ": "advancement",
-   "spieler": "Devolos2358",
-   "text": "adventure - voluntary exile"
   }
  ],
  "server": {
@@ -4307,6 +4307,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 7.3,
   "welt_alt_gb": 1.6,
-  "wann": "2026-11-30 12:00 UTC"
+  "wann": "2026-11-30 12:30 UTC"
  }
 }
