@@ -1,33 +1,33 @@
 {
- "aktualisiert": "2026-11-30 12:30 UTC",
+ "aktualisiert": "2026-11-30 13:00 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
    "name": "BobBobinson007",
    "stats": {
-    "playtime_h": 367.2,
+    "playtime_h": 367.3,
     "deaths": 155,
-    "mob_kills": 55384,
-    "distance_km": 2940.9,
+    "mob_kills": 55417,
+    "distance_km": 2944.7,
     "mined": 189355,
     "crafted": 167438,
     "distanz": {
-     "fuss": 787.1,
-     "elytra": 2113.3,
-     "schwimmen": 27.2,
+     "fuss": 787.2,
+     "elytra": 2116.9,
+     "schwimmen": 27.3,
      "boot": 11.8,
      "minecart": 1.1,
      "pferd": 0.5
     },
-    "jumps": 222271,
-    "damage_taken": 354928,
-    "damage_dealt": 1158315,
+    "jumps": 222357,
+    "damage_taken": 355428,
+    "damage_dealt": 1159915,
     "fish_caught": 129,
     "enchanted": 0,
-    "drops": 8913,
+    "drops": 8914,
     "trades": 0,
     "totems": 0,
-    "player_kills": 44,
+    "player_kills": 45,
     "killed_by_player": 60,
     "top_killed_by": [
      [
@@ -318,33 +318,33 @@
   {
    "name": "Wemmbuuufaker",
    "stats": {
-    "playtime_h": 98.1,
-    "deaths": 47,
+    "playtime_h": 98.3,
+    "deaths": 48,
     "mob_kills": 12106,
-    "distance_km": 1256.7,
-    "mined": 42501,
+    "distance_km": 1259.9,
+    "mined": 42503,
     "crafted": 42934,
     "distanz": {
-     "fuss": 304.4,
-     "elytra": 943.7,
-     "schwimmen": 6.5,
+     "fuss": 304.7,
+     "elytra": 946.3,
+     "schwimmen": 6.7,
      "boot": 2.2,
      "minecart": 0.0
     },
-    "jumps": 66467,
-    "damage_taken": 206466,
-    "damage_dealt": 706166,
+    "jumps": 66585,
+    "damage_taken": 207347,
+    "damage_dealt": 706378,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 3950,
+    "drops": 3951,
     "trades": 0,
     "totems": 0,
     "player_kills": 102,
-    "killed_by_player": 20,
+    "killed_by_player": 21,
     "top_killed_by": [
      [
       "Spieler",
-      20
+      21
      ],
      [
       "vindicator",
@@ -1837,29 +1837,34 @@
   {
    "name": "King313131",
    "stats": {
-    "playtime_h": 3.9,
-    "deaths": 3,
-    "mob_kills": 125,
-    "distance_km": 15.8,
-    "mined": 1515,
-    "crafted": 1720,
+    "playtime_h": 4.1,
+    "deaths": 4,
+    "mob_kills": 137,
+    "distance_km": 16.5,
+    "mined": 1532,
+    "crafted": 1760,
     "distanz": {
-     "fuss": 10.8,
-     "schwimmen": 1.7,
+     "fuss": 11.4,
+     "schwimmen": 1.8,
      "boot": 3.1,
      "pferd": 0.1
     },
-    "jumps": 7090,
-    "damage_taken": 7213,
-    "damage_dealt": 23117,
+    "jumps": 7399,
+    "damage_taken": 7748,
+    "damage_dealt": 23237,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 81,
+    "drops": 84,
     "trades": 0,
     "totems": 0,
-    "player_kills": 1,
-    "killed_by_player": 0,
-    "top_killed_by": [],
+    "player_kills": 2,
+    "killed_by_player": 1,
+    "top_killed_by": [
+     [
+      "Spieler",
+      1
+     ]
+    ],
     "top_mined": [
      [
       "deepslate",
@@ -1901,15 +1906,15 @@
      ],
      [
       "paper",
-      255
+      258
      ],
      [
       "wheat",
       90
      ],
      [
-      "iron ingot",
-      55
+      "pink dye",
+      61
      ]
     ]
    }
@@ -2501,6 +2506,18 @@
   }
  ],
  "ereignisse": [
+  {
+   "t": "2026-11-30T12:42:58Z",
+   "typ": "advancement",
+   "spieler": "King313131",
+   "text": "adventure - hero of the village"
+  },
+  {
+   "t": "2026-11-30T12:42:09Z",
+   "typ": "advancement",
+   "spieler": "King313131",
+   "text": "adventure - voluntary exile"
+  },
   {
    "t": "2026-11-30T12:17:00Z",
    "typ": "advancement",
@@ -4288,18 +4305,6 @@
    "typ": "tod",
    "spieler": "the_carlito_",
    "text": "drowned"
-  },
-  {
-   "t": "2026-11-23T17:18:17Z",
-   "typ": "tod",
-   "spieler": "Wemmbuuufaker",
-   "text": "was slain by LuisCrafter92  +"
-  },
-  {
-   "t": "2026-11-23T17:18:17Z",
-   "typ": "kill",
-   "spieler": "LuisCrafter92",
-   "text": "hat Wemmbuuufaker erledigt (was slain by LuisCrafter92  +)"
   }
  ],
  "server": {
@@ -4307,6 +4312,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 7.3,
   "welt_alt_gb": 1.6,
-  "wann": "2026-11-30 12:30 UTC"
+  "wann": "2026-11-30 13:00 UTC"
  }
 }
