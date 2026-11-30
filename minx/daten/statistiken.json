@@ -1,26 +1,26 @@
 {
- "aktualisiert": "2026-11-30 21:30 UTC",
+ "aktualisiert": "2026-11-30 22:00 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
    "name": "BobBobinson007",
    "stats": {
-    "playtime_h": 368.9,
+    "playtime_h": 369.0,
     "deaths": 155,
     "mob_kills": 55523,
-    "distance_km": 2983.6,
+    "distance_km": 2983.9,
     "mined": 191315,
     "crafted": 167631,
     "distanz": {
-     "fuss": 791.8,
-     "elytra": 2150.3,
+     "fuss": 791.9,
+     "elytra": 2150.5,
      "schwimmen": 27.4,
      "boot": 11.8,
      "minecart": 1.8,
      "pferd": 0.5
     },
-    "jumps": 224422,
-    "damage_taken": 363402,
+    "jumps": 224453,
+    "damage_taken": 363457,
     "damage_dealt": 1165252,
     "fish_caught": 129,
     "enchanted": 0,
@@ -112,21 +112,21 @@
   {
    "name": "ZickZackBoss",
    "stats": {
-    "playtime_h": 334.1,
+    "playtime_h": 334.2,
     "deaths": 55,
     "mob_kills": 11566,
-    "distance_km": 2024.5,
+    "distance_km": 2024.6,
     "mined": 81762,
     "crafted": 41594,
     "distanz": {
-     "fuss": 445.8,
+     "fuss": 445.9,
      "elytra": 1517.7,
      "schwimmen": 58.6,
      "boot": 0.4,
      "minecart": 1.9,
      "pferd": 0.0
     },
-    "jumps": 164820,
+    "jumps": 164829,
     "damage_taken": 139816,
     "damage_dealt": 690727,
     "fish_caught": 0,
@@ -4318,6 +4318,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 7.3,
   "welt_alt_gb": 1.6,
-  "wann": "2026-11-30 21:30 UTC"
+  "wann": "2026-11-30 22:00 UTC"
  }
 }
