@@ -382,6 +382,7 @@
   <div class="wrap">
     <div class="logo">❄ MINX<span>_</span></div>
     <nav>
+      <a href="#minxmes" id="navMinxmes">Minx-MES</a>
       <a href="#beitreten" id="navBeitreten">Beitreten</a>
       <a href="#statistiken">Statistiken</a>
       <a href="#uptime">Uptime</a>
@@ -413,6 +414,57 @@
     <div class="who" id="who" style="display:none"></div>
   </div>
 </div>
+
+<section id="minxmes" class="mmxsec">
+  <div class="wrap">
+    <h2>🎁 Minx-MES Questkalender</h2>
+    <p class="sub">Quest im Spiel erfüllen → Code klicken-kopieren → hier einfügen → Ziehung.</p>
+    <div class="mmxbox">
+      <input id="mmxcode" class="mmxinput" maxlength="10" placeholder="Code einfügen (MINX…)" spellcheck="false" autocapitalize="characters">
+      <button class="mmxbtn" onclick="mmxOpen()">Code einfügen</button>
+    </div>
+    <div class="mmxhint" id="mmxhint">Jeder Spieler bekommt 24 Tage lang täglich eine Quest (Bossbar oben). Code nach der Quest im Chat anklicken, kopieren und hier einlösen.</div>
+  </div>
+</section>
+<div class="mmxov" id="mmxOv" onclick="mmxClose(event)">
+  <div class="mmxcard" id="mmxCard">
+    <div class="mmxglow" id="mmxGlow"></div>
+    <div class="mmxphase1" id="mmxP1"><div class="mmxspin"></div><div class="mmxptxt">Ziehung läuft …</div></div>
+    <div class="mmxphase2" id="mmxP2" style="display:none">
+      <div class="mmxtier" id="mmxTier"></div>
+      <div class="mmxitem" id="mmxItem"></div>
+      <div class="mmxcode" id="mmxCode"></div>
+      <div class="mmxwho" id="mmxWho"></div>
+      <button class="mmxbtn" onclick="mmxClose(event,true)">Weiter</button>
+    </div>
+  </div>
+</div>
+<style>
+.mmxsec .wrap{padding-bottom:8px}
+.mmxbox{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:14px 0 6px}
+.mmxinput{font-size:18px;padding:12px 14px;border-radius:10px;border:2px solid #3a5f7a;background:rgba(0,0,0,.45);color:#fff;min-width:240px;text-transform:uppercase;letter-spacing:2px;text-align:center}
+.mmxinput:focus{outline:none;border-color:#ffd54a}
+.mmxinput.mmxerr{border-color:#ff5252;animation:mmxshake .3s}
+@keyframes mmxshake{25%{transform:translateX(-5px)}75%{transform:translateX(5px)}}
+.mmxbtn{cursor:pointer;font-size:16px;font-weight:700;padding:12px 18px;border-radius:10px;border:0;background:linear-gradient(180deg,#ffd54a,#e0a63a);color:#201500;box-shadow:0 4px 14px rgba(255,213,74,.35)}
+.mmxhint{font-size:13px;opacity:.65;text-align:center}
+.mmxov{position:fixed;inset:0;background:rgba(2,6,12,.88);backdrop-filter:blur(6px);display:none;z-index:999;align-items:center;justify-content:center}
+.mmxov.on{display:flex}
+.mmxcard{position:relative;width:min(92vw,440px);border-radius:18px;padding:38px 26px;text-align:center;background:linear-gradient(180deg,#101c2c,#0a1220);border:2px solid rgba(255,255,255,.12);overflow:hidden;box-shadow:0 0 60px rgba(0,0,0,.6)}
+.mmxglow{position:absolute;inset:-40%;background:radial-gradient(circle,rgba(255,213,74,.0) 30%,rgba(255,213,74,.25) 60%,transparent 75%);animation:mmxglow 2.2s ease-in-out forwards}
+@keyframes mmxglow{0%{opacity:.1;transform:rotate(0) scale(.6)}40%{opacity:.5}70%{opacity:.8;transform:rotate(120deg) scale(1.05)}82%{opacity:1;transform:rotate(220deg) scale(1.15)}100%{opacity:.9;transform:rotate(320deg) scale(1.2)}}
+.mmxspin{width:66px;height:66px;margin:10px auto;border-radius:50%;border:5px solid rgba(255,255,255,.15);border-top-color:#ffd54a;animation:mmxspin .5s linear infinite}
+@keyframes mmxspin{to{transform:rotate(360deg)}}
+.mmxptxt{margin-top:14px;font-size:16px;letter-spacing:2px;color:#cfe3ff;animation:mmxpulse .6s ease-in-out infinite alternate}
+@keyframes mmxpulse{from{opacity:.5}to{opacity:1}}
+.mmxphase2{position:relative;z-index:2}
+.mmxitem{font-size:26px;font-weight:800;margin:10px 0 4px}
+.mmxcode{font-family:monospace;font-size:15px;opacity:.7;margin:8px 0}
+.mmxwho{font-size:13px;opacity:.55;margin-bottom:16px}
+.mmxconf{position:absolute;top:50%;left:50%;width:9px;height:9px;pointer-events:none;z-index:3}
+@keyframes mmxc{0%{transform:translate(0,0) rotate(0);opacity:1}100%{transform:translate(var(--dx),var(--dy)) rotate(540deg);opacity:0}}
+@media (max-width:640px){.mmxinput{min-width:0;flex:1 1 100%}.mmxitem{font-size:21px}}
+</style>
 
 <div class="strip" id="strip"></div>
 
@@ -1411,5 +1463,50 @@ laden();
   tick();
 })();
 </script>
+<script>
+let mmxDaten=null;
+async function mmxDatenLaden(){
+  if(mmxDaten) return mmxDaten;
+  try{ const r=await fetch('daten/minxmes.json',{cache:'no-store'}); if(r.ok) mmxDaten=await r.json(); }catch(e){}
+  return mmxDaten;
+}
+async function mmxOpen(){
+  const inp=document.getElementById('mmxcode');
+  const code=(inp.value||'').trim().toUpperCase();
+  const d=await mmxDatenLaden();
+  inp.classList.remove('mmxerr');
+  const hit=d&&d.zuege&&d.zuege.find(z=>z.code.toUpperCase()===code);
+  if(!hit){ inp.classList.add('mmxerr'); setTimeout(()=>inp.classList.remove('mmxerr'),900); return; }
+  document.getElementById('mmxOv').classList.add('on');
+  const p1=document.getElementById('mmxP1'), p2=document.getElementById('mmxP2');
+  p1.style.display='block'; p2.style.display='none';
+  document.getElementById('mmxCard').style.borderColor='rgba(255,255,255,.12)';
+  const g=document.getElementById('mmxGlow'); g.style.animation='none'; void g.offsetWidth; g.style.animation='';
+  await new Promise(r=>setTimeout(r,2250));
+  const col={Gewöhnlich:'#54d46b',Selten:'#4fd8ff',Episch:'#c96bff','LEGENDÄR':'#ffd54a'}[hit.tier]||'#ffd54a';
+  document.getElementById('mmxCard').style.borderColor=col;
+  const el=document.getElementById('mmxTier');
+  el.textContent=hit.tier.toUpperCase(); el.style.color=col;
+  document.getElementById('mmxItem').textContent=hit.count+'x '+hit.item.replace(/^minecraft:/,'').replace(/_/g,' ');
+  document.getElementById('mmxItem').style.color=col;
+  document.getElementById('mmxCode').textContent=hit.code;
+  document.getElementById('mmxWho').textContent='Eingelöst von '+hit.player;
+  p1.style.display='none'; p2.style.display='block';
+  mmxKonfetti(col);
+}
+function mmxKonfetti(col){
+  const ov=document.getElementById('mmxOv');
+  for(let i=0;i<26;i++){
+    const s=document.createElement('span'); s.className='mmxconf';
+    const a=Math.random()*Math.PI*2, d=120+Math.random()*160;
+    s.style.setProperty('--dx',Math.cos(a)*d+'px'); s.style.setProperty('--dy',Math.sin(a)*d+'px');
+    s.style.background=i%3?(i%3==1?col:'#fff'):'#ffd54a';
+    s.style.animation='mmxc '+(0.9+Math.random()*0.8)+'s ease-out forwards';
+    ov.appendChild(s); setTimeout(()=>s.remove(),1800);
+  }
+}
+function mmxClose(e,force){ if(force||e.target.id==='mmxOv'){ document.getElementById('mmxOv').classList.remove('on'); document.querySelectorAll('.mmxconf').forEach(n=>n.remove()); } }
+</script>
+
 </body>
 </html>
