@@ -1,27 +1,27 @@
 {
- "aktualisiert": "2026-11-30 07:30 UTC",
+ "aktualisiert": "2026-11-30 08:00 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
    "name": "BobBobinson007",
    "stats": {
-    "playtime_h": 366.9,
+    "playtime_h": 367.0,
     "deaths": 155,
-    "mob_kills": 55342,
-    "distance_km": 2938.1,
+    "mob_kills": 55348,
+    "distance_km": 2938.4,
     "mined": 189353,
     "crafted": 167438,
     "distanz": {
-     "fuss": 786.5,
-     "elytra": 2111.0,
+     "fuss": 786.6,
+     "elytra": 2111.3,
      "schwimmen": 27.2,
      "boot": 11.8,
      "minecart": 1.1,
      "pferd": 0.5
     },
-    "jumps": 221961,
-    "damage_taken": 353593,
-    "damage_dealt": 1150471,
+    "jumps": 221998,
+    "damage_taken": 353695,
+    "damage_dealt": 1151616,
     "fish_caught": 129,
     "enchanted": 0,
     "drops": 8912,
@@ -424,25 +424,25 @@
   {
    "name": "the_carlito_",
    "stats": {
-    "playtime_h": 92.7,
-    "deaths": 144,
-    "mob_kills": 185,
-    "distance_km": 238.9,
-    "mined": 18838,
-    "crafted": 58012,
+    "playtime_h": 93.2,
+    "deaths": 145,
+    "mob_kills": 218,
+    "distance_km": 241.4,
+    "mined": 18848,
+    "crafted": 58339,
     "distanz": {
-     "fuss": 102.9,
-     "elytra": 122.8,
-     "schwimmen": 7.8,
+     "fuss": 104.1,
+     "elytra": 123.9,
+     "schwimmen": 8.1,
      "boot": 0.3,
      "minecart": 5.1
     },
-    "jumps": 17996,
-    "damage_taken": 69160,
-    "damage_dealt": 28913,
+    "jumps": 18341,
+    "damage_taken": 70050,
+    "damage_dealt": 41616,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 1459,
+    "drops": 1463,
     "trades": 0,
     "totems": 0,
     "player_kills": 4,
@@ -514,7 +514,7 @@
      ],
      [
       "iron ingot",
-      2493
+      2781
      ],
      [
       "stick",
@@ -2099,23 +2099,24 @@
   {
    "name": "King313131",
    "stats": {
-    "playtime_h": 1.1,
-    "deaths": 0,
-    "mob_kills": 23,
-    "distance_km": 4.1,
-    "mined": 355,
-    "crafted": 67,
+    "playtime_h": 1.4,
+    "deaths": 2,
+    "mob_kills": 35,
+    "distance_km": 5.6,
+    "mined": 512,
+    "crafted": 679,
     "distanz": {
-     "fuss": 3.4,
+     "fuss": 4.7,
      "schwimmen": 0.3,
-     "boot": 0.4
+     "boot": 0.5,
+     "pferd": 0.1
     },
-    "jumps": 2110,
-    "damage_taken": 1067,
-    "damage_dealt": 5448,
+    "jumps": 2683,
+    "damage_taken": 2433,
+    "damage_dealt": 9448,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 16,
+    "drops": 19,
     "trades": 0,
     "totems": 0,
     "player_kills": 1,
@@ -2131,26 +2132,30 @@
       74
      ],
      [
+      "nether wart",
+      66
+     ],
+     [
+      "polished blackstone bricks",
+      47
+     ],
+     [
       "oak leaves",
       46
      ],
      [
-      "deepslate iron ore",
-      16
-     ],
-     [
-      "sculk",
-      13
-     ],
-     [
-      "andesite",
-      13
+      "cracked polished blackstone bricks",
+      26
      ]
     ],
     "top_crafted": [
      [
+      "oak slab",
+      372
+     ],
+     [
       "oak planks",
-      20
+      256
      ],
      [
       "jungle planks",
@@ -2166,11 +2171,7 @@
      ],
      [
       "crafting table",
-      3
-     ],
-     [
-      "furnace",
-      2
+      4
      ]
     ]
    }
@@ -2500,6 +2501,48 @@
   }
  ],
  "ereignisse": [
+  {
+   "t": "2026-11-30T07:55:40Z",
+   "typ": "advancement",
+   "spieler": "King313131",
+   "text": "husbandry - plant seed"
+  },
+  {
+   "t": "2026-11-30T07:48:46Z",
+   "typ": "tod",
+   "spieler": "the_carlito_",
+   "text": "hit the ground too hard"
+  },
+  {
+   "t": "2026-11-30T07:48:33Z",
+   "typ": "tod",
+   "spieler": "King313131",
+   "text": "burned to death"
+  },
+  {
+   "t": "2026-11-30T07:46:26Z",
+   "typ": "advancement",
+   "spieler": "King313131",
+   "text": "nether - find bastion"
+  },
+  {
+   "t": "2026-11-30T07:46:18Z",
+   "typ": "advancement",
+   "spieler": "King313131",
+   "text": "nether - ride strider"
+  },
+  {
+   "t": "2026-11-30T07:42:44Z",
+   "typ": "advancement",
+   "spieler": "King313131",
+   "text": "adventure - shoot arrow"
+  },
+  {
+   "t": "2026-11-30T07:37:18Z",
+   "typ": "advancement",
+   "spieler": "King313131",
+   "text": "story - lava bucket"
+  },
   {
    "t": "2026-11-30T07:22:19Z",
    "typ": "tod",
@@ -4257,48 +4300,6 @@
    "typ": "kill",
    "spieler": "Wemmbuuufaker",
    "text": "hat Devolos2358 erledigt (was slain by Wemmbuuufaker using [Crucible])"
-  },
-  {
-   "t": "2026-11-23T16:40:12Z",
-   "typ": "advancement",
-   "spieler": "Devolos2358",
-   "text": "adventure - shoot arrow"
-  },
-  {
-   "t": "2026-11-23T16:37:53Z",
-   "typ": "tod",
-   "spieler": "Devolos2358",
-   "text": "was slain by Wemmbuuufaker using [Crucible]"
-  },
-  {
-   "t": "2026-11-23T16:37:53Z",
-   "typ": "kill",
-   "spieler": "Wemmbuuufaker",
-   "text": "hat Devolos2358 erledigt (was slain by Wemmbuuufaker using [Crucible])"
-  },
-  {
-   "t": "2026-11-23T16:04:21Z",
-   "typ": "tod",
-   "spieler": "the_carlito_",
-   "text": "was slain by [SC] TheRealDmseife  +"
-  },
-  {
-   "t": "2026-11-23T16:03:49Z",
-   "typ": "tod",
-   "spieler": "the_carlito_",
-   "text": "was slain by [SC] TheRealDmseife  +"
-  },
-  {
-   "t": "2026-11-23T16:02:08Z",
-   "typ": "tod",
-   "spieler": "the_carlito_",
-   "text": "was smashed by [SC] TheRealDmseife  +"
-  },
-  {
-   "t": "2026-11-23T15:40:41Z",
-   "typ": "tod",
-   "spieler": "TheRealDmseife",
-   "text": "was slain by Wemmbuuufaker using [Crucible]"
   }
  ],
  "server": {
@@ -4306,6 +4307,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 7.2,
   "welt_alt_gb": 1.6,
-  "wann": "2026-11-30 07:30 UTC"
+  "wann": "2026-11-30 08:00 UTC"
  }
 }
