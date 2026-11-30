@@ -1,26 +1,26 @@
 {
- "aktualisiert": "2026-11-30 14:00 UTC",
+ "aktualisiert": "2026-11-30 14:30 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
    "name": "BobBobinson007",
    "stats": {
-    "playtime_h": 367.3,
+    "playtime_h": 367.4,
     "deaths": 155,
     "mob_kills": 55417,
-    "distance_km": 2944.7,
+    "distance_km": 2945.0,
     "mined": 189355,
     "crafted": 167438,
     "distanz": {
-     "fuss": 787.2,
-     "elytra": 2116.9,
+     "fuss": 787.3,
+     "elytra": 2117.0,
      "schwimmen": 27.3,
      "boot": 11.8,
      "minecart": 1.1,
      "pferd": 0.5
     },
-    "jumps": 222357,
-    "damage_taken": 355428,
+    "jumps": 222420,
+    "damage_taken": 355438,
     "damage_dealt": 1159915,
     "fish_caught": 129,
     "enchanted": 0,
@@ -848,23 +848,23 @@
   {
    "name": "Manumel12",
    "stats": {
-    "playtime_h": 24.5,
+    "playtime_h": 25.0,
     "deaths": 7,
-    "mob_kills": 10527,
-    "distance_km": 320.7,
-    "mined": 21097,
-    "crafted": 26407,
+    "mob_kills": 10627,
+    "distance_km": 326.1,
+    "mined": 22597,
+    "crafted": 26607,
     "distanz": {
-     "fuss": 78.0,
-     "elytra": 238.0,
+     "fuss": 80.2,
+     "elytra": 241.3,
      "schwimmen": 4.6
     },
-    "jumps": 13265,
-    "damage_taken": 44766,
-    "damage_dealt": 156539,
+    "jumps": 13517,
+    "damage_taken": 45099,
+    "damage_dealt": 156935,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 5995,
+    "drops": 6041,
     "trades": 0,
     "totems": 0,
     "player_kills": 3,
@@ -882,11 +882,11 @@
     "top_mined": [
      [
       "netherrack",
-      8843
+      9990
      ],
      [
       "gravel",
-      2538
+      2653
      ],
      [
       "sand",
@@ -1128,24 +1128,24 @@
   {
    "name": "Qmatteo",
    "stats": {
-    "playtime_h": 17.2,
+    "playtime_h": 17.3,
     "deaths": 86,
     "mob_kills": 148,
-    "distance_km": 178.4,
-    "mined": 4695,
+    "distance_km": 179.6,
+    "mined": 4710,
     "crafted": 3500,
     "distanz": {
-     "fuss": 90.6,
-     "elytra": 80.8,
+     "fuss": 90.8,
+     "elytra": 81.7,
      "schwimmen": 2.6,
-     "minecart": 4.4
+     "minecart": 4.6
     },
-    "jumps": 15579,
-    "damage_taken": 39610,
-    "damage_dealt": 21593,
+    "jumps": 15602,
+    "damage_taken": 39620,
+    "damage_dealt": 21677,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 555,
+    "drops": 558,
     "trades": 0,
     "totems": 0,
     "player_kills": 0,
@@ -1183,7 +1183,7 @@
      ],
      [
       "short grass",
-      490
+      499
      ],
      [
       "sand",
@@ -1195,7 +1195,7 @@
      ],
      [
       "dirt",
-      267
+      272
      ],
      [
       "diorite",
@@ -4312,6 +4312,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 7.3,
   "welt_alt_gb": 1.6,
-  "wann": "2026-11-30 14:00 UTC"
+  "wann": "2026-11-30 14:30 UTC"
  }
 }
