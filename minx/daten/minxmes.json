@@ -1,4 +1,19 @@
 {
- "aktualisiert": "2026-11-30T22:28:41",
- "zuege": []
+ "aktualisiert": "2026-11-30T22:29:20",
+ "zuege": [
+  {
+   "code": "MINX72SDDY",
+   "player": "22:28:02] [Server thread/INFO]: [[SC] BobBobinson007",
+   "tier": "Selten",
+   "item": "minecraft:experience_bottle",
+   "count": 16
+  },
+  {
+   "code": "MINXABCDEF",
+   "player": "22:27:25] [Server thread/INFO]: [[SC] BobBobinson007",
+   "tier": "Selten",
+   "item": "minecraft:iron_ingot",
+   "count": 16
+  }
+ ]
 }
