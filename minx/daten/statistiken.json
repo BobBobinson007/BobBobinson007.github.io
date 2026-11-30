@@ -1,30 +1,30 @@
 {
- "aktualisiert": "2026-11-30 08:00 UTC",
+ "aktualisiert": "2026-11-30 08:30 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
    "name": "BobBobinson007",
    "stats": {
-    "playtime_h": 367.0,
+    "playtime_h": 367.2,
     "deaths": 155,
-    "mob_kills": 55348,
-    "distance_km": 2938.4,
-    "mined": 189353,
+    "mob_kills": 55384,
+    "distance_km": 2940.9,
+    "mined": 189355,
     "crafted": 167438,
     "distanz": {
-     "fuss": 786.6,
-     "elytra": 2111.3,
+     "fuss": 787.1,
+     "elytra": 2113.3,
      "schwimmen": 27.2,
      "boot": 11.8,
      "minecart": 1.1,
      "pferd": 0.5
     },
-    "jumps": 221998,
-    "damage_taken": 353695,
-    "damage_dealt": 1151616,
+    "jumps": 222271,
+    "damage_taken": 354928,
+    "damage_dealt": 1158315,
     "fish_caught": 129,
     "enchanted": 0,
-    "drops": 8912,
+    "drops": 8913,
     "trades": 0,
     "totems": 0,
     "player_kills": 44,
@@ -74,7 +74,7 @@
      ],
      [
       "sandstone",
-      11369
+      11371
      ],
      [
       "magma block",
@@ -424,22 +424,22 @@
   {
    "name": "the_carlito_",
    "stats": {
-    "playtime_h": 93.2,
-    "deaths": 145,
-    "mob_kills": 218,
-    "distance_km": 241.4,
-    "mined": 18848,
-    "crafted": 58339,
+    "playtime_h": 93.5,
+    "deaths": 146,
+    "mob_kills": 230,
+    "distance_km": 242.3,
+    "mined": 18881,
+    "crafted": 58349,
     "distanz": {
-     "fuss": 104.1,
-     "elytra": 123.9,
-     "schwimmen": 8.1,
+     "fuss": 104.5,
+     "elytra": 124.3,
+     "schwimmen": 8.2,
      "boot": 0.3,
      "minecart": 5.1
     },
-    "jumps": 18341,
-    "damage_taken": 70050,
-    "damage_dealt": 41616,
+    "jumps": 18493,
+    "damage_taken": 70452,
+    "damage_dealt": 45989,
     "fish_caught": 0,
     "enchanted": 0,
     "drops": 1463,
@@ -470,7 +470,7 @@
      ],
      [
       "endermite",
-      1
+      2
      ]
     ],
     "top_mined": [
@@ -514,7 +514,7 @@
      ],
      [
       "iron ingot",
-      2781
+      2790
      ],
      [
       "stick",
@@ -2502,6 +2502,12 @@
  ],
  "ereignisse": [
   {
+   "t": "2026-11-30T08:05:55Z",
+   "typ": "tod",
+   "spieler": "the_carlito_",
+   "text": "was slain by Endermite"
+  },
+  {
    "t": "2026-11-30T07:55:40Z",
    "typ": "advancement",
    "spieler": "King313131",
@@ -4294,12 +4300,6 @@
    "typ": "tod",
    "spieler": "Devolos2358",
    "text": "was slain by Wemmbuuufaker using [Crucible]"
-  },
-  {
-   "t": "2026-11-23T16:45:09Z",
-   "typ": "kill",
-   "spieler": "Wemmbuuufaker",
-   "text": "hat Devolos2358 erledigt (was slain by Wemmbuuufaker using [Crucible])"
   }
  ],
  "server": {
@@ -4307,6 +4307,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 7.2,
   "welt_alt_gb": 1.6,
-  "wann": "2026-11-30 08:00 UTC"
+  "wann": "2026-11-30 08:30 UTC"
  }
 }
