@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-11-30 19:00 UTC",
+ "aktualisiert": "2026-11-30 19:30 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -1131,17 +1131,17 @@
     "playtime_h": 18.1,
     "deaths": 88,
     "mob_kills": 148,
-    "distance_km": 190.6,
+    "distance_km": 192.5,
     "mined": 4748,
     "crafted": 3500,
     "distanz": {
-     "fuss": 94.7,
-     "elytra": 86.9,
+     "fuss": 95.2,
+     "elytra": 88.2,
      "schwimmen": 2.6,
      "minecart": 6.5
     },
-    "jumps": 16224,
-    "damage_taken": 40555,
+    "jumps": 16271,
+    "damage_taken": 40563,
     "damage_dealt": 21677,
     "fish_caught": 0,
     "enchanted": 0,
@@ -4318,6 +4318,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 7.3,
   "welt_alt_gb": 1.6,
-  "wann": "2026-11-30 19:00 UTC"
+  "wann": "2026-11-30 19:30 UTC"
  }
 }
