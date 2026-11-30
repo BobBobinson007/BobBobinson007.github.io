@@ -1,13 +1,4 @@
 {
- "aktualisiert": "TEST",
- "zuege": [
-  {
-   "code": "MINTEST",
-   "player": "TEST-Spieler",
-   "tier": "Episch",
-   "item": "minecraft:diamond",
-   "count": 6,
-   "ts": "00:00:00"
-  }
- ]
+ "aktualisiert": "2026-11-30T21:20:01",
+ "zuege": []
 }
