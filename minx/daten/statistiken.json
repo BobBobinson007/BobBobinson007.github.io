@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-11-30 10:00 UTC",
+ "aktualisiert": "2026-11-30 10:30 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -1837,24 +1837,24 @@
   {
    "name": "King313131",
    "stats": {
-    "playtime_h": 2.3,
+    "playtime_h": 2.8,
     "deaths": 2,
-    "mob_kills": 75,
-    "distance_km": 8.4,
-    "mined": 1102,
-    "crafted": 1331,
+    "mob_kills": 98,
+    "distance_km": 10.7,
+    "mined": 1307,
+    "crafted": 1345,
     "distanz": {
-     "fuss": 6.9,
-     "schwimmen": 0.8,
-     "boot": 0.5,
+     "fuss": 8.4,
+     "schwimmen": 0.9,
+     "boot": 1.3,
      "pferd": 0.1
     },
-    "jumps": 4314,
-    "damage_taken": 3484,
-    "damage_dealt": 14421,
+    "jumps": 5586,
+    "damage_taken": 4713,
+    "damage_dealt": 18519,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 53,
+    "drops": 61,
     "trades": 0,
     "totems": 0,
     "player_kills": 1,
@@ -1863,27 +1863,27 @@
     "top_mined": [
      [
       "deepslate",
-      471
+      535
      ],
      [
       "stone",
-      91
+      132
+     ],
+     [
+      "deepslate diamond ore",
+      104
      ],
      [
       "nether wart",
       66
      ],
      [
-      "deepslate diamond ore",
-      60
-     ],
-     [
       "tuff",
-      54
+      59
      ],
      [
       "oak leaves",
-      49
+      50
      ]
     ],
     "top_crafted": [
@@ -2501,6 +2501,18 @@
   }
  ],
  "ereignisse": [
+  {
+   "t": "2026-11-30T10:18:58Z",
+   "typ": "advancement",
+   "spieler": "King313131",
+   "text": "husbandry - tame an animal"
+  },
+  {
+   "t": "2026-11-30T10:05:54Z",
+   "typ": "advancement",
+   "spieler": "King313131",
+   "text": "adventure - sleep in bed"
+  },
   {
    "t": "2026-11-30T09:44:53Z",
    "typ": "advancement",
@@ -4288,18 +4300,6 @@
    "typ": "advancement",
    "spieler": "Devolos2358",
    "text": "adventure - voluntary exile"
-  },
-  {
-   "t": "2026-11-23T16:57:15Z",
-   "typ": "tod",
-   "spieler": "the_carlito_",
-   "text": "drowned"
-  },
-  {
-   "t": "2026-11-23T16:56:55Z",
-   "typ": "tod",
-   "spieler": "Wemmbuuufaker",
-   "text": "was smashed by Devolos2358"
   }
  ],
  "server": {
@@ -4307,6 +4307,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 7.2,
   "welt_alt_gb": 1.6,
-  "wann": "2026-11-30 10:00 UTC"
+  "wann": "2026-11-30 10:30 UTC"
  }
 }
