@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-11-30 11:30 UTC",
+ "aktualisiert": "2026-11-30 12:00 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -1837,24 +1837,24 @@
   {
    "name": "King313131",
    "stats": {
-    "playtime_h": 3.1,
+    "playtime_h": 3.5,
     "deaths": 2,
-    "mob_kills": 103,
-    "distance_km": 12.0,
-    "mined": 1371,
-    "crafted": 1348,
+    "mob_kills": 113,
+    "distance_km": 14.1,
+    "mined": 1490,
+    "crafted": 1354,
     "distanz": {
-     "fuss": 8.8,
-     "schwimmen": 0.9,
-     "boot": 2.2,
+     "fuss": 9.8,
+     "schwimmen": 1.4,
+     "boot": 2.8,
      "pferd": 0.1
     },
-    "jumps": 5847,
-    "damage_taken": 5350,
-    "damage_dealt": 19217,
+    "jumps": 6563,
+    "damage_taken": 6345,
+    "damage_dealt": 21647,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 68,
+    "drops": 77,
     "trades": 0,
     "totems": 0,
     "player_kills": 1,
@@ -1863,23 +1863,23 @@
     "top_mined": [
      [
       "deepslate",
-      562
+      586
      ],
      [
       "stone",
-      149
+      161
      ],
      [
       "deepslate diamond ore",
-      105
+      113
+     ],
+     [
+      "tuff",
+      69
      ],
      [
       "nether wart",
       66
-     ],
-     [
-      "tuff",
-      62
      ],
      [
       "oak leaves",
@@ -1909,7 +1909,7 @@
      ],
      [
       "iron ingot",
-      52
+      55
      ]
     ]
    }
@@ -4305,8 +4305,8 @@
  "server": {
   "cpu": "Intel Core i5-8500T CPU @ 2.10GHz",
   "ram_gb": 6.8,
-  "welt_aktuell_gb": 7.2,
+  "welt_aktuell_gb": 7.3,
   "welt_alt_gb": 1.6,
-  "wann": "2026-11-30 11:30 UTC"
+  "wann": "2026-11-30 12:00 UTC"
  }
 }
