@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-11-30 09:00 UTC",
+ "aktualisiert": "2026-11-30 09:30 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -2099,24 +2099,24 @@
   {
    "name": "King313131",
    "stats": {
-    "playtime_h": 1.4,
+    "playtime_h": 1.8,
     "deaths": 2,
-    "mob_kills": 35,
-    "distance_km": 5.6,
-    "mined": 512,
-    "crafted": 679,
+    "mob_kills": 42,
+    "distance_km": 7.0,
+    "mined": 852,
+    "crafted": 1170,
     "distanz": {
-     "fuss": 4.7,
-     "schwimmen": 0.3,
+     "fuss": 5.7,
+     "schwimmen": 0.6,
      "boot": 0.5,
      "pferd": 0.1
     },
-    "jumps": 2683,
-    "damage_taken": 2433,
-    "damage_dealt": 9448,
+    "jumps": 3409,
+    "damage_taken": 3160,
+    "damage_dealt": 10795,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 19,
+    "drops": 20,
     "trades": 0,
     "totems": 0,
     "player_kills": 1,
@@ -2125,27 +2125,27 @@
     "top_mined": [
      [
       "deepslate",
-      96
+      335
      ],
      [
       "stone",
-      74
+      75
      ],
      [
       "nether wart",
       66
      ],
      [
+      "oak leaves",
+      49
+     ],
+     [
+      "deepslate diamond ore",
+      48
+     ],
+     [
       "polished blackstone bricks",
       47
-     ],
-     [
-      "oak leaves",
-      46
-     ],
-     [
-      "cracked polished blackstone bricks",
-      26
      ]
     ],
     "top_crafted": [
@@ -2155,23 +2155,23 @@
      ],
      [
       "oak planks",
-      256
+      276
      ],
      [
-      "jungle planks",
-      12
+      "firework rocket",
+      192
      ],
      [
-      "stick",
-      12
+      "paper",
+      192
      ],
      [
       "iron ingot",
-      7
+      52
      ],
      [
-      "crafting table",
-      4
+      "stick",
+      20
      ]
     ]
    }
@@ -2501,6 +2501,18 @@
   }
  ],
  "ereignisse": [
+  {
+   "t": "2026-11-30T09:09:56Z",
+   "typ": "advancement",
+   "spieler": "King313131",
+   "text": "story - deflect arrow"
+  },
+  {
+   "t": "2026-11-30T09:07:38Z",
+   "typ": "advancement",
+   "spieler": "King313131",
+   "text": "story - obtain armor"
+  },
   {
    "t": "2026-11-30T08:05:55Z",
    "typ": "tod",
@@ -4288,18 +4300,6 @@
    "typ": "kill",
    "spieler": "Devolos2358",
    "text": "hat Wemmbuuufaker erledigt (was smashed by Devolos2358)"
-  },
-  {
-   "t": "2026-11-23T16:49:32Z",
-   "typ": "tod",
-   "spieler": "the_carlito_",
-   "text": "drowned"
-  },
-  {
-   "t": "2026-11-23T16:45:09Z",
-   "typ": "tod",
-   "spieler": "Devolos2358",
-   "text": "was slain by Wemmbuuufaker using [Crucible]"
   }
  ],
  "server": {
@@ -4307,6 +4307,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 7.2,
   "welt_alt_gb": 1.6,
-  "wann": "2026-11-30 09:00 UTC"
+  "wann": "2026-11-30 09:30 UTC"
  }
 }
