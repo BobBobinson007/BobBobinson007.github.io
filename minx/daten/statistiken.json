@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-11-30 20:00 UTC",
+ "aktualisiert": "2026-11-30 20:30 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -1128,24 +1128,24 @@
   {
    "name": "Qmatteo",
    "stats": {
-    "playtime_h": 18.6,
+    "playtime_h": 18.7,
     "deaths": 89,
     "mob_kills": 151,
-    "distance_km": 199.3,
-    "mined": 4855,
+    "distance_km": 199.8,
+    "mined": 4858,
     "crafted": 3513,
     "distanz": {
-     "fuss": 97.5,
-     "elytra": 91.2,
+     "fuss": 97.7,
+     "elytra": 91.6,
      "schwimmen": 2.6,
      "minecart": 7.9
     },
-    "jumps": 16524,
-    "damage_taken": 41314,
+    "jumps": 16592,
+    "damage_taken": 41353,
     "damage_dealt": 22216,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 564,
+    "drops": 565,
     "trades": 0,
     "totems": 0,
     "player_kills": 0,
@@ -1195,7 +1195,7 @@
      ],
      [
       "dirt",
-      273
+      274
      ],
      [
       "diorite",
@@ -4318,6 +4318,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 7.3,
   "welt_alt_gb": 1.6,
-  "wann": "2026-11-30 20:00 UTC"
+  "wann": "2026-11-30 20:30 UTC"
  }
 }
