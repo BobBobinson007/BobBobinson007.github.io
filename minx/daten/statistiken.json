@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-11-30 07:00 UTC",
+ "aktualisiert": "2026-11-30 07:30 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -424,25 +424,25 @@
   {
    "name": "the_carlito_",
    "stats": {
-    "playtime_h": 92.5,
-    "deaths": 143,
-    "mob_kills": 181,
-    "distance_km": 237.6,
-    "mined": 18836,
-    "crafted": 57976,
+    "playtime_h": 92.7,
+    "deaths": 144,
+    "mob_kills": 185,
+    "distance_km": 238.9,
+    "mined": 18838,
+    "crafted": 58012,
     "distanz": {
-     "fuss": 102.1,
-     "elytra": 122.5,
-     "schwimmen": 7.6,
+     "fuss": 102.9,
+     "elytra": 122.8,
+     "schwimmen": 7.8,
      "boot": 0.3,
      "minecart": 5.1
     },
-    "jumps": 17911,
-    "damage_taken": 68940,
-    "damage_dealt": 27327,
+    "jumps": 17996,
+    "damage_taken": 69160,
+    "damage_dealt": 28913,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 1456,
+    "drops": 1459,
     "trades": 0,
     "totems": 0,
     "player_kills": 4,
@@ -2501,6 +2501,12 @@
  ],
  "ereignisse": [
   {
+   "t": "2026-11-30T07:22:19Z",
+   "typ": "tod",
+   "spieler": "the_carlito_",
+   "text": "drowned"
+  },
+  {
    "t": "2026-11-29T23:33:55Z",
    "typ": "tod",
    "spieler": "Qmatteo",
@@ -4293,12 +4299,6 @@
    "typ": "tod",
    "spieler": "TheRealDmseife",
    "text": "was slain by Wemmbuuufaker using [Crucible]"
-  },
-  {
-   "t": "2026-11-23T15:40:41Z",
-   "typ": "kill",
-   "spieler": "Wemmbuuufaker",
-   "text": "hat TheRealDmseife erledigt (was slain by Wemmbuuufaker using [Crucible])"
   }
  ],
  "server": {
@@ -4306,6 +4306,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 7.2,
   "welt_alt_gb": 1.6,
-  "wann": "2026-11-30 07:00 UTC"
+  "wann": "2026-11-30 07:30 UTC"
  }
 }
