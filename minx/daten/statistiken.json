@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-11-30 17:00 UTC",
+ "aktualisiert": "2026-11-30 17:30 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -1128,24 +1128,24 @@
   {
    "name": "Qmatteo",
    "stats": {
-    "playtime_h": 17.8,
-    "deaths": 87,
+    "playtime_h": 18.1,
+    "deaths": 88,
     "mob_kills": 148,
-    "distance_km": 186.4,
-    "mined": 4711,
+    "distance_km": 190.6,
+    "mined": 4748,
     "crafted": 3500,
     "distanz": {
-     "fuss": 92.8,
-     "elytra": 84.9,
+     "fuss": 94.7,
+     "elytra": 86.9,
      "schwimmen": 2.6,
-     "minecart": 6.1
+     "minecart": 6.5
     },
-    "jumps": 15939,
-    "damage_taken": 40006,
+    "jumps": 16224,
+    "damage_taken": 40555,
     "damage_dealt": 21677,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 561,
+    "drops": 564,
     "trades": 0,
     "totems": 0,
     "player_kills": 0,
@@ -1183,7 +1183,7 @@
      ],
      [
       "short grass",
-      500
+      533
      ],
      [
       "sand",
@@ -1195,7 +1195,7 @@
      ],
      [
       "dirt",
-      272
+      273
      ],
      [
       "diorite",
@@ -1564,23 +1564,23 @@
   {
    "name": "Bommel723",
    "stats": {
-    "playtime_h": 7.0,
+    "playtime_h": 7.4,
     "deaths": 7,
     "mob_kills": 1179,
-    "distance_km": 121.7,
-    "mined": 1240,
-    "crafted": 3317,
+    "distance_km": 125.8,
+    "mined": 1274,
+    "crafted": 3319,
     "distanz": {
-     "fuss": 20.0,
-     "elytra": 98.7,
-     "schwimmen": 3.0
+     "fuss": 21.3,
+     "elytra": 101.4,
+     "schwimmen": 3.1
     },
-    "jumps": 3468,
-    "damage_taken": 12092,
+    "jumps": 3566,
+    "damage_taken": 12330,
     "damage_dealt": 9291,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 430,
+    "drops": 433,
     "trades": 0,
     "totems": 0,
     "player_kills": 1,
@@ -1598,7 +1598,7 @@
     "top_mined": [
      [
       "gray concrete",
-      769
+      780
      ],
      [
       "netherrack",
@@ -1613,12 +1613,12 @@
       55
      ],
      [
-      "waxed oxidized copper",
-      33
+      "oak slab",
+      36
      ],
      [
-      "oak slab",
-      21
+      "waxed oxidized copper",
+      33
      ]
     ],
     "top_crafted": [
@@ -4318,6 +4318,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 7.3,
   "welt_alt_gb": 1.6,
-  "wann": "2026-11-30 17:00 UTC"
+  "wann": "2026-11-30 17:30 UTC"
  }
 }
