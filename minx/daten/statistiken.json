@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-01 18:00 UTC",
+ "aktualisiert": "2026-12-01 18:30 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -318,25 +318,25 @@
   {
    "name": "Wemmbuuufaker",
    "stats": {
-    "playtime_h": 105.4,
+    "playtime_h": 105.6,
     "deaths": 51,
-    "mob_kills": 13147,
-    "distance_km": 1364.0,
-    "mined": 42752,
+    "mob_kills": 13205,
+    "distance_km": 1365.6,
+    "mined": 42753,
     "crafted": 43646,
     "distanz": {
-     "fuss": 329.5,
-     "elytra": 1025.4,
+     "fuss": 329.7,
+     "elytra": 1026.8,
      "schwimmen": 7.0,
      "boot": 2.2,
      "minecart": 0.0
     },
-    "jumps": 72540,
-    "damage_taken": 226102,
-    "damage_dealt": 738304,
+    "jumps": 72598,
+    "damage_taken": 226356,
+    "damage_dealt": 740338,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 4265,
+    "drops": 4283,
     "trades": 0,
     "totems": 0,
     "player_kills": 107,
@@ -378,7 +378,7 @@
      ],
      [
       "grass block",
-      4947
+      4948
      ],
      [
       "stone",
@@ -1407,26 +1407,26 @@
   {
    "name": "King313131",
    "stats": {
-    "playtime_h": 12.9,
+    "playtime_h": 13.2,
     "deaths": 28,
-    "mob_kills": 1971,
-    "distance_km": 125.0,
-    "mined": 2418,
-    "crafted": 4067,
+    "mob_kills": 2936,
+    "distance_km": 130.5,
+    "mined": 2422,
+    "crafted": 4097,
     "distanz": {
-     "fuss": 39.9,
-     "elytra": 74.4,
+     "fuss": 40.9,
+     "elytra": 79.0,
      "schwimmen": 6.0,
      "boot": 3.1,
      "minecart": 1.4,
      "pferd": 0.1
     },
-    "jumps": 18019,
-    "damage_taken": 29012,
-    "damage_dealt": 88613,
+    "jumps": 18181,
+    "damage_taken": 29659,
+    "damage_dealt": 94014,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 298,
+    "drops": 304,
     "trades": 0,
     "totems": 0,
     "player_kills": 3,
@@ -1486,7 +1486,7 @@
      ],
      [
       "paper",
-      927
+      945
      ],
      [
       "oak slab",
@@ -4331,6 +4331,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 7.4,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-01 18:00 UTC"
+  "wann": "2026-12-01 18:30 UTC"
  }
 }
