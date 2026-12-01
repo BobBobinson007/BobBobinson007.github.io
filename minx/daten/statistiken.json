@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-01 01:00 UTC",
+ "aktualisiert": "2026-12-01 01:30 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -1742,24 +1742,24 @@
   {
    "name": "BooklyTooCozy",
    "stats": {
-    "playtime_h": 5.1,
+    "playtime_h": 5.5,
     "deaths": 5,
-    "mob_kills": 39,
-    "distance_km": 21.2,
-    "mined": 487,
-    "crafted": 764,
+    "mob_kills": 53,
+    "distance_km": 22.6,
+    "mined": 530,
+    "crafted": 1092,
     "distanz": {
-     "fuss": 13.0,
+     "fuss": 14.2,
      "elytra": 7.9,
-     "schwimmen": 0.1,
+     "schwimmen": 0.3,
      "minecart": 0.2
     },
-    "jumps": 6029,
-    "damage_taken": 7077,
-    "damage_dealt": 8367,
+    "jumps": 6613,
+    "damage_taken": 7936,
+    "damage_dealt": 10402,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 135,
+    "drops": 145,
     "trades": 0,
     "totems": 0,
     "player_kills": 0,
@@ -1784,12 +1784,12 @@
       125
      ],
      [
-      "nether wart",
-      66
+      "stone",
+      71
      ],
      [
-      "stone",
-      49
+      "nether wart",
+      66
      ],
      [
       "wheat",
@@ -1801,7 +1801,7 @@
      ],
      [
       "andesite",
-      22
+      30
      ]
     ],
     "top_crafted": [
@@ -1810,8 +1810,16 @@
       492
      ],
      [
+      "stick",
+      253
+     ],
+     [
       "iron ingot",
       90
+     ],
+     [
+      "paper",
+      79
      ],
      [
       "spruce planks",
@@ -1820,14 +1828,6 @@
      [
       "wheat",
       27
-     ],
-     [
-      "bread",
-      21
-     ],
-     [
-      "birch planks",
-      16
      ]
     ]
    }
@@ -2512,6 +2512,12 @@
   }
  ],
  "ereignisse": [
+  {
+   "t": "2026-12-01T01:16:23Z",
+   "typ": "advancement",
+   "spieler": "BooklyTooCozy",
+   "text": "adventure - honey block slide"
+  },
   {
    "t": "2026-11-30T19:42:41Z",
    "typ": "tod",
@@ -4305,12 +4311,6 @@
    "typ": "tod",
    "spieler": "BobBobinson007",
    "text": "was blown up by Creeper"
-  },
-  {
-   "t": "2026-11-24T12:53:28Z",
-   "typ": "advancement",
-   "spieler": "Wemmbuuufaker",
-   "text": "nether - get wither skull"
   }
  ],
  "server": {
@@ -4318,6 +4318,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 7.3,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-01 01:00 UTC"
+  "wann": "2026-12-01 01:30 UTC"
  }
 }
