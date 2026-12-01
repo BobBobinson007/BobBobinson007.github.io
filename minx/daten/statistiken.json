@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-01 09:30 UTC",
+ "aktualisiert": "2026-12-01 10:00 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -1562,6 +1562,97 @@
    }
   },
   {
+   "name": "King313131",
+   "stats": {
+    "playtime_h": 7.8,
+    "deaths": 11,
+    "mob_kills": 767,
+    "distance_km": 52.2,
+    "mined": 2001,
+    "crafted": 2961,
+    "distanz": {
+     "fuss": 24.0,
+     "elytra": 21.1,
+     "schwimmen": 2.5,
+     "boot": 3.1,
+     "minecart": 1.4,
+     "pferd": 0.1
+    },
+    "jumps": 12762,
+    "damage_taken": 16350,
+    "damage_dealt": 48242,
+    "fish_caught": 0,
+    "enchanted": 0,
+    "drops": 164,
+    "trades": 0,
+    "totems": 0,
+    "player_kills": 2,
+    "killed_by_player": 4,
+    "top_killed_by": [
+     [
+      "Spieler",
+      4
+     ],
+     [
+      "zombie",
+      2
+     ]
+    ],
+    "top_mined": [
+     [
+      "deepslate",
+      627
+     ],
+     [
+      "stone",
+      260
+     ],
+     [
+      "deepslate diamond ore",
+      118
+     ],
+     [
+      "netherrack",
+      100
+     ],
+     [
+      "tuff",
+      70
+     ],
+     [
+      "nether wart",
+      66
+     ]
+    ],
+    "top_crafted": [
+     [
+      "firework rocket",
+      735
+     ],
+     [
+      "paper",
+      507
+     ],
+     [
+      "oak slab",
+      372
+     ],
+     [
+      "oak planks",
+      328
+     ],
+     [
+      "pink dye",
+      130
+     ],
+     [
+      "cherry slab",
+      126
+     ]
+    ]
+   }
+  },
+  {
    "name": "Bommel723",
    "stats": {
     "playtime_h": 7.4,
@@ -1645,97 +1736,6 @@
      [
       "emerald",
       153
-     ]
-    ]
-   }
-  },
-  {
-   "name": "King313131",
-   "stats": {
-    "playtime_h": 7.3,
-    "deaths": 10,
-    "mob_kills": 758,
-    "distance_km": 50.6,
-    "mined": 1863,
-    "crafted": 2947,
-    "distanz": {
-     "fuss": 22.3,
-     "elytra": 21.1,
-     "schwimmen": 2.4,
-     "boot": 3.1,
-     "minecart": 1.4,
-     "pferd": 0.1
-    },
-    "jumps": 11703,
-    "damage_taken": 14674,
-    "damage_dealt": 45169,
-    "fish_caught": 0,
-    "enchanted": 0,
-    "drops": 163,
-    "trades": 0,
-    "totems": 0,
-    "player_kills": 2,
-    "killed_by_player": 4,
-    "top_killed_by": [
-     [
-      "Spieler",
-      4
-     ],
-     [
-      "zombie",
-      2
-     ]
-    ],
-    "top_mined": [
-     [
-      "deepslate",
-      627
-     ],
-     [
-      "stone",
-      260
-     ],
-     [
-      "deepslate diamond ore",
-      118
-     ],
-     [
-      "tuff",
-      70
-     ],
-     [
-      "nether wart",
-      66
-     ],
-     [
-      "pink petals",
-      58
-     ]
-    ],
-    "top_crafted": [
-     [
-      "firework rocket",
-      735
-     ],
-     [
-      "paper",
-      507
-     ],
-     [
-      "oak slab",
-      372
-     ],
-     [
-      "oak planks",
-      328
-     ],
-     [
-      "pink dye",
-      130
-     ],
-     [
-      "cherry slab",
-      126
      ]
     ]
    }
@@ -2513,6 +2513,12 @@
   }
  ],
  "ereignisse": [
+  {
+   "t": "2026-12-01T09:56:45Z",
+   "typ": "tod",
+   "spieler": "King313131",
+   "text": "burned to death"
+  },
   {
    "t": "2026-12-01T07:26:06Z",
    "typ": "tod",
@@ -4306,12 +4312,6 @@
    "typ": "kill",
    "spieler": "Wemmbuuufaker",
    "text": "hat BobBobinson007 erledigt (was slain by Wemmbuuufaker using [Crucible])"
-  },
-  {
-   "t": "2026-11-24T13:45:13Z",
-   "typ": "advancement",
-   "spieler": "TheRealDmseife",
-   "text": "nether - brew potion"
   }
  ],
  "server": {
@@ -4319,6 +4319,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 7.3,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-01 09:30 UTC"
+  "wann": "2026-12-01 10:00 UTC"
  }
 }
