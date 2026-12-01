@@ -1,38 +1,38 @@
 {
- "aktualisiert": "2026-12-01 11:00 UTC",
+ "aktualisiert": "2026-12-01 11:30 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
    "name": "BobBobinson007",
    "stats": {
-    "playtime_h": 369.7,
-    "deaths": 155,
+    "playtime_h": 370.1,
+    "deaths": 156,
     "mob_kills": 55551,
-    "distance_km": 2992.4,
+    "distance_km": 3005.3,
     "mined": 191381,
     "crafted": 167631,
     "distanz": {
-     "fuss": 794.3,
-     "elytra": 2156.6,
-     "schwimmen": 27.4,
+     "fuss": 795.1,
+     "elytra": 2168.6,
+     "schwimmen": 27.5,
      "boot": 11.8,
      "minecart": 1.8,
      "pferd": 0.5
     },
-    "jumps": 225363,
-    "damage_taken": 364342,
-    "damage_dealt": 1167658,
+    "jumps": 225903,
+    "damage_taken": 366173,
+    "damage_dealt": 1168498,
     "fish_caught": 129,
     "enchanted": 0,
-    "drops": 8995,
+    "drops": 9000,
     "trades": 0,
     "totems": 0,
-    "player_kills": 45,
-    "killed_by_player": 60,
+    "player_kills": 46,
+    "killed_by_player": 61,
     "top_killed_by": [
      [
       "Spieler",
-      60
+      61
      ],
      [
       "warden",
@@ -115,19 +115,19 @@
     "playtime_h": 334.3,
     "deaths": 55,
     "mob_kills": 11566,
-    "distance_km": 2024.6,
+    "distance_km": 2025.6,
     "mined": 81762,
     "crafted": 41594,
     "distanz": {
      "fuss": 445.9,
-     "elytra": 1517.7,
+     "elytra": 1518.7,
      "schwimmen": 58.6,
      "boot": 0.4,
      "minecart": 1.9,
      "pferd": 0.0
     },
-    "jumps": 164829,
-    "damage_taken": 139816,
+    "jumps": 164872,
+    "damage_taken": 139855,
     "damage_dealt": 690727,
     "fish_caught": 0,
     "enchanted": 0,
@@ -219,34 +219,34 @@
   {
    "name": "TheRealDmseife",
    "stats": {
-    "playtime_h": 122.9,
-    "deaths": 44,
-    "mob_kills": 19680,
-    "distance_km": 1377.6,
-    "mined": 53401,
+    "playtime_h": 123.4,
+    "deaths": 45,
+    "mob_kills": 19681,
+    "distance_km": 1385.9,
+    "mined": 53406,
     "crafted": 137157,
     "distanz": {
-     "fuss": 320.1,
-     "elytra": 1047.6,
-     "schwimmen": 6.8,
+     "fuss": 321.4,
+     "elytra": 1054.3,
+     "schwimmen": 7.1,
      "boot": 2.0,
      "minecart": 1.2,
      "pferd": 0.0
     },
-    "jumps": 77718,
-    "damage_taken": 149073,
-    "damage_dealt": 609236,
+    "jumps": 78366,
+    "damage_taken": 150744,
+    "damage_dealt": 611509,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 3394,
+    "drops": 3425,
     "trades": 0,
     "totems": 0,
-    "player_kills": 43,
-    "killed_by_player": 34,
+    "player_kills": 50,
+    "killed_by_player": 35,
     "top_killed_by": [
      [
       "Spieler",
-      34
+      35
      ],
      [
       "warden",
@@ -272,7 +272,7 @@
      ],
      [
       "oak leaves",
-      3768
+      3769
      ],
      [
       "dirt",
@@ -318,28 +318,28 @@
   {
    "name": "Wemmbuuufaker",
    "stats": {
-    "playtime_h": 100.0,
+    "playtime_h": 100.5,
     "deaths": 49,
-    "mob_kills": 12534,
-    "distance_km": 1296.5,
+    "mob_kills": 12535,
+    "distance_km": 1310.9,
     "mined": 42610,
     "crafted": 42939,
     "distanz": {
-     "fuss": 312.4,
-     "elytra": 975.0,
+     "fuss": 314.8,
+     "elytra": 987.1,
      "schwimmen": 6.9,
      "boot": 2.2,
      "minecart": 0.0
     },
-    "jumps": 68216,
-    "damage_taken": 213543,
-    "damage_dealt": 718395,
+    "jumps": 68872,
+    "damage_taken": 214305,
+    "damage_dealt": 719447,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 4038,
+    "drops": 4046,
     "trades": 0,
     "totems": 0,
-    "player_kills": 103,
+    "player_kills": 104,
     "killed_by_player": 22,
     "top_killed_by": [
      [
@@ -742,33 +742,33 @@
   {
    "name": "Jaki_03",
    "stats": {
-    "playtime_h": 32.0,
-    "deaths": 21,
+    "playtime_h": 32.5,
+    "deaths": 22,
     "mob_kills": 307,
-    "distance_km": 337.2,
-    "mined": 8969,
-    "crafted": 6653,
+    "distance_km": 344.5,
+    "mined": 9051,
+    "crafted": 6733,
     "distanz": {
-     "fuss": 136.2,
-     "elytra": 190.7,
+     "fuss": 138.6,
+     "elytra": 195.6,
      "schwimmen": 0.8,
      "boot": 3.1,
      "minecart": 6.5
     },
-    "jumps": 14760,
-    "damage_taken": 22403,
-    "damage_dealt": 56344,
+    "jumps": 15132,
+    "damage_taken": 22872,
+    "damage_dealt": 56576,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 498,
+    "drops": 527,
     "trades": 0,
     "totems": 0,
     "player_kills": 0,
-    "killed_by_player": 5,
+    "killed_by_player": 6,
     "top_killed_by": [
      [
       "Spieler",
-      5
+      6
      ],
      [
       "skeleton",
@@ -798,7 +798,7 @@
      ],
      [
       "stone",
-      1424
+      1435
      ],
      [
       "dirt",
@@ -806,7 +806,7 @@
      ],
      [
       "acacia log",
-      621
+      678
      ],
      [
       "stone bricks",
@@ -824,7 +824,7 @@
      ],
      [
       "acacia planks",
-      900
+      964
      ],
      [
       "stone brick slab",
@@ -832,7 +832,7 @@
      ],
      [
       "jungle planks",
-      704
+      716
      ],
      [
       "paper",
@@ -936,33 +936,33 @@
   {
    "name": "Hagen13juhhuh",
    "stats": {
-    "playtime_h": 26.0,
-    "deaths": 103,
-    "mob_kills": 982,
-    "distance_km": 237.6,
-    "mined": 11916,
+    "playtime_h": 26.4,
+    "deaths": 111,
+    "mob_kills": 986,
+    "distance_km": 242.3,
+    "mined": 11919,
     "crafted": 17923,
     "distanz": {
-     "fuss": 79.1,
-     "elytra": 157.9,
+     "fuss": 80.8,
+     "elytra": 160.9,
      "schwimmen": 0.0,
      "boot": 0.1,
      "minecart": 0.5
     },
-    "jumps": 11492,
-    "damage_taken": 44992,
-    "damage_dealt": 36483,
+    "jumps": 11653,
+    "damage_taken": 48969,
+    "damage_dealt": 37420,
     "fish_caught": 0,
     "enchanted": 0,
     "drops": 217,
     "trades": 0,
     "totems": 0,
-    "player_kills": 1,
-    "killed_by_player": 76,
+    "player_kills": 3,
+    "killed_by_player": 84,
     "top_killed_by": [
      [
       "Spieler",
-      76
+      84
      ],
      [
       "skeleton",
@@ -996,7 +996,7 @@
      ],
      [
       "grass block",
-      853
+      854
      ],
      [
       "oak log",
@@ -1486,26 +1486,26 @@
   {
    "name": "King313131",
    "stats": {
-    "playtime_h": 8.8,
+    "playtime_h": 9.3,
     "deaths": 12,
-    "mob_kills": 813,
-    "distance_km": 59.9,
+    "mob_kills": 862,
+    "distance_km": 65.4,
     "mined": 2178,
-    "crafted": 2970,
+    "crafted": 2983,
     "distanz": {
-     "fuss": 27.1,
-     "elytra": 23.0,
+     "fuss": 27.9,
+     "elytra": 27.7,
      "schwimmen": 5.1,
      "boot": 3.1,
      "minecart": 1.4,
      "pferd": 0.1
     },
-    "jumps": 13793,
-    "damage_taken": 18525,
-    "damage_dealt": 58030,
+    "jumps": 14138,
+    "damage_taken": 18657,
+    "damage_dealt": 59440,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 174,
+    "drops": 202,
     "trades": 0,
     "totems": 0,
     "player_kills": 2,
@@ -2513,6 +2513,54 @@
   }
  ],
  "ereignisse": [
+  {
+   "t": "2026-12-01T11:27:32Z",
+   "typ": "tod",
+   "spieler": "Hagen13juhhuh",
+   "text": "was smashed by [SC] TheRealDmseife  +"
+  },
+  {
+   "t": "2026-12-01T11:24:03Z",
+   "typ": "tod",
+   "spieler": "Hagen13juhhuh",
+   "text": "was smashed by [SC] TheRealDmseife  +"
+  },
+  {
+   "t": "2026-12-01T11:23:14Z",
+   "typ": "tod",
+   "spieler": "Hagen13juhhuh",
+   "text": "was smashed by [SC] TheRealDmseife  +"
+  },
+  {
+   "t": "2026-12-01T11:20:25Z",
+   "typ": "tod",
+   "spieler": "TheRealDmseife",
+   "text": "was slain by Hagen13juhhuh"
+  },
+  {
+   "t": "2026-12-01T11:20:25Z",
+   "typ": "kill",
+   "spieler": "Hagen13juhhuh",
+   "text": "hat TheRealDmseife erledigt (was slain by Hagen13juhhuh)"
+  },
+  {
+   "t": "2026-12-01T11:06:52Z",
+   "typ": "tod",
+   "spieler": "Jaki_03",
+   "text": "was slain by Hagen13juhhuh"
+  },
+  {
+   "t": "2026-12-01T11:06:52Z",
+   "typ": "kill",
+   "spieler": "Hagen13juhhuh",
+   "text": "hat Jaki_03 erledigt (was slain by Hagen13juhhuh)"
+  },
+  {
+   "t": "2026-12-01T11:02:49Z",
+   "typ": "advancement",
+   "spieler": "Jaki_03",
+   "text": "story - obtain armor"
+  },
   {
    "t": "2026-12-01T10:46:08Z",
    "typ": "advancement",
@@ -4264,54 +4312,6 @@
    "typ": "kill",
    "spieler": "Wemmbuuufaker",
    "text": "hat BobBobinson007 erledigt (was slain by Wemmbuuufaker using [Crucible])"
-  },
-  {
-   "t": "2026-11-24T14:07:48Z",
-   "typ": "tod",
-   "spieler": "WerferHades19",
-   "text": "was slain by Piglin"
-  },
-  {
-   "t": "2026-11-24T14:00:44Z",
-   "typ": "tod",
-   "spieler": "BobBobinson007",
-   "text": "was slain by Wemmbuuufaker using [Crucible]"
-  },
-  {
-   "t": "2026-11-24T14:00:44Z",
-   "typ": "kill",
-   "spieler": "Wemmbuuufaker",
-   "text": "hat BobBobinson007 erledigt (was slain by Wemmbuuufaker using [Crucible])"
-  },
-  {
-   "t": "2026-11-24T13:56:09Z",
-   "typ": "tod",
-   "spieler": "TheRealDmseife",
-   "text": "was slain by [SC] BobBo..."
-  },
-  {
-   "t": "2026-11-24T13:53:17Z",
-   "typ": "tod",
-   "spieler": "BobBobinson007",
-   "text": "was slain by Wemmbuuufaker using [Crucible]"
-  },
-  {
-   "t": "2026-11-24T13:53:17Z",
-   "typ": "kill",
-   "spieler": "Wemmbuuufaker",
-   "text": "hat BobBobinson007 erledigt (was slain by Wemmbuuufaker using [Crucible])"
-  },
-  {
-   "t": "2026-11-24T13:51:02Z",
-   "typ": "tod",
-   "spieler": "TheRealDmseife",
-   "text": "was slain by Wemmbuuufaker using [Crucible]"
-  },
-  {
-   "t": "2026-11-24T13:51:02Z",
-   "typ": "kill",
-   "spieler": "Wemmbuuufaker",
-   "text": "hat TheRealDmseife erledigt (was slain by Wemmbuuufaker using [Crucible])"
   }
  ],
  "server": {
@@ -4319,6 +4319,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 7.3,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-01 11:00 UTC"
+  "wann": "2026-12-01 11:30 UTC"
  }
 }
