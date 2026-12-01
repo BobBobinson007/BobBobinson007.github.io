@@ -1,30 +1,30 @@
 {
- "aktualisiert": "2026-12-01 13:00 UTC",
+ "aktualisiert": "2026-12-01 13:30 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
    "name": "BobBobinson007",
    "stats": {
-    "playtime_h": 370.8,
+    "playtime_h": 371.3,
     "deaths": 159,
-    "mob_kills": 55737,
-    "distance_km": 3016.1,
+    "mob_kills": 55765,
+    "distance_km": 3021.4,
     "mined": 191389,
-    "crafted": 167633,
+    "crafted": 167642,
     "distanz": {
-     "fuss": 796.6,
-     "elytra": 2177.8,
+     "fuss": 797.9,
+     "elytra": 2181.8,
      "schwimmen": 27.6,
      "boot": 11.8,
      "minecart": 1.8,
      "pferd": 0.5
     },
-    "jumps": 226741,
-    "damage_taken": 368310,
-    "damage_dealt": 1170380,
+    "jumps": 227387,
+    "damage_taken": 368881,
+    "damage_dealt": 1171622,
     "fish_caught": 129,
     "enchanted": 0,
-    "drops": 9013,
+    "drops": 9044,
     "trades": 0,
     "totems": 0,
     "player_kills": 46,
@@ -112,23 +112,23 @@
   {
    "name": "ZickZackBoss",
    "stats": {
-    "playtime_h": 334.8,
+    "playtime_h": 334.9,
     "deaths": 55,
     "mob_kills": 11618,
-    "distance_km": 2038.4,
-    "mined": 81774,
+    "distance_km": 2039.1,
+    "mined": 81775,
     "crafted": 41594,
     "distanz": {
-     "fuss": 447.4,
-     "elytra": 1530.0,
+     "fuss": 447.6,
+     "elytra": 1530.5,
      "schwimmen": 58.6,
      "boot": 0.4,
      "minecart": 1.9,
      "pferd": 0.0
     },
-    "jumps": 165653,
-    "damage_taken": 142694,
-    "damage_dealt": 694950,
+    "jumps": 165786,
+    "damage_taken": 142737,
+    "damage_dealt": 694978,
     "fish_caught": 0,
     "enchanted": 0,
     "drops": 5380,
@@ -318,28 +318,28 @@
   {
    "name": "Wemmbuuufaker",
    "stats": {
-    "playtime_h": 101.2,
+    "playtime_h": 101.7,
     "deaths": 49,
-    "mob_kills": 12768,
-    "distance_km": 1327.7,
-    "mined": 42631,
+    "mob_kills": 12811,
+    "distance_km": 1334.4,
+    "mined": 42668,
     "crafted": 42940,
     "distanz": {
-     "fuss": 317.4,
-     "elytra": 1001.3,
+     "fuss": 319.2,
+     "elytra": 1006.1,
      "schwimmen": 6.9,
      "boot": 2.2,
      "minecart": 0.0
     },
-    "jumps": 69795,
-    "damage_taken": 217280,
-    "damage_dealt": 724320,
+    "jumps": 70311,
+    "damage_taken": 218137,
+    "damage_dealt": 725414,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 4102,
+    "drops": 4125,
     "trades": 0,
     "totems": 0,
-    "player_kills": 105,
+    "player_kills": 106,
     "killed_by_player": 22,
     "top_killed_by": [
      [
@@ -636,33 +636,33 @@
   {
    "name": "WerferHades19",
    "stats": {
-    "playtime_h": 33.4,
-    "deaths": 40,
-    "mob_kills": 2946,
-    "distance_km": 458.1,
-    "mined": 26933,
-    "crafted": 5406,
+    "playtime_h": 33.7,
+    "deaths": 41,
+    "mob_kills": 2957,
+    "distance_km": 463.3,
+    "mined": 26937,
+    "crafted": 5407,
     "distanz": {
-     "fuss": 100.2,
-     "elytra": 353.9,
+     "fuss": 100.9,
+     "elytra": 358.4,
      "schwimmen": 1.2,
      "boot": 1.2,
      "pferd": 1.6
     },
-    "jumps": 22316,
-    "damage_taken": 40978,
-    "damage_dealt": 99443,
+    "jumps": 22523,
+    "damage_taken": 41677,
+    "damage_dealt": 101898,
     "fish_caught": 0,
     "enchanted": 0,
     "drops": 506,
     "trades": 0,
     "totems": 0,
     "player_kills": 17,
-    "killed_by_player": 16,
+    "killed_by_player": 17,
     "top_killed_by": [
      [
       "Spieler",
-      16
+      17
      ],
      [
       "husk",
@@ -2522,6 +2522,18 @@
  ],
  "ereignisse": [
   {
+   "t": "2026-12-01T13:10:07Z",
+   "typ": "tod",
+   "spieler": "WerferHades19",
+   "text": "was slain by Wemmbuuufaker using [Calamity]"
+  },
+  {
+   "t": "2026-12-01T13:10:07Z",
+   "typ": "kill",
+   "spieler": "Wemmbuuufaker",
+   "text": "hat WerferHades19 erledigt (was slain by Wemmbuuufaker using [Calamity])"
+  },
+  {
    "t": "2026-12-01T12:42:04Z",
    "typ": "tod",
    "spieler": "King313131",
@@ -4308,18 +4320,6 @@
    "typ": "kill",
    "spieler": "Wemmbuuufaker",
    "text": "hat LuisCrafter92 erledigt (was slain by Wemmbuuufaker using [Made In Heaven])"
-  },
-  {
-   "t": "2026-11-24T16:29:25Z",
-   "typ": "tod",
-   "spieler": "LuisCrafter92",
-   "text": "was blown up by Creeper"
-  },
-  {
-   "t": "2026-11-24T16:28:53Z",
-   "typ": "tod",
-   "spieler": "LuisCrafter92",
-   "text": "was slain by Wemmbuuufaker using [Made In Heaven]"
   }
  ],
  "server": {
@@ -4327,6 +4327,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 7.4,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-01 13:00 UTC"
+  "wann": "2026-12-01 13:30 UTC"
  }
 }
