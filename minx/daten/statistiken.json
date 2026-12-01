@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-01 12:00 UTC",
+ "aktualisiert": "2026-12-01 12:30 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -8,19 +8,19 @@
     "playtime_h": 370.6,
     "deaths": 159,
     "mob_kills": 55598,
-    "distance_km": 3013.0,
+    "distance_km": 3013.4,
     "mined": 191389,
     "crafted": 167631,
     "distanz": {
-     "fuss": 796.2,
-     "elytra": 2175.0,
+     "fuss": 796.3,
+     "elytra": 2175.4,
      "schwimmen": 27.6,
      "boot": 11.8,
      "minecart": 1.8,
      "pferd": 0.5
     },
-    "jumps": 226608,
-    "damage_taken": 367964,
+    "jumps": 226666,
+    "damage_taken": 368068,
     "damage_dealt": 1169940,
     "fish_caught": 129,
     "enchanted": 0,
@@ -318,22 +318,22 @@
   {
    "name": "Wemmbuuufaker",
    "stats": {
-    "playtime_h": 101.0,
+    "playtime_h": 101.1,
     "deaths": 49,
     "mob_kills": 12552,
-    "distance_km": 1323.1,
+    "distance_km": 1323.4,
     "mined": 42626,
     "crafted": 42939,
     "distanz": {
-     "fuss": 316.8,
+     "fuss": 317.1,
      "elytra": 997.2,
      "schwimmen": 6.9,
      "boot": 2.2,
      "minecart": 0.0
     },
-    "jumps": 69591,
-    "damage_taken": 216495,
-    "damage_dealt": 722688,
+    "jumps": 69698,
+    "damage_taken": 216560,
+    "damage_dealt": 722824,
     "fish_caught": 0,
     "enchanted": 0,
     "drops": 4057,
@@ -1486,26 +1486,26 @@
   {
    "name": "King313131",
    "stats": {
-    "playtime_h": 9.7,
+    "playtime_h": 10.2,
     "deaths": 13,
-    "mob_kills": 869,
-    "distance_km": 70.8,
-    "mined": 2179,
-    "crafted": 2983,
+    "mob_kills": 889,
+    "distance_km": 75.7,
+    "mined": 2181,
+    "crafted": 3237,
     "distanz": {
-     "fuss": 29.2,
-     "elytra": 31.7,
-     "schwimmen": 5.1,
+     "fuss": 30.9,
+     "elytra": 34.8,
+     "schwimmen": 5.3,
      "boot": 3.1,
      "minecart": 1.4,
      "pferd": 0.1
     },
-    "jumps": 14603,
-    "damage_taken": 19376,
-    "damage_dealt": 60150,
+    "jumps": 15592,
+    "damage_taken": 19833,
+    "damage_dealt": 61105,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 206,
+    "drops": 210,
     "trades": 0,
     "totems": 0,
     "player_kills": 2,
@@ -1553,7 +1553,7 @@
      ],
      [
       "paper",
-      507
+      735
      ],
      [
       "oak slab",
@@ -2513,6 +2513,12 @@
   }
  ],
  "ereignisse": [
+  {
+   "t": "2026-12-01T12:04:17Z",
+   "typ": "advancement",
+   "spieler": "King313131",
+   "text": "adventure - trade"
+  },
   {
    "t": "2026-12-01T11:52:42Z",
    "typ": "tod",
@@ -4306,12 +4312,6 @@
    "typ": "advancement",
    "spieler": "Hagen13juhhuh",
    "text": "nether - obtain ancient debris"
-  },
-  {
-   "t": "2026-11-24T14:29:13Z",
-   "typ": "tod",
-   "spieler": "BobBobinson007",
-   "text": "was slain by Wemmbuuufaker using [Crucible]"
   }
  ],
  "server": {
@@ -4319,6 +4319,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 7.3,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-01 12:00 UTC"
+  "wann": "2026-12-01 12:30 UTC"
  }
 }
