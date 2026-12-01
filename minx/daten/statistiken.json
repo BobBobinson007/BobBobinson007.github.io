@@ -1,33 +1,33 @@
 {
- "aktualisiert": "2026-12-01 16:30 UTC",
+ "aktualisiert": "2026-12-01 17:00 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
    "name": "BobBobinson007",
    "stats": {
-    "playtime_h": 374.3,
+    "playtime_h": 374.5,
     "deaths": 159,
-    "mob_kills": 55765,
-    "distance_km": 3025.9,
-    "mined": 191389,
+    "mob_kills": 55771,
+    "distance_km": 3028.4,
+    "mined": 191391,
     "crafted": 167642,
     "distanz": {
-     "fuss": 799.2,
-     "elytra": 2184.9,
+     "fuss": 799.8,
+     "elytra": 2186.8,
      "schwimmen": 27.7,
      "boot": 11.8,
      "minecart": 1.8,
      "pferd": 0.5
     },
-    "jumps": 227825,
-    "damage_taken": 369007,
-    "damage_dealt": 1171727,
+    "jumps": 228033,
+    "damage_taken": 369866,
+    "damage_dealt": 1172577,
     "fish_caught": 129,
     "enchanted": 0,
-    "drops": 9045,
+    "drops": 9048,
     "trades": 0,
     "totems": 0,
-    "player_kills": 46,
+    "player_kills": 47,
     "killed_by_player": 64,
     "top_killed_by": [
      [
@@ -112,29 +112,29 @@
   {
    "name": "ZickZackBoss",
    "stats": {
-    "playtime_h": 334.9,
+    "playtime_h": 335.2,
     "deaths": 55,
-    "mob_kills": 11618,
-    "distance_km": 2039.3,
-    "mined": 81775,
-    "crafted": 41594,
+    "mob_kills": 11620,
+    "distance_km": 2045.1,
+    "mined": 81782,
+    "crafted": 42049,
     "distanz": {
-     "fuss": 447.7,
-     "elytra": 1530.6,
-     "schwimmen": 58.6,
+     "fuss": 449.0,
+     "elytra": 1535.1,
+     "schwimmen": 58.7,
      "boot": 0.4,
      "minecart": 1.9,
      "pferd": 0.0
     },
-    "jumps": 165793,
-    "damage_taken": 142765,
-    "damage_dealt": 694978,
+    "jumps": 166398,
+    "damage_taken": 144146,
+    "damage_dealt": 696984,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 5380,
+    "drops": 5382,
     "trades": 0,
     "totems": 0,
-    "player_kills": 74,
+    "player_kills": 75,
     "killed_by_player": 11,
     "top_killed_by": [
      [
@@ -169,11 +169,11 @@
      ],
      [
       "dirt",
-      9352
+      9353
      ],
      [
       "grass block",
-      8329
+      8330
      ],
      [
       "sand",
@@ -185,7 +185,7 @@
      ],
      [
       "short grass",
-      2982
+      2986
      ]
     ],
     "top_crafted": [
@@ -199,7 +199,7 @@
      ],
      [
       "gold nugget",
-      4522
+      4970
      ],
      [
       "paper",
@@ -318,33 +318,33 @@
   {
    "name": "Wemmbuuufaker",
    "stats": {
-    "playtime_h": 104.1,
-    "deaths": 49,
+    "playtime_h": 104.6,
+    "deaths": 50,
     "mob_kills": 12944,
-    "distance_km": 1349.6,
-    "mined": 42718,
+    "distance_km": 1352.5,
+    "mined": 42725,
     "crafted": 42942,
     "distanz": {
-     "fuss": 324.8,
-     "elytra": 1015.7,
+     "fuss": 327.1,
+     "elytra": 1016.2,
      "schwimmen": 7.0,
      "boot": 2.2,
      "minecart": 0.0
     },
-    "jumps": 71548,
-    "damage_taken": 219442,
-    "damage_dealt": 732600,
+    "jumps": 71974,
+    "damage_taken": 221222,
+    "damage_dealt": 734235,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 4213,
+    "drops": 4226,
     "trades": 0,
     "totems": 0,
     "player_kills": 107,
-    "killed_by_player": 22,
+    "killed_by_player": 23,
     "top_killed_by": [
      [
       "Spieler",
-      22
+      23
      ],
      [
       "vindicator",
@@ -424,21 +424,21 @@
   {
    "name": "the_carlito_",
    "stats": {
-    "playtime_h": 95.7,
-    "deaths": 150,
+    "playtime_h": 95.8,
+    "deaths": 152,
     "mob_kills": 304,
-    "distance_km": 249.2,
+    "distance_km": 249.8,
     "mined": 19502,
     "crafted": 58528,
     "distanz": {
-     "fuss": 108.6,
+     "fuss": 109.0,
      "elytra": 124.3,
-     "schwimmen": 9.3,
+     "schwimmen": 9.5,
      "boot": 2.0,
      "minecart": 5.1
     },
-    "jumps": 19197,
-    "damage_taken": 73022,
+    "jumps": 19257,
+    "damage_taken": 73607,
     "damage_dealt": 64690,
     "fish_caught": 0,
     "enchanted": 0,
@@ -446,11 +446,11 @@
     "trades": 0,
     "totems": 0,
     "player_kills": 4,
-    "killed_by_player": 21,
+    "killed_by_player": 23,
     "top_killed_by": [
      [
       "Spieler",
-      21
+      23
      ],
      [
       "zombie",
@@ -1233,24 +1233,24 @@
   {
    "name": "Devolos2358",
    "stats": {
-    "playtime_h": 17.6,
+    "playtime_h": 17.9,
     "deaths": 5,
     "mob_kills": 3770,
-    "distance_km": 342.0,
+    "distance_km": 344.9,
     "mined": 23159,
     "crafted": 11997,
     "distanz": {
-     "fuss": 53.9,
-     "elytra": 286.5,
+     "fuss": 54.8,
+     "elytra": 288.5,
      "schwimmen": 1.5,
      "minecart": 0.1
     },
-    "jumps": 16603,
-    "damage_taken": 56076,
-    "damage_dealt": 90289,
+    "jumps": 16927,
+    "damage_taken": 57984,
+    "damage_dealt": 90556,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 1079,
+    "drops": 1084,
     "trades": 0,
     "totems": 0,
     "player_kills": 11,
@@ -1486,34 +1486,34 @@
   {
    "name": "King313131",
    "stats": {
-    "playtime_h": 11.9,
-    "deaths": 25,
-    "mob_kills": 1906,
-    "distance_km": 107.8,
-    "mined": 2407,
-    "crafted": 3300,
+    "playtime_h": 12.4,
+    "deaths": 27,
+    "mob_kills": 1915,
+    "distance_km": 115.3,
+    "mined": 2415,
+    "crafted": 4067,
     "distanz": {
-     "fuss": 36.5,
-     "elytra": 61.2,
-     "schwimmen": 5.4,
+     "fuss": 38.3,
+     "elytra": 66.6,
+     "schwimmen": 5.6,
      "boot": 3.1,
      "minecart": 1.4,
      "pferd": 0.1
     },
-    "jumps": 16881,
-    "damage_taken": 26582,
-    "damage_dealt": 83344,
+    "jumps": 17496,
+    "damage_taken": 27821,
+    "damage_dealt": 85716,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 278,
+    "drops": 288,
     "trades": 0,
     "totems": 0,
-    "player_kills": 2,
+    "player_kills": 3,
     "killed_by_player": 5,
     "top_killed_by": [
      [
       "bogged",
-      9
+      10
      ],
      [
       "Spieler",
@@ -1561,11 +1561,11 @@
     "top_crafted": [
      [
       "firework rocket",
-      735
+      1310
      ],
      [
       "paper",
-      735
+      927
      ],
      [
       "oak slab",
@@ -2525,6 +2525,42 @@
   }
  ],
  "ereignisse": [
+  {
+   "t": "2026-12-01T16:56:18Z",
+   "typ": "tod",
+   "spieler": "Wemmbuuufaker",
+   "text": "was slain by [SC] ZickZackBoss"
+  },
+  {
+   "t": "2026-12-01T16:43:39Z",
+   "typ": "tod",
+   "spieler": "King313131",
+   "text": "was doomed to fall by Bogged"
+  },
+  {
+   "t": "2026-12-01T16:42:43Z",
+   "typ": "tod",
+   "spieler": "King313131",
+   "text": "fell from a high place"
+  },
+  {
+   "t": "2026-12-01T16:36:44Z",
+   "typ": "tod",
+   "spieler": "the_carlito_",
+   "text": "was shot by [SC] BobBobinson007"
+  },
+  {
+   "t": "2026-12-01T16:33:36Z",
+   "typ": "tod",
+   "spieler": "the_carlito_",
+   "text": "was slain by King313131"
+  },
+  {
+   "t": "2026-12-01T16:33:36Z",
+   "typ": "kill",
+   "spieler": "King313131",
+   "text": "hat the_carlito_ erledigt (was slain by King313131)"
+  },
   {
    "t": "2026-12-01T15:55:44Z",
    "typ": "tod",
@@ -4288,42 +4324,6 @@
    "typ": "kill",
    "spieler": "Wemmbuuufaker",
    "text": "hat BobBobinson007 erledigt (was slain by Wemmbuuufaker using [ZA WARUDO])"
-  },
-  {
-   "t": "2026-11-25T18:56:14Z",
-   "typ": "tod",
-   "spieler": "BobBobinson007",
-   "text": "was slain by Wemmbuuufaker using [Made In Heaven]"
-  },
-  {
-   "t": "2026-11-25T18:56:14Z",
-   "typ": "kill",
-   "spieler": "Wemmbuuufaker",
-   "text": "hat BobBobinson007 erledigt (was slain by Wemmbuuufaker using [Made In Heaven])"
-  },
-  {
-   "t": "2026-11-25T18:51:17Z",
-   "typ": "tod",
-   "spieler": "BobBobinson007",
-   "text": "was burned to a crisp while fighting Wemmbuuufaker"
-  },
-  {
-   "t": "2026-11-25T17:45:18Z",
-   "typ": "tod",
-   "spieler": "BobBobinson007",
-   "text": "was slain by Wemmbuuufaker using [Made In Heaven]"
-  },
-  {
-   "t": "2026-11-25T17:45:18Z",
-   "typ": "kill",
-   "spieler": "Wemmbuuufaker",
-   "text": "hat BobBobinson007 erledigt (was slain by Wemmbuuufaker using [Made In Heaven])"
-  },
-  {
-   "t": "2026-11-25T16:09:45Z",
-   "typ": "advancement",
-   "spieler": "Qmatteo",
-   "text": "adventure - honey block slide"
   }
  ],
  "server": {
@@ -4331,6 +4331,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 7.4,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-01 16:30 UTC"
+  "wann": "2026-12-01 17:00 UTC"
  }
 }
