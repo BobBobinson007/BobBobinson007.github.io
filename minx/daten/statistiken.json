@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-01 17:30 UTC",
+ "aktualisiert": "2026-12-01 18:00 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -318,25 +318,25 @@
   {
    "name": "Wemmbuuufaker",
    "stats": {
-    "playtime_h": 105.1,
+    "playtime_h": 105.4,
     "deaths": 51,
-    "mob_kills": 13129,
-    "distance_km": 1361.4,
-    "mined": 42748,
-    "crafted": 43006,
+    "mob_kills": 13147,
+    "distance_km": 1364.0,
+    "mined": 42752,
+    "crafted": 43646,
     "distanz": {
-     "fuss": 329.2,
-     "elytra": 1023.0,
+     "fuss": 329.5,
+     "elytra": 1025.4,
      "schwimmen": 7.0,
      "boot": 2.2,
      "minecart": 0.0
     },
-    "jumps": 72476,
-    "damage_taken": 225805,
-    "damage_dealt": 738058,
+    "jumps": 72540,
+    "damage_taken": 226102,
+    "damage_dealt": 738304,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 4261,
+    "drops": 4265,
     "trades": 0,
     "totems": 0,
     "player_kills": 107,
@@ -374,7 +374,7 @@
      ],
      [
       "dirt",
-      5612
+      5616
      ],
      [
       "grass block",
@@ -407,12 +407,12 @@
       3610
      ],
      [
-      "stick",
-      3334
+      "gold ingot",
+      3490
      ],
      [
-      "gold ingot",
-      2914
+      "stick",
+      3334
      ],
      [
       "gold nugget",
@@ -1409,21 +1409,21 @@
    "stats": {
     "playtime_h": 12.9,
     "deaths": 28,
-    "mob_kills": 1959,
-    "distance_km": 124.1,
+    "mob_kills": 1971,
+    "distance_km": 125.0,
     "mined": 2418,
     "crafted": 4067,
     "distanz": {
-     "fuss": 39.7,
-     "elytra": 73.8,
-     "schwimmen": 5.9,
+     "fuss": 39.9,
+     "elytra": 74.4,
+     "schwimmen": 6.0,
      "boot": 3.1,
      "minecart": 1.4,
      "pferd": 0.1
     },
-    "jumps": 17953,
-    "damage_taken": 28976,
-    "damage_dealt": 88023,
+    "jumps": 18019,
+    "damage_taken": 29012,
+    "damage_dealt": 88613,
     "fish_caught": 0,
     "enchanted": 0,
     "drops": 298,
@@ -4331,6 +4331,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 7.4,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-01 17:30 UTC"
+  "wann": "2026-12-01 18:00 UTC"
  }
 }
