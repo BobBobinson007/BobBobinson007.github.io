@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-01T07:00:02",
+ "aktualisiert": "2026-12-01T07:05:01",
  "zuege": [
   {
    "code": "MINX72SDDY",
@@ -14,6 +14,13 @@
    "tier": "Selten",
    "item": "minecraft:iron_ingot",
    "count": 16
+  },
+  {
+   "code": "MINXYDSD3I",
+   "player": "BobBobinson007",
+   "tier": "Episch",
+   "item": "minecraft:gold_block",
+   "count": 2
   }
  ]
 }
