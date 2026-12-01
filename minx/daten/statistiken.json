@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-01 19:00 UTC",
+ "aktualisiert": "2026-12-01 19:30 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -112,26 +112,26 @@
   {
    "name": "ZickZackBoss",
    "stats": {
-    "playtime_h": 335.6,
+    "playtime_h": 335.9,
     "deaths": 55,
-    "mob_kills": 11629,
-    "distance_km": 2054.4,
-    "mined": 81829,
-    "crafted": 42665,
+    "mob_kills": 11636,
+    "distance_km": 2063.9,
+    "mined": 81831,
+    "crafted": 42722,
     "distanz": {
-     "fuss": 451.1,
-     "elytra": 1541.9,
+     "fuss": 452.1,
+     "elytra": 1550.4,
      "schwimmen": 58.8,
      "boot": 0.4,
      "minecart": 2.1,
      "pferd": 0.0
     },
-    "jumps": 167365,
-    "damage_taken": 149287,
-    "damage_dealt": 701726,
+    "jumps": 167583,
+    "damage_taken": 151130,
+    "damage_dealt": 703639,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 5401,
+    "drops": 5405,
     "trades": 0,
     "totems": 0,
     "player_kills": 79,
@@ -318,25 +318,25 @@
   {
    "name": "Wemmbuuufaker",
    "stats": {
-    "playtime_h": 105.6,
+    "playtime_h": 106.1,
     "deaths": 51,
-    "mob_kills": 13205,
-    "distance_km": 1365.9,
-    "mined": 42753,
-    "crafted": 43646,
+    "mob_kills": 13211,
+    "distance_km": 1378.4,
+    "mined": 42776,
+    "crafted": 43657,
     "distanz": {
-     "fuss": 329.9,
-     "elytra": 1026.8,
-     "schwimmen": 7.0,
+     "fuss": 332.3,
+     "elytra": 1036.4,
+     "schwimmen": 7.1,
      "boot": 2.2,
-     "minecart": 0.0
+     "minecart": 0.4
     },
-    "jumps": 72639,
-    "damage_taken": 226360,
-    "damage_dealt": 740338,
+    "jumps": 73137,
+    "damage_taken": 228675,
+    "damage_dealt": 741999,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 4285,
+    "drops": 4340,
     "trades": 0,
     "totems": 0,
     "player_kills": 107,
@@ -378,11 +378,11 @@
      ],
      [
       "grass block",
-      4948
+      4949
      ],
      [
       "stone",
-      4762
+      4763
      ],
      [
       "deepslate",
@@ -1407,26 +1407,26 @@
   {
    "name": "King313131",
    "stats": {
-    "playtime_h": 13.7,
+    "playtime_h": 14.0,
     "deaths": 28,
-    "mob_kills": 2961,
-    "distance_km": 136.2,
-    "mined": 2424,
+    "mob_kills": 2968,
+    "distance_km": 140.8,
+    "mined": 2427,
     "crafted": 4325,
     "distanz": {
-     "fuss": 42.5,
-     "elytra": 82.2,
+     "fuss": 43.8,
+     "elytra": 84.7,
      "schwimmen": 6.4,
      "boot": 3.1,
-     "minecart": 1.9,
+     "minecart": 2.6,
      "pferd": 0.1
     },
-    "jumps": 18709,
-    "damage_taken": 30189,
-    "damage_dealt": 95627,
+    "jumps": 19240,
+    "damage_taken": 30389,
+    "damage_dealt": 96865,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 345,
+    "drops": 350,
     "trades": 0,
     "totems": 0,
     "player_kills": 3,
@@ -1460,7 +1460,7 @@
      ],
      [
       "stone",
-      362
+      363
      ],
      [
       "deepslate diamond ore",
@@ -4331,6 +4331,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 7.4,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-01 19:00 UTC"
+  "wann": "2026-12-01 19:30 UTC"
  }
 }
