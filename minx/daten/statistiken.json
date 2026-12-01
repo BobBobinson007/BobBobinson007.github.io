@@ -1,38 +1,38 @@
 {
- "aktualisiert": "2026-12-01 17:00 UTC",
+ "aktualisiert": "2026-12-01 17:30 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
    "name": "BobBobinson007",
    "stats": {
-    "playtime_h": 374.5,
-    "deaths": 159,
-    "mob_kills": 55771,
-    "distance_km": 3028.4,
-    "mined": 191391,
+    "playtime_h": 374.8,
+    "deaths": 161,
+    "mob_kills": 55813,
+    "distance_km": 3034.6,
+    "mined": 191409,
     "crafted": 167642,
     "distanz": {
-     "fuss": 799.8,
-     "elytra": 2186.8,
-     "schwimmen": 27.7,
+     "fuss": 800.5,
+     "elytra": 2192.1,
+     "schwimmen": 27.8,
      "boot": 11.8,
      "minecart": 1.8,
      "pferd": 0.5
     },
-    "jumps": 228033,
-    "damage_taken": 369866,
-    "damage_dealt": 1172577,
+    "jumps": 228340,
+    "damage_taken": 371224,
+    "damage_dealt": 1173595,
     "fish_caught": 129,
     "enchanted": 0,
-    "drops": 9048,
+    "drops": 9074,
     "trades": 0,
     "totems": 0,
     "player_kills": 47,
-    "killed_by_player": 64,
+    "killed_by_player": 66,
     "top_killed_by": [
      [
       "Spieler",
-      64
+      66
      ],
      [
       "warden",
@@ -58,7 +58,7 @@
     "top_mined": [
      [
       "stone",
-      46559
+      46572
      ],
      [
       "sand",
@@ -78,7 +78,7 @@
      ],
      [
       "magma block",
-      6931
+      6934
      ]
     ],
     "top_crafted": [
@@ -112,29 +112,29 @@
   {
    "name": "ZickZackBoss",
    "stats": {
-    "playtime_h": 335.2,
+    "playtime_h": 335.5,
     "deaths": 55,
-    "mob_kills": 11620,
-    "distance_km": 2045.1,
-    "mined": 81782,
-    "crafted": 42049,
+    "mob_kills": 11622,
+    "distance_km": 2052.3,
+    "mined": 81807,
+    "crafted": 42665,
     "distanz": {
-     "fuss": 449.0,
-     "elytra": 1535.1,
-     "schwimmen": 58.7,
+     "fuss": 450.6,
+     "elytra": 1540.5,
+     "schwimmen": 58.8,
      "boot": 0.4,
      "minecart": 1.9,
      "pferd": 0.0
     },
-    "jumps": 166398,
-    "damage_taken": 144146,
-    "damage_dealt": 696984,
+    "jumps": 167070,
+    "damage_taken": 148858,
+    "damage_dealt": 700580,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 5382,
+    "drops": 5393,
     "trades": 0,
     "totems": 0,
-    "player_kills": 75,
+    "player_kills": 79,
     "killed_by_player": 11,
     "top_killed_by": [
      [
@@ -165,11 +165,11 @@
     "top_mined": [
      [
       "stone",
-      31150
+      31152
      ],
      [
       "dirt",
-      9353
+      9354
      ],
      [
       "grass block",
@@ -185,7 +185,7 @@
      ],
      [
       "short grass",
-      2986
+      2997
      ]
     ],
     "top_crafted": [
@@ -199,7 +199,7 @@
      ],
      [
       "gold nugget",
-      4970
+      5482
      ],
      [
       "paper",
@@ -318,33 +318,33 @@
   {
    "name": "Wemmbuuufaker",
    "stats": {
-    "playtime_h": 104.6,
-    "deaths": 50,
-    "mob_kills": 12944,
-    "distance_km": 1352.5,
-    "mined": 42725,
-    "crafted": 42942,
+    "playtime_h": 105.1,
+    "deaths": 51,
+    "mob_kills": 13129,
+    "distance_km": 1361.4,
+    "mined": 42748,
+    "crafted": 43006,
     "distanz": {
-     "fuss": 327.1,
-     "elytra": 1016.2,
+     "fuss": 329.2,
+     "elytra": 1023.0,
      "schwimmen": 7.0,
      "boot": 2.2,
      "minecart": 0.0
     },
-    "jumps": 71974,
-    "damage_taken": 221222,
-    "damage_dealt": 734235,
+    "jumps": 72476,
+    "damage_taken": 225805,
+    "damage_dealt": 738058,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 4226,
+    "drops": 4261,
     "trades": 0,
     "totems": 0,
     "player_kills": 107,
-    "killed_by_player": 23,
+    "killed_by_player": 24,
     "top_killed_by": [
      [
       "Spieler",
-      23
+      24
      ],
      [
       "vindicator",
@@ -1405,6 +1405,109 @@
    }
   },
   {
+   "name": "King313131",
+   "stats": {
+    "playtime_h": 12.9,
+    "deaths": 28,
+    "mob_kills": 1959,
+    "distance_km": 124.1,
+    "mined": 2418,
+    "crafted": 4067,
+    "distanz": {
+     "fuss": 39.7,
+     "elytra": 73.8,
+     "schwimmen": 5.9,
+     "boot": 3.1,
+     "minecart": 1.4,
+     "pferd": 0.1
+    },
+    "jumps": 17953,
+    "damage_taken": 28976,
+    "damage_dealt": 88023,
+    "fish_caught": 0,
+    "enchanted": 0,
+    "drops": 298,
+    "trades": 0,
+    "totems": 0,
+    "player_kills": 3,
+    "killed_by_player": 6,
+    "top_killed_by": [
+     [
+      "bogged",
+      10
+     ],
+     [
+      "Spieler",
+      6
+     ],
+     [
+      "zombie",
+      2
+     ],
+     [
+      "skeleton",
+      1
+     ],
+     [
+      "husk",
+      1
+     ]
+    ],
+    "top_mined": [
+     [
+      "deepslate",
+      667
+     ],
+     [
+      "stone",
+      362
+     ],
+     [
+      "deepslate diamond ore",
+      121
+     ],
+     [
+      "netherrack",
+      100
+     ],
+     [
+      "tuff",
+      92
+     ],
+     [
+      "nether wart",
+      66
+     ]
+    ],
+    "top_crafted": [
+     [
+      "firework rocket",
+      1310
+     ],
+     [
+      "paper",
+      927
+     ],
+     [
+      "oak slab",
+      372
+     ],
+     [
+      "oak planks",
+      332
+     ],
+     [
+      "pink dye",
+      130
+     ],
+     [
+      "cherry slab",
+      126
+     ]
+    ]
+   }
+  },
+  {
    "name": "maxderbeste1234",
    "stats": {
     "playtime_h": 12.6,
@@ -1479,109 +1582,6 @@
      [
       "spruce planks",
       248
-     ]
-    ]
-   }
-  },
-  {
-   "name": "King313131",
-   "stats": {
-    "playtime_h": 12.4,
-    "deaths": 27,
-    "mob_kills": 1915,
-    "distance_km": 115.3,
-    "mined": 2415,
-    "crafted": 4067,
-    "distanz": {
-     "fuss": 38.3,
-     "elytra": 66.6,
-     "schwimmen": 5.6,
-     "boot": 3.1,
-     "minecart": 1.4,
-     "pferd": 0.1
-    },
-    "jumps": 17496,
-    "damage_taken": 27821,
-    "damage_dealt": 85716,
-    "fish_caught": 0,
-    "enchanted": 0,
-    "drops": 288,
-    "trades": 0,
-    "totems": 0,
-    "player_kills": 3,
-    "killed_by_player": 5,
-    "top_killed_by": [
-     [
-      "bogged",
-      10
-     ],
-     [
-      "Spieler",
-      5
-     ],
-     [
-      "zombie",
-      2
-     ],
-     [
-      "skeleton",
-      1
-     ],
-     [
-      "husk",
-      1
-     ]
-    ],
-    "top_mined": [
-     [
-      "deepslate",
-      667
-     ],
-     [
-      "stone",
-      362
-     ],
-     [
-      "deepslate diamond ore",
-      121
-     ],
-     [
-      "netherrack",
-      100
-     ],
-     [
-      "tuff",
-      92
-     ],
-     [
-      "nether wart",
-      66
-     ]
-    ],
-    "top_crafted": [
-     [
-      "firework rocket",
-      1310
-     ],
-     [
-      "paper",
-      927
-     ],
-     [
-      "oak slab",
-      372
-     ],
-     [
-      "oak planks",
-      332
-     ],
-     [
-      "pink dye",
-      130
-     ],
-     [
-      "cherry slab",
-      126
      ]
     ]
    }
@@ -2525,6 +2525,18 @@
   }
  ],
  "ereignisse": [
+  {
+   "t": "2026-12-01T17:04:54Z",
+   "typ": "tod",
+   "spieler": "BobBobinson007",
+   "text": "was slain by [SC] ZickZackBoss"
+  },
+  {
+   "t": "2026-12-01T17:01:06Z",
+   "typ": "tod",
+   "spieler": "Wemmbuuufaker",
+   "text": "was slain by [SC] ZickZackBoss"
+  },
   {
    "t": "2026-12-01T16:56:18Z",
    "typ": "tod",
@@ -4312,18 +4324,6 @@
    "typ": "tod",
    "spieler": "Qmatteo",
    "text": "was slain by Zombie"
-  },
-  {
-   "t": "2026-11-25T18:56:45Z",
-   "typ": "tod",
-   "spieler": "BobBobinson007",
-   "text": "was slain by Wemmbuuufaker using [ZA WARUDO]"
-  },
-  {
-   "t": "2026-11-25T18:56:45Z",
-   "typ": "kill",
-   "spieler": "Wemmbuuufaker",
-   "text": "hat BobBobinson007 erledigt (was slain by Wemmbuuufaker using [ZA WARUDO])"
   }
  ],
  "server": {
@@ -4331,6 +4331,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 7.4,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-01 17:00 UTC"
+  "wann": "2026-12-01 17:30 UTC"
  }
 }
