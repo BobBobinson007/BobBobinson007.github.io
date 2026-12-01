@@ -1,27 +1,27 @@
 {
- "aktualisiert": "2026-12-01 15:30 UTC",
+ "aktualisiert": "2026-12-01 16:00 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
    "name": "BobBobinson007",
    "stats": {
-    "playtime_h": 373.3,
+    "playtime_h": 373.8,
     "deaths": 159,
     "mob_kills": 55765,
-    "distance_km": 3022.9,
+    "distance_km": 3023.7,
     "mined": 191389,
     "crafted": 167642,
     "distanz": {
-     "fuss": 798.9,
-     "elytra": 2182.3,
-     "schwimmen": 27.6,
+     "fuss": 799.0,
+     "elytra": 2182.9,
+     "schwimmen": 27.7,
      "boot": 11.8,
      "minecart": 1.8,
      "pferd": 0.5
     },
-    "jumps": 227738,
-    "damage_taken": 368917,
-    "damage_dealt": 1171622,
+    "jumps": 227776,
+    "damage_taken": 368973,
+    "damage_dealt": 1171727,
     "fish_caught": 129,
     "enchanted": 0,
     "drops": 9045,
@@ -318,25 +318,25 @@
   {
    "name": "Wemmbuuufaker",
    "stats": {
-    "playtime_h": 103.5,
+    "playtime_h": 103.8,
     "deaths": 49,
     "mob_kills": 12944,
-    "distance_km": 1348.5,
+    "distance_km": 1349.3,
     "mined": 42718,
     "crafted": 42942,
     "distanz": {
-     "fuss": 323.6,
+     "fuss": 324.4,
      "elytra": 1015.7,
-     "schwimmen": 6.9,
+     "schwimmen": 7.0,
      "boot": 2.2,
      "minecart": 0.0
     },
-    "jumps": 71397,
+    "jumps": 71498,
     "damage_taken": 219442,
     "damage_dealt": 732596,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 4194,
+    "drops": 4202,
     "trades": 0,
     "totems": 0,
     "player_kills": 107,
@@ -424,25 +424,25 @@
   {
    "name": "the_carlito_",
    "stats": {
-    "playtime_h": 95.1,
-    "deaths": 148,
-    "mob_kills": 303,
-    "distance_km": 246.4,
+    "playtime_h": 95.4,
+    "deaths": 150,
+    "mob_kills": 304,
+    "distance_km": 248.9,
     "mined": 19502,
-    "crafted": 58526,
+    "crafted": 58528,
     "distanz": {
-     "fuss": 108.0,
+     "fuss": 108.4,
      "elytra": 124.3,
-     "schwimmen": 8.8,
-     "boot": 0.3,
+     "schwimmen": 9.1,
+     "boot": 2.0,
      "minecart": 5.1
     },
-    "jumps": 19134,
-    "damage_taken": 72457,
-    "damage_dealt": 64660,
+    "jumps": 19182,
+    "damage_taken": 73022,
+    "damage_dealt": 64690,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 1469,
+    "drops": 1471,
     "trades": 0,
     "totems": 0,
     "player_kills": 4,
@@ -530,25 +530,25 @@
   {
    "name": "LuisCrafter92",
    "stats": {
-    "playtime_h": 46.2,
+    "playtime_h": 46.3,
     "deaths": 18,
-    "mob_kills": 6834,
-    "distance_km": 935.1,
-    "mined": 41543,
-    "crafted": 49673,
+    "mob_kills": 7075,
+    "distance_km": 940.2,
+    "mined": 41545,
+    "crafted": 49687,
     "distanz": {
-     "fuss": 125.9,
-     "elytra": 804.2,
+     "fuss": 126.1,
+     "elytra": 809.1,
      "schwimmen": 3.2,
      "boot": 0.5,
      "pferd": 1.3
     },
-    "jumps": 32865,
-    "damage_taken": 86641,
-    "damage_dealt": 612120,
+    "jumps": 32896,
+    "damage_taken": 86952,
+    "damage_dealt": 612990,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 2629,
+    "drops": 2647,
     "trades": 0,
     "totems": 0,
     "player_kills": 6,
@@ -612,11 +612,11 @@
      ],
      [
       "stick",
-      12292
+      12300
      ],
      [
       "oak planks",
-      6000
+      6004
      ],
      [
       "cut sandstone",
@@ -2526,6 +2526,18 @@
  ],
  "ereignisse": [
   {
+   "t": "2026-12-01T15:55:44Z",
+   "typ": "tod",
+   "spieler": "the_carlito_",
+   "text": "was slain by Guardian"
+  },
+  {
+   "t": "2026-12-01T15:40:57Z",
+   "typ": "tod",
+   "spieler": "the_carlito_",
+   "text": "fell out of the world"
+  },
+  {
    "t": "2026-12-01T14:14:44Z",
    "typ": "tod",
    "spieler": "King313131",
@@ -4312,18 +4324,6 @@
    "typ": "advancement",
    "spieler": "Qmatteo",
    "text": "adventure - honey block slide"
-  },
-  {
-   "t": "2026-11-24T20:01:15Z",
-   "typ": "tod",
-   "spieler": "BobBobinson007",
-   "text": "was shot by Pillager"
-  },
-  {
-   "t": "2026-11-24T19:57:48Z",
-   "typ": "advancement",
-   "spieler": "BobBobinson007",
-   "text": "adventure - summon iron golem"
   }
  ],
  "server": {
@@ -4331,6 +4331,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 7.4,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-01 15:30 UTC"
+  "wann": "2026-12-01 16:00 UTC"
  }
 }
