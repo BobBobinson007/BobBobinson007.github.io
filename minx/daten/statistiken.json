@@ -1,26 +1,26 @@
 {
- "aktualisiert": "2026-12-01 14:30 UTC",
+ "aktualisiert": "2026-12-01 15:00 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
    "name": "BobBobinson007",
    "stats": {
-    "playtime_h": 372.3,
+    "playtime_h": 372.8,
     "deaths": 159,
     "mob_kills": 55765,
-    "distance_km": 3022.1,
+    "distance_km": 3022.9,
     "mined": 191389,
     "crafted": 167642,
     "distanz": {
-     "fuss": 798.6,
-     "elytra": 2181.8,
+     "fuss": 798.9,
+     "elytra": 2182.3,
      "schwimmen": 27.6,
      "boot": 11.8,
      "minecart": 1.8,
      "pferd": 0.5
     },
-    "jumps": 227592,
-    "damage_taken": 368881,
+    "jumps": 227738,
+    "damage_taken": 368917,
     "damage_dealt": 1171622,
     "fish_caught": 129,
     "enchanted": 0,
@@ -318,25 +318,25 @@
   {
    "name": "Wemmbuuufaker",
    "stats": {
-    "playtime_h": 102.7,
+    "playtime_h": 103.1,
     "deaths": 49,
     "mob_kills": 12940,
-    "distance_km": 1347.1,
+    "distance_km": 1347.6,
     "mined": 42718,
     "crafted": 42942,
     "distanz": {
-     "fuss": 322.2,
+     "fuss": 322.8,
      "elytra": 1015.7,
      "schwimmen": 6.9,
      "boot": 2.2,
      "minecart": 0.0
     },
-    "jumps": 71238,
+    "jumps": 71310,
     "damage_taken": 219442,
     "damage_dealt": 731876,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 4188,
+    "drops": 4192,
     "trades": 0,
     "totems": 0,
     "player_kills": 107,
@@ -1486,26 +1486,26 @@
   {
    "name": "King313131",
    "stats": {
-    "playtime_h": 11.3,
+    "playtime_h": 11.8,
     "deaths": 25,
-    "mob_kills": 1005,
-    "distance_km": 96.1,
-    "mined": 2402,
-    "crafted": 3256,
+    "mob_kills": 1906,
+    "distance_km": 106.9,
+    "mined": 2407,
+    "crafted": 3300,
     "distanz": {
-     "fuss": 35.9,
-     "elytra": 50.2,
-     "schwimmen": 5.3,
+     "fuss": 36.4,
+     "elytra": 60.4,
+     "schwimmen": 5.4,
      "boot": 3.1,
      "minecart": 1.4,
      "pferd": 0.1
     },
-    "jumps": 16665,
-    "damage_taken": 25239,
-    "damage_dealt": 76294,
+    "jumps": 16810,
+    "damage_taken": 26572,
+    "damage_dealt": 83344,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 264,
+    "drops": 278,
     "trades": 0,
     "totems": 0,
     "player_kills": 2,
@@ -1573,7 +1573,7 @@
      ],
      [
       "oak planks",
-      328
+      332
      ],
      [
       "pink dye",
@@ -4331,6 +4331,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 7.4,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-01 14:30 UTC"
+  "wann": "2026-12-01 15:00 UTC"
  }
 }
