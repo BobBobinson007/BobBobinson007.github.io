@@ -1,11 +1,11 @@
 {
- "aktualisiert": "2026-12-01 13:30 UTC",
+ "aktualisiert": "2026-12-01 14:00 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
    "name": "BobBobinson007",
    "stats": {
-    "playtime_h": 371.3,
+    "playtime_h": 371.8,
     "deaths": 159,
     "mob_kills": 55765,
     "distance_km": 3021.4,
@@ -19,7 +19,7 @@
      "minecart": 1.8,
      "pferd": 0.5
     },
-    "jumps": 227387,
+    "jumps": 227419,
     "damage_taken": 368881,
     "damage_dealt": 1171622,
     "fish_caught": 129,
@@ -318,28 +318,28 @@
   {
    "name": "Wemmbuuufaker",
    "stats": {
-    "playtime_h": 101.7,
+    "playtime_h": 102.2,
     "deaths": 49,
-    "mob_kills": 12811,
-    "distance_km": 1334.4,
-    "mined": 42668,
+    "mob_kills": 12939,
+    "distance_km": 1344.4,
+    "mined": 42675,
     "crafted": 42940,
     "distanz": {
-     "fuss": 319.2,
-     "elytra": 1006.1,
+     "fuss": 321.1,
+     "elytra": 1014.1,
      "schwimmen": 6.9,
      "boot": 2.2,
      "minecart": 0.0
     },
-    "jumps": 70311,
-    "damage_taken": 218137,
-    "damage_dealt": 725414,
+    "jumps": 71028,
+    "damage_taken": 219325,
+    "damage_dealt": 731676,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 4125,
+    "drops": 4176,
     "trades": 0,
     "totems": 0,
-    "player_kills": 106,
+    "player_kills": 107,
     "killed_by_player": 22,
     "top_killed_by": [
      [
@@ -1486,42 +1486,42 @@
   {
    "name": "King313131",
    "stats": {
-    "playtime_h": 10.5,
-    "deaths": 15,
-    "mob_kills": 898,
-    "distance_km": 82.5,
-    "mined": 2191,
+    "playtime_h": 10.8,
+    "deaths": 20,
+    "mob_kills": 944,
+    "distance_km": 88.3,
+    "mined": 2271,
     "crafted": 3255,
     "distanz": {
-     "fuss": 31.3,
-     "elytra": 41.2,
+     "fuss": 32.9,
+     "elytra": 45.3,
      "schwimmen": 5.3,
      "boot": 3.1,
      "minecart": 1.4,
      "pferd": 0.1
     },
-    "jumps": 15938,
-    "damage_taken": 20654,
-    "damage_dealt": 62668,
+    "jumps": 16235,
+    "damage_taken": 22749,
+    "damage_dealt": 69223,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 213,
+    "drops": 242,
     "trades": 0,
     "totems": 0,
     "player_kills": 2,
-    "killed_by_player": 4,
+    "killed_by_player": 5,
     "top_killed_by": [
      [
+      "bogged",
+      5
+     ],
+     [
       "Spieler",
-      4
+      5
      ],
      [
       "zombie",
       2
-     ],
-     [
-      "bogged",
-      1
      ],
      [
       "skeleton",
@@ -1531,11 +1531,11 @@
     "top_mined": [
      [
       "deepslate",
-      664
+      667
      ],
      [
       "stone",
-      285
+      319
      ],
      [
       "deepslate diamond ore",
@@ -2521,6 +2521,36 @@
   }
  ],
  "ereignisse": [
+  {
+   "t": "2026-12-01T13:52:31Z",
+   "typ": "advancement",
+   "spieler": "King313131",
+   "text": "adventure - under lock and key"
+  },
+  {
+   "t": "2026-12-01T13:50:15Z",
+   "typ": "tod",
+   "spieler": "King313131",
+   "text": "was shot by Bogged"
+  },
+  {
+   "t": "2026-12-01T13:49:12Z",
+   "typ": "tod",
+   "spieler": "King313131",
+   "text": "was shot by Bogged"
+  },
+  {
+   "t": "2026-12-01T13:39:21Z",
+   "typ": "tod",
+   "spieler": "King313131",
+   "text": "was slain by Wemmbuuufaker using [ZA WARUDO]"
+  },
+  {
+   "t": "2026-12-01T13:39:21Z",
+   "typ": "kill",
+   "spieler": "Wemmbuuufaker",
+   "text": "hat King313131 erledigt (was slain by Wemmbuuufaker using [ZA WARUDO])"
+  },
   {
    "t": "2026-12-01T13:10:07Z",
    "typ": "tod",
@@ -4290,36 +4320,6 @@
    "typ": "advancement",
    "spieler": "Wemmbuuufaker",
    "text": "story - deflect arrow"
-  },
-  {
-   "t": "2026-11-24T17:30:01Z",
-   "typ": "tod",
-   "spieler": "BobBobinson007",
-   "text": "was slain by Vindicator"
-  },
-  {
-   "t": "2026-11-24T16:55:57Z",
-   "typ": "tod",
-   "spieler": "the_carlito_",
-   "text": "fell from a high place"
-  },
-  {
-   "t": "2026-11-24T16:44:30Z",
-   "typ": "tod",
-   "spieler": "the_carlito_",
-   "text": "was slain by Zombie"
-  },
-  {
-   "t": "2026-11-24T16:40:35Z",
-   "typ": "tod",
-   "spieler": "LuisCrafter92",
-   "text": "was slain by Wemmbuuufaker using [Made In Heaven]"
-  },
-  {
-   "t": "2026-11-24T16:40:35Z",
-   "typ": "kill",
-   "spieler": "Wemmbuuufaker",
-   "text": "hat LuisCrafter92 erledigt (was slain by Wemmbuuufaker using [Made In Heaven])"
   }
  ],
  "server": {
@@ -4327,6 +4327,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 7.4,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-01 13:30 UTC"
+  "wann": "2026-12-01 14:00 UTC"
  }
 }
