@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-02 14:30 UTC",
+ "aktualisiert": "2026-12-02 15:00 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -846,6 +846,94 @@
    }
   },
   {
+   "name": "Manumel12",
+   "stats": {
+    "playtime_h": 27.0,
+    "deaths": 8,
+    "mob_kills": 11438,
+    "distance_km": 351.6,
+    "mined": 28192,
+    "crafted": 28611,
+    "distanz": {
+     "fuss": 87.3,
+     "elytra": 259.4,
+     "schwimmen": 4.9
+    },
+    "jumps": 14640,
+    "damage_taken": 49156,
+    "damage_dealt": 164983,
+    "fish_caught": 0,
+    "enchanted": 0,
+    "drops": 6250,
+    "trades": 0,
+    "totems": 0,
+    "player_kills": 8,
+    "killed_by_player": 7,
+    "top_killed_by": [
+     [
+      "Spieler",
+      7
+     ],
+     [
+      "piglin brute",
+      1
+     ]
+    ],
+    "top_mined": [
+     [
+      "netherrack",
+      14478
+     ],
+     [
+      "gravel",
+      2909
+     ],
+     [
+      "sand",
+      2612
+     ],
+     [
+      "blue concrete",
+      1203
+     ],
+     [
+      "stone",
+      1019
+     ],
+     [
+      "nether quartz ore",
+      853
+     ]
+    ],
+    "top_crafted": [
+     [
+      "gold nugget",
+      10819
+     ],
+     [
+      "paper",
+      3027
+     ],
+     [
+      "blue concrete powder",
+      2896
+     ],
+     [
+      "golden carrot",
+      2590
+     ],
+     [
+      "gold ingot",
+      1967
+     ],
+     [
+      "bone meal",
+      1734
+     ]
+    ]
+   }
+  },
+  {
    "name": "Hagen13juhhuh",
    "stats": {
     "playtime_h": 26.7,
@@ -948,94 +1036,6 @@
    }
   },
   {
-   "name": "Manumel12",
-   "stats": {
-    "playtime_h": 26.6,
-    "deaths": 8,
-    "mob_kills": 11435,
-    "distance_km": 345.5,
-    "mined": 28169,
-    "crafted": 28611,
-    "distanz": {
-     "fuss": 85.9,
-     "elytra": 254.6,
-     "schwimmen": 4.9
-    },
-    "jumps": 14283,
-    "damage_taken": 48963,
-    "damage_dealt": 163876,
-    "fish_caught": 0,
-    "enchanted": 0,
-    "drops": 6234,
-    "trades": 0,
-    "totems": 0,
-    "player_kills": 5,
-    "killed_by_player": 7,
-    "top_killed_by": [
-     [
-      "Spieler",
-      7
-     ],
-     [
-      "piglin brute",
-      1
-     ]
-    ],
-    "top_mined": [
-     [
-      "netherrack",
-      14478
-     ],
-     [
-      "gravel",
-      2908
-     ],
-     [
-      "sand",
-      2612
-     ],
-     [
-      "blue concrete",
-      1203
-     ],
-     [
-      "stone",
-      1009
-     ],
-     [
-      "nether quartz ore",
-      853
-     ]
-    ],
-    "top_crafted": [
-     [
-      "gold nugget",
-      10819
-     ],
-     [
-      "paper",
-      3027
-     ],
-     [
-      "blue concrete powder",
-      2896
-     ],
-     [
-      "golden carrot",
-      2590
-     ],
-     [
-      "gold ingot",
-      1967
-     ],
-     [
-      "bone meal",
-      1734
-     ]
-    ]
-   }
-  },
-  {
    "name": "Captifipo",
    "stats": {
     "playtime_h": 22.5,
@@ -1128,32 +1128,32 @@
   {
    "name": "Qmatteo",
    "stats": {
-    "playtime_h": 18.9,
-    "deaths": 91,
-    "mob_kills": 151,
-    "distance_km": 203.1,
-    "mined": 4861,
+    "playtime_h": 19.4,
+    "deaths": 102,
+    "mob_kills": 152,
+    "distance_km": 207.5,
+    "mined": 4875,
     "crafted": 3908,
     "distanz": {
-     "fuss": 100.0,
-     "elytra": 91.9,
+     "fuss": 102.6,
+     "elytra": 93.7,
      "schwimmen": 2.6,
      "minecart": 8.6
     },
-    "jumps": 16797,
-    "damage_taken": 42840,
-    "damage_dealt": 22216,
+    "jumps": 17420,
+    "damage_taken": 46742,
+    "damage_dealt": 24718,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 566,
+    "drops": 579,
     "trades": 0,
     "totems": 0,
-    "player_kills": 0,
-    "killed_by_player": 39,
+    "player_kills": 8,
+    "killed_by_player": 49,
     "top_killed_by": [
      [
       "Spieler",
-      39
+      49
      ],
      [
       "zombie",
@@ -1161,7 +1161,7 @@
      ],
      [
       "skeleton",
-      3
+      4
      ],
      [
       "creeper",
@@ -1183,18 +1183,18 @@
      ],
      [
       "short grass",
-      533
+      534
      ],
      [
       "sand",
       394
      ],
      [
-      "cobblestone",
-      274
+      "dirt",
+      275
      ],
      [
-      "dirt",
+      "cobblestone",
       274
      ],
      [
@@ -1226,6 +1226,109 @@
      [
       "ladder",
       129
+     ]
+    ]
+   }
+  },
+  {
+   "name": "King313131",
+   "stats": {
+    "playtime_h": 18.8,
+    "deaths": 41,
+    "mob_kills": 4190,
+    "distance_km": 247.0,
+    "mined": 3479,
+    "crafted": 6095,
+    "distanz": {
+     "fuss": 56.6,
+     "elytra": 177.2,
+     "schwimmen": 7.3,
+     "boot": 3.1,
+     "minecart": 2.6,
+     "pferd": 0.1
+    },
+    "jumps": 24210,
+    "damage_taken": 39365,
+    "damage_dealt": 131359,
+    "fish_caught": 0,
+    "enchanted": 0,
+    "drops": 529,
+    "trades": 0,
+    "totems": 0,
+    "player_kills": 13,
+    "killed_by_player": 17,
+    "top_killed_by": [
+     [
+      "Spieler",
+      17
+     ],
+     [
+      "bogged",
+      10
+     ],
+     [
+      "zombie",
+      2
+     ],
+     [
+      "skeleton",
+      1
+     ],
+     [
+      "husk",
+      1
+     ]
+    ],
+    "top_mined": [
+     [
+      "deepslate",
+      702
+     ],
+     [
+      "stone",
+      697
+     ],
+     [
+      "andesite",
+      142
+     ],
+     [
+      "deepslate diamond ore",
+      138
+     ],
+     [
+      "sand",
+      133
+     ],
+     [
+      "dirt",
+      127
+     ]
+    ],
+    "top_crafted": [
+     [
+      "firework rocket",
+      1953
+     ],
+     [
+      "paper",
+      1470
+     ],
+     [
+      "oak planks",
+      760
+     ],
+     [
+      "oak slab",
+      372
+     ],
+     [
+      "oak sign",
+      197
+     ],
+     [
+      "pink dye",
+      130
      ]
     ]
    }
@@ -1311,109 +1414,6 @@
      [
       "glass",
       278
-     ]
-    ]
-   }
-  },
-  {
-   "name": "King313131",
-   "stats": {
-    "playtime_h": 18.4,
-    "deaths": 29,
-    "mob_kills": 4189,
-    "distance_km": 245.4,
-    "mined": 3471,
-    "crafted": 6091,
-    "distanz": {
-     "fuss": 55.0,
-     "elytra": 177.2,
-     "schwimmen": 7.3,
-     "boot": 3.1,
-     "minecart": 2.6,
-     "pferd": 0.1
-    },
-    "jumps": 23556,
-    "damage_taken": 35934,
-    "damage_dealt": 128224,
-    "fish_caught": 0,
-    "enchanted": 0,
-    "drops": 499,
-    "trades": 0,
-    "totems": 0,
-    "player_kills": 3,
-    "killed_by_player": 6,
-    "top_killed_by": [
-     [
-      "bogged",
-      10
-     ],
-     [
-      "Spieler",
-      6
-     ],
-     [
-      "zombie",
-      2
-     ],
-     [
-      "skeleton",
-      1
-     ],
-     [
-      "husk",
-      1
-     ]
-    ],
-    "top_mined": [
-     [
-      "deepslate",
-      702
-     ],
-     [
-      "stone",
-      697
-     ],
-     [
-      "andesite",
-      142
-     ],
-     [
-      "deepslate diamond ore",
-      138
-     ],
-     [
-      "sand",
-      133
-     ],
-     [
-      "dirt",
-      127
-     ]
-    ],
-    "top_crafted": [
-     [
-      "firework rocket",
-      1953
-     ],
-     [
-      "paper",
-      1470
-     ],
-     [
-      "oak planks",
-      760
-     ],
-     [
-      "oak slab",
-      372
-     ],
-     [
-      "oak sign",
-      197
-     ],
-     [
-      "pink dye",
-      130
      ]
     ]
    }
@@ -2529,6 +2529,192 @@
   }
  ],
  "ereignisse": [
+  {
+   "t": "2026-12-02T14:59:57Z",
+   "typ": "tod",
+   "spieler": "King313131",
+   "text": "was burned to a crisp while fighting [SC] Manumel12"
+  },
+  {
+   "t": "2026-12-02T14:58:03Z",
+   "typ": "tod",
+   "spieler": "Qmatteo",
+   "text": "was slain by King313131"
+  },
+  {
+   "t": "2026-12-02T14:58:03Z",
+   "typ": "kill",
+   "spieler": "King313131",
+   "text": "hat Qmatteo erledigt (was slain by King313131)"
+  },
+  {
+   "t": "2026-12-02T14:56:42Z",
+   "typ": "tod",
+   "spieler": "Qmatteo",
+   "text": "was slain by King313131"
+  },
+  {
+   "t": "2026-12-02T14:56:42Z",
+   "typ": "kill",
+   "spieler": "King313131",
+   "text": "hat Qmatteo erledigt (was slain by King313131)"
+  },
+  {
+   "t": "2026-12-02T14:56:11Z",
+   "typ": "tod",
+   "spieler": "King313131",
+   "text": "was slain by Qmatteo"
+  },
+  {
+   "t": "2026-12-02T14:56:11Z",
+   "typ": "kill",
+   "spieler": "Qmatteo",
+   "text": "hat King313131 erledigt (was slain by Qmatteo)"
+  },
+  {
+   "t": "2026-12-02T14:55:35Z",
+   "typ": "tod",
+   "spieler": "King313131",
+   "text": "was slain by Qmatteo"
+  },
+  {
+   "t": "2026-12-02T14:55:35Z",
+   "typ": "kill",
+   "spieler": "Qmatteo",
+   "text": "hat King313131 erledigt (was slain by Qmatteo)"
+  },
+  {
+   "t": "2026-12-02T14:54:01Z",
+   "typ": "tod",
+   "spieler": "King313131",
+   "text": "was slain by Qmatteo"
+  },
+  {
+   "t": "2026-12-02T14:54:01Z",
+   "typ": "kill",
+   "spieler": "Qmatteo",
+   "text": "hat King313131 erledigt (was slain by Qmatteo)"
+  },
+  {
+   "t": "2026-12-02T14:53:07Z",
+   "typ": "tod",
+   "spieler": "King313131",
+   "text": "was slain by Qmatteo"
+  },
+  {
+   "t": "2026-12-02T14:53:07Z",
+   "typ": "kill",
+   "spieler": "Qmatteo",
+   "text": "hat King313131 erledigt (was slain by Qmatteo)"
+  },
+  {
+   "t": "2026-12-02T14:52:28Z",
+   "typ": "tod",
+   "spieler": "King313131",
+   "text": "was slain by Qmatteo"
+  },
+  {
+   "t": "2026-12-02T14:52:28Z",
+   "typ": "kill",
+   "spieler": "Qmatteo",
+   "text": "hat King313131 erledigt (was slain by Qmatteo)"
+  },
+  {
+   "t": "2026-12-02T14:48:44Z",
+   "typ": "tod",
+   "spieler": "King313131",
+   "text": "was slain by [SC] Manumel12"
+  },
+  {
+   "t": "2026-12-02T14:48:06Z",
+   "typ": "tod",
+   "spieler": "Qmatteo",
+   "text": "was slain by King313131"
+  },
+  {
+   "t": "2026-12-02T14:48:06Z",
+   "typ": "kill",
+   "spieler": "King313131",
+   "text": "hat Qmatteo erledigt (was slain by King313131)"
+  },
+  {
+   "t": "2026-12-02T14:47:20Z",
+   "typ": "tod",
+   "spieler": "Qmatteo",
+   "text": "was slain by King313131"
+  },
+  {
+   "t": "2026-12-02T14:47:20Z",
+   "typ": "kill",
+   "spieler": "King313131",
+   "text": "hat Qmatteo erledigt (was slain by King313131)"
+  },
+  {
+   "t": "2026-12-02T14:46:48Z",
+   "typ": "tod",
+   "spieler": "Qmatteo",
+   "text": "was shot by Skeleton"
+  },
+  {
+   "t": "2026-12-02T14:45:39Z",
+   "typ": "tod",
+   "spieler": "King313131",
+   "text": "was slain by Qmatteo"
+  },
+  {
+   "t": "2026-12-02T14:45:39Z",
+   "typ": "kill",
+   "spieler": "Qmatteo",
+   "text": "hat King313131 erledigt (was slain by Qmatteo)"
+  },
+  {
+   "t": "2026-12-02T14:44:11Z",
+   "typ": "tod",
+   "spieler": "King313131",
+   "text": "was slain by [SC] Manumel12"
+  },
+  {
+   "t": "2026-12-02T14:43:50Z",
+   "typ": "tod",
+   "spieler": "King313131",
+   "text": "was slain by [SC] Manumel12"
+  },
+  {
+   "t": "2026-12-02T14:43:40Z",
+   "typ": "advancement",
+   "spieler": "Qmatteo",
+   "text": "story - obtain armor"
+  },
+  {
+   "t": "2026-12-02T14:41:31Z",
+   "typ": "tod",
+   "spieler": "Qmatteo",
+   "text": "was slain by King313131"
+  },
+  {
+   "t": "2026-12-02T14:41:31Z",
+   "typ": "kill",
+   "spieler": "King313131",
+   "text": "hat Qmatteo erledigt (was slain by King313131)"
+  },
+  {
+   "t": "2026-12-02T14:41:06Z",
+   "typ": "tod",
+   "spieler": "King313131",
+   "text": "was slain by Qmatteo"
+  },
+  {
+   "t": "2026-12-02T14:41:06Z",
+   "typ": "kill",
+   "spieler": "Qmatteo",
+   "text": "hat King313131 erledigt (was slain by Qmatteo)"
+  },
+  {
+   "t": "2026-12-02T14:39:28Z",
+   "typ": "tod",
+   "spieler": "King313131",
+   "text": "fell from a high place"
+  },
   {
    "t": "2026-12-02T14:24:05Z",
    "typ": "tod",
@@ -4142,192 +4328,6 @@
    "typ": "advancement",
    "spieler": "Devolos2358",
    "text": "adventure - minecraft trials edition"
-  },
-  {
-   "t": "2026-11-27T16:35:18Z",
-   "typ": "tod",
-   "spieler": "Wemmbuuufaker",
-   "text": "was smashed by [SC] ZickZackBoss"
-  },
-  {
-   "t": "2026-11-27T15:38:16Z",
-   "typ": "tod",
-   "spieler": "BobBobinson007",
-   "text": "was smashed by Devolos2358 with [Gambling]"
-  },
-  {
-   "t": "2026-11-27T15:38:16Z",
-   "typ": "kill",
-   "spieler": "Devolos2358",
-   "text": "hat BobBobinson007 erledigt (was smashed by Devolos2358 with [Gambling])"
-  },
-  {
-   "t": "2026-11-27T15:11:36Z",
-   "typ": "tod",
-   "spieler": "TheRealDmseife",
-   "text": "was slain by [SC] BobBo..."
-  },
-  {
-   "t": "2026-11-27T13:58:38Z",
-   "typ": "tod",
-   "spieler": "Hagen13juhhuh",
-   "text": "was shot by Skeleton"
-  },
-  {
-   "t": "2026-11-27T13:57:40Z",
-   "typ": "advancement",
-   "spieler": "Hagen13juhhuh",
-   "text": "story - form obsidian"
-  },
-  {
-   "t": "2026-11-27T12:32:48Z",
-   "typ": "advancement",
-   "spieler": "Wemmbuuufaker",
-   "text": "adventure - overoverkill"
-  },
-  {
-   "t": "2026-11-26T19:29:54Z",
-   "typ": "advancement",
-   "spieler": "Jaki_03",
-   "text": "nether - create beacon"
-  },
-  {
-   "t": "2026-11-26T19:29:54Z",
-   "typ": "advancement",
-   "spieler": "Jaki_03",
-   "text": "nether - create full beacon"
-  },
-  {
-   "t": "2026-11-26T19:29:16Z",
-   "typ": "advancement",
-   "spieler": "Qmatteo",
-   "text": "story - enter the nether"
-  },
-  {
-   "t": "2026-11-26T19:29:16Z",
-   "typ": "advancement",
-   "spieler": "Qmatteo",
-   "text": "nether - root"
-  },
-  {
-   "t": "2026-11-26T19:22:58Z",
-   "typ": "tod",
-   "spieler": "Jaki_03",
-   "text": "was blown up by Creeper"
-  },
-  {
-   "t": "2026-11-26T15:58:40Z",
-   "typ": "tod",
-   "spieler": "Wemmbuuufaker",
-   "text": "was slain by Devolos2358"
-  },
-  {
-   "t": "2026-11-26T15:58:40Z",
-   "typ": "kill",
-   "spieler": "Devolos2358",
-   "text": "hat Wemmbuuufaker erledigt (was slain by Devolos2358)"
-  },
-  {
-   "t": "2026-11-26T15:53:07Z",
-   "typ": "advancement",
-   "spieler": "Manumel12",
-   "text": "husbandry - axolotl in a bucket"
-  },
-  {
-   "t": "2026-11-26T15:17:02Z",
-   "typ": "tod",
-   "spieler": "Hagen13juhhuh",
-   "text": "was slain by Wemmbuuufaker using [ZA WARUDO]"
-  },
-  {
-   "t": "2026-11-26T15:17:02Z",
-   "typ": "kill",
-   "spieler": "Wemmbuuufaker",
-   "text": "hat Hagen13juhhuh erledigt (was slain by Wemmbuuufaker using [ZA WARUDO])"
-  },
-  {
-   "t": "2026-11-26T15:16:00Z",
-   "typ": "tod",
-   "spieler": "Hagen13juhhuh",
-   "text": "was slain by Wemmbuuufaker using [ZA WARUDO]"
-  },
-  {
-   "t": "2026-11-26T15:16:00Z",
-   "typ": "kill",
-   "spieler": "Wemmbuuufaker",
-   "text": "hat Hagen13juhhuh erledigt (was slain by Wemmbuuufaker using [ZA WARUDO])"
-  },
-  {
-   "t": "2026-11-26T15:15:13Z",
-   "typ": "tod",
-   "spieler": "Hagen13juhhuh",
-   "text": "was slain by Wemmbuuufaker using [Made In Heaven]"
-  },
-  {
-   "t": "2026-11-26T15:15:13Z",
-   "typ": "kill",
-   "spieler": "Wemmbuuufaker",
-   "text": "hat Hagen13juhhuh erledigt (was slain by Wemmbuuufaker using [Made In Heaven])"
-  },
-  {
-   "t": "2026-11-26T15:15:02Z",
-   "typ": "tod",
-   "spieler": "Hagen13juhhuh",
-   "text": "was slain by Wemmbuuufaker using [ZA WARUDO]"
-  },
-  {
-   "t": "2026-11-26T15:15:02Z",
-   "typ": "kill",
-   "spieler": "Wemmbuuufaker",
-   "text": "hat Hagen13juhhuh erledigt (was slain by Wemmbuuufaker using [ZA WARUDO])"
-  },
-  {
-   "t": "2026-11-26T15:14:00Z",
-   "typ": "tod",
-   "spieler": "Hagen13juhhuh",
-   "text": "was slain by Wemmbuuufaker using [ZA WARUDO]"
-  },
-  {
-   "t": "2026-11-26T15:14:00Z",
-   "typ": "kill",
-   "spieler": "Wemmbuuufaker",
-   "text": "hat Hagen13juhhuh erledigt (was slain by Wemmbuuufaker using [ZA WARUDO])"
-  },
-  {
-   "t": "2026-11-26T15:13:11Z",
-   "typ": "tod",
-   "spieler": "Hagen13juhhuh",
-   "text": "was slain by Wemmbuuufaker using [ZA WARUDO]"
-  },
-  {
-   "t": "2026-11-26T15:13:11Z",
-   "typ": "kill",
-   "spieler": "Wemmbuuufaker",
-   "text": "hat Hagen13juhhuh erledigt (was slain by Wemmbuuufaker using [ZA WARUDO])"
-  },
-  {
-   "t": "2026-11-26T15:12:45Z",
-   "typ": "tod",
-   "spieler": "Hagen13juhhuh",
-   "text": "was slain by Wemmbuuufaker using [ZA WARUDO]"
-  },
-  {
-   "t": "2026-11-26T15:12:45Z",
-   "typ": "kill",
-   "spieler": "Wemmbuuufaker",
-   "text": "hat Hagen13juhhuh erledigt (was slain by Wemmbuuufaker using [ZA WARUDO])"
-  },
-  {
-   "t": "2026-11-26T14:29:18Z",
-   "typ": "tod",
-   "spieler": "BobBobinson007",
-   "text": "was slain by Devolos2358"
-  },
-  {
-   "t": "2026-11-26T14:29:18Z",
-   "typ": "kill",
-   "spieler": "Devolos2358",
-   "text": "hat BobBobinson007 erledigt (was slain by Devolos2358)"
   }
  ],
  "server": {
@@ -4335,6 +4335,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 8.3,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-02 14:30 UTC"
+  "wann": "2026-12-02 15:00 UTC"
  }
 }
