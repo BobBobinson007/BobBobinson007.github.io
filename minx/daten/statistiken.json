@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-02 06:00 UTC",
+ "aktualisiert": "2026-12-02 06:30 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -318,21 +318,21 @@
   {
    "name": "Wemmbuuufaker",
    "stats": {
-    "playtime_h": 107.2,
+    "playtime_h": 107.4,
     "deaths": 51,
     "mob_kills": 13323,
-    "distance_km": 1415.6,
-    "mined": 42974,
-    "crafted": 43729,
+    "distance_km": 1417.1,
+    "mined": 42984,
+    "crafted": 43744,
     "distanz": {
-     "fuss": 336.7,
-     "elytra": 1069.3,
+     "fuss": 337.6,
+     "elytra": 1069.9,
      "schwimmen": 7.1,
      "boot": 2.2,
      "minecart": 0.4
     },
-    "jumps": 73849,
-    "damage_taken": 229592,
+    "jumps": 73976,
+    "damage_taken": 229677,
     "damage_dealt": 742349,
     "fish_caught": 0,
     "enchanted": 0,
@@ -4335,6 +4335,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 7.7,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-02 06:00 UTC"
+  "wann": "2026-12-02 06:30 UTC"
  }
 }
