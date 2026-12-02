@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-02 10:00 UTC",
+ "aktualisiert": "2026-12-02 10:30 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -318,20 +318,20 @@
   {
    "name": "Wemmbuuufaker",
    "stats": {
-    "playtime_h": 107.5,
+    "playtime_h": 107.6,
     "deaths": 51,
     "mob_kills": 13332,
-    "distance_km": 1420.0,
-    "mined": 42995,
+    "distance_km": 1420.5,
+    "mined": 43010,
     "crafted": 43748,
     "distanz": {
-     "fuss": 337.9,
+     "fuss": 338.5,
      "elytra": 1072.4,
      "schwimmen": 7.1,
      "boot": 2.2,
      "minecart": 0.4
     },
-    "jumps": 74077,
+    "jumps": 74155,
     "damage_taken": 229901,
     "damage_dealt": 743388,
     "fish_caught": 0,
@@ -1318,26 +1318,26 @@
   {
    "name": "King313131",
    "stats": {
-    "playtime_h": 15.9,
+    "playtime_h": 16.3,
     "deaths": 28,
-    "mob_kills": 3227,
-    "distance_km": 212.0,
-    "mined": 2690,
-    "crafted": 4608,
+    "mob_kills": 3393,
+    "distance_km": 228.4,
+    "mined": 2700,
+    "crafted": 5183,
     "distanz": {
-     "fuss": 49.4,
-     "elytra": 149.8,
-     "schwimmen": 6.9,
+     "fuss": 50.0,
+     "elytra": 165.3,
+     "schwimmen": 7.2,
      "boot": 3.1,
      "minecart": 2.6,
      "pferd": 0.1
     },
-    "jumps": 20992,
-    "damage_taken": 33162,
-    "damage_dealt": 117025,
+    "jumps": 21185,
+    "damage_taken": 33579,
+    "damage_dealt": 119201,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 391,
+    "drops": 408,
     "trades": 0,
     "totems": 0,
     "player_kills": 3,
@@ -1371,7 +1371,7 @@
      ],
      [
       "stone",
-      370
+      374
      ],
      [
       "deepslate diamond ore",
@@ -1393,11 +1393,11 @@
     "top_crafted": [
      [
       "firework rocket",
-      1570
+      1953
      ],
      [
       "paper",
-      1140
+      1332
      ],
      [
       "oak slab",
@@ -4335,6 +4335,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 8.3,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-02 10:00 UTC"
+  "wann": "2026-12-02 10:30 UTC"
  }
 }
