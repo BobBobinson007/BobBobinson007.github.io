@@ -1,30 +1,30 @@
 {
- "aktualisiert": "2026-12-02 16:30 UTC",
+ "aktualisiert": "2026-12-02 17:00 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
    "name": "BobBobinson007",
    "stats": {
-    "playtime_h": 375.4,
+    "playtime_h": 375.9,
     "deaths": 161,
-    "mob_kills": 55821,
-    "distance_km": 3040.6,
-    "mined": 191416,
-    "crafted": 167642,
+    "mob_kills": 55828,
+    "distance_km": 3045.4,
+    "mined": 192069,
+    "crafted": 167770,
     "distanz": {
-     "fuss": 802.3,
-     "elytra": 2196.2,
+     "fuss": 804.2,
+     "elytra": 2199.1,
      "schwimmen": 28.0,
      "boot": 11.8,
      "minecart": 1.8,
      "pferd": 0.5
     },
-    "jumps": 228842,
-    "damage_taken": 371633,
-    "damage_dealt": 1174099,
+    "jumps": 229656,
+    "damage_taken": 372098,
+    "damage_dealt": 1175424,
     "fish_caught": 129,
     "enchanted": 0,
-    "drops": 9082,
+    "drops": 9112,
     "trades": 0,
     "totems": 0,
     "player_kills": 47,
@@ -70,7 +70,7 @@
      ],
      [
       "dirt",
-      12829
+      13082
      ],
      [
       "sandstone",
@@ -318,25 +318,25 @@
   {
    "name": "Wemmbuuufaker",
    "stats": {
-    "playtime_h": 107.9,
+    "playtime_h": 108.4,
     "deaths": 51,
-    "mob_kills": 13341,
-    "distance_km": 1423.8,
-    "mined": 43043,
-    "crafted": 43766,
+    "mob_kills": 13345,
+    "distance_km": 1430.7,
+    "mined": 43194,
+    "crafted": 43778,
     "distanz": {
-     "fuss": 339.9,
-     "elytra": 1074.2,
+     "fuss": 341.9,
+     "elytra": 1079.1,
      "schwimmen": 7.1,
      "boot": 2.2,
      "minecart": 0.4
     },
-    "jumps": 74496,
-    "damage_taken": 229947,
-    "damage_dealt": 744108,
+    "jumps": 74989,
+    "damage_taken": 230297,
+    "damage_dealt": 744748,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 4376,
+    "drops": 4379,
     "trades": 0,
     "totems": 0,
     "player_kills": 107,
@@ -374,11 +374,11 @@
      ],
      [
       "dirt",
-      5616
+      5707
      ],
      [
       "grass block",
-      4949
+      4950
      ],
      [
       "stone",
@@ -1667,20 +1667,20 @@
   {
    "name": "Bommel723",
    "stats": {
-    "playtime_h": 7.5,
+    "playtime_h": 7.6,
     "deaths": 7,
     "mob_kills": 1181,
-    "distance_km": 126.3,
-    "mined": 1279,
-    "crafted": 3319,
+    "distance_km": 128.9,
+    "mined": 1336,
+    "crafted": 3326,
     "distanz": {
-     "fuss": 21.4,
-     "elytra": 101.9,
+     "fuss": 21.8,
+     "elytra": 103.9,
      "schwimmen": 3.1
     },
-    "jumps": 3589,
-    "damage_taken": 12360,
-    "damage_dealt": 9490,
+    "jumps": 3676,
+    "damage_taken": 12494,
+    "damage_dealt": 9533,
     "fish_caught": 0,
     "enchanted": 0,
     "drops": 443,
@@ -1705,7 +1705,7 @@
      ],
      [
       "netherrack",
-      145
+      181
      ],
      [
       "copper block",
@@ -2529,6 +2529,12 @@
   }
  ],
  "ereignisse": [
+  {
+   "t": "2026-12-02T16:40:48Z",
+   "typ": "advancement",
+   "spieler": "Bommel723",
+   "text": "adventure - sleep in bed"
+  },
   {
    "t": "2026-12-02T15:36:14Z",
    "typ": "tod",
@@ -4322,12 +4328,6 @@
    "typ": "advancement",
    "spieler": "Bommel723",
    "text": "story - shiny gear"
-  },
-  {
-   "t": "2026-11-28T12:42:32Z",
-   "typ": "tod",
-   "spieler": "Bommel723",
-   "text": "was smashed by [SC] ZickZackBoss"
   }
  ],
  "server": {
@@ -4335,6 +4335,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 8.3,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-02 16:30 UTC"
+  "wann": "2026-12-02 17:00 UTC"
  }
 }
