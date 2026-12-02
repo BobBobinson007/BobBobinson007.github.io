@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-02 02:30 UTC",
+ "aktualisiert": "2026-12-02 03:00 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -1755,21 +1755,21 @@
   {
    "name": "BooklyTooCozy",
    "stats": {
-    "playtime_h": 6.7,
+    "playtime_h": 7.0,
     "deaths": 7,
-    "mob_kills": 60,
-    "distance_km": 25.2,
-    "mined": 762,
-    "crafted": 2162,
+    "mob_kills": 79,
+    "distance_km": 25.7,
+    "mined": 904,
+    "crafted": 2888,
     "distanz": {
-     "fuss": 16.6,
+     "fuss": 17.2,
      "elytra": 7.9,
      "schwimmen": 0.5,
      "minecart": 0.2
     },
-    "jumps": 7766,
-    "damage_taken": 9105,
-    "damage_dealt": 11787,
+    "jumps": 8117,
+    "damage_taken": 9796,
+    "damage_dealt": 14815,
     "fish_caught": 0,
     "enchanted": 0,
     "drops": 172,
@@ -1798,7 +1798,7 @@
     "top_mined": [
      [
       "oak log",
-      198
+      307
      ],
      [
       "stone",
@@ -1806,7 +1806,7 @@
      ],
      [
       "oak leaves",
-      70
+      84
      ],
      [
       "nether wart",
@@ -1823,12 +1823,12 @@
     ],
     "top_crafted": [
      [
-      "paper",
-      1102
+      "oak planks",
+      1212
      ],
      [
-      "oak planks",
-      492
+      "paper",
+      1102
      ],
      [
       "stick",
@@ -2529,6 +2529,12 @@
   }
  ],
  "ereignisse": [
+  {
+   "t": "2026-12-02T02:40:22Z",
+   "typ": "advancement",
+   "spieler": "BooklyTooCozy",
+   "text": "adventure - voluntary exile"
+  },
   {
    "t": "2026-12-02T02:20:13Z",
    "typ": "tod",
@@ -4322,12 +4328,6 @@
    "typ": "tod",
    "spieler": "Wemmbuuufaker",
    "text": "was slain by Devolos2358"
-  },
-  {
-   "t": "2026-11-26T13:23:13Z",
-   "typ": "kill",
-   "spieler": "Devolos2358",
-   "text": "hat Wemmbuuufaker erledigt (was slain by Devolos2358)"
   }
  ],
  "server": {
@@ -4335,6 +4335,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 7.6,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-02 02:30 UTC"
+  "wann": "2026-12-02 03:00 UTC"
  }
 }
