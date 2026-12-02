@@ -1,30 +1,30 @@
 {
- "aktualisiert": "2026-12-02 12:00 UTC",
+ "aktualisiert": "2026-12-02 12:30 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
    "name": "BobBobinson007",
    "stats": {
-    "playtime_h": 375.0,
+    "playtime_h": 375.2,
     "deaths": 161,
-    "mob_kills": 55813,
-    "distance_km": 3036.6,
-    "mined": 191410,
+    "mob_kills": 55818,
+    "distance_km": 3038.3,
+    "mined": 191412,
     "crafted": 167642,
     "distanz": {
-     "fuss": 801.0,
-     "elytra": 2193.7,
-     "schwimmen": 27.8,
+     "fuss": 802.1,
+     "elytra": 2194.2,
+     "schwimmen": 27.9,
      "boot": 11.8,
      "minecart": 1.8,
      "pferd": 0.5
     },
-    "jumps": 228394,
-    "damage_taken": 371282,
-    "damage_dealt": 1173595,
+    "jumps": 228678,
+    "damage_taken": 371413,
+    "damage_dealt": 1173919,
     "fish_caught": 129,
     "enchanted": 0,
-    "drops": 9075,
+    "drops": 9079,
     "trades": 0,
     "totems": 0,
     "player_kills": 47,
@@ -1318,26 +1318,26 @@
   {
    "name": "King313131",
    "stats": {
-    "playtime_h": 17.7,
+    "playtime_h": 18.2,
     "deaths": 28,
-    "mob_kills": 4182,
-    "distance_km": 242.1,
-    "mined": 3209,
-    "crafted": 5570,
+    "mob_kills": 4183,
+    "distance_km": 243.0,
+    "mined": 3420,
+    "crafted": 5951,
     "distanz": {
-     "fuss": 53.7,
-     "elytra": 175.2,
+     "fuss": 54.3,
+     "elytra": 175.5,
      "schwimmen": 7.3,
      "boot": 3.1,
      "minecart": 2.6,
      "pferd": 0.1
     },
-    "jumps": 22645,
-    "damage_taken": 35087,
-    "damage_dealt": 127249,
+    "jumps": 23008,
+    "damage_taken": 35495,
+    "damage_dealt": 127452,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 485,
+    "drops": 490,
     "trades": 0,
     "totems": 0,
     "player_kills": 3,
@@ -1367,11 +1367,15 @@
     "top_mined": [
      [
       "deepslate",
-      688
+      702
      ],
      [
       "stone",
-      603
+      696
+     ],
+     [
+      "andesite",
+      142
      ],
      [
       "deepslate diamond ore",
@@ -1383,11 +1387,7 @@
      ],
      [
       "dirt",
-      102
-     ],
-     [
-      "netherrack",
-      100
+      125
      ]
     ],
     "top_crafted": [
@@ -1401,19 +1401,19 @@
      ],
      [
       "oak planks",
-      504
+      760
      ],
      [
       "oak slab",
       372
      ],
      [
-      "pink dye",
-      130
+      "oak sign",
+      197
      ],
      [
-      "firework star",
-      128
+      "pink dye",
+      130
      ]
     ]
    }
@@ -4335,6 +4335,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 8.3,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-02 12:00 UTC"
+  "wann": "2026-12-02 12:30 UTC"
  }
 }
