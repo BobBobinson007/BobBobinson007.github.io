@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-02 01:30 UTC",
+ "aktualisiert": "2026-12-02 02:00 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -1755,24 +1755,24 @@
   {
    "name": "BooklyTooCozy",
    "stats": {
-    "playtime_h": 6.1,
-    "deaths": 5,
-    "mob_kills": 53,
-    "distance_km": 23.3,
-    "mined": 608,
-    "crafted": 1226,
+    "playtime_h": 6.6,
+    "deaths": 6,
+    "mob_kills": 55,
+    "distance_km": 24.4,
+    "mined": 645,
+    "crafted": 2162,
     "distanz": {
-     "fuss": 14.9,
+     "fuss": 15.8,
      "elytra": 7.9,
-     "schwimmen": 0.3,
+     "schwimmen": 0.5,
      "minecart": 0.2
     },
-    "jumps": 6799,
-    "damage_taken": 8036,
-    "damage_dealt": 10402,
+    "jumps": 7318,
+    "damage_taken": 8537,
+    "damage_dealt": 11067,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 165,
+    "drops": 172,
     "trades": 0,
     "totems": 0,
     "player_kills": 0,
@@ -1780,6 +1780,10 @@
     "top_killed_by": [
      [
       "Spieler",
+      1
+     ],
+     [
+      "creeper",
       1
      ],
      [
@@ -1794,7 +1798,7 @@
     "top_mined": [
      [
       "stone",
-      136
+      153
      ],
      [
       "oak log",
@@ -1819,16 +1823,16 @@
     ],
     "top_crafted": [
      [
+      "paper",
+      1102
+     ],
+     [
       "oak planks",
       492
      ],
      [
       "stick",
       253
-     ],
-     [
-      "paper",
-      205
      ],
      [
       "iron ingot",
@@ -1839,8 +1843,8 @@
       64
      ],
      [
-      "wheat",
-      27
+      "emerald",
+      46
      ]
     ]
    }
@@ -2525,6 +2529,12 @@
   }
  ],
  "ereignisse": [
+  {
+   "t": "2026-12-02T01:53:00Z",
+   "typ": "tod",
+   "spieler": "BooklyTooCozy",
+   "text": "was blown up by Creeper"
+  },
   {
    "t": "2026-12-02T00:58:49Z",
    "typ": "advancement",
@@ -4318,12 +4328,6 @@
    "typ": "tod",
    "spieler": "Qmatteo",
    "text": "was shot by Skeleton"
-  },
-  {
-   "t": "2026-11-25T20:18:27Z",
-   "typ": "tod",
-   "spieler": "BobBobinson007",
-   "text": "drowned while trying to escape Drowned"
   }
  ],
  "server": {
@@ -4331,6 +4335,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 7.6,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-02 01:30 UTC"
+  "wann": "2026-12-02 02:00 UTC"
  }
 }
