@@ -1,30 +1,30 @@
 {
- "aktualisiert": "2026-12-02 12:30 UTC",
+ "aktualisiert": "2026-12-02 13:00 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
    "name": "BobBobinson007",
    "stats": {
-    "playtime_h": 375.2,
+    "playtime_h": 375.4,
     "deaths": 161,
     "mob_kills": 55818,
-    "distance_km": 3038.3,
-    "mined": 191412,
+    "distance_km": 3040.1,
+    "mined": 191416,
     "crafted": 167642,
     "distanz": {
-     "fuss": 802.1,
-     "elytra": 2194.2,
-     "schwimmen": 27.9,
+     "fuss": 802.2,
+     "elytra": 2195.8,
+     "schwimmen": 28.0,
      "boot": 11.8,
      "minecart": 1.8,
      "pferd": 0.5
     },
-    "jumps": 228678,
-    "damage_taken": 371413,
+    "jumps": 228801,
+    "damage_taken": 371599,
     "damage_dealt": 1173919,
     "fish_caught": 129,
     "enchanted": 0,
-    "drops": 9079,
+    "drops": 9082,
     "trades": 0,
     "totems": 0,
     "player_kills": 47,
@@ -58,7 +58,7 @@
     "top_mined": [
      [
       "stone",
-      46572
+      46576
      ],
      [
       "sand",
@@ -318,22 +318,22 @@
   {
    "name": "Wemmbuuufaker",
    "stats": {
-    "playtime_h": 107.6,
+    "playtime_h": 107.9,
     "deaths": 51,
-    "mob_kills": 13332,
-    "distance_km": 1420.5,
-    "mined": 43010,
-    "crafted": 43748,
+    "mob_kills": 13341,
+    "distance_km": 1423.8,
+    "mined": 43043,
+    "crafted": 43766,
     "distanz": {
-     "fuss": 338.5,
-     "elytra": 1072.4,
+     "fuss": 339.9,
+     "elytra": 1074.2,
      "schwimmen": 7.1,
      "boot": 2.2,
      "minecart": 0.4
     },
-    "jumps": 74155,
-    "damage_taken": 229901,
-    "damage_dealt": 743388,
+    "jumps": 74496,
+    "damage_taken": 229947,
+    "damage_dealt": 744108,
     "fish_caught": 0,
     "enchanted": 0,
     "drops": 4376,
@@ -1236,17 +1236,17 @@
     "playtime_h": 18.4,
     "deaths": 5,
     "mob_kills": 4299,
-    "distance_km": 353.3,
+    "distance_km": 353.6,
     "mined": 23169,
     "crafted": 12061,
     "distanz": {
-     "fuss": 55.8,
-     "elytra": 295.8,
+     "fuss": 55.9,
+     "elytra": 296.1,
      "schwimmen": 1.6,
      "minecart": 0.1
     },
-    "jumps": 17227,
-    "damage_taken": 59073,
+    "jumps": 17239,
+    "damage_taken": 59091,
     "damage_dealt": 96175,
     "fish_caught": 0,
     "enchanted": 0,
@@ -1318,26 +1318,26 @@
   {
    "name": "King313131",
    "stats": {
-    "playtime_h": 18.2,
-    "deaths": 28,
-    "mob_kills": 4183,
-    "distance_km": 243.0,
-    "mined": 3420,
-    "crafted": 5951,
+    "playtime_h": 18.4,
+    "deaths": 29,
+    "mob_kills": 4189,
+    "distance_km": 245.4,
+    "mined": 3471,
+    "crafted": 6091,
     "distanz": {
-     "fuss": 54.3,
-     "elytra": 175.5,
+     "fuss": 55.0,
+     "elytra": 177.2,
      "schwimmen": 7.3,
      "boot": 3.1,
      "minecart": 2.6,
      "pferd": 0.1
     },
-    "jumps": 23008,
-    "damage_taken": 35495,
-    "damage_dealt": 127452,
+    "jumps": 23556,
+    "damage_taken": 35934,
+    "damage_dealt": 128224,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 490,
+    "drops": 499,
     "trades": 0,
     "totems": 0,
     "player_kills": 3,
@@ -1371,7 +1371,7 @@
      ],
      [
       "stone",
-      696
+      697
      ],
      [
       "andesite",
@@ -1383,11 +1383,11 @@
      ],
      [
       "sand",
-      132
+      133
      ],
      [
       "dirt",
-      125
+      127
      ]
     ],
     "top_crafted": [
@@ -1397,7 +1397,7 @@
      ],
      [
       "paper",
-      1374
+      1470
      ],
      [
       "oak planks",
@@ -2529,6 +2529,12 @@
   }
  ],
  "ereignisse": [
+  {
+   "t": "2026-12-02T12:46:22Z",
+   "typ": "tod",
+   "spieler": "King313131",
+   "text": "fell from a high place"
+  },
   {
    "t": "2026-12-02T10:45:01Z",
    "typ": "advancement",
@@ -4322,12 +4328,6 @@
    "typ": "kill",
    "spieler": "Devolos2358",
    "text": "hat TheRealDmseife erledigt (was smashed by Devolos2358)"
-  },
-  {
-   "t": "2026-11-26T14:17:19Z",
-   "typ": "advancement",
-   "spieler": "Devolos2358",
-   "text": "adventure - overoverkill"
   }
  ],
  "server": {
@@ -4335,6 +4335,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 8.3,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-02 12:30 UTC"
+  "wann": "2026-12-02 13:00 UTC"
  }
 }
