@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-02 13:00 UTC",
+ "aktualisiert": "2026-12-02 13:30 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -1233,24 +1233,24 @@
   {
    "name": "Devolos2358",
    "stats": {
-    "playtime_h": 18.4,
+    "playtime_h": 18.5,
     "deaths": 5,
     "mob_kills": 4299,
-    "distance_km": 353.6,
-    "mined": 23169,
+    "distance_km": 355.0,
+    "mined": 23171,
     "crafted": 12061,
     "distanz": {
-     "fuss": 55.9,
-     "elytra": 296.1,
+     "fuss": 56.0,
+     "elytra": 297.3,
      "schwimmen": 1.6,
      "minecart": 0.1
     },
-    "jumps": 17239,
-    "damage_taken": 59091,
+    "jumps": 17299,
+    "damage_taken": 59288,
     "damage_dealt": 96175,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 1092,
+    "drops": 1094,
     "trades": 0,
     "totems": 0,
     "player_kills": 11,
@@ -4335,6 +4335,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 8.3,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-02 13:00 UTC"
+  "wann": "2026-12-02 13:30 UTC"
  }
 }
