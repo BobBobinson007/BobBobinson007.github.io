@@ -1,30 +1,30 @@
 {
- "aktualisiert": "2026-12-02 17:00 UTC",
+ "aktualisiert": "2026-12-02 17:30 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
    "name": "BobBobinson007",
    "stats": {
-    "playtime_h": 375.9,
+    "playtime_h": 376.4,
     "deaths": 161,
-    "mob_kills": 55828,
-    "distance_km": 3045.4,
-    "mined": 192069,
-    "crafted": 167770,
+    "mob_kills": 55834,
+    "distance_km": 3048.9,
+    "mined": 192328,
+    "crafted": 167946,
     "distanz": {
-     "fuss": 804.2,
-     "elytra": 2199.1,
+     "fuss": 805.9,
+     "elytra": 2200.9,
      "schwimmen": 28.0,
      "boot": 11.8,
      "minecart": 1.8,
      "pferd": 0.5
     },
-    "jumps": 229656,
-    "damage_taken": 372098,
-    "damage_dealt": 1175424,
+    "jumps": 230272,
+    "damage_taken": 372788,
+    "damage_dealt": 1176426,
     "fish_caught": 129,
     "enchanted": 0,
-    "drops": 9112,
+    "drops": 9133,
     "trades": 0,
     "totems": 0,
     "player_kills": 47,
@@ -70,7 +70,7 @@
      ],
      [
       "dirt",
-      13082
+      13162
      ],
      [
       "sandstone",
@@ -100,7 +100,7 @@
      ],
      [
       "oak planks",
-      4904
+      5008
      ],
      [
       "iron ingot",
@@ -318,25 +318,25 @@
   {
    "name": "Wemmbuuufaker",
    "stats": {
-    "playtime_h": 108.4,
+    "playtime_h": 108.9,
     "deaths": 51,
-    "mob_kills": 13345,
-    "distance_km": 1430.7,
-    "mined": 43194,
-    "crafted": 43778,
+    "mob_kills": 13346,
+    "distance_km": 1436.8,
+    "mined": 44306,
+    "crafted": 43795,
     "distanz": {
-     "fuss": 341.9,
-     "elytra": 1079.1,
+     "fuss": 344.7,
+     "elytra": 1082.3,
      "schwimmen": 7.1,
      "boot": 2.2,
      "minecart": 0.4
     },
-    "jumps": 74989,
-    "damage_taken": 230297,
-    "damage_dealt": 744748,
+    "jumps": 75433,
+    "damage_taken": 230972,
+    "damage_dealt": 745531,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 4379,
+    "drops": 4461,
     "trades": 0,
     "totems": 0,
     "player_kills": 107,
@@ -374,15 +374,15 @@
      ],
      [
       "dirt",
-      5707
-     ],
-     [
-      "grass block",
-      4950
+      5756
      ],
      [
       "stone",
-      4763
+      5586
+     ],
+     [
+      "grass block",
+      5034
      ],
      [
       "deepslate",
@@ -1128,24 +1128,24 @@
   {
    "name": "Qmatteo",
    "stats": {
-    "playtime_h": 20.3,
-    "deaths": 109,
-    "mob_kills": 164,
-    "distance_km": 214.1,
+    "playtime_h": 20.4,
+    "deaths": 110,
+    "mob_kills": 165,
+    "distance_km": 215.1,
     "mined": 4941,
     "crafted": 3908,
     "distanz": {
-     "fuss": 107.9,
+     "fuss": 109.0,
      "elytra": 95.0,
      "schwimmen": 2.6,
      "minecart": 8.6
     },
-    "jumps": 18705,
-    "damage_taken": 50117,
-    "damage_dealt": 27270,
+    "jumps": 18755,
+    "damage_taken": 50367,
+    "damage_dealt": 27495,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 588,
+    "drops": 589,
     "trades": 0,
     "totems": 0,
     "player_kills": 9,
@@ -1157,7 +1157,7 @@
      ],
      [
       "zombie",
-      6
+      7
      ],
      [
       "skeleton",
@@ -2529,6 +2529,12 @@
   }
  ],
  "ereignisse": [
+  {
+   "t": "2026-12-02T17:24:45Z",
+   "typ": "tod",
+   "spieler": "Qmatteo",
+   "text": "was slain by Zombie"
+  },
   {
    "t": "2026-12-02T16:40:48Z",
    "typ": "advancement",
@@ -4322,12 +4328,6 @@
    "typ": "advancement",
    "spieler": "Bommel723",
    "text": "nether - root"
-  },
-  {
-   "t": "2026-11-28T12:42:44Z",
-   "typ": "advancement",
-   "spieler": "Bommel723",
-   "text": "story - shiny gear"
   }
  ],
  "server": {
@@ -4335,6 +4335,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 8.3,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-02 17:00 UTC"
+  "wann": "2026-12-02 17:30 UTC"
  }
 }
