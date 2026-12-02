@@ -1,11 +1,11 @@
 {
- "aktualisiert": "2026-12-02 19:30 UTC",
+ "aktualisiert": "2026-12-02 20:00 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
    "name": "BobBobinson007",
    "stats": {
-    "playtime_h": 377.4,
+    "playtime_h": 377.8,
     "deaths": 161,
     "mob_kills": 55834,
     "distance_km": 3053.1,
@@ -318,21 +318,21 @@
   {
    "name": "Wemmbuuufaker",
    "stats": {
-    "playtime_h": 110.8,
+    "playtime_h": 111.0,
     "deaths": 52,
     "mob_kills": 13450,
-    "distance_km": 1448.8,
-    "mined": 44822,
-    "crafted": 44113,
+    "distance_km": 1451.0,
+    "mined": 44836,
+    "crafted": 44133,
     "distanz": {
-     "fuss": 353.2,
-     "elytra": 1085.9,
+     "fuss": 353.9,
+     "elytra": 1087.4,
      "schwimmen": 7.1,
      "boot": 2.2,
      "minecart": 0.4
     },
-    "jumps": 77363,
-    "damage_taken": 234906,
+    "jumps": 77461,
+    "damage_taken": 235135,
     "damage_dealt": 749088,
     "fish_caught": 0,
     "enchanted": 0,
@@ -634,6 +634,112 @@
    }
   },
   {
+   "name": "Jaki_03",
+   "stats": {
+    "playtime_h": 33.7,
+    "deaths": 25,
+    "mob_kills": 317,
+    "distance_km": 362.0,
+    "mined": 9091,
+    "crafted": 7208,
+    "distanz": {
+     "fuss": 145.6,
+     "elytra": 206.0,
+     "schwimmen": 0.8,
+     "boot": 3.1,
+     "minecart": 6.5
+    },
+    "jumps": 15987,
+    "damage_taken": 24922,
+    "damage_dealt": 58664,
+    "fish_caught": 0,
+    "enchanted": 0,
+    "drops": 551,
+    "trades": 0,
+    "totems": 0,
+    "player_kills": 0,
+    "killed_by_player": 8,
+    "top_killed_by": [
+     [
+      "Spieler",
+      8
+     ],
+     [
+      "skeleton",
+      4
+     ],
+     [
+      "creeper",
+      4
+     ],
+     [
+      "drowned",
+      3
+     ],
+     [
+      "wolf",
+      1
+     ],
+     [
+      "zombie",
+      1
+     ]
+    ],
+    "top_mined": [
+     [
+      "grass block",
+      2335
+     ],
+     [
+      "stone",
+      1442
+     ],
+     [
+      "dirt",
+      1193
+     ],
+     [
+      "acacia log",
+      678
+     ],
+     [
+      "stone bricks",
+      513
+     ],
+     [
+      "cobblestone",
+      482
+     ]
+    ],
+    "top_crafted": [
+     [
+      "stone bricks",
+      1612
+     ],
+     [
+      "jungle planks",
+      1096
+     ],
+     [
+      "acacia planks",
+      980
+     ],
+     [
+      "stone brick slab",
+      846
+     ],
+     [
+      "paper",
+      576
+     ],
+     [
+      "rail",
+      512
+     ]
+    ]
+   }
+  },
+  {
    "name": "WerferHades19",
    "stats": {
     "playtime_h": 33.7,
@@ -735,112 +841,6 @@
      [
       "iron ingot",
       248
-     ]
-    ]
-   }
-  },
-  {
-   "name": "Jaki_03",
-   "stats": {
-    "playtime_h": 33.4,
-    "deaths": 25,
-    "mob_kills": 314,
-    "distance_km": 359.3,
-    "mined": 9067,
-    "crafted": 7192,
-    "distanz": {
-     "fuss": 144.2,
-     "elytra": 204.7,
-     "schwimmen": 0.8,
-     "boot": 3.1,
-     "minecart": 6.5
-    },
-    "jumps": 15748,
-    "damage_taken": 24758,
-    "damage_dealt": 58142,
-    "fish_caught": 0,
-    "enchanted": 0,
-    "drops": 549,
-    "trades": 0,
-    "totems": 0,
-    "player_kills": 0,
-    "killed_by_player": 8,
-    "top_killed_by": [
-     [
-      "Spieler",
-      8
-     ],
-     [
-      "skeleton",
-      4
-     ],
-     [
-      "creeper",
-      4
-     ],
-     [
-      "drowned",
-      3
-     ],
-     [
-      "wolf",
-      1
-     ],
-     [
-      "zombie",
-      1
-     ]
-    ],
-    "top_mined": [
-     [
-      "grass block",
-      2335
-     ],
-     [
-      "stone",
-      1435
-     ],
-     [
-      "dirt",
-      1190
-     ],
-     [
-      "acacia log",
-      678
-     ],
-     [
-      "stone bricks",
-      513
-     ],
-     [
-      "cobblestone",
-      482
-     ]
-    ],
-    "top_crafted": [
-     [
-      "stone bricks",
-      1612
-     ],
-     [
-      "jungle planks",
-      1096
-     ],
-     [
-      "acacia planks",
-      964
-     ],
-     [
-      "stone brick slab",
-      846
-     ],
-     [
-      "paper",
-      576
-     ],
-     [
-      "rail",
-      512
      ]
     ]
    }
@@ -1128,20 +1128,20 @@
   {
    "name": "Qmatteo",
    "stats": {
-    "playtime_h": 22.3,
+    "playtime_h": 22.4,
     "deaths": 120,
     "mob_kills": 174,
-    "distance_km": 231.3,
-    "mined": 4992,
+    "distance_km": 231.9,
+    "mined": 4993,
     "crafted": 4306,
     "distanz": {
-     "fuss": 118.8,
+     "fuss": 119.4,
      "elytra": 101.3,
      "schwimmen": 2.6,
      "minecart": 8.6
     },
-    "jumps": 21884,
-    "damage_taken": 55364,
+    "jumps": 22119,
+    "damage_taken": 55454,
     "damage_dealt": 32112,
     "fish_caught": 0,
     "enchanted": 0,
@@ -1183,7 +1183,7 @@
      ],
      [
       "short grass",
-      590
+      591
      ],
      [
       "sand",
@@ -4339,6 +4339,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 8.4,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-02 19:30 UTC"
+  "wann": "2026-12-02 20:00 UTC"
  }
 }
