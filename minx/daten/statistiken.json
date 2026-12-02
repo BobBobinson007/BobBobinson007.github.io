@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-02 11:30 UTC",
+ "aktualisiert": "2026-12-02 12:00 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -1318,26 +1318,26 @@
   {
    "name": "King313131",
    "stats": {
-    "playtime_h": 17.2,
+    "playtime_h": 17.7,
     "deaths": 28,
-    "mob_kills": 4131,
-    "distance_km": 239.7,
-    "mined": 2845,
-    "crafted": 5331,
+    "mob_kills": 4182,
+    "distance_km": 242.1,
+    "mined": 3209,
+    "crafted": 5570,
     "distanz": {
-     "fuss": 52.7,
-     "elytra": 173.8,
+     "fuss": 53.7,
+     "elytra": 175.2,
      "schwimmen": 7.3,
      "boot": 3.1,
      "minecart": 2.6,
      "pferd": 0.1
     },
-    "jumps": 22252,
-    "damage_taken": 34767,
-    "damage_dealt": 125946,
+    "jumps": 22645,
+    "damage_taken": 35087,
+    "damage_dealt": 127249,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 457,
+    "drops": 485,
     "trades": 0,
     "totems": 0,
     "player_kills": 3,
@@ -1367,11 +1367,11 @@
     "top_mined": [
      [
       "deepslate",
-      673
+      688
      ],
      [
       "stone",
-      390
+      603
      ],
      [
       "deepslate diamond ore",
@@ -1379,15 +1379,15 @@
      ],
      [
       "sand",
-      129
+      132
+     ],
+     [
+      "dirt",
+      102
      ],
      [
       "netherrack",
       100
-     ],
-     [
-      "tuff",
-      92
      ]
     ],
     "top_crafted": [
@@ -1400,12 +1400,12 @@
       1374
      ],
      [
-      "oak slab",
-      372
+      "oak planks",
+      504
      ],
      [
-      "oak planks",
-      348
+      "oak slab",
+      372
      ],
      [
       "pink dye",
@@ -4335,6 +4335,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 8.3,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-02 11:30 UTC"
+  "wann": "2026-12-02 12:00 UTC"
  }
 }
