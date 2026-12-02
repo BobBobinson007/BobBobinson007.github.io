@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-02 14:00 UTC",
+ "aktualisiert": "2026-12-02 14:30 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -1128,24 +1128,24 @@
   {
    "name": "Qmatteo",
    "stats": {
-    "playtime_h": 18.7,
-    "deaths": 89,
+    "playtime_h": 18.9,
+    "deaths": 91,
     "mob_kills": 151,
-    "distance_km": 199.8,
-    "mined": 4858,
-    "crafted": 3513,
+    "distance_km": 203.1,
+    "mined": 4861,
+    "crafted": 3908,
     "distanz": {
-     "fuss": 97.7,
-     "elytra": 91.6,
+     "fuss": 100.0,
+     "elytra": 91.9,
      "schwimmen": 2.6,
-     "minecart": 7.9
+     "minecart": 8.6
     },
-    "jumps": 16592,
-    "damage_taken": 41353,
+    "jumps": 16797,
+    "damage_taken": 42840,
     "damage_dealt": 22216,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 565,
+    "drops": 566,
     "trades": 0,
     "totems": 0,
     "player_kills": 0,
@@ -1205,15 +1205,15 @@
     "top_crafted": [
      [
       "stick",
-      840
+      968
+     ],
+     [
+      "pale oak planks",
+      702
      ],
      [
       "rail",
       656
-     ],
-     [
-      "pale oak planks",
-      448
      ],
      [
       "iron ingot",
@@ -1224,8 +1224,8 @@
       213
      ],
      [
-      "stone",
-      120
+      "ladder",
+      129
      ]
     ]
    }
@@ -2529,6 +2529,18 @@
   }
  ],
  "ereignisse": [
+  {
+   "t": "2026-12-02T14:24:05Z",
+   "typ": "tod",
+   "spieler": "Qmatteo",
+   "text": "fell from a high place"
+  },
+  {
+   "t": "2026-12-02T14:20:14Z",
+   "typ": "tod",
+   "spieler": "Qmatteo",
+   "text": "fell from a high place"
+  },
   {
    "t": "2026-12-02T12:46:22Z",
    "typ": "tod",
@@ -4316,18 +4328,6 @@
    "typ": "kill",
    "spieler": "Devolos2358",
    "text": "hat BobBobinson007 erledigt (was slain by Devolos2358)"
-  },
-  {
-   "t": "2026-11-26T14:17:19Z",
-   "typ": "tod",
-   "spieler": "TheRealDmseife",
-   "text": "was smashed by Devolos2358"
-  },
-  {
-   "t": "2026-11-26T14:17:19Z",
-   "typ": "kill",
-   "spieler": "Devolos2358",
-   "text": "hat TheRealDmseife erledigt (was smashed by Devolos2358)"
   }
  ],
  "server": {
@@ -4335,6 +4335,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 8.3,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-02 14:00 UTC"
+  "wann": "2026-12-02 14:30 UTC"
  }
 }
