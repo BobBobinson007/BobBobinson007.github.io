@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-02 09:30 UTC",
+ "aktualisiert": "2026-12-02 10:00 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -318,25 +318,25 @@
   {
    "name": "Wemmbuuufaker",
    "stats": {
-    "playtime_h": 107.4,
+    "playtime_h": 107.5,
     "deaths": 51,
-    "mob_kills": 13323,
-    "distance_km": 1417.1,
-    "mined": 42984,
-    "crafted": 43744,
+    "mob_kills": 13332,
+    "distance_km": 1420.0,
+    "mined": 42995,
+    "crafted": 43748,
     "distanz": {
-     "fuss": 337.6,
-     "elytra": 1069.9,
+     "fuss": 337.9,
+     "elytra": 1072.4,
      "schwimmen": 7.1,
      "boot": 2.2,
      "minecart": 0.4
     },
-    "jumps": 73976,
-    "damage_taken": 229677,
-    "damage_dealt": 742349,
+    "jumps": 74077,
+    "damage_taken": 229901,
+    "damage_dealt": 743388,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 4370,
+    "drops": 4376,
     "trades": 0,
     "totems": 0,
     "player_kills": 107,
@@ -1318,26 +1318,26 @@
   {
    "name": "King313131",
    "stats": {
-    "playtime_h": 15.4,
+    "playtime_h": 15.9,
     "deaths": 28,
-    "mob_kills": 3209,
-    "distance_km": 185.7,
-    "mined": 2582,
-    "crafted": 4599,
+    "mob_kills": 3227,
+    "distance_km": 212.0,
+    "mined": 2690,
+    "crafted": 4608,
     "distanz": {
-     "fuss": 48.5,
-     "elytra": 124.6,
-     "schwimmen": 6.7,
+     "fuss": 49.4,
+     "elytra": 149.8,
+     "schwimmen": 6.9,
      "boot": 3.1,
      "minecart": 2.6,
      "pferd": 0.1
     },
-    "jumps": 20682,
-    "damage_taken": 32978,
-    "damage_dealt": 114325,
+    "jumps": 20992,
+    "damage_taken": 33162,
+    "damage_dealt": 117025,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 381,
+    "drops": 391,
     "trades": 0,
     "totems": 0,
     "player_kills": 3,
@@ -1371,11 +1371,15 @@
      ],
      [
       "stone",
-      369
+      370
      ],
      [
       "deepslate diamond ore",
       138
+     ],
+     [
+      "sand",
+      129
      ],
      [
       "netherrack",
@@ -1384,10 +1388,6 @@
      [
       "tuff",
       92
-     ],
-     [
-      "nether wart",
-      66
      ]
     ],
     "top_crafted": [
@@ -4333,8 +4333,8 @@
  "server": {
   "cpu": "Intel Core i5-8500T CPU @ 2.10GHz",
   "ram_gb": 6.8,
-  "welt_aktuell_gb": 7.9,
+  "welt_aktuell_gb": 8.3,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-02 09:30 UTC"
+  "wann": "2026-12-02 10:00 UTC"
  }
 }
