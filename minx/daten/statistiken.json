@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-02 00:30 UTC",
+ "aktualisiert": "2026-12-02 01:00 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -1755,24 +1755,24 @@
   {
    "name": "BooklyTooCozy",
    "stats": {
-    "playtime_h": 5.5,
+    "playtime_h": 5.6,
     "deaths": 5,
     "mob_kills": 53,
-    "distance_km": 22.6,
+    "distance_km": 22.8,
     "mined": 530,
-    "crafted": 1092,
+    "crafted": 1226,
     "distanz": {
-     "fuss": 14.2,
+     "fuss": 14.5,
      "elytra": 7.9,
      "schwimmen": 0.3,
      "minecart": 0.2
     },
-    "jumps": 6613,
-    "damage_taken": 7936,
+    "jumps": 6671,
+    "damage_taken": 7966,
     "damage_dealt": 10402,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 145,
+    "drops": 147,
     "trades": 0,
     "totems": 0,
     "player_kills": 0,
@@ -1827,12 +1827,12 @@
       253
      ],
      [
-      "iron ingot",
-      90
+      "paper",
+      205
      ],
      [
-      "paper",
-      79
+      "iron ingot",
+      90
      ],
      [
       "spruce planks",
@@ -2525,6 +2525,12 @@
   }
  ],
  "ereignisse": [
+  {
+   "t": "2026-12-02T00:58:49Z",
+   "typ": "advancement",
+   "spieler": "BooklyTooCozy",
+   "text": "adventure - trade"
+  },
   {
    "t": "2026-12-01T20:27:29Z",
    "typ": "advancement",
@@ -4318,12 +4324,6 @@
    "typ": "tod",
    "spieler": "BobBobinson007",
    "text": "drowned while trying to escape Drowned"
-  },
-  {
-   "t": "2026-11-25T20:16:39Z",
-   "typ": "tod",
-   "spieler": "Qmatteo",
-   "text": "was slain by Zombie"
   }
  ],
  "server": {
@@ -4331,6 +4331,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 7.6,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-02 00:30 UTC"
+  "wann": "2026-12-02 01:00 UTC"
  }
 }
