@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-02 08:30 UTC",
+ "aktualisiert": "2026-12-02 09:00 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -1316,6 +1316,109 @@
    }
   },
   {
+   "name": "King313131",
+   "stats": {
+    "playtime_h": 14.9,
+    "deaths": 28,
+    "mob_kills": 3171,
+    "distance_km": 175.8,
+    "mined": 2515,
+    "crafted": 4591,
+    "distanz": {
+     "fuss": 45.8,
+     "elytra": 117.4,
+     "schwimmen": 6.6,
+     "boot": 3.1,
+     "minecart": 2.6,
+     "pferd": 0.1
+    },
+    "jumps": 20050,
+    "damage_taken": 31290,
+    "damage_dealt": 106626,
+    "fish_caught": 0,
+    "enchanted": 0,
+    "drops": 376,
+    "trades": 0,
+    "totems": 0,
+    "player_kills": 3,
+    "killed_by_player": 6,
+    "top_killed_by": [
+     [
+      "bogged",
+      10
+     ],
+     [
+      "Spieler",
+      6
+     ],
+     [
+      "zombie",
+      2
+     ],
+     [
+      "skeleton",
+      1
+     ],
+     [
+      "husk",
+      1
+     ]
+    ],
+    "top_mined": [
+     [
+      "deepslate",
+      667
+     ],
+     [
+      "stone",
+      369
+     ],
+     [
+      "deepslate diamond ore",
+      121
+     ],
+     [
+      "netherrack",
+      100
+     ],
+     [
+      "tuff",
+      92
+     ],
+     [
+      "nether wart",
+      66
+     ]
+    ],
+    "top_crafted": [
+     [
+      "firework rocket",
+      1570
+     ],
+     [
+      "paper",
+      1140
+     ],
+     [
+      "oak slab",
+      372
+     ],
+     [
+      "oak planks",
+      344
+     ],
+     [
+      "pink dye",
+      130
+     ],
+     [
+      "firework star",
+      128
+     ]
+    ]
+   }
+  },
+  {
    "name": "TimotheToaster",
    "stats": {
     "playtime_h": 14.6,
@@ -1400,109 +1503,6 @@
      [
       "firework rocket",
       87
-     ]
-    ]
-   }
-  },
-  {
-   "name": "King313131",
-   "stats": {
-    "playtime_h": 14.6,
-    "deaths": 28,
-    "mob_kills": 3110,
-    "distance_km": 166.1,
-    "mined": 2466,
-    "crafted": 4590,
-    "distanz": {
-     "fuss": 44.7,
-     "elytra": 109.1,
-     "schwimmen": 6.5,
-     "boot": 3.1,
-     "minecart": 2.6,
-     "pferd": 0.1
-    },
-    "jumps": 19674,
-    "damage_taken": 31056,
-    "damage_dealt": 101384,
-    "fish_caught": 0,
-    "enchanted": 0,
-    "drops": 367,
-    "trades": 0,
-    "totems": 0,
-    "player_kills": 3,
-    "killed_by_player": 6,
-    "top_killed_by": [
-     [
-      "bogged",
-      10
-     ],
-     [
-      "Spieler",
-      6
-     ],
-     [
-      "zombie",
-      2
-     ],
-     [
-      "skeleton",
-      1
-     ],
-     [
-      "husk",
-      1
-     ]
-    ],
-    "top_mined": [
-     [
-      "deepslate",
-      667
-     ],
-     [
-      "stone",
-      369
-     ],
-     [
-      "deepslate diamond ore",
-      121
-     ],
-     [
-      "netherrack",
-      100
-     ],
-     [
-      "tuff",
-      92
-     ],
-     [
-      "nether wart",
-      66
-     ]
-    ],
-    "top_crafted": [
-     [
-      "firework rocket",
-      1570
-     ],
-     [
-      "paper",
-      1140
-     ],
-     [
-      "oak slab",
-      372
-     ],
-     [
-      "oak planks",
-      344
-     ],
-     [
-      "pink dye",
-      130
-     ],
-     [
-      "firework star",
-      128
      ]
     ]
    }
@@ -2529,6 +2529,18 @@
   }
  ],
  "ereignisse": [
+  {
+   "t": "2026-12-02T08:57:29Z",
+   "typ": "advancement",
+   "spieler": "King313131",
+   "text": "nether - brew potion"
+  },
+  {
+   "t": "2026-12-02T08:44:21Z",
+   "typ": "advancement",
+   "spieler": "King313131",
+   "text": "husbandry - axolotl in a bucket"
+  },
   {
    "t": "2026-12-02T02:40:22Z",
    "typ": "advancement",
@@ -4316,25 +4328,13 @@
    "typ": "tod",
    "spieler": "TheRealDmseife",
    "text": "was slain by Wemmbuuufaker using [Made In Heaven]"
-  },
-  {
-   "t": "2026-11-26T14:08:20Z",
-   "typ": "kill",
-   "spieler": "Wemmbuuufaker",
-   "text": "hat TheRealDmseife erledigt (was slain by Wemmbuuufaker using [Made In Heaven])"
-  },
-  {
-   "t": "2026-11-26T13:23:13Z",
-   "typ": "tod",
-   "spieler": "Wemmbuuufaker",
-   "text": "was slain by Devolos2358"
   }
  ],
  "server": {
   "cpu": "Intel Core i5-8500T CPU @ 2.10GHz",
   "ram_gb": 6.8,
-  "welt_aktuell_gb": 7.7,
+  "welt_aktuell_gb": 7.8,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-02 08:30 UTC"
+  "wann": "2026-12-02 09:00 UTC"
  }
 }
