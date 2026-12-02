@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-02 02:00 UTC",
+ "aktualisiert": "2026-12-02 02:30 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -1755,21 +1755,21 @@
   {
    "name": "BooklyTooCozy",
    "stats": {
-    "playtime_h": 6.6,
-    "deaths": 6,
-    "mob_kills": 55,
-    "distance_km": 24.4,
-    "mined": 645,
+    "playtime_h": 6.7,
+    "deaths": 7,
+    "mob_kills": 60,
+    "distance_km": 25.2,
+    "mined": 762,
     "crafted": 2162,
     "distanz": {
-     "fuss": 15.8,
+     "fuss": 16.6,
      "elytra": 7.9,
      "schwimmen": 0.5,
      "minecart": 0.2
     },
-    "jumps": 7318,
-    "damage_taken": 8537,
-    "damage_dealt": 11067,
+    "jumps": 7766,
+    "damage_taken": 9105,
+    "damage_dealt": 11787,
     "fish_caught": 0,
     "enchanted": 0,
     "drops": 172,
@@ -1797,12 +1797,16 @@
     ],
     "top_mined": [
      [
+      "oak log",
+      198
+     ],
+     [
       "stone",
       153
      ],
      [
-      "oak log",
-      125
+      "oak leaves",
+      70
      ],
      [
       "nether wart",
@@ -1815,10 +1819,6 @@
      [
       "andesite",
       37
-     ],
-     [
-      "oak leaves",
-      35
      ]
     ],
     "top_crafted": [
@@ -2529,6 +2529,12 @@
   }
  ],
  "ereignisse": [
+  {
+   "t": "2026-12-02T02:20:13Z",
+   "typ": "tod",
+   "spieler": "BooklyTooCozy",
+   "text": "fell from a high place"
+  },
   {
    "t": "2026-12-02T01:53:00Z",
    "typ": "tod",
@@ -4322,12 +4328,6 @@
    "typ": "kill",
    "spieler": "Devolos2358",
    "text": "hat Wemmbuuufaker erledigt (was slain by Devolos2358)"
-  },
-  {
-   "t": "2026-11-25T20:52:19Z",
-   "typ": "tod",
-   "spieler": "Qmatteo",
-   "text": "was shot by Skeleton"
   }
  ],
  "server": {
@@ -4335,6 +4335,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 7.6,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-02 02:00 UTC"
+  "wann": "2026-12-02 02:30 UTC"
  }
 }
