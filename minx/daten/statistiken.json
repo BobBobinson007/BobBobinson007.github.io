@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-02 23:00 UTC",
+ "aktualisiert": "2026-12-02 23:30 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -1759,39 +1759,39 @@
   {
    "name": "BooklyTooCozy",
    "stats": {
-    "playtime_h": 7.0,
-    "deaths": 7,
+    "playtime_h": 7.2,
+    "deaths": 8,
     "mob_kills": 79,
-    "distance_km": 25.7,
-    "mined": 904,
+    "distance_km": 26.2,
+    "mined": 911,
     "crafted": 2888,
     "distanz": {
-     "fuss": 17.2,
+     "fuss": 17.7,
      "elytra": 7.9,
      "schwimmen": 0.5,
      "minecart": 0.2
     },
-    "jumps": 8117,
-    "damage_taken": 9796,
-    "damage_dealt": 14815,
+    "jumps": 8507,
+    "damage_taken": 10484,
+    "damage_dealt": 14984,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 172,
+    "drops": 175,
     "trades": 0,
     "totems": 0,
     "player_kills": 0,
     "killed_by_player": 1,
     "top_killed_by": [
      [
+      "enderman",
+      2
+     ],
+     [
       "Spieler",
       1
      ],
      [
       "creeper",
-      1
-     ],
-     [
-      "enderman",
       1
      ],
      [
@@ -2533,6 +2533,12 @@
   }
  ],
  "ereignisse": [
+  {
+   "t": "2026-12-03T23:20:22Z",
+   "typ": "tod",
+   "spieler": "BooklyTooCozy",
+   "text": "was slain by Enderman"
+  },
   {
    "t": "2026-12-02T19:24:24Z",
    "typ": "tod",
@@ -4326,12 +4332,6 @@
    "typ": "advancement",
    "spieler": "BobBobinson007",
    "text": "story - deflect arrow"
-  },
-  {
-   "t": "2026-11-29T09:53:26Z",
-   "typ": "advancement",
-   "spieler": "Wemmbuuufaker",
-   "text": "adventure - avoid vibration"
   }
  ],
  "server": {
@@ -4339,6 +4339,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 8.4,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-02 23:00 UTC"
+  "wann": "2026-12-02 23:30 UTC"
  }
 }
