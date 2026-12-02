@@ -1,11 +1,11 @@
 {
- "aktualisiert": "2026-12-02 20:00 UTC",
+ "aktualisiert": "2026-12-02 20:30 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
    "name": "BobBobinson007",
    "stats": {
-    "playtime_h": 377.8,
+    "playtime_h": 378.0,
     "deaths": 161,
     "mob_kills": 55834,
     "distance_km": 3053.1,
@@ -318,25 +318,25 @@
   {
    "name": "Wemmbuuufaker",
    "stats": {
-    "playtime_h": 111.0,
+    "playtime_h": 111.4,
     "deaths": 52,
-    "mob_kills": 13450,
-    "distance_km": 1451.0,
-    "mined": 44836,
-    "crafted": 44133,
+    "mob_kills": 13452,
+    "distance_km": 1461.3,
+    "mined": 45046,
+    "crafted": 44368,
     "distanz": {
-     "fuss": 353.9,
-     "elytra": 1087.4,
-     "schwimmen": 7.1,
+     "fuss": 354.9,
+     "elytra": 1096.6,
+     "schwimmen": 7.2,
      "boot": 2.2,
      "minecart": 0.4
     },
-    "jumps": 77461,
-    "damage_taken": 235135,
-    "damage_dealt": 749088,
+    "jumps": 77621,
+    "damage_taken": 235492,
+    "damage_dealt": 749488,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 4498,
+    "drops": 4509,
     "trades": 0,
     "totems": 0,
     "player_kills": 113,
@@ -374,15 +374,15 @@
      ],
      [
       "dirt",
-      5850
+      5852
      ],
      [
       "stone",
-      5701
+      5713
      ],
      [
       "grass block",
-      5247
+      5250
      ],
      [
       "deepslate",
@@ -424,25 +424,25 @@
   {
    "name": "the_carlito_",
    "stats": {
-    "playtime_h": 95.8,
+    "playtime_h": 96.0,
     "deaths": 152,
     "mob_kills": 304,
-    "distance_km": 249.8,
-    "mined": 19502,
+    "distance_km": 252.5,
+    "mined": 19503,
     "crafted": 58528,
     "distanz": {
-     "fuss": 109.0,
+     "fuss": 111.4,
      "elytra": 124.3,
-     "schwimmen": 9.5,
+     "schwimmen": 9.7,
      "boot": 2.0,
      "minecart": 5.1
     },
-    "jumps": 19257,
-    "damage_taken": 73607,
+    "jumps": 19329,
+    "damage_taken": 73637,
     "damage_dealt": 64690,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 1471,
+    "drops": 1472,
     "trades": 0,
     "totems": 0,
     "player_kills": 4,
@@ -4339,6 +4339,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 8.4,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-02 20:00 UTC"
+  "wann": "2026-12-02 20:30 UTC"
  }
 }
