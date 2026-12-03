@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-03 01:00 UTC",
+ "aktualisiert": "2026-12-03 01:30 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -1593,22 +1593,22 @@
   {
    "name": "BooklyTooCozy",
    "stats": {
-    "playtime_h": 8.2,
+    "playtime_h": 8.3,
     "deaths": 8,
-    "mob_kills": 116,
-    "distance_km": 31.1,
-    "mined": 1128,
-    "crafted": 2925,
+    "mob_kills": 121,
+    "distance_km": 31.4,
+    "mined": 1153,
+    "crafted": 3038,
     "distanz": {
-     "fuss": 19.5,
+     "fuss": 19.9,
      "elytra": 7.9,
      "schwimmen": 1.8,
      "boot": 1.7,
      "minecart": 0.2
     },
-    "jumps": 10531,
-    "damage_taken": 12349,
-    "damage_dealt": 19963,
+    "jumps": 10817,
+    "damage_taken": 12449,
+    "damage_dealt": 20739,
     "fish_caught": 0,
     "enchanted": 0,
     "drops": 198,
@@ -1674,16 +1674,16 @@
       253
      ],
      [
+      "wheat",
+      108
+     ],
+     [
       "iron ingot",
       92
      ],
      [
       "spruce planks",
       64
-     ],
-     [
-      "emerald",
-      46
      ]
     ]
    }
@@ -4340,6 +4340,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 8.4,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-03 01:00 UTC"
+  "wann": "2026-12-03 01:30 UTC"
  }
 }
