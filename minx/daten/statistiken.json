@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-03 00:00 UTC",
+ "aktualisiert": "2026-12-03 00:30 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -1669,6 +1669,103 @@
    }
   },
   {
+   "name": "BooklyTooCozy",
+   "stats": {
+    "playtime_h": 7.7,
+    "deaths": 8,
+    "mob_kills": 92,
+    "distance_km": 28.3,
+    "mined": 1079,
+    "crafted": 2906,
+    "distanz": {
+     "fuss": 18.6,
+     "elytra": 7.9,
+     "schwimmen": 1.6,
+     "minecart": 0.2
+    },
+    "jumps": 9490,
+    "damage_taken": 11372,
+    "damage_dealt": 17273,
+    "fish_caught": 0,
+    "enchanted": 0,
+    "drops": 189,
+    "trades": 0,
+    "totems": 0,
+    "player_kills": 0,
+    "killed_by_player": 1,
+    "top_killed_by": [
+     [
+      "enderman",
+      2
+     ],
+     [
+      "Spieler",
+      1
+     ],
+     [
+      "creeper",
+      1
+     ],
+     [
+      "zombie",
+      1
+     ]
+    ],
+    "top_mined": [
+     [
+      "oak log",
+      307
+     ],
+     [
+      "stone",
+      197
+     ],
+     [
+      "oak leaves",
+      84
+     ],
+     [
+      "grass block",
+      84
+     ],
+     [
+      "nether wart",
+      66
+     ],
+     [
+      "gravel",
+      45
+     ]
+    ],
+    "top_crafted": [
+     [
+      "oak planks",
+      1212
+     ],
+     [
+      "paper",
+      1102
+     ],
+     [
+      "stick",
+      253
+     ],
+     [
+      "iron ingot",
+      90
+     ],
+     [
+      "spruce planks",
+      64
+     ],
+     [
+      "emerald",
+      46
+     ]
+    ]
+   }
+  },
+  {
    "name": "Bommel723",
    "stats": {
     "playtime_h": 7.6,
@@ -1752,103 +1849,6 @@
      [
       "emerald",
       153
-     ]
-    ]
-   }
-  },
-  {
-   "name": "BooklyTooCozy",
-   "stats": {
-    "playtime_h": 7.3,
-    "deaths": 8,
-    "mob_kills": 85,
-    "distance_km": 26.6,
-    "mined": 1019,
-    "crafted": 2888,
-    "distanz": {
-     "fuss": 18.1,
-     "elytra": 7.9,
-     "schwimmen": 0.5,
-     "minecart": 0.2
-    },
-    "jumps": 8985,
-    "damage_taken": 10975,
-    "damage_dealt": 16165,
-    "fish_caught": 0,
-    "enchanted": 0,
-    "drops": 180,
-    "trades": 0,
-    "totems": 0,
-    "player_kills": 0,
-    "killed_by_player": 1,
-    "top_killed_by": [
-     [
-      "enderman",
-      2
-     ],
-     [
-      "Spieler",
-      1
-     ],
-     [
-      "creeper",
-      1
-     ],
-     [
-      "zombie",
-      1
-     ]
-    ],
-    "top_mined": [
-     [
-      "oak log",
-      307
-     ],
-     [
-      "stone",
-      185
-     ],
-     [
-      "oak leaves",
-      84
-     ],
-     [
-      "grass block",
-      83
-     ],
-     [
-      "nether wart",
-      66
-     ],
-     [
-      "wheat",
-      38
-     ]
-    ],
-    "top_crafted": [
-     [
-      "oak planks",
-      1212
-     ],
-     [
-      "paper",
-      1102
-     ],
-     [
-      "stick",
-      253
-     ],
-     [
-      "iron ingot",
-      90
-     ],
-     [
-      "spruce planks",
-      64
-     ],
-     [
-      "emerald",
-      46
      ]
     ]
    }
@@ -4339,6 +4339,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 8.4,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-03 00:00 UTC"
+  "wann": "2026-12-03 00:30 UTC"
  }
 }
