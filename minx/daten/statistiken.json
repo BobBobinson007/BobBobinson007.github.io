@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-03 15:00 UTC",
+ "aktualisiert": "2026-12-03 15:30 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -848,23 +848,23 @@
   {
    "name": "Manumel12",
    "stats": {
-    "playtime_h": 29.1,
+    "playtime_h": 29.6,
     "deaths": 8,
-    "mob_kills": 11974,
-    "distance_km": 375.7,
-    "mined": 31994,
-    "crafted": 29157,
+    "mob_kills": 12466,
+    "distance_km": 380.6,
+    "mined": 33476,
+    "crafted": 29167,
     "distanz": {
-     "fuss": 94.7,
-     "elytra": 275.2,
+     "fuss": 96.4,
+     "elytra": 278.4,
      "schwimmen": 5.9
     },
-    "jumps": 16325,
-    "damage_taken": 51648,
-    "damage_dealt": 171723,
+    "jumps": 16740,
+    "damage_taken": 53136,
+    "damage_dealt": 173515,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 6314,
+    "drops": 6333,
     "trades": 0,
     "totems": 0,
     "player_kills": 9,
@@ -882,11 +882,11 @@
     "top_mined": [
      [
       "netherrack",
-      17638
+      18983
      ],
      [
       "gravel",
-      3044
+      3069
      ],
      [
       "sand",
@@ -898,7 +898,7 @@
      ],
      [
       "nether quartz ore",
-      1062
+      1090
      ],
      [
       "stone",
@@ -1038,26 +1038,26 @@
   {
    "name": "King313131",
    "stats": {
-    "playtime_h": 24.3,
-    "deaths": 91,
-    "mob_kills": 5087,
-    "distance_km": 285.3,
-    "mined": 4431,
+    "playtime_h": 24.8,
+    "deaths": 95,
+    "mob_kills": 5457,
+    "distance_km": 292.3,
+    "mined": 5250,
     "crafted": 8454,
     "distanz": {
-     "fuss": 73.4,
-     "elytra": 197.5,
-     "schwimmen": 8.4,
+     "fuss": 74.7,
+     "elytra": 203.1,
+     "schwimmen": 8.5,
      "boot": 3.1,
      "minecart": 2.6,
      "pferd": 0.1
     },
-    "jumps": 33020,
-    "damage_taken": 61871,
-    "damage_dealt": 150745,
+    "jumps": 33427,
+    "damage_taken": 64052,
+    "damage_dealt": 153257,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 726,
+    "drops": 730,
     "trades": 0,
     "totems": 0,
     "player_kills": 24,
@@ -1098,6 +1098,10 @@
       900
      ],
      [
+      "netherrack",
+      892
+     ],
+     [
       "deepslate diamond ore",
       193
      ],
@@ -1108,10 +1112,6 @@
      [
       "dirt",
       155
-     ],
-     [
-      "sand",
-      133
      ]
     ],
     "top_crafted": [
@@ -1593,23 +1593,23 @@
   {
    "name": "Bommel723",
    "stats": {
-    "playtime_h": 8.4,
+    "playtime_h": 8.9,
     "deaths": 7,
-    "mob_kills": 1311,
-    "distance_km": 142.0,
-    "mined": 1365,
-    "crafted": 3353,
+    "mob_kills": 1312,
+    "distance_km": 148.9,
+    "mined": 1933,
+    "crafted": 3372,
     "distanz": {
-     "fuss": 24.6,
-     "elytra": 114.4,
+     "fuss": 26.5,
+     "elytra": 119.3,
      "schwimmen": 3.1
     },
-    "jumps": 4003,
-    "damage_taken": 13094,
-    "damage_dealt": 10548,
+    "jumps": 4479,
+    "damage_taken": 14746,
+    "damage_dealt": 10561,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 509,
+    "drops": 1328,
     "trades": 0,
     "totems": 0,
     "player_kills": 1,
@@ -1631,7 +1631,7 @@
      ],
      [
       "netherrack",
-      181
+      716
      ],
      [
       "copper block",
@@ -1643,7 +1643,7 @@
      ],
      [
       "purple shulker box",
-      37
+      39
      ],
      [
       "oak slab",
@@ -2540,6 +2540,36 @@
    "typ": "tod",
    "spieler": "BooklyTooCozy",
    "text": "was slain by Enderman"
+  },
+  {
+   "t": "2026-12-03T15:21:24Z",
+   "typ": "tod",
+   "spieler": "King313131",
+   "text": "fell from a high place"
+  },
+  {
+   "t": "2026-12-03T15:20:16Z",
+   "typ": "tod",
+   "spieler": "King313131",
+   "text": "drowned"
+  },
+  {
+   "t": "2026-12-03T15:19:35Z",
+   "typ": "tod",
+   "spieler": "King313131",
+   "text": "fell from a high place"
+  },
+  {
+   "t": "2026-12-03T15:03:42Z",
+   "typ": "advancement",
+   "spieler": "Bommel723",
+   "text": "story - mine stone"
+  },
+  {
+   "t": "2026-12-03T15:02:40Z",
+   "typ": "advancement",
+   "spieler": "Bommel723",
+   "text": "nether - obtain ancient debris"
   },
   {
    "t": "2026-12-03T14:46:11Z",
@@ -4304,36 +4334,6 @@
    "typ": "kill",
    "spieler": "Wemmbuuufaker",
    "text": "hat Devolos2358 erledigt (was slain by Wemmbuuufaker using [Made In Heaven])"
-  },
-  {
-   "t": "2026-11-29T19:15:29Z",
-   "typ": "advancement",
-   "spieler": "TheRealDmseife",
-   "text": "adventure - kill mob near sculk catalyst"
-  },
-  {
-   "t": "2026-11-29T19:12:19Z",
-   "typ": "tod",
-   "spieler": "Manumel12",
-   "text": "was slain by Wemmbuuufaker using [Made In Heaven]"
-  },
-  {
-   "t": "2026-11-29T19:12:19Z",
-   "typ": "kill",
-   "spieler": "Wemmbuuufaker",
-   "text": "hat Manumel12 erledigt (was slain by Wemmbuuufaker using [Made In Heaven])"
-  },
-  {
-   "t": "2026-11-29T19:03:41Z",
-   "typ": "tod",
-   "spieler": "Qmatteo",
-   "text": "experienced kinetic energy"
-  },
-  {
-   "t": "2026-11-29T18:57:12Z",
-   "typ": "tod",
-   "spieler": "Qmatteo",
-   "text": "drowned"
   }
  ],
  "server": {
@@ -4341,6 +4341,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 8.4,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-03 15:00 UTC"
+  "wann": "2026-12-03 15:30 UTC"
  }
 }
