@@ -396,7 +396,6 @@
   }
 </style>
 <!-- GoatCounter Besucher-Tracking -->
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7948190841516802" crossorigin="anonymous"></script>
 <!-- GoatCounter Besucher-Tracking -->
 <script data-goatcounter="https://eldercare.goatcounter.com/count"
         async src="//gc.zgo.at/count.js"></script>
@@ -1452,5 +1451,25 @@ laden();
 </script>
 
 
+
+<!-- Cookie-/AdSense-Einwilligung (DSGVO) -->
+<div id="consentBox" style="display:none;position:fixed;left:50%;bottom:0;transform:translateX(-50%);z-index:9999;max-width:640px;width:calc(100% - 24px);margin:12px auto;background:#111;border:1px solid #333;border-radius:10px;padding:14px 16px;color:#eee;font:14px sans-serif;box-shadow:0 4px 24px rgba(0,0,0,.6)">
+  <p style="margin:0 0 10px">Diese Website zeigt Werbung über Google AdSense. Google und Partner können dabei Cookies setzen und Daten (z.&nbsp;B. IP-Adresse) zur personalisierten Anzeigen- und Reichweitenmessung verarbeiten. Details: <a href="/datenschutz.html" style="color:#8cf">Datenschutz</a>.</p>
+  <div style="display:flex;gap:10px;flex-wrap:wrap">
+    <button onclick="consentSave(1)" style="padding:8px 16px;background:#00FF41;color:#000;border:0;border-radius:6px;font-weight:bold;cursor:pointer">Alle akzeptieren</button>
+    <button onclick="consentSave(0)" style="padding:8px 16px;background:#222;color:#eee;border:1px solid #555;border-radius:6px;cursor:pointer">Nur notwendige / Ablehnen</button>
+  </div>
+</div>
+<script>
+function consentSave(ok){try{localStorage.setItem('adsConsent',ok?'yes':'no')}catch(e){}
+  document.getElementById('consentBox').style.display='none';
+  if(ok)loadAds();}
+function loadAds(){var s=document.createElement('script');s.async=true;s.crossOrigin='anonymous';
+  s.src='https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7948190841516802';
+  document.head.appendChild(s);}
+(function(){var c=null;try{c=localStorage.getItem('adsConsent')}catch(e){}
+  if(c==='yes')loadAds();
+  else if(c!=='no')document.getElementById('consentBox').style.display='block';})();
+</script>
 </body>
 </html>
