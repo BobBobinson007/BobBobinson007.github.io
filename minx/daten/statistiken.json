@@ -1,38 +1,38 @@
 {
- "aktualisiert": "2026-12-03 12:00 UTC",
+ "aktualisiert": "2026-12-03 12:30 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
    "name": "BobBobinson007",
    "stats": {
-    "playtime_h": 379.3,
-    "deaths": 161,
-    "mob_kills": 56074,
-    "distance_km": 3065.0,
-    "mined": 193266,
-    "crafted": 168201,
+    "playtime_h": 379.8,
+    "deaths": 163,
+    "mob_kills": 56076,
+    "distance_km": 3075.9,
+    "mined": 193291,
+    "crafted": 168397,
     "distanz": {
-     "fuss": 810.7,
-     "elytra": 2211.5,
-     "schwimmen": 28.6,
+     "fuss": 812.1,
+     "elytra": 2220.9,
+     "schwimmen": 28.9,
      "boot": 11.8,
      "minecart": 1.8,
      "pferd": 0.5
     },
-    "jumps": 232310,
-    "damage_taken": 374121,
-    "damage_dealt": 1178126,
+    "jumps": 232988,
+    "damage_taken": 375430,
+    "damage_dealt": 1179351,
     "fish_caught": 129,
     "enchanted": 0,
-    "drops": 9196,
+    "drops": 9205,
     "trades": 0,
     "totems": 0,
-    "player_kills": 47,
-    "killed_by_player": 66,
+    "player_kills": 49,
+    "killed_by_player": 68,
     "top_killed_by": [
      [
       "Spieler",
-      66
+      68
      ],
      [
       "warden",
@@ -70,7 +70,7 @@
      ],
      [
       "dirt",
-      13179
+      13180
      ],
      [
       "sandstone",
@@ -112,29 +112,29 @@
   {
    "name": "ZickZackBoss",
    "stats": {
-    "playtime_h": 337.6,
+    "playtime_h": 338.1,
     "deaths": 55,
-    "mob_kills": 11873,
-    "distance_km": 2120.7,
+    "mob_kills": 11921,
+    "distance_km": 2130.8,
     "mined": 81857,
     "crafted": 42722,
     "distanz": {
-     "fuss": 456.3,
-     "elytra": 1602.9,
-     "schwimmen": 58.9,
+     "fuss": 457.0,
+     "elytra": 1612.2,
+     "schwimmen": 59.0,
      "boot": 0.4,
      "minecart": 2.1,
      "pferd": 0.0
     },
-    "jumps": 170278,
-    "damage_taken": 157704,
-    "damage_dealt": 719870,
+    "jumps": 170796,
+    "damage_taken": 160346,
+    "damage_dealt": 722618,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 5514,
+    "drops": 5518,
     "trades": 0,
     "totems": 0,
-    "player_kills": 103,
+    "player_kills": 106,
     "killed_by_player": 11,
     "top_killed_by": [
      [
@@ -318,33 +318,33 @@
   {
    "name": "Wemmbuuufaker",
    "stats": {
-    "playtime_h": 111.8,
-    "deaths": 53,
-    "mob_kills": 13453,
-    "distance_km": 1464.3,
-    "mined": 45081,
-    "crafted": 44411,
+    "playtime_h": 112.3,
+    "deaths": 58,
+    "mob_kills": 13502,
+    "distance_km": 1470.7,
+    "mined": 45095,
+    "crafted": 44432,
     "distanz": {
-     "fuss": 356.8,
-     "elytra": 1097.7,
-     "schwimmen": 7.2,
+     "fuss": 359.5,
+     "elytra": 1101.1,
+     "schwimmen": 7.5,
      "boot": 2.2,
      "minecart": 0.4
     },
-    "jumps": 78101,
-    "damage_taken": 236260,
-    "damage_dealt": 750415,
+    "jumps": 78908,
+    "damage_taken": 239412,
+    "damage_dealt": 752906,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 4515,
+    "drops": 4555,
     "trades": 0,
     "totems": 0,
-    "player_kills": 113,
-    "killed_by_player": 26,
+    "player_kills": 115,
+    "killed_by_player": 31,
     "top_killed_by": [
      [
       "Spieler",
-      26
+      31
      ],
      [
       "vindicator",
@@ -1036,6 +1036,113 @@
    }
   },
   {
+   "name": "King313131",
+   "stats": {
+    "playtime_h": 22.7,
+    "deaths": 89,
+    "mob_kills": 4970,
+    "distance_km": 267.3,
+    "mined": 4082,
+    "crafted": 8189,
+    "distanz": {
+     "fuss": 67.4,
+     "elytra": 185.9,
+     "schwimmen": 8.0,
+     "boot": 3.1,
+     "minecart": 2.6,
+     "pferd": 0.1
+    },
+    "jumps": 30960,
+    "damage_taken": 59878,
+    "damage_dealt": 142802,
+    "fish_caught": 0,
+    "enchanted": 0,
+    "drops": 694,
+    "trades": 0,
+    "totems": 0,
+    "player_kills": 24,
+    "killed_by_player": 58,
+    "top_killed_by": [
+     [
+      "Spieler",
+      58
+     ],
+     [
+      "bogged",
+      10
+     ],
+     [
+      "zombie",
+      4
+     ],
+     [
+      "skeleton",
+      1
+     ],
+     [
+      "spider",
+      1
+     ],
+     [
+      "husk",
+      1
+     ]
+    ],
+    "top_mined": [
+     [
+      "deepslate",
+      899
+     ],
+     [
+      "stone",
+      859
+     ],
+     [
+      "andesite",
+      164
+     ],
+     [
+      "deepslate diamond ore",
+      152
+     ],
+     [
+      "dirt",
+      150
+     ],
+     [
+      "sand",
+      133
+     ]
+    ],
+    "top_crafted": [
+     [
+      "firework rocket",
+      2335
+     ],
+     [
+      "paper",
+      1662
+     ],
+     [
+      "oak planks",
+      768
+     ],
+     [
+      "stick",
+      552
+     ],
+     [
+      "emerald",
+      458
+     ],
+     [
+      "oak slab",
+      372
+     ]
+    ]
+   }
+  },
+  {
    "name": "Captifipo",
    "stats": {
     "playtime_h": 22.5,
@@ -1226,113 +1333,6 @@
      [
       "ladder",
       129
-     ]
-    ]
-   }
-  },
-  {
-   "name": "King313131",
-   "stats": {
-    "playtime_h": 22.2,
-    "deaths": 89,
-    "mob_kills": 4390,
-    "distance_km": 257.2,
-    "mined": 3799,
-    "crafted": 7583,
-    "distanz": {
-     "fuss": 66.3,
-     "elytra": 177.3,
-     "schwimmen": 7.7,
-     "boot": 3.1,
-     "minecart": 2.6,
-     "pferd": 0.1
-    },
-    "jumps": 30529,
-    "damage_taken": 59313,
-    "damage_dealt": 139066,
-    "fish_caught": 0,
-    "enchanted": 0,
-    "drops": 665,
-    "trades": 0,
-    "totems": 0,
-    "player_kills": 24,
-    "killed_by_player": 58,
-    "top_killed_by": [
-     [
-      "Spieler",
-      58
-     ],
-     [
-      "bogged",
-      10
-     ],
-     [
-      "zombie",
-      4
-     ],
-     [
-      "skeleton",
-      1
-     ],
-     [
-      "spider",
-      1
-     ],
-     [
-      "husk",
-      1
-     ]
-    ],
-    "top_mined": [
-     [
-      "stone",
-      824
-     ],
-     [
-      "deepslate",
-      725
-     ],
-     [
-      "andesite",
-      156
-     ],
-     [
-      "dirt",
-      150
-     ],
-     [
-      "deepslate diamond ore",
-      138
-     ],
-     [
-      "sand",
-      133
-     ]
-    ],
-    "top_crafted": [
-     [
-      "firework rocket",
-      1953
-     ],
-     [
-      "paper",
-      1470
-     ],
-     [
-      "oak planks",
-      760
-     ],
-     [
-      "stick",
-      548
-     ],
-     [
-      "emerald",
-      458
-     ],
-     [
-      "oak slab",
-      372
      ]
     ]
    }
@@ -1769,19 +1769,19 @@
   {
    "name": "Bommel723",
    "stats": {
-    "playtime_h": 7.6,
+    "playtime_h": 7.7,
     "deaths": 7,
     "mob_kills": 1181,
-    "distance_km": 128.9,
-    "mined": 1336,
+    "distance_km": 130.6,
+    "mined": 1337,
     "crafted": 3326,
     "distanz": {
-     "fuss": 21.8,
-     "elytra": 103.9,
+     "fuss": 22.3,
+     "elytra": 105.2,
      "schwimmen": 3.1
     },
-    "jumps": 3676,
-    "damage_taken": 12494,
+    "jumps": 3732,
+    "damage_taken": 12552,
     "damage_dealt": 9533,
     "fish_caught": 0,
     "enchanted": 0,
@@ -2539,6 +2539,198 @@
    "typ": "tod",
    "spieler": "BooklyTooCozy",
    "text": "was slain by Enderman"
+  },
+  {
+   "t": "2026-12-03T12:23:30Z",
+   "typ": "advancement",
+   "spieler": "Bommel723",
+   "text": "chunk loader:recipes - chunk loader iron"
+  },
+  {
+   "t": "2026-12-03T12:23:30Z",
+   "typ": "advancement",
+   "spieler": "Bommel723",
+   "text": "chunk loader:recipes - upgrade netherite"
+  },
+  {
+   "t": "2026-12-03T12:23:30Z",
+   "typ": "advancement",
+   "spieler": "Bommel723",
+   "text": "chunk loader:recipes - chunk loader diamond"
+  },
+  {
+   "t": "2026-12-03T12:23:30Z",
+   "typ": "advancement",
+   "spieler": "Bommel723",
+   "text": "chunk loader:recipes - upgrade diamond"
+  },
+  {
+   "t": "2026-12-03T12:23:30Z",
+   "typ": "advancement",
+   "spieler": "Bommel723",
+   "text": "chunk loader:recipes - chunk checker"
+  },
+  {
+   "t": "2026-12-03T12:23:30Z",
+   "typ": "advancement",
+   "spieler": "Bommel723",
+   "text": "chunk loader:recipes - chunk loader netherite"
+  },
+  {
+   "t": "2026-12-03T12:23:30Z",
+   "typ": "advancement",
+   "spieler": "Bommel723",
+   "text": "chunk loader:recipes - chunk loader gold"
+  },
+  {
+   "t": "2026-12-03T12:23:30Z",
+   "typ": "advancement",
+   "spieler": "Bommel723",
+   "text": "chunk loader:recipes - upgrade gold"
+  },
+  {
+   "t": "2026-12-03T12:23:30Z",
+   "typ": "advancement",
+   "spieler": "Bommel723",
+   "text": "chunk loader:recipes - chunk loader copper"
+  },
+  {
+   "t": "2026-12-03T12:23:30Z",
+   "typ": "advancement",
+   "spieler": "Bommel723",
+   "text": "chunk loader:recipes - upgrade iron"
+  },
+  {
+   "t": "2026-12-03T12:22:51Z",
+   "typ": "tod",
+   "spieler": "BobBobinson007",
+   "text": "was slain by Wemmbuuufaker using [Calamity]"
+  },
+  {
+   "t": "2026-12-03T12:22:51Z",
+   "typ": "kill",
+   "spieler": "Wemmbuuufaker",
+   "text": "hat BobBobinson007 erledigt (was slain by Wemmbuuufaker using [Calamity])"
+  },
+  {
+   "t": "2026-12-03T12:11:47Z",
+   "typ": "tod",
+   "spieler": "Wemmbuuufaker",
+   "text": "was slain by [SC] BobBobinson007"
+  },
+  {
+   "t": "2026-12-03T12:11:17Z",
+   "typ": "tod",
+   "spieler": "BobBobinson007",
+   "text": "was slain by Wemmbuuufaker using [Calamity]"
+  },
+  {
+   "t": "2026-12-03T12:11:17Z",
+   "typ": "kill",
+   "spieler": "Wemmbuuufaker",
+   "text": "hat BobBobinson007 erledigt (was slain by Wemmbuuufaker using [Calamity])"
+  },
+  {
+   "t": "2026-12-03T12:06:38Z",
+   "typ": "tod",
+   "spieler": "Wemmbuuufaker",
+   "text": "was slain by [SC] ZickZackBoss"
+  },
+  {
+   "t": "2026-12-03T12:04:43Z",
+   "typ": "advancement",
+   "spieler": "ZickZackBoss",
+   "text": "chunk loader:recipes - chunk loader iron"
+  },
+  {
+   "t": "2026-12-03T12:04:43Z",
+   "typ": "advancement",
+   "spieler": "ZickZackBoss",
+   "text": "chunk loader:recipes - upgrade netherite"
+  },
+  {
+   "t": "2026-12-03T12:04:43Z",
+   "typ": "advancement",
+   "spieler": "ZickZackBoss",
+   "text": "chunk loader:recipes - chunk loader diamond"
+  },
+  {
+   "t": "2026-12-03T12:04:43Z",
+   "typ": "advancement",
+   "spieler": "ZickZackBoss",
+   "text": "chunk loader:recipes - upgrade diamond"
+  },
+  {
+   "t": "2026-12-03T12:04:43Z",
+   "typ": "advancement",
+   "spieler": "ZickZackBoss",
+   "text": "chunk loader:recipes - chunk checker"
+  },
+  {
+   "t": "2026-12-03T12:04:43Z",
+   "typ": "advancement",
+   "spieler": "ZickZackBoss",
+   "text": "chunk loader:recipes - chunk loader netherite"
+  },
+  {
+   "t": "2026-12-03T12:04:43Z",
+   "typ": "advancement",
+   "spieler": "ZickZackBoss",
+   "text": "chunk loader:recipes - chunk loader gold"
+  },
+  {
+   "t": "2026-12-03T12:04:43Z",
+   "typ": "advancement",
+   "spieler": "ZickZackBoss",
+   "text": "chunk loader:recipes - upgrade gold"
+  },
+  {
+   "t": "2026-12-03T12:04:43Z",
+   "typ": "advancement",
+   "spieler": "ZickZackBoss",
+   "text": "chunk loader:recipes - chunk loader copper"
+  },
+  {
+   "t": "2026-12-03T12:04:43Z",
+   "typ": "advancement",
+   "spieler": "ZickZackBoss",
+   "text": "chunk loader:recipes - upgrade iron"
+  },
+  {
+   "t": "2026-12-03T12:04:33Z",
+   "typ": "advancement",
+   "spieler": "King313131",
+   "text": "chunk loader:recipes - upgrade netherite"
+  },
+  {
+   "t": "2026-12-03T12:04:33Z",
+   "typ": "advancement",
+   "spieler": "King313131",
+   "text": "chunk loader:recipes - upgrade diamond"
+  },
+  {
+   "t": "2026-12-03T12:04:33Z",
+   "typ": "advancement",
+   "spieler": "King313131",
+   "text": "chunk loader:recipes - upgrade iron"
+  },
+  {
+   "t": "2026-12-03T12:04:16Z",
+   "typ": "advancement",
+   "spieler": "BobBobinson007",
+   "text": "chunk loader:recipes - chunk loader iron"
+  },
+  {
+   "t": "2026-12-03T12:04:16Z",
+   "typ": "advancement",
+   "spieler": "BobBobinson007",
+   "text": "chunk loader:recipes - upgrade iron"
+  },
+  {
+   "t": "2026-12-03T12:01:26Z",
+   "typ": "tod",
+   "spieler": "Wemmbuuufaker",
+   "text": "was slain by [SC] ZickZackBoss"
   },
   {
    "t": "2026-12-03T11:59:14Z",
@@ -4141,198 +4333,6 @@
    "typ": "tod",
    "spieler": "Qmatteo",
    "text": "fell from a high place"
-  },
-  {
-   "t": "2026-11-29T17:07:57Z",
-   "typ": "tod",
-   "spieler": "Qmatteo",
-   "text": "experienced kinetic energy"
-  },
-  {
-   "t": "2026-11-29T17:06:57Z",
-   "typ": "tod",
-   "spieler": "BobBobinson007",
-   "text": "was doomed to fall"
-  },
-  {
-   "t": "2026-11-29T17:06:18Z",
-   "typ": "tod",
-   "spieler": "Qmatteo",
-   "text": "fell from a high place"
-  },
-  {
-   "t": "2026-11-29T17:04:03Z",
-   "typ": "tod",
-   "spieler": "BobBobinson007",
-   "text": "was slain by Wemmbuuufaker using [ZA WARUDO]"
-  },
-  {
-   "t": "2026-11-29T17:04:03Z",
-   "typ": "kill",
-   "spieler": "Wemmbuuufaker",
-   "text": "hat BobBobinson007 erledigt (was slain by Wemmbuuufaker using [ZA WARUDO])"
-  },
-  {
-   "t": "2026-11-29T17:03:47Z",
-   "typ": "tod",
-   "spieler": "Qmatteo",
-   "text": "experienced kinetic energy"
-  },
-  {
-   "t": "2026-11-29T17:03:17Z",
-   "typ": "tod",
-   "spieler": "BobBobinson007",
-   "text": "experienced kinetic energy while trying to escape Wemmbuuufaker"
-  },
-  {
-   "t": "2026-11-29T16:52:47Z",
-   "typ": "advancement",
-   "spieler": "Manumel12",
-   "text": "adventure - who needs rockets"
-  },
-  {
-   "t": "2026-11-29T16:52:04Z",
-   "typ": "advancement",
-   "spieler": "Manumel12",
-   "text": "adventure - revaulting"
-  },
-  {
-   "t": "2026-11-29T16:50:56Z",
-   "typ": "tod",
-   "spieler": "Qmatteo",
-   "text": "drowned"
-  },
-  {
-   "t": "2026-11-29T16:47:01Z",
-   "typ": "tod",
-   "spieler": "Qmatteo",
-   "text": "was slain by [SC] ZickZackBoss"
-  },
-  {
-   "t": "2026-11-29T16:46:25Z",
-   "typ": "tod",
-   "spieler": "Qmatteo",
-   "text": "was slain by Wemmbuuufaker using [Made In Heaven]"
-  },
-  {
-   "t": "2026-11-29T16:46:25Z",
-   "typ": "kill",
-   "spieler": "Wemmbuuufaker",
-   "text": "hat Qmatteo erledigt (was slain by Wemmbuuufaker using [Made In Heaven])"
-  },
-  {
-   "t": "2026-11-29T16:46:01Z",
-   "typ": "tod",
-   "spieler": "Qmatteo",
-   "text": "experienced kinetic energy"
-  },
-  {
-   "t": "2026-11-29T16:43:23Z",
-   "typ": "tod",
-   "spieler": "Jaki_03",
-   "text": "was smashed by [SC] ZickZackBoss"
-  },
-  {
-   "t": "2026-11-29T16:40:37Z",
-   "typ": "tod",
-   "spieler": "Qmatteo",
-   "text": "drowned"
-  },
-  {
-   "t": "2026-11-29T16:31:49Z",
-   "typ": "tod",
-   "spieler": "Qmatteo",
-   "text": "was shot by [SC] BobBobinson007"
-  },
-  {
-   "t": "2026-11-29T16:29:50Z",
-   "typ": "tod",
-   "spieler": "Qmatteo",
-   "text": "drowned"
-  },
-  {
-   "t": "2026-11-29T16:17:51Z",
-   "typ": "advancement",
-   "spieler": "BobBobinson007",
-   "text": "adventure - ol betsy"
-  },
-  {
-   "t": "2026-11-29T16:17:21Z",
-   "typ": "advancement",
-   "spieler": "Wemmbuuufaker",
-   "text": "adventure - ol betsy"
-  },
-  {
-   "t": "2026-11-29T14:21:57Z",
-   "typ": "tod",
-   "spieler": "Qmatteo",
-   "text": "experienced kinetic energy"
-  },
-  {
-   "t": "2026-11-29T14:11:31Z",
-   "typ": "tod",
-   "spieler": "Qmatteo",
-   "text": "drowned"
-  },
-  {
-   "t": "2026-11-29T14:09:32Z",
-   "typ": "tod",
-   "spieler": "Qmatteo",
-   "text": "drowned"
-  },
-  {
-   "t": "2026-11-29T14:02:50Z",
-   "typ": "advancement",
-   "spieler": "BooklyTooCozy",
-   "text": "adventure - who needs rockets"
-  },
-  {
-   "t": "2026-11-29T13:59:23Z",
-   "typ": "tod",
-   "spieler": "BooklyTooCozy",
-   "text": "was slain by Enderman"
-  },
-  {
-   "t": "2026-11-29T13:58:07Z",
-   "typ": "advancement",
-   "spieler": "BooklyTooCozy",
-   "text": "story - deflect arrow"
-  },
-  {
-   "t": "2026-11-29T13:53:49Z",
-   "typ": "advancement",
-   "spieler": "BooklyTooCozy",
-   "text": "adventure - shoot arrow"
-  },
-  {
-   "t": "2026-11-29T13:51:41Z",
-   "typ": "tod",
-   "spieler": "BooklyTooCozy",
-   "text": "was slain by [SC] BobBobinson007"
-  },
-  {
-   "t": "2026-11-29T13:50:54Z",
-   "typ": "tod",
-   "spieler": "Qmatteo",
-   "text": "drowned"
-  },
-  {
-   "t": "2026-11-29T13:46:32Z",
-   "typ": "tod",
-   "spieler": "Qmatteo",
-   "text": "drowned"
-  },
-  {
-   "t": "2026-11-29T13:39:42Z",
-   "typ": "tod",
-   "spieler": "Qmatteo",
-   "text": "was slain by Drowned"
-  },
-  {
-   "t": "2026-11-29T13:32:06Z",
-   "typ": "advancement",
-   "spieler": "BobBobinson007",
-   "text": "adventure - honey block slide"
   }
  ],
  "server": {
@@ -4340,6 +4340,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 8.4,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-03 12:00 UTC"
+  "wann": "2026-12-03 12:30 UTC"
  }
 }
