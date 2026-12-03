@@ -1,30 +1,30 @@
 {
- "aktualisiert": "2026-12-03 13:30 UTC",
+ "aktualisiert": "2026-12-03 14:00 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
    "name": "BobBobinson007",
    "stats": {
-    "playtime_h": 380.2,
+    "playtime_h": 380.4,
     "deaths": 171,
     "mob_kills": 56076,
-    "distance_km": 3085.3,
-    "mined": 193299,
+    "distance_km": 3086.8,
+    "mined": 193330,
     "crafted": 168511,
     "distanz": {
-     "fuss": 813.4,
-     "elytra": 2228.6,
+     "fuss": 814.0,
+     "elytra": 2229.5,
      "schwimmen": 29.2,
      "boot": 11.8,
      "minecart": 1.8,
      "pferd": 0.5
     },
-    "jumps": 233692,
-    "damage_taken": 378910,
+    "jumps": 233935,
+    "damage_taken": 378971,
     "damage_dealt": 1180380,
     "fish_caught": 129,
     "enchanted": 0,
-    "drops": 9227,
+    "drops": 9228,
     "trades": 0,
     "totems": 0,
     "player_kills": 50,
@@ -318,25 +318,25 @@
   {
    "name": "Wemmbuuufaker",
    "stats": {
-    "playtime_h": 112.8,
+    "playtime_h": 113.3,
     "deaths": 64,
-    "mob_kills": 13577,
-    "distance_km": 1477.4,
-    "mined": 45098,
-    "crafted": 44448,
+    "mob_kills": 13582,
+    "distance_km": 1482.3,
+    "mined": 45126,
+    "crafted": 44517,
     "distanz": {
-     "fuss": 362.1,
-     "elytra": 1105.2,
+     "fuss": 363.9,
+     "elytra": 1108.3,
      "schwimmen": 7.5,
      "boot": 2.2,
      "minecart": 0.4
     },
-    "jumps": 79523,
-    "damage_taken": 241187,
-    "damage_dealt": 754645,
+    "jumps": 79994,
+    "damage_taken": 241520,
+    "damage_dealt": 756334,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 4581,
+    "drops": 4589,
     "trades": 0,
     "totems": 0,
     "player_kills": 119,
@@ -382,7 +382,7 @@
      ],
      [
       "grass block",
-      5250
+      5251
      ],
      [
       "deepslate",
@@ -412,7 +412,7 @@
      ],
      [
       "stick",
-      3334
+      3390
      ],
      [
       "gold nugget",
@@ -848,18 +848,18 @@
   {
    "name": "Manumel12",
    "stats": {
-    "playtime_h": 28.0,
+    "playtime_h": 28.1,
     "deaths": 8,
     "mob_kills": 11709,
-    "distance_km": 359.8,
-    "mined": 31659,
+    "distance_km": 360.7,
+    "mined": 31660,
     "crafted": 28771,
     "distanz": {
-     "fuss": 91.4,
-     "elytra": 263.5,
+     "fuss": 91.7,
+     "elytra": 264.0,
      "schwimmen": 5.0
     },
-    "jumps": 15594,
+    "jumps": 15607,
     "damage_taken": 50777,
     "damage_dealt": 168165,
     "fish_caught": 0,
@@ -936,25 +936,25 @@
   {
    "name": "Hagen13juhhuh",
    "stats": {
-    "playtime_h": 27.4,
+    "playtime_h": 27.9,
     "deaths": 114,
-    "mob_kills": 990,
-    "distance_km": 249.6,
-    "mined": 12031,
-    "crafted": 18013,
+    "mob_kills": 1069,
+    "distance_km": 261.3,
+    "mined": 12034,
+    "crafted": 18480,
     "distanz": {
-     "fuss": 83.5,
-     "elytra": 165.5,
+     "fuss": 84.8,
+     "elytra": 175.9,
      "schwimmen": 0.0,
      "boot": 0.1,
      "minecart": 0.5
     },
-    "jumps": 12184,
-    "damage_taken": 50536,
-    "damage_dealt": 37884,
+    "jumps": 12313,
+    "damage_taken": 50773,
+    "damage_dealt": 38699,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 217,
+    "drops": 222,
     "trades": 0,
     "totems": 0,
     "player_kills": 3,
@@ -1010,7 +1010,7 @@
     "top_crafted": [
      [
       "paper",
-      11880
+      12326
      ],
      [
       "oak planks",
@@ -1022,7 +1022,7 @@
      ],
      [
       "emerald",
-      503
+      521
      ],
      [
       "stone brick slab",
@@ -1038,26 +1038,26 @@
   {
    "name": "King313131",
    "stats": {
-    "playtime_h": 23.7,
+    "playtime_h": 24.2,
     "deaths": 91,
-    "mob_kills": 5005,
-    "distance_km": 276.8,
-    "mined": 4426,
-    "crafted": 8325,
+    "mob_kills": 5087,
+    "distance_km": 284.1,
+    "mined": 4431,
+    "crafted": 8454,
     "distanz": {
-     "fuss": 71.2,
-     "elytra": 191.2,
+     "fuss": 73.1,
+     "elytra": 196.6,
      "schwimmen": 8.4,
      "boot": 3.1,
      "minecart": 2.6,
      "pferd": 0.1
     },
-    "jumps": 32512,
-    "damage_taken": 61389,
-    "damage_dealt": 148880,
+    "jumps": 32948,
+    "damage_taken": 61810,
+    "damage_dealt": 150745,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 719,
+    "drops": 724,
     "trades": 0,
     "totems": 0,
     "player_kills": 24,
@@ -1133,7 +1133,7 @@
      ],
      [
       "emerald",
-      458
+      566
      ],
      [
       "oak slab",
@@ -2452,22 +2452,23 @@
   {
    "name": "2_Much_Marloo",
    "stats": {
-    "playtime_h": 0.3,
+    "playtime_h": 0.7,
     "deaths": 1,
-    "mob_kills": 3,
-    "distance_km": 1.5,
-    "mined": 132,
-    "crafted": 76,
+    "mob_kills": 78,
+    "distance_km": 7.1,
+    "mined": 216,
+    "crafted": 147,
     "distanz": {
-     "fuss": 1.4,
+     "fuss": 2.8,
+     "elytra": 4.1,
      "schwimmen": 0.1
     },
-    "jumps": 458,
-    "damage_taken": 460,
-    "damage_dealt": 589,
+    "jumps": 971,
+    "damage_taken": 729,
+    "damage_dealt": 2083,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 0,
+    "drops": 3,
     "trades": 0,
     "totems": 0,
     "player_kills": 0,
@@ -2480,12 +2481,20 @@
     ],
     "top_mined": [
      [
+      "stone",
+      84
+     ],
+     [
       "jungle log",
       54
      ],
      [
-      "stone",
-      47
+      "deepslate iron ore",
+      17
+     ],
+     [
+      "iron ore",
+      15
      ],
      [
       "grass block",
@@ -2494,24 +2503,24 @@
      [
       "melon",
       6
-     ],
-     [
-      "dirt",
-      5
-     ],
-     [
-      "vine",
-      5
      ]
     ],
     "top_crafted": [
      [
       "jungle planks",
-      64
+      128
      ],
      [
       "stick",
       8
+     ],
+     [
+      "iron ingot",
+      5
+     ],
+     [
+      "furnace",
+      1
      ],
      [
       "wooden pickaxe",
@@ -2519,14 +2528,6 @@
      ],
      [
       "stone axe",
-      1
-     ],
-     [
-      "stone pickaxe",
-      1
-     ],
-     [
-      "crafting table",
       1
      ]
     ]
@@ -2539,6 +2540,108 @@
    "typ": "tod",
    "spieler": "BooklyTooCozy",
    "text": "was slain by Enderman"
+  },
+  {
+   "t": "2026-12-03T13:57:16Z",
+   "typ": "advancement",
+   "spieler": "2_Much_Marloo",
+   "text": "story - mine diamond"
+  },
+  {
+   "t": "2026-12-03T13:56:58Z",
+   "typ": "advancement",
+   "spieler": "Wemmbuuufaker",
+   "text": "chunk loader:recipes - chunk loader iron"
+  },
+  {
+   "t": "2026-12-03T13:56:58Z",
+   "typ": "advancement",
+   "spieler": "Wemmbuuufaker",
+   "text": "chunk loader:recipes - upgrade netherite"
+  },
+  {
+   "t": "2026-12-03T13:56:58Z",
+   "typ": "advancement",
+   "spieler": "Wemmbuuufaker",
+   "text": "chunk loader:recipes - chunk loader diamond"
+  },
+  {
+   "t": "2026-12-03T13:56:58Z",
+   "typ": "advancement",
+   "spieler": "Wemmbuuufaker",
+   "text": "chunk loader:recipes - upgrade diamond"
+  },
+  {
+   "t": "2026-12-03T13:56:58Z",
+   "typ": "advancement",
+   "spieler": "Wemmbuuufaker",
+   "text": "chunk loader:recipes - chunk checker"
+  },
+  {
+   "t": "2026-12-03T13:56:58Z",
+   "typ": "advancement",
+   "spieler": "Wemmbuuufaker",
+   "text": "chunk loader:recipes - chunk loader netherite"
+  },
+  {
+   "t": "2026-12-03T13:56:58Z",
+   "typ": "advancement",
+   "spieler": "Wemmbuuufaker",
+   "text": "chunk loader:recipes - chunk loader gold"
+  },
+  {
+   "t": "2026-12-03T13:56:58Z",
+   "typ": "advancement",
+   "spieler": "Wemmbuuufaker",
+   "text": "chunk loader:recipes - upgrade gold"
+  },
+  {
+   "t": "2026-12-03T13:56:58Z",
+   "typ": "advancement",
+   "spieler": "Wemmbuuufaker",
+   "text": "chunk loader:recipes - chunk loader copper"
+  },
+  {
+   "t": "2026-12-03T13:56:58Z",
+   "typ": "advancement",
+   "spieler": "Wemmbuuufaker",
+   "text": "chunk loader:recipes - upgrade iron"
+  },
+  {
+   "t": "2026-12-03T13:54:00Z",
+   "typ": "advancement",
+   "spieler": "2_Much_Marloo",
+   "text": "story - iron tools"
+  },
+  {
+   "t": "2026-12-03T13:53:54Z",
+   "typ": "advancement",
+   "spieler": "2_Much_Marloo",
+   "text": "story - smelt iron"
+  },
+  {
+   "t": "2026-12-03T13:40:08Z",
+   "typ": "advancement",
+   "spieler": "2_Much_Marloo",
+   "text": "end - elytra"
+  },
+  {
+   "t": "2026-12-03T13:32:09Z",
+   "typ": "advancement",
+   "spieler": "Hagen13juhhuh",
+   "text": "chunk loader:recipes - upgrade netherite"
+  },
+  {
+   "t": "2026-12-03T13:32:09Z",
+   "typ": "advancement",
+   "spieler": "Hagen13juhhuh",
+   "text": "chunk loader:recipes - upgrade diamond"
+  },
+  {
+   "t": "2026-12-03T13:32:09Z",
+   "typ": "advancement",
+   "spieler": "Hagen13juhhuh",
+   "text": "chunk loader:recipes - upgrade iron"
   },
   {
    "t": "2026-12-03T13:04:25Z",
@@ -4231,108 +4334,6 @@
    "typ": "kill",
    "spieler": "Devolos2358",
    "text": "hat Wemmbuuufaker erledigt (was blown up by Devolos2358)"
-  },
-  {
-   "t": "2026-11-29T18:36:36Z",
-   "typ": "tod",
-   "spieler": "Qmatteo",
-   "text": "drowned"
-  },
-  {
-   "t": "2026-11-29T18:31:38Z",
-   "typ": "advancement",
-   "spieler": "King313131",
-   "text": "adventure - totem of undying"
-  },
-  {
-   "t": "2026-11-29T18:30:13Z",
-   "typ": "advancement",
-   "spieler": "King313131",
-   "text": "husbandry - wax off"
-  },
-  {
-   "t": "2026-11-29T18:29:45Z",
-   "typ": "tod",
-   "spieler": "Wemmbuuufaker",
-   "text": "was slain by King313131"
-  },
-  {
-   "t": "2026-11-29T18:29:45Z",
-   "typ": "kill",
-   "spieler": "King313131",
-   "text": "hat Wemmbuuufaker erledigt (was slain by King313131)"
-  },
-  {
-   "t": "2026-11-29T18:29:17Z",
-   "typ": "tod",
-   "spieler": "Wemmbuuufaker",
-   "text": "was slain by [SC] Manumel12"
-  },
-  {
-   "t": "2026-11-29T18:29:01Z",
-   "typ": "tod",
-   "spieler": "Wemmbuuufaker",
-   "text": "was slain by [SC] ZickZackBoss"
-  },
-  {
-   "t": "2026-11-29T18:28:20Z",
-   "typ": "tod",
-   "spieler": "Qmatteo",
-   "text": "drowned"
-  },
-  {
-   "t": "2026-11-29T18:24:49Z",
-   "typ": "advancement",
-   "spieler": "King313131",
-   "text": "end - root"
-  },
-  {
-   "t": "2026-11-29T18:24:49Z",
-   "typ": "advancement",
-   "spieler": "King313131",
-   "text": "story - enter the end"
-  },
-  {
-   "t": "2026-11-29T18:24:35Z",
-   "typ": "advancement",
-   "spieler": "King313131",
-   "text": "story - follow ender eye"
-  },
-  {
-   "t": "2026-11-29T18:22:16Z",
-   "typ": "tod",
-   "spieler": "Qmatteo",
-   "text": "drowned"
-  },
-  {
-   "t": "2026-11-29T18:21:54Z",
-   "typ": "advancement",
-   "spieler": "King313131",
-   "text": "story - enter the nether"
-  },
-  {
-   "t": "2026-11-29T18:21:54Z",
-   "typ": "advancement",
-   "spieler": "King313131",
-   "text": "nether - root"
-  },
-  {
-   "t": "2026-11-29T18:01:41Z",
-   "typ": "advancement",
-   "spieler": "King313131",
-   "text": "adventure - avoid vibration"
-  },
-  {
-   "t": "2026-11-29T17:52:17Z",
-   "typ": "advancement",
-   "spieler": "King313131",
-   "text": "story - mine diamond"
-  },
-  {
-   "t": "2026-11-29T17:52:10Z",
-   "typ": "advancement",
-   "spieler": "King313131",
-   "text": "story - iron tools"
   }
  ],
  "server": {
@@ -4340,6 +4341,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 8.4,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-03 13:30 UTC"
+  "wann": "2026-12-03 14:00 UTC"
  }
 }
