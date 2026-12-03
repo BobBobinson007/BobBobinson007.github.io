@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-03 10:30 UTC",
+ "aktualisiert": "2026-12-03 11:00 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -1233,26 +1233,26 @@
   {
    "name": "King313131",
    "stats": {
-    "playtime_h": 21.8,
+    "playtime_h": 22.0,
     "deaths": 89,
-    "mob_kills": 4382,
-    "distance_km": 256.0,
-    "mined": 3766,
+    "mob_kills": 4385,
+    "distance_km": 256.5,
+    "mined": 3798,
     "crafted": 7392,
     "distanz": {
-     "fuss": 65.1,
+     "fuss": 65.6,
      "elytra": 177.3,
      "schwimmen": 7.7,
      "boot": 3.1,
      "minecart": 2.6,
      "pferd": 0.1
     },
-    "jumps": 29819,
-    "damage_taken": 59223,
-    "damage_dealt": 137815,
+    "jumps": 30101,
+    "damage_taken": 59258,
+    "damage_dealt": 138046,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 637,
+    "drops": 653,
     "trades": 0,
     "totems": 0,
     "player_kills": 24,
@@ -1298,7 +1298,7 @@
      ],
      [
       "dirt",
-      147
+      150
      ],
      [
       "deepslate diamond ore",
@@ -4340,6 +4340,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 8.4,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-03 10:30 UTC"
+  "wann": "2026-12-03 11:00 UTC"
  }
 }
