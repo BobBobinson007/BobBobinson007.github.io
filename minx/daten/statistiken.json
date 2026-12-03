@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-03 13:00 UTC",
+ "aktualisiert": "2026-12-03 13:30 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -318,25 +318,25 @@
   {
    "name": "Wemmbuuufaker",
    "stats": {
-    "playtime_h": 112.7,
+    "playtime_h": 112.8,
     "deaths": 64,
     "mob_kills": 13577,
-    "distance_km": 1476.4,
-    "mined": 45097,
+    "distance_km": 1477.4,
+    "mined": 45098,
     "crafted": 44448,
     "distanz": {
-     "fuss": 361.8,
-     "elytra": 1104.5,
+     "fuss": 362.1,
+     "elytra": 1105.2,
      "schwimmen": 7.5,
      "boot": 2.2,
      "minecart": 0.4
     },
-    "jumps": 79428,
-    "damage_taken": 241109,
-    "damage_dealt": 754558,
+    "jumps": 79523,
+    "damage_taken": 241187,
+    "damage_dealt": 754645,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 4579,
+    "drops": 4581,
     "trades": 0,
     "totems": 0,
     "player_kills": 119,
@@ -936,20 +936,20 @@
   {
    "name": "Hagen13juhhuh",
    "stats": {
-    "playtime_h": 27.3,
+    "playtime_h": 27.4,
     "deaths": 114,
     "mob_kills": 990,
-    "distance_km": 249.1,
+    "distance_km": 249.6,
     "mined": 12031,
     "crafted": 18013,
     "distanz": {
-     "fuss": 83.3,
-     "elytra": 165.2,
+     "fuss": 83.5,
+     "elytra": 165.5,
      "schwimmen": 0.0,
      "boot": 0.1,
      "minecart": 0.5
     },
-    "jumps": 12175,
+    "jumps": 12184,
     "damage_taken": 50536,
     "damage_dealt": 37884,
     "fish_caught": 0,
@@ -1038,26 +1038,26 @@
   {
    "name": "King313131",
    "stats": {
-    "playtime_h": 23.2,
-    "deaths": 89,
-    "mob_kills": 4988,
-    "distance_km": 270.6,
-    "mined": 4295,
-    "crafted": 8208,
+    "playtime_h": 23.7,
+    "deaths": 91,
+    "mob_kills": 5005,
+    "distance_km": 276.8,
+    "mined": 4426,
+    "crafted": 8325,
     "distanz": {
-     "fuss": 69.5,
-     "elytra": 187.1,
-     "schwimmen": 8.1,
+     "fuss": 71.2,
+     "elytra": 191.2,
+     "schwimmen": 8.4,
      "boot": 3.1,
      "minecart": 2.6,
      "pferd": 0.1
     },
-    "jumps": 31998,
-    "damage_taken": 60455,
-    "damage_dealt": 146067,
+    "jumps": 32512,
+    "damage_taken": 61389,
+    "damage_dealt": 148880,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 703,
+    "drops": 719,
     "trades": 0,
     "totems": 0,
     "player_kills": 24,
@@ -1077,37 +1077,37 @@
      ],
      [
       "skeleton",
+      2
+     ],
+     [
+      "creeper",
       1
      ],
      [
       "spider",
-      1
-     ],
-     [
-      "husk",
       1
      ]
     ],
     "top_mined": [
      [
       "deepslate",
-      1030
+      1032
      ],
      [
       "stone",
-      859
+      900
      ],
      [
       "deepslate diamond ore",
-      186
+      193
      ],
      [
       "andesite",
-      164
+      171
      ],
      [
       "dirt",
-      150
+      155
      ],
      [
       "sand",
@@ -1125,11 +1125,11 @@
      ],
      [
       "oak planks",
-      776
+      796
      ],
      [
       "stick",
-      560
+      572
      ],
      [
       "emerald",
@@ -2462,8 +2462,8 @@
      "fuss": 1.4,
      "schwimmen": 0.1
     },
-    "jumps": 443,
-    "damage_taken": 420,
+    "jumps": 458,
+    "damage_taken": 460,
     "damage_dealt": 589,
     "fish_caught": 0,
     "enchanted": 0,
@@ -2539,6 +2539,18 @@
    "typ": "tod",
    "spieler": "BooklyTooCozy",
    "text": "was slain by Enderman"
+  },
+  {
+   "t": "2026-12-03T13:04:25Z",
+   "typ": "tod",
+   "spieler": "King313131",
+   "text": "was shot by Skeleton"
+  },
+  {
+   "t": "2026-12-03T13:00:55Z",
+   "typ": "tod",
+   "spieler": "King313131",
+   "text": "was blown up by Creeper"
   },
   {
    "t": "2026-12-03T12:56:07Z",
@@ -4321,18 +4333,6 @@
    "typ": "advancement",
    "spieler": "King313131",
    "text": "story - iron tools"
-  },
-  {
-   "t": "2026-11-29T17:50:34Z",
-   "typ": "tod",
-   "spieler": "Jaki_03",
-   "text": "experienced kinetic energy"
-  },
-  {
-   "t": "2026-11-29T17:45:57Z",
-   "typ": "advancement",
-   "spieler": "King313131",
-   "text": "adventure - kill a mob"
   }
  ],
  "server": {
@@ -4340,6 +4340,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 8.4,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-03 13:00 UTC"
+  "wann": "2026-12-03 13:30 UTC"
  }
 }
