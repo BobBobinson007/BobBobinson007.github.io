@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-03 20:30 UTC",
+ "aktualisiert": "2026-12-03 21:00 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -1038,23 +1038,23 @@
   {
    "name": "King313131",
    "stats": {
-    "playtime_h": 27.2,
-    "deaths": 96,
-    "mob_kills": 6124,
-    "distance_km": 345.0,
-    "mined": 5926,
-    "crafted": 9278,
+    "playtime_h": 27.7,
+    "deaths": 97,
+    "mob_kills": 6165,
+    "distance_km": 359.9,
+    "mined": 5963,
+    "crafted": 9287,
     "distanz": {
-     "fuss": 81.6,
-     "elytra": 248.5,
+     "fuss": 83.0,
+     "elytra": 262.0,
      "schwimmen": 8.9,
      "boot": 3.1,
      "minecart": 2.6,
      "pferd": 0.1
     },
-    "jumps": 35586,
-    "damage_taken": 68853,
-    "damage_dealt": 177663,
+    "jumps": 36127,
+    "damage_taken": 70757,
+    "damage_dealt": 185825,
     "fish_caught": 0,
     "enchanted": 0,
     "drops": 782,
@@ -1080,18 +1080,18 @@
       2
      ],
      [
-      "creeper",
+      "piglin brute",
       1
      ],
      [
-      "spider",
+      "creeper",
       1
      ]
     ],
     "top_mined": [
      [
       "netherrack",
-      1155
+      1158
      ],
      [
       "deepslate",
@@ -1106,12 +1106,12 @@
       193
      ],
      [
-      "andesite",
-      171
+      "polished blackstone bricks",
+      173
      ],
      [
-      "dirt",
-      162
+      "andesite",
+      171
      ]
     ],
     "top_crafted": [
@@ -2540,6 +2540,18 @@
    "typ": "tod",
    "spieler": "BooklyTooCozy",
    "text": "was slain by Enderman"
+  },
+  {
+   "t": "2026-12-03T20:53:33Z",
+   "typ": "tod",
+   "spieler": "King313131",
+   "text": "was slain by Piglin Brute"
+  },
+  {
+   "t": "2026-12-03T20:42:15Z",
+   "typ": "advancement",
+   "spieler": "King313131",
+   "text": "nether - obtain ancient debris"
   },
   {
    "t": "2026-12-03T19:54:37Z",
@@ -4322,25 +4334,13 @@
    "typ": "advancement",
    "spieler": "Manumel12",
    "text": "story - cure zombie villager"
-  },
-  {
-   "t": "2026-11-30T15:10:06Z",
-   "typ": "advancement",
-   "spieler": "Manumel12",
-   "text": "story - upgrade tools"
-  },
-  {
-   "t": "2026-11-30T15:02:42Z",
-   "typ": "advancement",
-   "spieler": "Manumel12",
-   "text": "nether - brew potion"
   }
  ],
  "server": {
   "cpu": "Intel Core i5-8500T CPU @ 2.10GHz",
   "ram_gb": 6.8,
-  "welt_aktuell_gb": 8.4,
+  "welt_aktuell_gb": 8.5,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-03 20:30 UTC"
+  "wann": "2026-12-03 21:00 UTC"
  }
 }
