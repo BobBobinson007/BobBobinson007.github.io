@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-03 16:00 UTC",
+ "aktualisiert": "2026-12-03 16:30 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -1038,26 +1038,26 @@
   {
    "name": "King313131",
    "stats": {
-    "playtime_h": 25.1,
+    "playtime_h": 25.6,
     "deaths": 95,
-    "mob_kills": 5790,
-    "distance_km": 298.4,
-    "mined": 5347,
-    "crafted": 8454,
+    "mob_kills": 5825,
+    "distance_km": 309.0,
+    "mined": 5441,
+    "crafted": 8460,
     "distanz": {
-     "fuss": 75.7,
-     "elytra": 208.0,
+     "fuss": 77.6,
+     "elytra": 216.8,
      "schwimmen": 8.7,
      "boot": 3.1,
      "minecart": 2.6,
      "pferd": 0.1
     },
-    "jumps": 33737,
-    "damage_taken": 64473,
-    "damage_dealt": 155953,
+    "jumps": 34293,
+    "damage_taken": 65615,
+    "damage_dealt": 163694,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 744,
+    "drops": 753,
     "trades": 0,
     "totems": 0,
     "player_kills": 24,
@@ -1099,7 +1099,7 @@
      ],
      [
       "netherrack",
-      892
+      893
      ],
      [
       "deepslate diamond ore",
@@ -1117,7 +1117,7 @@
     "top_crafted": [
      [
       "firework rocket",
-      2335
+      2341
      ],
      [
       "paper",
@@ -2540,6 +2540,18 @@
    "typ": "tod",
    "spieler": "BooklyTooCozy",
    "text": "was slain by Enderman"
+  },
+  {
+   "t": "2026-12-03T16:11:16Z",
+   "typ": "advancement",
+   "spieler": "King313131",
+   "text": "nether - loot bastion"
+  },
+  {
+   "t": "2026-12-03T15:58:36Z",
+   "typ": "advancement",
+   "spieler": "King313131",
+   "text": "nether - obtain blaze rod"
   },
   {
    "t": "2026-12-03T15:56:18Z",
@@ -4322,18 +4334,6 @@
    "typ": "tod",
    "spieler": "Qmatteo",
    "text": "fell from a high place"
-  },
-  {
-   "t": "2026-11-29T19:21:30Z",
-   "typ": "tod",
-   "spieler": "Devolos2358",
-   "text": "was slain by Wemmbuuufaker using [Made In Heaven]"
-  },
-  {
-   "t": "2026-11-29T19:21:30Z",
-   "typ": "kill",
-   "spieler": "Wemmbuuufaker",
-   "text": "hat Devolos2358 erledigt (was slain by Wemmbuuufaker using [Made In Heaven])"
   }
  ],
  "server": {
@@ -4341,6 +4341,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 8.4,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-03 16:00 UTC"
+  "wann": "2026-12-03 16:30 UTC"
  }
 }
