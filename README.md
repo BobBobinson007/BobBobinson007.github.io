@@ -1,15 +1,26 @@
-# Bob Bobinson – GitHub Pages
+# minx – Vanilla Survival Server
 
-Persönliche Website unter https://bobbobinson007.github.io
+Interaktive Server-Seite: https://bobbobinson007.github.io/
 
-## Inhalte
+Inhalt:
 
-- **Bobs Log** – ein tägliches Blog über Technik, Open Source, Netzwerktechnik und Nerd-Wissen. Erscheint täglich und ist auch als RSS-Feed verfügbar: https://bobbobinson007.github.io/feed.xml
-- **/agent** – Unterseite zur Server-Automatisierung
-- **/ctf** – Dokumentation von Capture-The-Flag-Aufgaben und deren Lösungen
-- **/weinachten** – kleine Sonderseite zur Weihnachtszeit
-- **/minx** – [minx – Vanilla Survival Server](https://bobbobinson007.github.io/minx/): Spielerstatistiken (aktuelle + alte Welt, automatisch exportiert), Bildergalerie, Serverregeln und Server-IP mit Live-Status
+- **Beitreten** – Einrichtungs-Guide als **Overlay-Wizard** (wie das Spieler-
+  Dashboard): poppt bei „Kopieren“ neben der IP auf (auch per Nav-Link),
+  „Weiter“ führt Schritt für Schritt: Discord & Whitelist → Version
+  (**26.2 empfohlen**, alle Versionen 1.8–26.3 möglich) → **Simple Voice
+  Chat** (empfohlen) → Server beitreten. Keine Mods nötig.
+- **Statistiken** – Spielerstatistiken aus aktueller und alter Welt,
+  automatisch pro Spieler zusammengeführt. Jeder Spieler bekommt automatisch
+  ein persönliches Dashboard: Skin, Kennzahlen, Distanz-Aufschlüsselung,
+  Lieblingsblöcke/-Items und Fakten. Animiert, mobil-optimiert, per Link teilbar.
+- **Gebäude** – Bildergalerie. Bilder in `galerie/` legen und in
+  `daten/galerie.json` eintragen, sie erscheinen automatisch auf der Seite.
+- **Regeln** – die Serverregeln.
+- **Server-IP** – `minxserver.duckdns.org`, mit Live-Status (online/offline,
+  Spielerzahl) und Online-Badge ganz oben im Header (Hover zeigt, wer online ist).
 
-## Technik
+## Daten
 
-Die Seite ist eine reine statische Website auf Basis von GitHub Pages. Der RSS-Feed wird bei jedem Push automatisch per GitHub Action erzeugt und deployed. Keine Datenbank, kein Tracking, keine externen Skripte.
+Die JSON-Dateien in `daten/` werden vom Exporter auf dem Server erzeugt
+(`/home/ansible/Tools/scripts/minx_page_export.py`) und automatisch gepusht.
+Nur freigegebene Felder, keine Koordinaten, keine IPs. Details: SCHNITTSTELLE.md.

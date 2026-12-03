@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /archiv/
+
+Sitemap: https://bobbobinson007.github.io/sitemap.xml
