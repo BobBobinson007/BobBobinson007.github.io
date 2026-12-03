@@ -1,27 +1,27 @@
 {
- "aktualisiert": "2026-12-03 19:30 UTC",
+ "aktualisiert": "2026-12-03 20:00 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
    "name": "BobBobinson007",
    "stats": {
-    "playtime_h": 381.4,
+    "playtime_h": 381.7,
     "deaths": 176,
-    "mob_kills": 56077,
-    "distance_km": 3100.6,
+    "mob_kills": 56247,
+    "distance_km": 3106.3,
     "mined": 193434,
     "crafted": 168511,
     "distanz": {
-     "fuss": 816.9,
-     "elytra": 2240.1,
-     "schwimmen": 29.5,
+     "fuss": 817.4,
+     "elytra": 2244.9,
+     "schwimmen": 29.9,
      "boot": 11.8,
      "minecart": 1.8,
      "pferd": 0.5
     },
-    "jumps": 235290,
-    "damage_taken": 382196,
-    "damage_dealt": 1180795,
+    "jumps": 235525,
+    "damage_taken": 382442,
+    "damage_dealt": 1181194,
     "fish_caught": 129,
     "enchanted": 0,
     "drops": 9239,
@@ -112,23 +112,23 @@
   {
    "name": "ZickZackBoss",
    "stats": {
-    "playtime_h": 340.7,
+    "playtime_h": 340.9,
     "deaths": 55,
-    "mob_kills": 12105,
-    "distance_km": 2196.4,
-    "mined": 82062,
+    "mob_kills": 12112,
+    "distance_km": 2200.6,
+    "mined": 82063,
     "crafted": 43754,
     "distanz": {
-     "fuss": 463.1,
-     "elytra": 1671.2,
+     "fuss": 463.5,
+     "elytra": 1674.9,
      "schwimmen": 59.6,
      "boot": 0.4,
      "minecart": 2.1,
      "pferd": 0.0
     },
-    "jumps": 174118,
-    "damage_taken": 165428,
-    "damage_dealt": 740630,
+    "jumps": 174314,
+    "damage_taken": 165733,
+    "damage_dealt": 741975,
     "fish_caught": 0,
     "enchanted": 0,
     "drops": 5626,
@@ -185,7 +185,7 @@
      ],
      [
       "short grass",
-      3013
+      3014
      ]
     ],
     "top_crafted": [
@@ -636,25 +636,25 @@
   {
    "name": "Jaki_03",
    "stats": {
-    "playtime_h": 35.5,
+    "playtime_h": 35.6,
     "deaths": 29,
-    "mob_kills": 332,
-    "distance_km": 385.4,
-    "mined": 9433,
-    "crafted": 7908,
+    "mob_kills": 333,
+    "distance_km": 386.1,
+    "mined": 9448,
+    "crafted": 8276,
     "distanz": {
-     "fuss": 154.1,
-     "elytra": 220.9,
+     "fuss": 154.8,
+     "elytra": 221.0,
      "schwimmen": 0.8,
      "boot": 3.1,
      "minecart": 6.5
     },
-    "jumps": 17597,
-    "damage_taken": 27740,
-    "damage_dealt": 61188,
+    "jumps": 17644,
+    "damage_taken": 27798,
+    "damage_dealt": 61339,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 581,
+    "drops": 583,
     "trades": 0,
     "totems": 0,
     "player_kills": 0,
@@ -713,12 +713,12 @@
     ],
     "top_crafted": [
      [
-      "stone bricks",
-      1612
+      "acacia planks",
+      1864
      ],
      [
-      "acacia planks",
-      1496
+      "stone bricks",
+      1612
      ],
      [
       "jungle planks",
@@ -1038,26 +1038,26 @@
   {
    "name": "King313131",
    "stats": {
-    "playtime_h": 26.7,
+    "playtime_h": 26.8,
     "deaths": 96,
-    "mob_kills": 6097,
-    "distance_km": 338.1,
+    "mob_kills": 6099,
+    "distance_km": 339.6,
     "mined": 5588,
     "crafted": 9269,
     "distanz": {
-     "fuss": 80.2,
-     "elytra": 243.1,
+     "fuss": 80.4,
+     "elytra": 244.4,
      "schwimmen": 8.9,
      "boot": 3.1,
      "minecart": 2.6,
      "pferd": 0.1
     },
-    "jumps": 35218,
-    "damage_taken": 67924,
-    "damage_dealt": 171458,
+    "jumps": 35303,
+    "damage_taken": 68019,
+    "damage_dealt": 172058,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 776,
+    "drops": 778,
     "trades": 0,
     "totems": 0,
     "player_kills": 24,
@@ -1145,24 +1145,24 @@
   {
    "name": "Qmatteo",
    "stats": {
-    "playtime_h": 24.7,
+    "playtime_h": 24.9,
     "deaths": 142,
-    "mob_kills": 181,
-    "distance_km": 255.6,
-    "mined": 5298,
+    "mob_kills": 182,
+    "distance_km": 258.4,
+    "mined": 5351,
     "crafted": 4310,
     "distanz": {
-     "fuss": 133.2,
-     "elytra": 111.2,
+     "fuss": 134.7,
+     "elytra": 112.4,
      "schwimmen": 2.6,
      "minecart": 8.6
     },
-    "jumps": 26170,
-    "damage_taken": 62313,
-    "damage_dealt": 34209,
+    "jumps": 26641,
+    "damage_taken": 62802,
+    "damage_dealt": 34408,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 1151,
+    "drops": 1152,
     "trades": 0,
     "totems": 0,
     "player_kills": 17,
@@ -1200,7 +1200,7 @@
      ],
      [
       "short grass",
-      671
+      676
      ],
      [
       "sand",
@@ -1216,7 +1216,7 @@
      ],
      [
       "acacia log",
-      154
+      202
      ]
     ],
     "top_crafted": [
@@ -2540,6 +2540,48 @@
    "typ": "tod",
    "spieler": "BooklyTooCozy",
    "text": "was slain by Enderman"
+  },
+  {
+   "t": "2026-12-03T19:54:37Z",
+   "typ": "advancement",
+   "spieler": "King313131",
+   "text": "chunk loader:recipes - chunk loader iron"
+  },
+  {
+   "t": "2026-12-03T19:54:37Z",
+   "typ": "advancement",
+   "spieler": "King313131",
+   "text": "chunk loader:recipes - chunk loader diamond"
+  },
+  {
+   "t": "2026-12-03T19:54:37Z",
+   "typ": "advancement",
+   "spieler": "King313131",
+   "text": "chunk loader:recipes - chunk checker"
+  },
+  {
+   "t": "2026-12-03T19:54:37Z",
+   "typ": "advancement",
+   "spieler": "King313131",
+   "text": "chunk loader:recipes - chunk loader netherite"
+  },
+  {
+   "t": "2026-12-03T19:54:37Z",
+   "typ": "advancement",
+   "spieler": "King313131",
+   "text": "chunk loader:recipes - chunk loader gold"
+  },
+  {
+   "t": "2026-12-03T19:54:37Z",
+   "typ": "advancement",
+   "spieler": "King313131",
+   "text": "chunk loader:recipes - upgrade gold"
+  },
+  {
+   "t": "2026-12-03T19:54:37Z",
+   "typ": "advancement",
+   "spieler": "King313131",
+   "text": "chunk loader:recipes - chunk loader copper"
   },
   {
    "t": "2026-12-03T19:18:17Z",
@@ -4292,48 +4334,6 @@
    "typ": "advancement",
    "spieler": "Manumel12",
    "text": "nether - brew potion"
-  },
-  {
-   "t": "2026-11-30T14:57:24Z",
-   "typ": "tod",
-   "spieler": "Qmatteo",
-   "text": "was shot by Skeleton"
-  },
-  {
-   "t": "2026-11-30T14:50:41Z",
-   "typ": "tod",
-   "spieler": "Hagen13juhhuh",
-   "text": "was blown up by Creeper"
-  },
-  {
-   "t": "2026-11-30T12:42:58Z",
-   "typ": "advancement",
-   "spieler": "King313131",
-   "text": "adventure - hero of the village"
-  },
-  {
-   "t": "2026-11-30T12:42:09Z",
-   "typ": "advancement",
-   "spieler": "King313131",
-   "text": "adventure - voluntary exile"
-  },
-  {
-   "t": "2026-11-30T12:17:00Z",
-   "typ": "advancement",
-   "spieler": "King313131",
-   "text": "adventure - ol betsy"
-  },
-  {
-   "t": "2026-11-30T12:11:53Z",
-   "typ": "tod",
-   "spieler": "King313131",
-   "text": "fell from a high place"
-  },
-  {
-   "t": "2026-11-30T10:18:58Z",
-   "typ": "advancement",
-   "spieler": "King313131",
-   "text": "husbandry - tame an animal"
   }
  ],
  "server": {
@@ -4341,6 +4341,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 8.4,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-03 19:30 UTC"
+  "wann": "2026-12-03 20:00 UTC"
  }
 }
