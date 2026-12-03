@@ -1,27 +1,27 @@
 {
- "aktualisiert": "2026-12-03 14:30 UTC",
+ "aktualisiert": "2026-12-03 15:00 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
    "name": "BobBobinson007",
    "stats": {
-    "playtime_h": 380.9,
+    "playtime_h": 381.0,
     "deaths": 171,
     "mob_kills": 56076,
-    "distance_km": 3090.4,
-    "mined": 193429,
+    "distance_km": 3091.7,
+    "mined": 193430,
     "crafted": 168511,
     "distanz": {
-     "fuss": 815.3,
-     "elytra": 2231.8,
+     "fuss": 815.6,
+     "elytra": 2232.8,
      "schwimmen": 29.2,
      "boot": 11.8,
      "minecart": 1.8,
      "pferd": 0.5
     },
-    "jumps": 234596,
-    "damage_taken": 379347,
-    "damage_dealt": 1180386,
+    "jumps": 234823,
+    "damage_taken": 379766,
+    "damage_dealt": 1180459,
     "fish_caught": 129,
     "enchanted": 0,
     "drops": 9228,
@@ -112,26 +112,26 @@
   {
    "name": "ZickZackBoss",
    "stats": {
-    "playtime_h": 338.7,
+    "playtime_h": 338.9,
     "deaths": 55,
-    "mob_kills": 12035,
-    "distance_km": 2148.1,
-    "mined": 81862,
+    "mob_kills": 12040,
+    "distance_km": 2149.9,
+    "mined": 81865,
     "crafted": 42722,
     "distanz": {
-     "fuss": 458.4,
-     "elytra": 1627.8,
+     "fuss": 458.8,
+     "elytra": 1629.2,
      "schwimmen": 59.3,
      "boot": 0.4,
      "minecart": 2.1,
      "pferd": 0.0
     },
-    "jumps": 171692,
-    "damage_taken": 162099,
-    "damage_dealt": 729526,
+    "jumps": 172107,
+    "damage_taken": 162373,
+    "damage_dealt": 730644,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 5560,
+    "drops": 5564,
     "trades": 0,
     "totems": 0,
     "player_kills": 108,
@@ -185,7 +185,7 @@
      ],
      [
       "short grass",
-      3003
+      3005
      ]
     ],
     "top_crafted": [
@@ -848,23 +848,23 @@
   {
    "name": "Manumel12",
    "stats": {
-    "playtime_h": 28.6,
+    "playtime_h": 29.1,
     "deaths": 8,
-    "mob_kills": 11729,
-    "distance_km": 368.6,
-    "mined": 31756,
-    "crafted": 28984,
+    "mob_kills": 11974,
+    "distance_km": 375.7,
+    "mined": 31994,
+    "crafted": 29157,
     "distanz": {
-     "fuss": 93.1,
-     "elytra": 270.0,
-     "schwimmen": 5.5
+     "fuss": 94.7,
+     "elytra": 275.2,
+     "schwimmen": 5.9
     },
-    "jumps": 15902,
-    "damage_taken": 50942,
-    "damage_dealt": 169967,
+    "jumps": 16325,
+    "damage_taken": 51648,
+    "damage_dealt": 171723,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 6300,
+    "drops": 6314,
     "trades": 0,
     "totems": 0,
     "player_kills": 9,
@@ -882,11 +882,11 @@
     "top_mined": [
      [
       "netherrack",
-      17546
+      17638
      ],
      [
       "gravel",
-      3022
+      3044
      ],
      [
       "sand",
@@ -898,7 +898,7 @@
      ],
      [
       "nether quartz ore",
-      1043
+      1062
      ],
      [
       "stone",
@@ -924,7 +924,7 @@
      ],
      [
       "gold ingot",
-      1967
+      1985
      ],
      [
       "bone meal",
@@ -1591,6 +1591,94 @@
    }
   },
   {
+   "name": "Bommel723",
+   "stats": {
+    "playtime_h": 8.4,
+    "deaths": 7,
+    "mob_kills": 1311,
+    "distance_km": 142.0,
+    "mined": 1365,
+    "crafted": 3353,
+    "distanz": {
+     "fuss": 24.6,
+     "elytra": 114.4,
+     "schwimmen": 3.1
+    },
+    "jumps": 4003,
+    "damage_taken": 13094,
+    "damage_dealt": 10548,
+    "fish_caught": 0,
+    "enchanted": 0,
+    "drops": 509,
+    "trades": 0,
+    "totems": 0,
+    "player_kills": 1,
+    "killed_by_player": 6,
+    "top_killed_by": [
+     [
+      "Spieler",
+      6
+     ],
+     [
+      "zombie",
+      1
+     ]
+    ],
+    "top_mined": [
+     [
+      "gray concrete",
+      780
+     ],
+     [
+      "netherrack",
+      181
+     ],
+     [
+      "copper block",
+      64
+     ],
+     [
+      "cyan terracotta",
+      55
+     ],
+     [
+      "purple shulker box",
+      37
+     ],
+     [
+      "oak slab",
+      36
+     ]
+    ],
+    "top_crafted": [
+     [
+      "sea lantern",
+      842
+     ],
+     [
+      "oak slab",
+      642
+     ],
+     [
+      "spruce slab",
+      510
+     ],
+     [
+      "oak planks",
+      384
+     ],
+     [
+      "spruce planks",
+      256
+     ],
+     [
+      "emerald",
+      153
+     ]
+    ]
+   }
+  },
+  {
    "name": "BooklyTooCozy",
    "stats": {
     "playtime_h": 8.3,
@@ -1684,94 +1772,6 @@
      [
       "spruce planks",
       64
-     ]
-    ]
-   }
-  },
-  {
-   "name": "Bommel723",
-   "stats": {
-    "playtime_h": 8.0,
-    "deaths": 7,
-    "mob_kills": 1182,
-    "distance_km": 134.3,
-    "mined": 1355,
-    "crafted": 3343,
-    "distanz": {
-     "fuss": 23.4,
-     "elytra": 107.7,
-     "schwimmen": 3.1
-    },
-    "jumps": 3833,
-    "damage_taken": 12616,
-    "damage_dealt": 9843,
-    "fish_caught": 0,
-    "enchanted": 0,
-    "drops": 452,
-    "trades": 0,
-    "totems": 0,
-    "player_kills": 1,
-    "killed_by_player": 6,
-    "top_killed_by": [
-     [
-      "Spieler",
-      6
-     ],
-     [
-      "zombie",
-      1
-     ]
-    ],
-    "top_mined": [
-     [
-      "gray concrete",
-      780
-     ],
-     [
-      "netherrack",
-      181
-     ],
-     [
-      "copper block",
-      64
-     ],
-     [
-      "cyan terracotta",
-      55
-     ],
-     [
-      "oak slab",
-      36
-     ],
-     [
-      "waxed oxidized copper",
-      33
-     ]
-    ],
-    "top_crafted": [
-     [
-      "sea lantern",
-      842
-     ],
-     [
-      "oak slab",
-      642
-     ],
-     [
-      "spruce slab",
-      510
-     ],
-     [
-      "oak planks",
-      384
-     ],
-     [
-      "spruce planks",
-      256
-     ],
-     [
-      "emerald",
-      153
      ]
     ]
    }
@@ -2540,6 +2540,18 @@
    "typ": "tod",
    "spieler": "BooklyTooCozy",
    "text": "was slain by Enderman"
+  },
+  {
+   "t": "2026-12-03T14:46:11Z",
+   "typ": "advancement",
+   "spieler": "Manumel12",
+   "text": "chunk loader:recipes - chunk loader gold"
+  },
+  {
+   "t": "2026-12-03T14:46:11Z",
+   "typ": "advancement",
+   "spieler": "Manumel12",
+   "text": "chunk loader:recipes - upgrade gold"
   },
   {
    "t": "2026-12-03T13:57:16Z",
@@ -4322,18 +4334,6 @@
    "typ": "tod",
    "spieler": "Qmatteo",
    "text": "drowned"
-  },
-  {
-   "t": "2026-11-29T18:40:10Z",
-   "typ": "tod",
-   "spieler": "Wemmbuuufaker",
-   "text": "was blown up by Devolos2358"
-  },
-  {
-   "t": "2026-11-29T18:40:10Z",
-   "typ": "kill",
-   "spieler": "Devolos2358",
-   "text": "hat Wemmbuuufaker erledigt (was blown up by Devolos2358)"
   }
  ],
  "server": {
@@ -4341,6 +4341,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 8.4,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-03 14:30 UTC"
+  "wann": "2026-12-03 15:00 UTC"
  }
 }
