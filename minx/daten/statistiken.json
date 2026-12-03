@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-03 10:00 UTC",
+ "aktualisiert": "2026-12-03 10:30 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -1233,26 +1233,26 @@
   {
    "name": "King313131",
    "stats": {
-    "playtime_h": 21.4,
-    "deaths": 87,
-    "mob_kills": 4380,
-    "distance_km": 254.7,
-    "mined": 3561,
-    "crafted": 6353,
+    "playtime_h": 21.8,
+    "deaths": 89,
+    "mob_kills": 4382,
+    "distance_km": 256.0,
+    "mined": 3766,
+    "crafted": 7392,
     "distanz": {
-     "fuss": 63.8,
+     "fuss": 65.1,
      "elytra": 177.3,
      "schwimmen": 7.7,
      "boot": 3.1,
      "minecart": 2.6,
      "pferd": 0.1
     },
-    "jumps": 29388,
-    "damage_taken": 57482,
-    "damage_dealt": 137415,
+    "jumps": 29819,
+    "damage_taken": 59223,
+    "damage_dealt": 137815,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 607,
+    "drops": 637,
     "trades": 0,
     "totems": 0,
     "player_kills": 24,
@@ -1285,20 +1285,20 @@
     ],
     "top_mined": [
      [
-      "deepslate",
-      702
+      "stone",
+      824
      ],
      [
-      "stone",
-      697
+      "deepslate",
+      725
      ],
      [
       "andesite",
-      142
+      156
      ],
      [
       "dirt",
-      141
+      147
      ],
      [
       "deepslate diamond ore",
@@ -1323,16 +1323,16 @@
       760
      ],
      [
+      "stick",
+      548
+     ],
+     [
       "oak slab",
       372
      ],
      [
       "emerald",
       269
-     ],
-     [
-      "oak sign",
-      197
      ]
     ]
    }
@@ -2539,6 +2539,12 @@
    "typ": "tod",
    "spieler": "BooklyTooCozy",
    "text": "was slain by Enderman"
+  },
+  {
+   "t": "2026-12-03T10:16:28Z",
+   "typ": "tod",
+   "spieler": "King313131",
+   "text": "fell from a high place"
   },
   {
    "t": "2026-12-03T00:33:16Z",
@@ -4327,12 +4333,6 @@
    "typ": "advancement",
    "spieler": "Qmatteo",
    "text": "story - form obsidian"
-  },
-  {
-   "t": "2026-11-29T12:29:46Z",
-   "typ": "advancement",
-   "spieler": "Qmatteo",
-   "text": "story - lava bucket"
   }
  ],
  "server": {
@@ -4340,6 +4340,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 8.4,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-03 10:00 UTC"
+  "wann": "2026-12-03 10:30 UTC"
  }
 }
