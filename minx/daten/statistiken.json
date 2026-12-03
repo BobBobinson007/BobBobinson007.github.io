@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-03 17:00 UTC",
+ "aktualisiert": "2026-12-03 17:30 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -112,23 +112,23 @@
   {
    "name": "ZickZackBoss",
    "stats": {
-    "playtime_h": 339.3,
+    "playtime_h": 339.4,
     "deaths": 55,
     "mob_kills": 12052,
-    "distance_km": 2159.1,
-    "mined": 81981,
+    "distance_km": 2159.5,
+    "mined": 81984,
     "crafted": 43082,
     "distanz": {
-     "fuss": 459.9,
-     "elytra": 1637.1,
+     "fuss": 460.1,
+     "elytra": 1637.3,
      "schwimmen": 59.6,
      "boot": 0.4,
      "minecart": 2.1,
      "pferd": 0.0
     },
-    "jumps": 172758,
-    "damage_taken": 163320,
-    "damage_dealt": 735452,
+    "jumps": 172848,
+    "damage_taken": 163502,
+    "damage_dealt": 735462,
     "fish_caught": 0,
     "enchanted": 0,
     "drops": 5573,
@@ -165,7 +165,7 @@
     "top_mined": [
      [
       "stone",
-      31214
+      31216
      ],
      [
       "dirt",
@@ -173,7 +173,7 @@
      ],
      [
       "grass block",
-      8335
+      8336
      ],
      [
       "sand",
@@ -1038,26 +1038,26 @@
   {
    "name": "King313131",
    "stats": {
-    "playtime_h": 26.1,
+    "playtime_h": 26.2,
     "deaths": 95,
-    "mob_kills": 5855,
-    "distance_km": 321.1,
+    "mob_kills": 5863,
+    "distance_km": 322.4,
     "mined": 5537,
-    "crafted": 8460,
+    "crafted": 8464,
     "distanz": {
-     "fuss": 79.0,
-     "elytra": 227.5,
+     "fuss": 79.1,
+     "elytra": 228.6,
      "schwimmen": 8.7,
      "boot": 3.1,
      "minecart": 2.6,
      "pferd": 0.1
     },
-    "jumps": 34736,
-    "damage_taken": 66373,
-    "damage_dealt": 166804,
+    "jumps": 34794,
+    "damage_taken": 66546,
+    "damage_dealt": 167851,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 755,
+    "drops": 759,
     "trades": 0,
     "totems": 0,
     "player_kills": 24,
@@ -1145,21 +1145,21 @@
   {
    "name": "Qmatteo",
    "stats": {
-    "playtime_h": 22.7,
+    "playtime_h": 23.0,
     "deaths": 125,
     "mob_kills": 175,
-    "distance_km": 233.7,
-    "mined": 5017,
+    "distance_km": 234.9,
+    "mined": 5020,
     "crafted": 4306,
     "distanz": {
-     "fuss": 121.3,
+     "fuss": 122.4,
      "elytra": 101.3,
      "schwimmen": 2.6,
      "minecart": 8.6
     },
-    "jumps": 22766,
-    "damage_taken": 57026,
-    "damage_dealt": 32203,
+    "jumps": 23054,
+    "damage_taken": 57186,
+    "damage_dealt": 32295,
     "fish_caught": 0,
     "enchanted": 0,
     "drops": 664,
@@ -1196,7 +1196,7 @@
     "top_mined": [
      [
       "stone",
-      2157
+      2159
      ],
      [
       "short grass",
@@ -4341,6 +4341,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 8.4,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-03 17:00 UTC"
+  "wann": "2026-12-03 17:30 UTC"
  }
 }
