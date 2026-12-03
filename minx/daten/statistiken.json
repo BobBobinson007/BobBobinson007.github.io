@@ -1,30 +1,30 @@
 {
- "aktualisiert": "2026-12-03 11:30 UTC",
+ "aktualisiert": "2026-12-03 12:00 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
    "name": "BobBobinson007",
    "stats": {
-    "playtime_h": 378.8,
+    "playtime_h": 379.3,
     "deaths": 161,
-    "mob_kills": 56072,
-    "distance_km": 3058.7,
-    "mined": 193122,
+    "mob_kills": 56074,
+    "distance_km": 3065.0,
+    "mined": 193266,
     "crafted": 168201,
     "distanz": {
-     "fuss": 809.4,
-     "elytra": 2206.5,
+     "fuss": 810.7,
+     "elytra": 2211.5,
      "schwimmen": 28.6,
      "boot": 11.8,
      "minecart": 1.8,
      "pferd": 0.5
     },
-    "jumps": 231498,
-    "damage_taken": 373702,
-    "damage_dealt": 1177736,
+    "jumps": 232310,
+    "damage_taken": 374121,
+    "damage_dealt": 1178126,
     "fish_caught": 129,
     "enchanted": 0,
-    "drops": 9173,
+    "drops": 9196,
     "trades": 0,
     "totems": 0,
     "player_kills": 47,
@@ -70,7 +70,7 @@
      ],
      [
       "dirt",
-      13177
+      13179
      ],
      [
       "sandstone",
@@ -112,29 +112,29 @@
   {
    "name": "ZickZackBoss",
    "stats": {
-    "playtime_h": 337.3,
+    "playtime_h": 337.6,
     "deaths": 55,
-    "mob_kills": 11872,
-    "distance_km": 2115.1,
-    "mined": 81853,
+    "mob_kills": 11873,
+    "distance_km": 2120.7,
+    "mined": 81857,
     "crafted": 42722,
     "distanz": {
-     "fuss": 455.9,
-     "elytra": 1597.8,
+     "fuss": 456.3,
+     "elytra": 1602.9,
      "schwimmen": 58.9,
      "boot": 0.4,
      "minecart": 2.1,
      "pferd": 0.0
     },
-    "jumps": 169905,
-    "damage_taken": 156362,
-    "damage_dealt": 718846,
+    "jumps": 170278,
+    "damage_taken": 157704,
+    "damage_dealt": 719870,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 5511,
+    "drops": 5514,
     "trades": 0,
     "totems": 0,
-    "player_kills": 102,
+    "player_kills": 103,
     "killed_by_player": 11,
     "top_killed_by": [
      [
@@ -165,7 +165,7 @@
     "top_mined": [
      [
       "stone",
-      31161
+      31162
      ],
      [
       "dirt",
@@ -185,7 +185,7 @@
      ],
      [
       "short grass",
-      3002
+      3003
      ]
     ],
     "top_crafted": [
@@ -318,33 +318,33 @@
   {
    "name": "Wemmbuuufaker",
    "stats": {
-    "playtime_h": 111.6,
-    "deaths": 52,
-    "mob_kills": 13452,
-    "distance_km": 1462.8,
-    "mined": 45080,
-    "crafted": 44407,
+    "playtime_h": 111.8,
+    "deaths": 53,
+    "mob_kills": 13453,
+    "distance_km": 1464.3,
+    "mined": 45081,
+    "crafted": 44411,
     "distanz": {
-     "fuss": 355.7,
-     "elytra": 1097.3,
+     "fuss": 356.8,
+     "elytra": 1097.7,
      "schwimmen": 7.2,
      "boot": 2.2,
      "minecart": 0.4
     },
-    "jumps": 77764,
-    "damage_taken": 235694,
-    "damage_dealt": 749488,
+    "jumps": 78101,
+    "damage_taken": 236260,
+    "damage_dealt": 750415,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 4510,
+    "drops": 4515,
     "trades": 0,
     "totems": 0,
     "player_kills": 113,
-    "killed_by_player": 25,
+    "killed_by_player": 26,
     "top_killed_by": [
      [
       "Spieler",
-      25
+      26
      ],
      [
       "vindicator",
@@ -424,21 +424,21 @@
   {
    "name": "the_carlito_",
    "stats": {
-    "playtime_h": 96.0,
+    "playtime_h": 96.1,
     "deaths": 152,
     "mob_kills": 304,
-    "distance_km": 252.5,
-    "mined": 19503,
+    "distance_km": 252.7,
+    "mined": 19506,
     "crafted": 58528,
     "distanz": {
-     "fuss": 111.4,
+     "fuss": 111.5,
      "elytra": 124.3,
-     "schwimmen": 9.7,
+     "schwimmen": 9.8,
      "boot": 2.0,
      "minecart": 5.1
     },
-    "jumps": 19329,
-    "damage_taken": 73637,
+    "jumps": 19335,
+    "damage_taken": 73727,
     "damage_dealt": 64690,
     "fish_caught": 0,
     "enchanted": 0,
@@ -936,22 +936,22 @@
   {
    "name": "Hagen13juhhuh",
    "stats": {
-    "playtime_h": 26.8,
+    "playtime_h": 27.3,
     "deaths": 114,
-    "mob_kills": 988,
-    "distance_km": 243.5,
-    "mined": 11932,
-    "crafted": 17923,
+    "mob_kills": 990,
+    "distance_km": 249.1,
+    "mined": 12031,
+    "crafted": 18013,
     "distanz": {
-     "fuss": 82.0,
-     "elytra": 160.9,
+     "fuss": 83.3,
+     "elytra": 165.2,
      "schwimmen": 0.0,
      "boot": 0.1,
      "minecart": 0.5
     },
-    "jumps": 11949,
-    "damage_taken": 50358,
-    "damage_dealt": 37686,
+    "jumps": 12175,
+    "damage_taken": 50536,
+    "damage_dealt": 37884,
     "fish_caught": 0,
     "enchanted": 0,
     "drops": 217,
@@ -1000,7 +1000,7 @@
      ],
      [
       "oak log",
-      710
+      732
      ],
      [
       "snow",
@@ -1014,7 +1014,7 @@
      ],
      [
       "oak planks",
-      1968
+      2056
      ],
      [
       "stick",
@@ -1233,26 +1233,26 @@
   {
    "name": "King313131",
    "stats": {
-    "playtime_h": 22.0,
+    "playtime_h": 22.2,
     "deaths": 89,
-    "mob_kills": 4385,
-    "distance_km": 256.5,
-    "mined": 3798,
-    "crafted": 7392,
+    "mob_kills": 4390,
+    "distance_km": 257.2,
+    "mined": 3799,
+    "crafted": 7583,
     "distanz": {
-     "fuss": 65.6,
+     "fuss": 66.3,
      "elytra": 177.3,
      "schwimmen": 7.7,
      "boot": 3.1,
      "minecart": 2.6,
      "pferd": 0.1
     },
-    "jumps": 30101,
-    "damage_taken": 59258,
-    "damage_dealt": 138046,
+    "jumps": 30529,
+    "damage_taken": 59313,
+    "damage_dealt": 139066,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 653,
+    "drops": 665,
     "trades": 0,
     "totems": 0,
     "player_kills": 24,
@@ -1327,12 +1327,12 @@
       548
      ],
      [
-      "oak slab",
-      372
+      "emerald",
+      458
      ],
      [
-      "emerald",
-      269
+      "oak slab",
+      372
      ]
     ]
    }
@@ -2539,6 +2539,18 @@
    "typ": "tod",
    "spieler": "BooklyTooCozy",
    "text": "was slain by Enderman"
+  },
+  {
+   "t": "2026-12-03T11:59:14Z",
+   "typ": "tod",
+   "spieler": "Wemmbuuufaker",
+   "text": "was slain by [SC] ZickZackBoss"
+  },
+  {
+   "t": "2026-12-03T11:54:02Z",
+   "typ": "tod",
+   "spieler": "Wemmbuuufaker",
+   "text": "was slain by [SC] ZickZackBoss"
   },
   {
    "t": "2026-12-03T10:16:28Z",
@@ -4321,18 +4333,6 @@
    "typ": "advancement",
    "spieler": "BobBobinson007",
    "text": "adventure - honey block slide"
-  },
-  {
-   "t": "2026-11-29T13:21:59Z",
-   "typ": "tod",
-   "spieler": "Qmatteo",
-   "text": "drowned"
-  },
-  {
-   "t": "2026-11-29T12:39:51Z",
-   "typ": "advancement",
-   "spieler": "Qmatteo",
-   "text": "story - form obsidian"
   }
  ],
  "server": {
@@ -4340,6 +4340,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 8.4,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-03 11:30 UTC"
+  "wann": "2026-12-03 12:00 UTC"
  }
 }
