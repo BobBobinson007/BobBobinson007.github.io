@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-03 11:00 UTC",
+ "aktualisiert": "2026-12-03 11:30 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -7,24 +7,24 @@
    "stats": {
     "playtime_h": 378.8,
     "deaths": 161,
-    "mob_kills": 56071,
-    "distance_km": 3057.3,
-    "mined": 193113,
+    "mob_kills": 56072,
+    "distance_km": 3058.7,
+    "mined": 193122,
     "crafted": 168201,
     "distanz": {
-     "fuss": 809.3,
-     "elytra": 2205.3,
+     "fuss": 809.4,
+     "elytra": 2206.5,
      "schwimmen": 28.6,
      "boot": 11.8,
      "minecart": 1.8,
      "pferd": 0.5
     },
-    "jumps": 231331,
-    "damage_taken": 373654,
-    "damage_dealt": 1177536,
+    "jumps": 231498,
+    "damage_taken": 373702,
+    "damage_dealt": 1177736,
     "fish_caught": 129,
     "enchanted": 0,
-    "drops": 9172,
+    "drops": 9173,
     "trades": 0,
     "totems": 0,
     "player_kills": 47,
@@ -936,20 +936,20 @@
   {
    "name": "Hagen13juhhuh",
    "stats": {
-    "playtime_h": 26.7,
+    "playtime_h": 26.8,
     "deaths": 114,
     "mob_kills": 988,
-    "distance_km": 243.4,
+    "distance_km": 243.5,
     "mined": 11932,
     "crafted": 17923,
     "distanz": {
-     "fuss": 81.9,
+     "fuss": 82.0,
      "elytra": 160.9,
      "schwimmen": 0.0,
      "boot": 0.1,
      "minecart": 0.5
     },
-    "jumps": 11942,
+    "jumps": 11949,
     "damage_taken": 50358,
     "damage_dealt": 37686,
     "fish_caught": 0,
@@ -4340,6 +4340,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 8.4,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-03 11:00 UTC"
+  "wann": "2026-12-03 11:30 UTC"
  }
 }
