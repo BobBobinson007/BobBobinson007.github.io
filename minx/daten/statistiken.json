@@ -1,27 +1,27 @@
 {
- "aktualisiert": "2026-12-03 14:00 UTC",
+ "aktualisiert": "2026-12-03 14:30 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
    "name": "BobBobinson007",
    "stats": {
-    "playtime_h": 380.4,
+    "playtime_h": 380.9,
     "deaths": 171,
     "mob_kills": 56076,
-    "distance_km": 3086.8,
-    "mined": 193330,
+    "distance_km": 3090.4,
+    "mined": 193429,
     "crafted": 168511,
     "distanz": {
-     "fuss": 814.0,
-     "elytra": 2229.5,
+     "fuss": 815.3,
+     "elytra": 2231.8,
      "schwimmen": 29.2,
      "boot": 11.8,
      "minecart": 1.8,
      "pferd": 0.5
     },
-    "jumps": 233935,
-    "damage_taken": 378971,
-    "damage_dealt": 1180380,
+    "jumps": 234596,
+    "damage_taken": 379347,
+    "damage_dealt": 1180386,
     "fish_caught": 129,
     "enchanted": 0,
     "drops": 9228,
@@ -112,26 +112,26 @@
   {
    "name": "ZickZackBoss",
    "stats": {
-    "playtime_h": 338.5,
+    "playtime_h": 338.7,
     "deaths": 55,
-    "mob_kills": 11980,
-    "distance_km": 2144.2,
-    "mined": 81861,
+    "mob_kills": 12035,
+    "distance_km": 2148.1,
+    "mined": 81862,
     "crafted": 42722,
     "distanz": {
-     "fuss": 457.8,
-     "elytra": 1624.7,
-     "schwimmen": 59.1,
+     "fuss": 458.4,
+     "elytra": 1627.8,
+     "schwimmen": 59.3,
      "boot": 0.4,
      "minecart": 2.1,
      "pferd": 0.0
     },
-    "jumps": 171367,
-    "damage_taken": 161871,
-    "damage_dealt": 727702,
+    "jumps": 171692,
+    "damage_taken": 162099,
+    "damage_dealt": 729526,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 5538,
+    "drops": 5560,
     "trades": 0,
     "totems": 0,
     "player_kills": 108,
@@ -318,25 +318,25 @@
   {
    "name": "Wemmbuuufaker",
    "stats": {
-    "playtime_h": 113.3,
+    "playtime_h": 113.8,
     "deaths": 64,
     "mob_kills": 13582,
-    "distance_km": 1482.3,
-    "mined": 45126,
-    "crafted": 44517,
+    "distance_km": 1487.4,
+    "mined": 48028,
+    "crafted": 44536,
     "distanz": {
-     "fuss": 363.9,
-     "elytra": 1108.3,
+     "fuss": 366.0,
+     "elytra": 1111.3,
      "schwimmen": 7.5,
      "boot": 2.2,
      "minecart": 0.4
     },
-    "jumps": 79994,
-    "damage_taken": 241520,
-    "damage_dealt": 756334,
+    "jumps": 80454,
+    "damage_taken": 242268,
+    "damage_dealt": 756566,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 4589,
+    "drops": 4609,
     "trades": 0,
     "totems": 0,
     "player_kills": 119,
@@ -370,7 +370,7 @@
     "top_mined": [
      [
       "netherrack",
-      9084
+      11898
      ],
      [
       "dirt",
@@ -848,23 +848,23 @@
   {
    "name": "Manumel12",
    "stats": {
-    "playtime_h": 28.1,
+    "playtime_h": 28.6,
     "deaths": 8,
-    "mob_kills": 11709,
-    "distance_km": 360.7,
-    "mined": 31660,
-    "crafted": 28771,
+    "mob_kills": 11729,
+    "distance_km": 368.6,
+    "mined": 31756,
+    "crafted": 28984,
     "distanz": {
-     "fuss": 91.7,
-     "elytra": 264.0,
-     "schwimmen": 5.0
+     "fuss": 93.1,
+     "elytra": 270.0,
+     "schwimmen": 5.5
     },
-    "jumps": 15607,
-    "damage_taken": 50777,
-    "damage_dealt": 168165,
+    "jumps": 15902,
+    "damage_taken": 50942,
+    "damage_dealt": 169967,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 6296,
+    "drops": 6300,
     "trades": 0,
     "totems": 0,
     "player_kills": 9,
@@ -886,7 +886,7 @@
      ],
      [
       "gravel",
-      3008
+      3022
      ],
      [
       "sand",
@@ -902,7 +902,7 @@
      ],
      [
       "stone",
-      1019
+      1037
      ]
     ],
     "top_crafted": [
@@ -936,22 +936,22 @@
   {
    "name": "Hagen13juhhuh",
    "stats": {
-    "playtime_h": 27.9,
+    "playtime_h": 28.1,
     "deaths": 114,
-    "mob_kills": 1069,
-    "distance_km": 261.3,
+    "mob_kills": 1071,
+    "distance_km": 265.6,
     "mined": 12034,
     "crafted": 18480,
     "distanz": {
-     "fuss": 84.8,
-     "elytra": 175.9,
+     "fuss": 85.6,
+     "elytra": 179.4,
      "schwimmen": 0.0,
      "boot": 0.1,
      "minecart": 0.5
     },
-    "jumps": 12313,
-    "damage_taken": 50773,
-    "damage_dealt": 38699,
+    "jumps": 12443,
+    "damage_taken": 50882,
+    "damage_dealt": 38941,
     "fish_caught": 0,
     "enchanted": 0,
     "drops": 222,
@@ -1038,26 +1038,26 @@
   {
    "name": "King313131",
    "stats": {
-    "playtime_h": 24.2,
+    "playtime_h": 24.3,
     "deaths": 91,
     "mob_kills": 5087,
-    "distance_km": 284.1,
+    "distance_km": 285.3,
     "mined": 4431,
     "crafted": 8454,
     "distanz": {
-     "fuss": 73.1,
-     "elytra": 196.6,
+     "fuss": 73.4,
+     "elytra": 197.5,
      "schwimmen": 8.4,
      "boot": 3.1,
      "minecart": 2.6,
      "pferd": 0.1
     },
-    "jumps": 32948,
-    "damage_taken": 61810,
+    "jumps": 33020,
+    "damage_taken": 61871,
     "damage_dealt": 150745,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 724,
+    "drops": 726,
     "trades": 0,
     "totems": 0,
     "player_kills": 24,
@@ -2291,6 +2291,90 @@
    }
   },
   {
+   "name": "2_Much_Marloo",
+   "stats": {
+    "playtime_h": 0.8,
+    "deaths": 1,
+    "mob_kills": 86,
+    "distance_km": 7.6,
+    "mined": 269,
+    "crafted": 149,
+    "distanz": {
+     "fuss": 3.4,
+     "elytra": 4.1,
+     "schwimmen": 0.2
+    },
+    "jumps": 1191,
+    "damage_taken": 892,
+    "damage_dealt": 3351,
+    "fish_caught": 0,
+    "enchanted": 0,
+    "drops": 4,
+    "trades": 0,
+    "totems": 0,
+    "player_kills": 0,
+    "killed_by_player": 0,
+    "top_killed_by": [
+     [
+      "skeleton",
+      1
+     ]
+    ],
+    "top_mined": [
+     [
+      "stone",
+      87
+     ],
+     [
+      "jungle log",
+      54
+     ],
+     [
+      "deepslate iron ore",
+      44
+     ],
+     [
+      "iron ore",
+      28
+     ],
+     [
+      "jungle planks",
+      9
+     ],
+     [
+      "grass block",
+      8
+     ]
+    ],
+    "top_crafted": [
+     [
+      "jungle planks",
+      128
+     ],
+     [
+      "stick",
+      8
+     ],
+     [
+      "iron ingot",
+      5
+     ],
+     [
+      "furnace",
+      2
+     ],
+     [
+      "crafting table",
+      2
+     ],
+     [
+      "wooden pickaxe",
+      1
+     ]
+    ]
+   }
+  },
+  {
    "name": "Itz_Rick",
    "stats": {
     "playtime_h": 0.8,
@@ -2444,90 +2528,6 @@
      ],
      [
       "crafting table",
-      1
-     ]
-    ]
-   }
-  },
-  {
-   "name": "2_Much_Marloo",
-   "stats": {
-    "playtime_h": 0.7,
-    "deaths": 1,
-    "mob_kills": 78,
-    "distance_km": 7.1,
-    "mined": 216,
-    "crafted": 147,
-    "distanz": {
-     "fuss": 2.8,
-     "elytra": 4.1,
-     "schwimmen": 0.1
-    },
-    "jumps": 971,
-    "damage_taken": 729,
-    "damage_dealt": 2083,
-    "fish_caught": 0,
-    "enchanted": 0,
-    "drops": 3,
-    "trades": 0,
-    "totems": 0,
-    "player_kills": 0,
-    "killed_by_player": 0,
-    "top_killed_by": [
-     [
-      "skeleton",
-      1
-     ]
-    ],
-    "top_mined": [
-     [
-      "stone",
-      84
-     ],
-     [
-      "jungle log",
-      54
-     ],
-     [
-      "deepslate iron ore",
-      17
-     ],
-     [
-      "iron ore",
-      15
-     ],
-     [
-      "grass block",
-      8
-     ],
-     [
-      "melon",
-      6
-     ]
-    ],
-    "top_crafted": [
-     [
-      "jungle planks",
-      128
-     ],
-     [
-      "stick",
-      8
-     ],
-     [
-      "iron ingot",
-      5
-     ],
-     [
-      "furnace",
-      1
-     ],
-     [
-      "wooden pickaxe",
-      1
-     ],
-     [
-      "stone axe",
       1
      ]
     ]
@@ -4341,6 +4341,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 8.4,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-03 14:00 UTC"
+  "wann": "2026-12-03 14:30 UTC"
  }
 }
