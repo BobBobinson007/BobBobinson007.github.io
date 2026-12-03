@@ -1,0 +1,47 @@
+{
+ "aktualisiert": "2026-12-03T19:25:02",
+ "zuege": [
+  {
+   "code": "MINX72SDDY",
+   "player": "BobBobinson007",
+   "tier": "Selten",
+   "item": "minecraft:experience_bottle",
+   "count": 16
+  },
+  {
+   "code": "MINX9JI55F",
+   "player": "BobBobinson007",
+   "tier": "LEGENDÄR",
+   "item": "minecraft:totem_of_undying",
+   "count": 1
+  },
+  {
+   "code": "MINXABCDEF",
+   "player": "BobBobinson007",
+   "tier": "Selten",
+   "item": "minecraft:iron_ingot",
+   "count": 16
+  },
+  {
+   "code": "MINXNU1RKC",
+   "player": "BobBobinson007",
+   "tier": "LEGENDÄR",
+   "item": "minecraft:beacon",
+   "count": 1
+  },
+  {
+   "code": "MINXT55PCG",
+   "player": "BobBobinson007",
+   "tier": "Gewöhnlich",
+   "item": "minecraft:arrow",
+   "count": 32
+  },
+  {
+   "code": "MINXYDSD3I",
+   "player": "BobBobinson007",
+   "tier": "Episch",
+   "item": "minecraft:gold_block",
+   "count": 2
+  }
+ ]
+}
