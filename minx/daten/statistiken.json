@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-03 15:30 UTC",
+ "aktualisiert": "2026-12-03 16:00 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -848,23 +848,23 @@
   {
    "name": "Manumel12",
    "stats": {
-    "playtime_h": 29.6,
+    "playtime_h": 29.8,
     "deaths": 8,
-    "mob_kills": 12466,
-    "distance_km": 380.6,
-    "mined": 33476,
+    "mob_kills": 12470,
+    "distance_km": 383.1,
+    "mined": 33727,
     "crafted": 29167,
     "distanz": {
-     "fuss": 96.4,
-     "elytra": 278.4,
-     "schwimmen": 5.9
+     "fuss": 97.1,
+     "elytra": 279.9,
+     "schwimmen": 6.0
     },
-    "jumps": 16740,
-    "damage_taken": 53136,
-    "damage_dealt": 173515,
+    "jumps": 17087,
+    "damage_taken": 53393,
+    "damage_dealt": 174221,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 6333,
+    "drops": 6343,
     "trades": 0,
     "totems": 0,
     "player_kills": 9,
@@ -897,12 +897,12 @@
       1203
      ],
      [
-      "nether quartz ore",
-      1090
+      "stone",
+      1110
      ],
      [
-      "stone",
-      1037
+      "nether quartz ore",
+      1090
      ]
     ],
     "top_crafted": [
@@ -1038,26 +1038,26 @@
   {
    "name": "King313131",
    "stats": {
-    "playtime_h": 24.8,
+    "playtime_h": 25.1,
     "deaths": 95,
-    "mob_kills": 5457,
-    "distance_km": 292.3,
-    "mined": 5250,
+    "mob_kills": 5790,
+    "distance_km": 298.4,
+    "mined": 5347,
     "crafted": 8454,
     "distanz": {
-     "fuss": 74.7,
-     "elytra": 203.1,
-     "schwimmen": 8.5,
+     "fuss": 75.7,
+     "elytra": 208.0,
+     "schwimmen": 8.7,
      "boot": 3.1,
      "minecart": 2.6,
      "pferd": 0.1
     },
-    "jumps": 33427,
-    "damage_taken": 64052,
-    "damage_dealt": 153257,
+    "jumps": 33737,
+    "damage_taken": 64473,
+    "damage_dealt": 155953,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 730,
+    "drops": 744,
     "trades": 0,
     "totems": 0,
     "player_kills": 24,
@@ -1091,11 +1091,11 @@
     "top_mined": [
      [
       "deepslate",
-      1032
+      1037
      ],
      [
       "stone",
-      900
+      971
      ],
      [
       "netherrack",
@@ -2540,6 +2540,18 @@
    "typ": "tod",
    "spieler": "BooklyTooCozy",
    "text": "was slain by Enderman"
+  },
+  {
+   "t": "2026-12-03T15:56:18Z",
+   "typ": "advancement",
+   "spieler": "King313131",
+   "text": "nether - find fortress"
+  },
+  {
+   "t": "2026-12-03T15:55:17Z",
+   "typ": "advancement",
+   "spieler": "King313131",
+   "text": "nether - explore nether"
   },
   {
    "t": "2026-12-03T15:21:24Z",
@@ -4322,18 +4334,6 @@
    "typ": "kill",
    "spieler": "Wemmbuuufaker",
    "text": "hat Devolos2358 erledigt (was slain by Wemmbuuufaker using [Made In Heaven])"
-  },
-  {
-   "t": "2026-11-29T19:19:07Z",
-   "typ": "tod",
-   "spieler": "Devolos2358",
-   "text": "was slain by Wemmbuuufaker using [Made In Heaven]"
-  },
-  {
-   "t": "2026-11-29T19:19:07Z",
-   "typ": "kill",
-   "spieler": "Wemmbuuufaker",
-   "text": "hat Devolos2358 erledigt (was slain by Wemmbuuufaker using [Made In Heaven])"
   }
  ],
  "server": {
@@ -4341,6 +4341,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 8.4,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-03 15:30 UTC"
+  "wann": "2026-12-03 16:00 UTC"
  }
 }
