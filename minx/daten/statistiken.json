@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-03 00:30 UTC",
+ "aktualisiert": "2026-12-03 01:00 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -1591,6 +1591,104 @@
    }
   },
   {
+   "name": "BooklyTooCozy",
+   "stats": {
+    "playtime_h": 8.2,
+    "deaths": 8,
+    "mob_kills": 116,
+    "distance_km": 31.1,
+    "mined": 1128,
+    "crafted": 2925,
+    "distanz": {
+     "fuss": 19.5,
+     "elytra": 7.9,
+     "schwimmen": 1.8,
+     "boot": 1.7,
+     "minecart": 0.2
+    },
+    "jumps": 10531,
+    "damage_taken": 12349,
+    "damage_dealt": 19963,
+    "fish_caught": 0,
+    "enchanted": 0,
+    "drops": 198,
+    "trades": 0,
+    "totems": 0,
+    "player_kills": 0,
+    "killed_by_player": 1,
+    "top_killed_by": [
+     [
+      "enderman",
+      2
+     ],
+     [
+      "Spieler",
+      1
+     ],
+     [
+      "creeper",
+      1
+     ],
+     [
+      "zombie",
+      1
+     ]
+    ],
+    "top_mined": [
+     [
+      "oak log",
+      308
+     ],
+     [
+      "stone",
+      215
+     ],
+     [
+      "oak leaves",
+      88
+     ],
+     [
+      "grass block",
+      84
+     ],
+     [
+      "nether wart",
+      66
+     ],
+     [
+      "gravel",
+      45
+     ]
+    ],
+    "top_crafted": [
+     [
+      "oak planks",
+      1216
+     ],
+     [
+      "paper",
+      1102
+     ],
+     [
+      "stick",
+      253
+     ],
+     [
+      "iron ingot",
+      92
+     ],
+     [
+      "spruce planks",
+      64
+     ],
+     [
+      "emerald",
+      46
+     ]
+    ]
+   }
+  },
+  {
    "name": "fabsthreal",
    "stats": {
     "playtime_h": 8.0,
@@ -1664,103 +1762,6 @@
      [
       "crafting table",
       2
-     ]
-    ]
-   }
-  },
-  {
-   "name": "BooklyTooCozy",
-   "stats": {
-    "playtime_h": 7.7,
-    "deaths": 8,
-    "mob_kills": 92,
-    "distance_km": 28.3,
-    "mined": 1079,
-    "crafted": 2906,
-    "distanz": {
-     "fuss": 18.6,
-     "elytra": 7.9,
-     "schwimmen": 1.6,
-     "minecart": 0.2
-    },
-    "jumps": 9490,
-    "damage_taken": 11372,
-    "damage_dealt": 17273,
-    "fish_caught": 0,
-    "enchanted": 0,
-    "drops": 189,
-    "trades": 0,
-    "totems": 0,
-    "player_kills": 0,
-    "killed_by_player": 1,
-    "top_killed_by": [
-     [
-      "enderman",
-      2
-     ],
-     [
-      "Spieler",
-      1
-     ],
-     [
-      "creeper",
-      1
-     ],
-     [
-      "zombie",
-      1
-     ]
-    ],
-    "top_mined": [
-     [
-      "oak log",
-      307
-     ],
-     [
-      "stone",
-      197
-     ],
-     [
-      "oak leaves",
-      84
-     ],
-     [
-      "grass block",
-      84
-     ],
-     [
-      "nether wart",
-      66
-     ],
-     [
-      "gravel",
-      45
-     ]
-    ],
-    "top_crafted": [
-     [
-      "oak planks",
-      1212
-     ],
-     [
-      "paper",
-      1102
-     ],
-     [
-      "stick",
-      253
-     ],
-     [
-      "iron ingot",
-      90
-     ],
-     [
-      "spruce planks",
-      64
-     ],
-     [
-      "emerald",
-      46
      ]
     ]
    }
@@ -2538,6 +2539,12 @@
    "typ": "tod",
    "spieler": "BooklyTooCozy",
    "text": "was slain by Enderman"
+  },
+  {
+   "t": "2026-12-03T00:33:16Z",
+   "typ": "advancement",
+   "spieler": "BooklyTooCozy",
+   "text": "story - form obsidian"
   },
   {
    "t": "2026-12-02T19:24:24Z",
@@ -4326,12 +4333,6 @@
    "typ": "advancement",
    "spieler": "Qmatteo",
    "text": "story - lava bucket"
-  },
-  {
-   "t": "2026-11-29T10:59:54Z",
-   "typ": "advancement",
-   "spieler": "BobBobinson007",
-   "text": "story - deflect arrow"
   }
  ],
  "server": {
@@ -4339,6 +4340,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 8.4,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-03 00:30 UTC"
+  "wann": "2026-12-03 01:00 UTC"
  }
 }
