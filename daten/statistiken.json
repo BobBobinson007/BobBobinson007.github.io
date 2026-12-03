@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-03 19:00 UTC",
+ "aktualisiert": "2026-12-03 19:23 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -636,25 +636,25 @@
   {
    "name": "Jaki_03",
    "stats": {
-    "playtime_h": 35.0,
+    "playtime_h": 35.3,
     "deaths": 29,
-    "mob_kills": 327,
-    "distance_km": 379.9,
-    "mined": 9333,
-    "crafted": 7552,
+    "mob_kills": 328,
+    "distance_km": 383.6,
+    "mined": 9354,
+    "crafted": 7648,
     "distanz": {
-     "fuss": 152.0,
-     "elytra": 217.6,
+     "fuss": 153.3,
+     "elytra": 220.0,
      "schwimmen": 0.8,
      "boot": 3.1,
      "minecart": 6.5
     },
-    "jumps": 17287,
-    "damage_taken": 27367,
-    "damage_dealt": 60675,
+    "jumps": 17437,
+    "damage_taken": 27649,
+    "damage_dealt": 60835,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 567,
+    "drops": 575,
     "trades": 0,
     "totems": 0,
     "player_kills": 0,
@@ -688,15 +688,15 @@
     "top_mined": [
      [
       "grass block",
-      2336
+      2337
      ],
      [
       "stone",
-      1442
+      1444
      ],
      [
       "dirt",
-      1193
+      1196
      ],
      [
       "acacia log",
@@ -718,7 +718,7 @@
      ],
      [
       "acacia planks",
-      1180
+      1236
      ],
      [
       "jungle planks",
@@ -1145,21 +1145,21 @@
   {
    "name": "Qmatteo",
    "stats": {
-    "playtime_h": 24.2,
-    "deaths": 139,
-    "mob_kills": 180,
-    "distance_km": 248.7,
-    "mined": 5128,
+    "playtime_h": 24.5,
+    "deaths": 142,
+    "mob_kills": 181,
+    "distance_km": 253.1,
+    "mined": 5156,
     "crafted": 4307,
     "distanz": {
-     "fuss": 130.4,
-     "elytra": 107.1,
+     "fuss": 132.5,
+     "elytra": 109.3,
      "schwimmen": 2.6,
      "minecart": 8.6
     },
-    "jumps": 25307,
-    "damage_taken": 61174,
-    "damage_dealt": 33474,
+    "jumps": 25940,
+    "damage_taken": 62060,
+    "damage_dealt": 34066,
     "fish_caught": 0,
     "enchanted": 0,
     "drops": 1149,
@@ -1178,7 +1178,7 @@
      ],
      [
       "skeleton",
-      4
+      5
      ],
      [
       "creeper",
@@ -1200,7 +1200,7 @@
      ],
      [
       "short grass",
-      656
+      661
      ],
      [
       "sand",
@@ -1216,7 +1216,7 @@
      ],
      [
       "carrots",
-      127
+      139
      ]
     ],
     "top_crafted": [
@@ -2540,6 +2540,18 @@
    "typ": "tod",
    "spieler": "BooklyTooCozy",
    "text": "was slain by Enderman"
+  },
+  {
+   "t": "2026-12-03T19:18:17Z",
+   "typ": "tod",
+   "spieler": "Qmatteo",
+   "text": "was shot by Skeleton"
+  },
+  {
+   "t": "2026-12-03T19:15:57Z",
+   "typ": "tod",
+   "spieler": "Qmatteo",
+   "text": "fell from a high place"
   },
   {
    "t": "2026-12-03T18:59:17Z",
@@ -4322,18 +4334,6 @@
    "typ": "advancement",
    "spieler": "King313131",
    "text": "husbandry - tame an animal"
-  },
-  {
-   "t": "2026-11-30T10:05:54Z",
-   "typ": "advancement",
-   "spieler": "King313131",
-   "text": "adventure - sleep in bed"
-  },
-  {
-   "t": "2026-11-30T09:44:53Z",
-   "typ": "advancement",
-   "spieler": "King313131",
-   "text": "story - form obsidian"
   }
  ],
  "server": {
@@ -4341,6 +4341,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 8.4,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-03 19:00 UTC"
+  "wann": "2026-12-03 19:23 UTC"
  }
 }
