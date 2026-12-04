@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-04 20:30 UTC",
+ "aktualisiert": "2026-12-04 21:00 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -634,6 +634,113 @@
    }
   },
   {
+   "name": "King313131",
+   "stats": {
+    "playtime_h": 35.7,
+    "deaths": 141,
+    "mob_kills": 6428,
+    "distance_km": 431.8,
+    "mined": 8485,
+    "crafted": 11877,
+    "distanz": {
+     "fuss": 103.1,
+     "elytra": 311.7,
+     "schwimmen": 10.9,
+     "boot": 3.1,
+     "minecart": 2.8,
+     "pferd": 0.1
+    },
+    "jumps": 47725,
+    "damage_taken": 95478,
+    "damage_dealt": 203147,
+    "fish_caught": 1,
+    "enchanted": 0,
+    "drops": 1006,
+    "trades": 0,
+    "totems": 0,
+    "player_kills": 33,
+    "killed_by_player": 95,
+    "top_killed_by": [
+     [
+      "Spieler",
+      95
+     ],
+     [
+      "bogged",
+      10
+     ],
+     [
+      "zombie",
+      4
+     ],
+     [
+      "skeleton",
+      2
+     ],
+     [
+      "creeper",
+      2
+     ],
+     [
+      "piglin brute",
+      1
+     ]
+    ],
+    "top_mined": [
+     [
+      "netherrack",
+      2093
+     ],
+     [
+      "deepslate",
+      1328
+     ],
+     [
+      "stone",
+      1052
+     ],
+     [
+      "dirt",
+      330
+     ],
+     [
+      "deepslate diamond ore",
+      251
+     ],
+     [
+      "sand",
+      200
+     ]
+    ],
+    "top_crafted": [
+     [
+      "firework rocket",
+      4109
+     ],
+     [
+      "paper",
+      2733
+     ],
+     [
+      "oak planks",
+      880
+     ],
+     [
+      "emerald",
+      689
+     ],
+     [
+      "stick",
+      592
+     ],
+     [
+      "oak slab",
+      372
+     ]
+    ]
+   }
+  },
+  {
    "name": "Jaki_03",
    "stats": {
     "playtime_h": 35.6,
@@ -735,113 +842,6 @@
      [
       "rail",
       512
-     ]
-    ]
-   }
-  },
-  {
-   "name": "King313131",
-   "stats": {
-    "playtime_h": 35.6,
-    "deaths": 141,
-    "mob_kills": 6428,
-    "distance_km": 429.7,
-    "mined": 8478,
-    "crafted": 11867,
-    "distanz": {
-     "fuss": 102.6,
-     "elytra": 310.1,
-     "schwimmen": 10.9,
-     "boot": 3.1,
-     "minecart": 2.8,
-     "pferd": 0.1
-    },
-    "jumps": 47654,
-    "damage_taken": 95478,
-    "damage_dealt": 203147,
-    "fish_caught": 1,
-    "enchanted": 0,
-    "drops": 1005,
-    "trades": 0,
-    "totems": 0,
-    "player_kills": 33,
-    "killed_by_player": 95,
-    "top_killed_by": [
-     [
-      "Spieler",
-      95
-     ],
-     [
-      "bogged",
-      10
-     ],
-     [
-      "zombie",
-      4
-     ],
-     [
-      "skeleton",
-      2
-     ],
-     [
-      "creeper",
-      2
-     ],
-     [
-      "piglin brute",
-      1
-     ]
-    ],
-    "top_mined": [
-     [
-      "netherrack",
-      2093
-     ],
-     [
-      "deepslate",
-      1328
-     ],
-     [
-      "stone",
-      1051
-     ],
-     [
-      "dirt",
-      330
-     ],
-     [
-      "deepslate diamond ore",
-      251
-     ],
-     [
-      "sand",
-      200
-     ]
-    ],
-    "top_crafted": [
-     [
-      "firework rocket",
-      4109
-     ],
-     [
-      "paper",
-      2733
-     ],
-     [
-      "oak planks",
-      880
-     ],
-     [
-      "emerald",
-      689
-     ],
-     [
-      "stick",
-      592
-     ],
-     [
-      "oak slab",
-      372
      ]
     ]
    }
@@ -4357,6 +4357,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 8.7,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-04 20:30 UTC"
+  "wann": "2026-12-04 21:00 UTC"
  }
 }
