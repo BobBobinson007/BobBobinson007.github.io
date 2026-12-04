@@ -1,30 +1,30 @@
 {
- "aktualisiert": "2026-12-04 18:30 UTC",
+ "aktualisiert": "2026-12-04 19:00 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
    "name": "BobBobinson007",
    "stats": {
-    "playtime_h": 386.1,
-    "deaths": 184,
-    "mob_kills": 56677,
-    "distance_km": 3163.8,
-    "mined": 194467,
-    "crafted": 170618,
+    "playtime_h": 386.6,
+    "deaths": 185,
+    "mob_kills": 56704,
+    "distance_km": 3182.3,
+    "mined": 194585,
+    "crafted": 173022,
     "distanz": {
-     "fuss": 825.1,
-     "elytra": 2294.4,
+     "fuss": 825.8,
+     "elytra": 2312.1,
      "schwimmen": 30.3,
      "boot": 11.8,
      "minecart": 1.8,
      "pferd": 0.5
     },
-    "jumps": 238697,
-    "damage_taken": 390509,
-    "damage_dealt": 1192299,
+    "jumps": 238972,
+    "damage_taken": 392136,
+    "damage_dealt": 1195860,
     "fish_caught": 129,
     "enchanted": 0,
-    "drops": 9328,
+    "drops": 9345,
     "trades": 0,
     "totems": 0,
     "player_kills": 54,
@@ -62,7 +62,7 @@
      ],
      [
       "netherrack",
-      20044
+      20069
      ],
      [
       "sand",
@@ -92,7 +92,7 @@
      ],
      [
       "gold nugget",
-      15911
+      17855
      ],
      [
       "bone meal",
@@ -424,25 +424,25 @@
   {
    "name": "the_carlito_",
    "stats": {
-    "playtime_h": 97.8,
-    "deaths": 156,
-    "mob_kills": 361,
-    "distance_km": 268.4,
-    "mined": 19586,
-    "crafted": 58670,
+    "playtime_h": 98.3,
+    "deaths": 157,
+    "mob_kills": 377,
+    "distance_km": 270.9,
+    "mined": 19596,
+    "crafted": 58702,
     "distanz": {
-     "fuss": 114.8,
-     "elytra": 135.7,
-     "schwimmen": 10.9,
+     "fuss": 115.4,
+     "elytra": 137.1,
+     "schwimmen": 11.3,
      "boot": 2.0,
      "minecart": 5.1
     },
-    "jumps": 19743,
-    "damage_taken": 76614,
-    "damage_dealt": 85340,
+    "jumps": 20007,
+    "damage_taken": 77174,
+    "damage_dealt": 91375,
     "fish_caught": 7,
     "enchanted": 0,
-    "drops": 1480,
+    "drops": 1497,
     "trades": 0,
     "totems": 0,
     "player_kills": 4,
@@ -488,11 +488,11 @@
      ],
      [
       "cobbled deepslate",
-      933
+      934
      ],
      [
       "oak leaves",
-      681
+      683
      ],
      [
       "amethyst cluster",
@@ -740,6 +740,113 @@
    }
   },
   {
+   "name": "King313131",
+   "stats": {
+    "playtime_h": 34.2,
+    "deaths": 141,
+    "mob_kills": 6281,
+    "distance_km": 394.6,
+    "mined": 7149,
+    "crafted": 11762,
+    "distanz": {
+     "fuss": 99.8,
+     "elytra": 277.9,
+     "schwimmen": 10.8,
+     "boot": 3.1,
+     "minecart": 2.8,
+     "pferd": 0.1
+    },
+    "jumps": 46655,
+    "damage_taken": 93825,
+    "damage_dealt": 198353,
+    "fish_caught": 1,
+    "enchanted": 0,
+    "drops": 968,
+    "trades": 0,
+    "totems": 0,
+    "player_kills": 32,
+    "killed_by_player": 95,
+    "top_killed_by": [
+     [
+      "Spieler",
+      95
+     ],
+     [
+      "bogged",
+      10
+     ],
+     [
+      "zombie",
+      4
+     ],
+     [
+      "skeleton",
+      2
+     ],
+     [
+      "creeper",
+      2
+     ],
+     [
+      "piglin brute",
+      1
+     ]
+    ],
+    "top_mined": [
+     [
+      "deepslate",
+      1328
+     ],
+     [
+      "netherrack",
+      1158
+     ],
+     [
+      "stone",
+      1049
+     ],
+     [
+      "dirt",
+      322
+     ],
+     [
+      "deepslate diamond ore",
+      251
+     ],
+     [
+      "grass block",
+      192
+     ]
+    ],
+    "top_crafted": [
+     [
+      "firework rocket",
+      4109
+     ],
+     [
+      "paper",
+      2733
+     ],
+     [
+      "oak planks",
+      880
+     ],
+     [
+      "emerald",
+      626
+     ],
+     [
+      "stick",
+      592
+     ],
+     [
+      "oak slab",
+      372
+     ]
+    ]
+   }
+  },
+  {
    "name": "WerferHades19",
    "stats": {
     "playtime_h": 33.7,
@@ -846,113 +953,6 @@
    }
   },
   {
-   "name": "King313131",
-   "stats": {
-    "playtime_h": 33.7,
-    "deaths": 141,
-    "mob_kills": 6274,
-    "distance_km": 382.0,
-    "mined": 7006,
-    "crafted": 11750,
-    "distanz": {
-     "fuss": 98.7,
-     "elytra": 266.4,
-     "schwimmen": 10.8,
-     "boot": 3.1,
-     "minecart": 2.8,
-     "pferd": 0.1
-    },
-    "jumps": 46366,
-    "damage_taken": 93486,
-    "damage_dealt": 196184,
-    "fish_caught": 1,
-    "enchanted": 0,
-    "drops": 938,
-    "trades": 0,
-    "totems": 0,
-    "player_kills": 32,
-    "killed_by_player": 95,
-    "top_killed_by": [
-     [
-      "Spieler",
-      95
-     ],
-     [
-      "bogged",
-      10
-     ],
-     [
-      "zombie",
-      4
-     ],
-     [
-      "skeleton",
-      2
-     ],
-     [
-      "creeper",
-      2
-     ],
-     [
-      "piglin brute",
-      1
-     ]
-    ],
-    "top_mined": [
-     [
-      "deepslate",
-      1328
-     ],
-     [
-      "netherrack",
-      1158
-     ],
-     [
-      "stone",
-      1049
-     ],
-     [
-      "dirt",
-      322
-     ],
-     [
-      "deepslate diamond ore",
-      251
-     ],
-     [
-      "grass block",
-      192
-     ]
-    ],
-    "top_crafted": [
-     [
-      "firework rocket",
-      4109
-     ],
-     [
-      "paper",
-      2733
-     ],
-     [
-      "oak planks",
-      880
-     ],
-     [
-      "emerald",
-      626
-     ],
-     [
-      "stick",
-      592
-     ],
-     [
-      "oak slab",
-      372
-     ]
-    ]
-   }
-  },
-  {
    "name": "Manumel12",
    "stats": {
     "playtime_h": 31.0,
@@ -1051,25 +1051,25 @@
   {
    "name": "Hagen13juhhuh",
    "stats": {
-    "playtime_h": 30.5,
+    "playtime_h": 31.0,
     "deaths": 114,
-    "mob_kills": 1171,
-    "distance_km": 303.9,
-    "mined": 12378,
-    "crafted": 20838,
+    "mob_kills": 1175,
+    "distance_km": 310.3,
+    "mined": 12447,
+    "crafted": 21159,
     "distanz": {
-     "fuss": 91.2,
-     "elytra": 212.1,
+     "fuss": 92.5,
+     "elytra": 217.2,
      "schwimmen": 0.0,
      "boot": 0.1,
      "minecart": 0.5
     },
-    "jumps": 13023,
-    "damage_taken": 51750,
-    "damage_dealt": 41757,
+    "jumps": 13213,
+    "damage_taken": 51936,
+    "damage_dealt": 42758,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 225,
+    "drops": 226,
     "trades": 0,
     "totems": 0,
     "player_kills": 3,
@@ -1107,11 +1107,11 @@
      ],
      [
       "stone",
-      1998
+      2001
      ],
      [
       "grass block",
-      924
+      932
      ],
      [
       "oak log",
@@ -1125,7 +1125,7 @@
     "top_crafted": [
      [
       "paper",
-      14012
+      14138
      ],
      [
       "oak planks",
@@ -1153,32 +1153,32 @@
   {
    "name": "Qmatteo",
    "stats": {
-    "playtime_h": 25.2,
-    "deaths": 143,
-    "mob_kills": 182,
-    "distance_km": 261.4,
-    "mined": 5439,
-    "crafted": 4310,
+    "playtime_h": 25.7,
+    "deaths": 144,
+    "mob_kills": 184,
+    "distance_km": 266.7,
+    "mined": 5508,
+    "crafted": 4311,
     "distanz": {
-     "fuss": 135.7,
-     "elytra": 114.5,
+     "fuss": 138.7,
+     "elytra": 116.7,
      "schwimmen": 2.6,
      "minecart": 8.6
     },
-    "jumps": 27010,
-    "damage_taken": 63204,
-    "damage_dealt": 34414,
+    "jumps": 28573,
+    "damage_taken": 63923,
+    "damage_dealt": 34969,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 1153,
+    "drops": 1154,
     "trades": 0,
     "totems": 0,
     "player_kills": 17,
-    "killed_by_player": 75,
+    "killed_by_player": 76,
     "top_killed_by": [
      [
       "Spieler",
-      75
+      76
      ],
      [
       "zombie",
@@ -1208,11 +1208,11 @@
      ],
      [
       "short grass",
-      706
+      718
      ],
      [
       "sand",
-      415
+      419
      ],
      [
       "dirt",
@@ -2551,6 +2551,54 @@
   }
  ],
  "ereignisse": [
+  {
+   "t": "2026-12-04T18:59:05Z",
+   "typ": "tod",
+   "spieler": "Qmatteo",
+   "text": "was blown up by Creeper"
+  },
+  {
+   "t": "2026-12-04T18:50:56Z",
+   "typ": "advancement",
+   "spieler": "the_carlito_",
+   "text": "adventure - trim with any armor pattern"
+  },
+  {
+   "t": "2026-12-04T18:44:56Z",
+   "typ": "tod",
+   "spieler": "Qmatteo",
+   "text": "was burned to a crisp while fighting Hagen13juhhuh"
+  },
+  {
+   "t": "2026-12-04T18:44:17Z",
+   "typ": "advancement",
+   "spieler": "BobBobinson007",
+   "text": "chunk loader:recipes - chunk loader diamond"
+  },
+  {
+   "t": "2026-12-04T18:41:30Z",
+   "typ": "tod",
+   "spieler": "the_carlito_",
+   "text": "fell from a high place"
+  },
+  {
+   "t": "2026-12-04T18:38:47Z",
+   "typ": "advancement",
+   "spieler": "Hagen13juhhuh",
+   "text": "story - deflect arrow"
+  },
+  {
+   "t": "2026-12-04T18:31:43Z",
+   "typ": "advancement",
+   "spieler": "King313131",
+   "text": "nether - netherite armor"
+  },
+  {
+   "t": "2026-12-04T18:30:49Z",
+   "typ": "tod",
+   "spieler": "BobBobinson007",
+   "text": "experienced kinetic energy"
+  },
   {
    "t": "2026-12-04T18:15:17Z",
    "typ": "tod",
@@ -4302,54 +4350,6 @@
    "typ": "advancement",
    "spieler": "ZickZackBoss",
    "text": "chunk loader:recipes - upgrade diamond"
-  },
-  {
-   "t": "2026-12-03T12:04:43Z",
-   "typ": "advancement",
-   "spieler": "ZickZackBoss",
-   "text": "chunk loader:recipes - chunk checker"
-  },
-  {
-   "t": "2026-12-03T12:04:43Z",
-   "typ": "advancement",
-   "spieler": "ZickZackBoss",
-   "text": "chunk loader:recipes - chunk loader netherite"
-  },
-  {
-   "t": "2026-12-03T12:04:43Z",
-   "typ": "advancement",
-   "spieler": "ZickZackBoss",
-   "text": "chunk loader:recipes - chunk loader gold"
-  },
-  {
-   "t": "2026-12-03T12:04:43Z",
-   "typ": "advancement",
-   "spieler": "ZickZackBoss",
-   "text": "chunk loader:recipes - upgrade gold"
-  },
-  {
-   "t": "2026-12-03T12:04:43Z",
-   "typ": "advancement",
-   "spieler": "ZickZackBoss",
-   "text": "chunk loader:recipes - chunk loader copper"
-  },
-  {
-   "t": "2026-12-03T12:04:43Z",
-   "typ": "advancement",
-   "spieler": "ZickZackBoss",
-   "text": "chunk loader:recipes - upgrade iron"
-  },
-  {
-   "t": "2026-12-03T12:04:33Z",
-   "typ": "advancement",
-   "spieler": "King313131",
-   "text": "chunk loader:recipes - upgrade netherite"
-  },
-  {
-   "t": "2026-12-03T12:04:33Z",
-   "typ": "advancement",
-   "spieler": "King313131",
-   "text": "chunk loader:recipes - upgrade diamond"
   }
  ],
  "server": {
@@ -4357,6 +4357,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 8.6,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-04 18:30 UTC"
+  "wann": "2026-12-04 19:00 UTC"
  }
 }
