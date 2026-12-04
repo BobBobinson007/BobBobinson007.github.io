@@ -1,30 +1,30 @@
 {
- "aktualisiert": "2026-12-04 15:00 UTC",
+ "aktualisiert": "2026-12-04 15:30 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
    "name": "BobBobinson007",
    "stats": {
-    "playtime_h": 385.0,
+    "playtime_h": 385.1,
     "deaths": 184,
     "mob_kills": 56639,
-    "distance_km": 3138.3,
+    "distance_km": 3139.5,
     "mined": 194193,
     "crafted": 168895,
     "distanz": {
-     "fuss": 822.3,
-     "elytra": 2271.8,
+     "fuss": 822.4,
+     "elytra": 2273.0,
      "schwimmen": 30.1,
      "boot": 11.8,
      "minecart": 1.8,
      "pferd": 0.5
     },
-    "jumps": 237667,
+    "jumps": 237691,
     "damage_taken": 388215,
     "damage_dealt": 1186109,
     "fish_caught": 129,
     "enchanted": 0,
-    "drops": 9295,
+    "drops": 9296,
     "trades": 0,
     "totems": 0,
     "player_kills": 53,
@@ -318,22 +318,22 @@
   {
    "name": "Wemmbuuufaker",
    "stats": {
-    "playtime_h": 117.6,
+    "playtime_h": 117.8,
     "deaths": 71,
-    "mob_kills": 13826,
-    "distance_km": 1531.3,
-    "mined": 49430,
+    "mob_kills": 13827,
+    "distance_km": 1531.5,
+    "mined": 50141,
     "crafted": 46460,
     "distanz": {
-     "fuss": 381.9,
+     "fuss": 382.2,
      "elytra": 1138.7,
      "schwimmen": 8.0,
      "boot": 2.2,
      "minecart": 0.4
     },
-    "jumps": 84111,
-    "damage_taken": 250644,
-    "damage_dealt": 792161,
+    "jumps": 84134,
+    "damage_taken": 250760,
+    "damage_dealt": 792281,
     "fish_caught": 0,
     "enchanted": 0,
     "drops": 4884,
@@ -370,7 +370,7 @@
     "top_mined": [
      [
       "netherrack",
-      12221
+      12882
      ],
      [
       "stone",
@@ -4349,6 +4349,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 8.6,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-04 15:00 UTC"
+  "wann": "2026-12-04 15:30 UTC"
  }
 }
