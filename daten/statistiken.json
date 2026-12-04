@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-04 11:00 UTC",
+ "aktualisiert": "2026-12-04 11:30 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -1041,23 +1041,23 @@
     "playtime_h": 28.8,
     "deaths": 100,
     "mob_kills": 6247,
-    "distance_km": 366.5,
+    "distance_km": 366.9,
     "mined": 6027,
-    "crafted": 10135,
+    "crafted": 10438,
     "distanz": {
-     "fuss": 85.1,
+     "fuss": 85.5,
      "elytra": 266.1,
      "schwimmen": 9.4,
      "boot": 3.1,
      "minecart": 2.6,
      "pferd": 0.1
     },
-    "jumps": 37434,
-    "damage_taken": 72993,
+    "jumps": 37560,
+    "damage_taken": 73003,
     "damage_dealt": 187643,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 808,
+    "drops": 811,
     "trades": 0,
     "totems": 0,
     "player_kills": 24,
@@ -1121,19 +1121,19 @@
      ],
      [
       "paper",
-      2043
+      2334
      ],
      [
       "oak planks",
       796
      ],
      [
-      "stick",
-      576
+      "emerald",
+      578
      ],
      [
-      "emerald",
-      566
+      "stick",
+      576
      ],
      [
       "oak slab",
@@ -1593,23 +1593,23 @@
   {
    "name": "Bommel723",
    "stats": {
-    "playtime_h": 9.2,
+    "playtime_h": 9.7,
     "deaths": 8,
-    "mob_kills": 1315,
-    "distance_km": 152.0,
-    "mined": 2287,
-    "crafted": 3377,
+    "mob_kills": 1348,
+    "distance_km": 158.8,
+    "mined": 2551,
+    "crafted": 3466,
     "distanz": {
-     "fuss": 27.5,
-     "elytra": 121.3,
+     "fuss": 29.5,
+     "elytra": 126.2,
      "schwimmen": 3.1
     },
-    "jumps": 4710,
-    "damage_taken": 15980,
-    "damage_dealt": 11398,
+    "jumps": 5391,
+    "damage_taken": 16321,
+    "damage_dealt": 15610,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 1394,
+    "drops": 1436,
     "trades": 0,
     "totems": 0,
     "player_kills": 1,
@@ -1635,7 +1635,11 @@
      ],
      [
       "dirt",
-      188
+      196
+     ],
+     [
+      "stone",
+      108
      ],
      [
       "gravel",
@@ -1644,10 +1648,6 @@
      [
       "sand",
       90
-     ],
-     [
-      "copper block",
-      64
      ]
     ],
     "top_crafted": [
@@ -2535,6 +2535,12 @@
   }
  ],
  "ereignisse": [
+  {
+   "t": "2026-12-04T11:19:31Z",
+   "typ": "advancement",
+   "spieler": "Bommel723",
+   "text": "story - deflect arrow"
+  },
   {
    "t": "2026-12-04T10:43:31Z",
    "typ": "tod",
@@ -4328,12 +4334,6 @@
    "typ": "advancement",
    "spieler": "Jaki_03",
    "text": "story - obtain armor"
-  },
-  {
-   "t": "2026-12-01T10:46:08Z",
-   "typ": "advancement",
-   "spieler": "King313131",
-   "text": "end - find end city"
   }
  ],
  "server": {
@@ -4341,6 +4341,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 8.5,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-04 11:00 UTC"
+  "wann": "2026-12-04 11:30 UTC"
  }
 }
