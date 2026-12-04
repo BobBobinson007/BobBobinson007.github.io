@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-04 10:30 UTC",
+ "aktualisiert": "2026-12-04 11:00 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -1340,27 +1340,27 @@
   {
    "name": "Devolos2358",
    "stats": {
-    "playtime_h": 18.9,
+    "playtime_h": 19.2,
     "deaths": 5,
-    "mob_kills": 4308,
-    "distance_km": 361.0,
-    "mined": 23184,
+    "mob_kills": 4317,
+    "distance_km": 363.3,
+    "mined": 23769,
     "crafted": 12061,
     "distanz": {
-     "fuss": 57.3,
-     "elytra": 302.0,
+     "fuss": 58.1,
+     "elytra": 303.5,
      "schwimmen": 1.6,
      "minecart": 0.1
     },
-    "jumps": 17929,
-    "damage_taken": 60070,
-    "damage_dealt": 98848,
+    "jumps": 18247,
+    "damage_taken": 60804,
+    "damage_dealt": 101883,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 1136,
+    "drops": 1154,
     "trades": 0,
     "totems": 0,
-    "player_kills": 13,
+    "player_kills": 14,
     "killed_by_player": 5,
     "top_killed_by": [
      [
@@ -1378,6 +1378,10 @@
       2122
      ],
      [
+      "stone",
+      680
+     ],
+     [
       "blackstone",
       593
      ],
@@ -1388,10 +1392,6 @@
      [
       "gravel",
       216
-     ],
-     [
-      "sand",
-      183
      ]
     ],
     "top_crafted": [
@@ -1593,31 +1593,31 @@
   {
    "name": "Bommel723",
    "stats": {
-    "playtime_h": 8.9,
-    "deaths": 7,
-    "mob_kills": 1312,
-    "distance_km": 148.9,
-    "mined": 1933,
-    "crafted": 3372,
+    "playtime_h": 9.2,
+    "deaths": 8,
+    "mob_kills": 1315,
+    "distance_km": 152.0,
+    "mined": 2287,
+    "crafted": 3377,
     "distanz": {
-     "fuss": 26.5,
-     "elytra": 119.3,
+     "fuss": 27.5,
+     "elytra": 121.3,
      "schwimmen": 3.1
     },
-    "jumps": 4479,
-    "damage_taken": 14746,
-    "damage_dealt": 10561,
+    "jumps": 4710,
+    "damage_taken": 15980,
+    "damage_dealt": 11398,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 1328,
+    "drops": 1394,
     "trades": 0,
     "totems": 0,
     "player_kills": 1,
-    "killed_by_player": 6,
+    "killed_by_player": 7,
     "top_killed_by": [
      [
       "Spieler",
-      6
+      7
      ],
      [
       "zombie",
@@ -1634,20 +1634,20 @@
       716
      ],
      [
+      "dirt",
+      188
+     ],
+     [
+      "gravel",
+      96
+     ],
+     [
+      "sand",
+      90
+     ],
+     [
       "copper block",
       64
-     ],
-     [
-      "cyan terracotta",
-      55
-     ],
-     [
-      "purple shulker box",
-      39
-     ],
-     [
-      "oak slab",
-      36
      ]
     ],
     "top_crafted": [
@@ -2535,6 +2535,78 @@
   }
  ],
  "ereignisse": [
+  {
+   "t": "2026-12-04T10:43:31Z",
+   "typ": "tod",
+   "spieler": "Bommel723",
+   "text": "was slain by Devolos2358"
+  },
+  {
+   "t": "2026-12-04T10:43:31Z",
+   "typ": "kill",
+   "spieler": "Devolos2358",
+   "text": "hat Bommel723 erledigt (was slain by Devolos2358)"
+  },
+  {
+   "t": "2026-12-04T10:30:42Z",
+   "typ": "advancement",
+   "spieler": "Devolos2358",
+   "text": "chunk loader:recipes - chunk loader iron"
+  },
+  {
+   "t": "2026-12-04T10:30:42Z",
+   "typ": "advancement",
+   "spieler": "Devolos2358",
+   "text": "chunk loader:recipes - upgrade netherite"
+  },
+  {
+   "t": "2026-12-04T10:30:42Z",
+   "typ": "advancement",
+   "spieler": "Devolos2358",
+   "text": "chunk loader:recipes - chunk loader diamond"
+  },
+  {
+   "t": "2026-12-04T10:30:42Z",
+   "typ": "advancement",
+   "spieler": "Devolos2358",
+   "text": "chunk loader:recipes - upgrade diamond"
+  },
+  {
+   "t": "2026-12-04T10:30:42Z",
+   "typ": "advancement",
+   "spieler": "Devolos2358",
+   "text": "chunk loader:recipes - chunk checker"
+  },
+  {
+   "t": "2026-12-04T10:30:42Z",
+   "typ": "advancement",
+   "spieler": "Devolos2358",
+   "text": "chunk loader:recipes - chunk loader netherite"
+  },
+  {
+   "t": "2026-12-04T10:30:42Z",
+   "typ": "advancement",
+   "spieler": "Devolos2358",
+   "text": "chunk loader:recipes - chunk loader gold"
+  },
+  {
+   "t": "2026-12-04T10:30:42Z",
+   "typ": "advancement",
+   "spieler": "Devolos2358",
+   "text": "chunk loader:recipes - upgrade gold"
+  },
+  {
+   "t": "2026-12-04T10:30:42Z",
+   "typ": "advancement",
+   "spieler": "Devolos2358",
+   "text": "chunk loader:recipes - chunk loader copper"
+  },
+  {
+   "t": "2026-12-04T10:30:42Z",
+   "typ": "advancement",
+   "spieler": "Devolos2358",
+   "text": "chunk loader:recipes - upgrade iron"
+  },
   {
    "t": "2026-12-04T09:46:02Z",
    "typ": "tod",
@@ -4262,78 +4334,6 @@
    "typ": "advancement",
    "spieler": "King313131",
    "text": "end - find end city"
-  },
-  {
-   "t": "2026-12-01T10:45:28Z",
-   "typ": "advancement",
-   "spieler": "King313131",
-   "text": "end - enter end gateway"
-  },
-  {
-   "t": "2026-12-01T09:56:45Z",
-   "typ": "tod",
-   "spieler": "King313131",
-   "text": "burned to death"
-  },
-  {
-   "t": "2026-12-01T07:26:06Z",
-   "typ": "tod",
-   "spieler": "King313131",
-   "text": "was slain by Zombie"
-  },
-  {
-   "t": "2026-12-01T01:16:23Z",
-   "typ": "advancement",
-   "spieler": "BooklyTooCozy",
-   "text": "adventure - honey block slide"
-  },
-  {
-   "t": "2026-11-30T19:42:41Z",
-   "typ": "tod",
-   "spieler": "Qmatteo",
-   "text": "fell from a high place"
-  },
-  {
-   "t": "2026-11-30T18:26:45Z",
-   "typ": "advancement",
-   "spieler": "King313131",
-   "text": "nether - create beacon"
-  },
-  {
-   "t": "2026-11-30T18:26:45Z",
-   "typ": "advancement",
-   "spieler": "King313131",
-   "text": "nether - create full beacon"
-  },
-  {
-   "t": "2026-11-30T18:26:08Z",
-   "typ": "tod",
-   "spieler": "King313131",
-   "text": "burned to death"
-  },
-  {
-   "t": "2026-11-30T18:03:04Z",
-   "typ": "advancement",
-   "spieler": "King313131",
-   "text": "adventure - honey block slide"
-  },
-  {
-   "t": "2026-11-30T16:59:02Z",
-   "typ": "tod",
-   "spieler": "Qmatteo",
-   "text": "fell from a high place"
-  },
-  {
-   "t": "2026-11-30T16:53:25Z",
-   "typ": "advancement",
-   "spieler": "King313131",
-   "text": "story - enchant item"
-  },
-  {
-   "t": "2026-11-30T16:14:46Z",
-   "typ": "tod",
-   "spieler": "the_carlito_",
-   "text": "was slain by Enderman"
   }
  ],
  "server": {
@@ -4341,6 +4341,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 8.5,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-04 10:30 UTC"
+  "wann": "2026-12-04 11:00 UTC"
  }
 }
