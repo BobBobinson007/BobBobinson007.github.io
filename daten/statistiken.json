@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-04 19:30 UTC",
+ "aktualisiert": "2026-12-04 20:00 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -114,21 +114,21 @@
    "stats": {
     "playtime_h": 341.9,
     "deaths": 55,
-    "mob_kills": 12281,
-    "distance_km": 2217.3,
+    "mob_kills": 12282,
+    "distance_km": 2217.5,
     "mined": 82347,
     "crafted": 44419,
     "distanz": {
-     "fuss": 465.7,
-     "elytra": 1688.8,
+     "fuss": 465.8,
+     "elytra": 1689.0,
      "schwimmen": 60.2,
      "boot": 0.4,
      "minecart": 2.1,
      "pferd": 0.0
     },
-    "jumps": 175204,
-    "damage_taken": 168250,
-    "damage_dealt": 747290,
+    "jumps": 175254,
+    "damage_taken": 168297,
+    "damage_dealt": 747490,
     "fish_caught": 0,
     "enchanted": 0,
     "drops": 5649,
@@ -742,26 +742,26 @@
   {
    "name": "King313131",
    "stats": {
-    "playtime_h": 34.6,
+    "playtime_h": 35.1,
     "deaths": 141,
-    "mob_kills": 6282,
-    "distance_km": 407.5,
-    "mined": 7149,
-    "crafted": 11835,
+    "mob_kills": 6410,
+    "distance_km": 411.4,
+    "mined": 8170,
+    "crafted": 11847,
     "distanz": {
-     "fuss": 100.4,
-     "elytra": 290.2,
+     "fuss": 101.8,
+     "elytra": 292.7,
      "schwimmen": 10.8,
      "boot": 3.1,
      "minecart": 2.8,
      "pferd": 0.1
     },
-    "jumps": 46787,
-    "damage_taken": 94614,
-    "damage_dealt": 198757,
+    "jumps": 47227,
+    "damage_taken": 95071,
+    "damage_dealt": 200078,
     "fish_caught": 1,
     "enchanted": 0,
-    "drops": 981,
+    "drops": 993,
     "trades": 0,
     "totems": 0,
     "player_kills": 33,
@@ -794,12 +794,12 @@
     ],
     "top_mined": [
      [
-      "deepslate",
-      1328
+      "netherrack",
+      2048
      ],
      [
-      "netherrack",
-      1158
+      "deepslate",
+      1328
      ],
      [
       "stone",
@@ -814,7 +814,7 @@
       251
      ],
      [
-      "grass block",
+      "gravel",
       192
      ]
     ],
@@ -4357,6 +4357,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 8.6,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-04 19:30 UTC"
+  "wann": "2026-12-04 20:00 UTC"
  }
 }
