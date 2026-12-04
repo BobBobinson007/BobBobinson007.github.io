@@ -1,26 +1,26 @@
 {
- "aktualisiert": "2026-12-04 09:30 UTC",
+ "aktualisiert": "2026-12-04 10:00 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
    "name": "BobBobinson007",
    "stats": {
-    "playtime_h": 382.8,
+    "playtime_h": 382.9,
     "deaths": 178,
     "mob_kills": 56628,
-    "distance_km": 3126.8,
-    "mined": 194167,
+    "distance_km": 3127.0,
+    "mined": 194168,
     "crafted": 168511,
     "distanz": {
      "fuss": 819.9,
-     "elytra": 2262.9,
+     "elytra": 2263.0,
      "schwimmen": 30.0,
      "boot": 11.8,
      "minecart": 1.8,
      "pferd": 0.5
     },
-    "jumps": 236826,
-    "damage_taken": 384865,
+    "jumps": 236837,
+    "damage_taken": 385044,
     "damage_dealt": 1183331,
     "fish_caught": 129,
     "enchanted": 0,
@@ -112,7 +112,7 @@
   {
    "name": "ZickZackBoss",
    "stats": {
-    "playtime_h": 341.4,
+    "playtime_h": 341.7,
     "deaths": 55,
     "mob_kills": 12185,
     "distance_km": 2214.1,
@@ -126,7 +126,7 @@
      "minecart": 2.1,
      "pferd": 0.0
     },
-    "jumps": 174918,
+    "jumps": 174922,
     "damage_taken": 167908,
     "damage_dealt": 746387,
     "fish_caught": 0,
@@ -331,7 +331,7 @@
      "boot": 2.2,
      "minecart": 0.4
     },
-    "jumps": 81707,
+    "jumps": 81713,
     "damage_taken": 244222,
     "damage_dealt": 758891,
     "fish_caught": 0,
@@ -1038,26 +1038,26 @@
   {
    "name": "King313131",
    "stats": {
-    "playtime_h": 28.3,
-    "deaths": 98,
-    "mob_kills": 6169,
-    "distance_km": 361.9,
-    "mined": 6015,
-    "crafted": 10075,
+    "playtime_h": 28.8,
+    "deaths": 100,
+    "mob_kills": 6247,
+    "distance_km": 366.5,
+    "mined": 6027,
+    "crafted": 10135,
     "distanz": {
-     "fuss": 84.4,
-     "elytra": 262.4,
-     "schwimmen": 9.2,
+     "fuss": 85.1,
+     "elytra": 266.1,
+     "schwimmen": 9.4,
      "boot": 3.1,
      "minecart": 2.6,
      "pferd": 0.1
     },
-    "jumps": 36931,
-    "damage_taken": 71552,
-    "damage_dealt": 186303,
+    "jumps": 37434,
+    "damage_taken": 72993,
+    "damage_dealt": 187643,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 799,
+    "drops": 808,
     "trades": 0,
     "totems": 0,
     "player_kills": 24,
@@ -1129,7 +1129,7 @@
      ],
      [
       "stick",
-      572
+      576
      ],
      [
       "emerald",
@@ -2535,6 +2535,18 @@
   }
  ],
  "ereignisse": [
+  {
+   "t": "2026-12-04T09:46:02Z",
+   "typ": "tod",
+   "spieler": "King313131",
+   "text": "experienced kinetic energy"
+  },
+  {
+   "t": "2026-12-04T09:38:50Z",
+   "typ": "tod",
+   "spieler": "King313131",
+   "text": "was slain by Enderman"
+  },
   {
    "t": "2026-12-04T09:26:53Z",
    "typ": "advancement",
@@ -4322,18 +4334,6 @@
    "typ": "tod",
    "spieler": "the_carlito_",
    "text": "was slain by Enderman"
-  },
-  {
-   "t": "2026-11-30T16:13:40Z",
-   "typ": "advancement",
-   "spieler": "King313131",
-   "text": "end - elytra"
-  },
-  {
-   "t": "2026-11-30T16:04:05Z",
-   "typ": "tod",
-   "spieler": "Bommel723",
-   "text": "was smashed by [SC] TheRealDmseife  +"
   }
  ],
  "server": {
@@ -4341,6 +4341,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 8.5,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-04 09:30 UTC"
+  "wann": "2026-12-04 10:00 UTC"
  }
 }
