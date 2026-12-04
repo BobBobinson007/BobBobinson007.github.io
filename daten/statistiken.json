@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-04 20:00 UTC",
+ "aktualisiert": "2026-12-04 20:30 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -742,26 +742,26 @@
   {
    "name": "King313131",
    "stats": {
-    "playtime_h": 35.1,
+    "playtime_h": 35.6,
     "deaths": 141,
-    "mob_kills": 6410,
-    "distance_km": 411.4,
-    "mined": 8170,
-    "crafted": 11847,
+    "mob_kills": 6428,
+    "distance_km": 429.7,
+    "mined": 8478,
+    "crafted": 11867,
     "distanz": {
-     "fuss": 101.8,
-     "elytra": 292.7,
-     "schwimmen": 10.8,
+     "fuss": 102.6,
+     "elytra": 310.1,
+     "schwimmen": 10.9,
      "boot": 3.1,
      "minecart": 2.8,
      "pferd": 0.1
     },
-    "jumps": 47227,
-    "damage_taken": 95071,
-    "damage_dealt": 200078,
+    "jumps": 47654,
+    "damage_taken": 95478,
+    "damage_dealt": 203147,
     "fish_caught": 1,
     "enchanted": 0,
-    "drops": 993,
+    "drops": 1005,
     "trades": 0,
     "totems": 0,
     "player_kills": 33,
@@ -795,7 +795,7 @@
     "top_mined": [
      [
       "netherrack",
-      2048
+      2093
      ],
      [
       "deepslate",
@@ -803,19 +803,19 @@
      ],
      [
       "stone",
-      1049
+      1051
      ],
      [
       "dirt",
-      322
+      330
      ],
      [
       "deepslate diamond ore",
       251
      ],
      [
-      "gravel",
-      192
+      "sand",
+      200
      ]
     ],
     "top_crafted": [
@@ -4355,8 +4355,8 @@
  "server": {
   "cpu": "Intel Core i5-8500T CPU @ 2.10GHz",
   "ram_gb": 6.8,
-  "welt_aktuell_gb": 8.6,
+  "welt_aktuell_gb": 8.7,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-04 20:00 UTC"
+  "wann": "2026-12-04 20:30 UTC"
  }
 }
