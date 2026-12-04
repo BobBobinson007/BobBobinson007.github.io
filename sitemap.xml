@@ -3,5 +3,6 @@
   <url><loc>https://bobbobinson007.github.io/</loc><changefreq>daily</changefreq><priority>1.0</priority></url>
   <url><loc>https://bobbobinson007.github.io/ueber.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://bobbobinson007.github.io/datenschutz.html</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
-  <url><loc>https://bobbobinson007.github.io/impressum.html</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://bobbobinson007.github.io/impressum.html</loc><changefreq>yearly</changefreq><priority>0.3</priority><url><loc>https://bobbobinson007.github.io/codex.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+</url>
 </urlset>
