@@ -1,30 +1,30 @@
 {
- "aktualisiert": "2026-12-04 16:00 UTC",
+ "aktualisiert": "2026-12-04 16:30 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
    "name": "BobBobinson007",
    "stats": {
-    "playtime_h": 385.1,
+    "playtime_h": 385.3,
     "deaths": 184,
-    "mob_kills": 56639,
-    "distance_km": 3139.5,
-    "mined": 194193,
+    "mob_kills": 56656,
+    "distance_km": 3143.6,
+    "mined": 194196,
     "crafted": 168895,
     "distanz": {
-     "fuss": 822.4,
-     "elytra": 2273.0,
+     "fuss": 822.7,
+     "elytra": 2276.6,
      "schwimmen": 30.1,
      "boot": 11.8,
      "minecart": 1.8,
      "pferd": 0.5
     },
-    "jumps": 237691,
-    "damage_taken": 388215,
-    "damage_dealt": 1186109,
+    "jumps": 238002,
+    "damage_taken": 388458,
+    "damage_dealt": 1188445,
     "fish_caught": 129,
     "enchanted": 0,
-    "drops": 9296,
+    "drops": 9297,
     "trades": 0,
     "totems": 0,
     "player_kills": 53,
@@ -1051,22 +1051,22 @@
   {
    "name": "Hagen13juhhuh",
    "stats": {
-    "playtime_h": 29.2,
+    "playtime_h": 29.7,
     "deaths": 114,
-    "mob_kills": 1168,
-    "distance_km": 281.1,
-    "mined": 12049,
-    "crafted": 20282,
+    "mob_kills": 1170,
+    "distance_km": 292.0,
+    "mined": 12128,
+    "crafted": 20598,
     "distanz": {
-     "fuss": 88.1,
-     "elytra": 192.4,
+     "fuss": 89.2,
+     "elytra": 202.2,
      "schwimmen": 0.0,
      "boot": 0.1,
      "minecart": 0.5
     },
-    "jumps": 12741,
-    "damage_taken": 51642,
-    "damage_dealt": 41131,
+    "jumps": 12863,
+    "damage_taken": 51675,
+    "damage_dealt": 41607,
     "fish_caught": 0,
     "enchanted": 0,
     "drops": 225,
@@ -1115,7 +1115,7 @@
      ],
      [
       "oak log",
-      732
+      795
      ],
      [
       "snow",
@@ -1129,7 +1129,7 @@
      ],
      [
       "oak planks",
-      2056
+      2284
      ],
      [
       "stick",
@@ -2218,6 +2218,86 @@
    }
   },
   {
+   "name": "F0x_XY",
+   "stats": {
+    "playtime_h": 1.2,
+    "deaths": 1,
+    "mob_kills": 96,
+    "distance_km": 26.6,
+    "mined": 103,
+    "crafted": 202,
+    "distanz": {
+     "fuss": 2.9,
+     "elytra": 21.9,
+     "schwimmen": 0.7,
+     "minecart": 1.1
+    },
+    "jumps": 1129,
+    "damage_taken": 1085,
+    "damage_dealt": 4491,
+    "fish_caught": 0,
+    "enchanted": 0,
+    "drops": 0,
+    "trades": 0,
+    "totems": 0,
+    "player_kills": 0,
+    "killed_by_player": 0,
+    "top_killed_by": [],
+    "top_mined": [
+     [
+      "dark oak log",
+      44
+     ],
+     [
+      "stone",
+      16
+     ],
+     [
+      "short grass",
+      8
+     ],
+     [
+      "oak log",
+      7
+     ],
+     [
+      "oak planks",
+      3
+     ],
+     [
+      "cobblestone",
+      3
+     ]
+    ],
+    "top_crafted": [
+     [
+      "dark oak planks",
+      176
+     ],
+     [
+      "oak planks",
+      12
+     ],
+     [
+      "stick",
+      8
+     ],
+     [
+      "dark oak sign",
+      3
+     ],
+     [
+      "crafting table",
+      2
+     ],
+     [
+      "shield",
+      1
+     ]
+    ]
+   }
+  },
+  {
    "name": "PaladinEnzym661",
    "stats": {
     "playtime_h": 1.0,
@@ -2468,81 +2548,33 @@
      ]
     ]
    }
-  },
-  {
-   "name": "F0x_XY",
-   "stats": {
-    "playtime_h": 0.8,
-    "deaths": 1,
-    "mob_kills": 11,
-    "distance_km": 19.7,
-    "mined": 32,
-    "crafted": 18,
-    "distanz": {
-     "fuss": 2.2,
-     "elytra": 16.3,
-     "schwimmen": 0.1,
-     "minecart": 1.1
-    },
-    "jumps": 824,
-    "damage_taken": 776,
-    "damage_dealt": 2691,
-    "fish_caught": 0,
-    "enchanted": 0,
-    "drops": 0,
-    "trades": 0,
-    "totems": 0,
-    "player_kills": 0,
-    "killed_by_player": 0,
-    "top_killed_by": [],
-    "top_mined": [
-     [
-      "short grass",
-      8
-     ],
-     [
-      "oak log",
-      5
-     ],
-     [
-      "oak leaves",
-      3
-     ],
-     [
-      "purpur stairs",
-      3
-     ],
-     [
-      "smooth stone",
-      2
-     ],
-     [
-      "purpur block",
-      2
-     ]
-    ],
-    "top_crafted": [
-     [
-      "oak planks",
-      12
-     ],
-     [
-      "stick",
-      4
-     ],
-     [
-      "shield",
-      1
-     ],
-     [
-      "crafting table",
-      1
-     ]
-    ]
-   }
   }
  ],
  "ereignisse": [
+  {
+   "t": "2026-12-04T16:23:12Z",
+   "typ": "advancement",
+   "spieler": "F0x_XY",
+   "text": "adventure - honey block slide"
+  },
+  {
+   "t": "2026-12-04T16:20:08Z",
+   "typ": "advancement",
+   "spieler": "F0x_XY",
+   "text": "husbandry - tame an animal"
+  },
+  {
+   "t": "2026-12-04T15:58:51Z",
+   "typ": "advancement",
+   "spieler": "BobBobinson007",
+   "text": "chunk loader:recipes - chunk loader gold"
+  },
+  {
+   "t": "2026-12-04T15:58:51Z",
+   "typ": "advancement",
+   "spieler": "BobBobinson007",
+   "text": "chunk loader:recipes - upgrade gold"
+  },
   {
    "t": "2026-12-04T14:44:21Z",
    "typ": "tod",
@@ -4318,30 +4350,6 @@
    "typ": "tod",
    "spieler": "King313131",
    "text": "fell from a high place"
-  },
-  {
-   "t": "2026-12-02T18:04:40Z",
-   "typ": "tod",
-   "spieler": "King313131",
-   "text": "was slain by Qmatteo"
-  },
-  {
-   "t": "2026-12-02T18:04:40Z",
-   "typ": "kill",
-   "spieler": "Qmatteo",
-   "text": "hat King313131 erledigt (was slain by Qmatteo)"
-  },
-  {
-   "t": "2026-12-02T18:01:36Z",
-   "typ": "tod",
-   "spieler": "King313131",
-   "text": "was slain by Qmatteo"
-  },
-  {
-   "t": "2026-12-02T18:01:36Z",
-   "typ": "kill",
-   "spieler": "Qmatteo",
-   "text": "hat King313131 erledigt (was slain by Qmatteo)"
   }
  ],
  "server": {
@@ -4349,6 +4357,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 8.6,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-04 16:00 UTC"
+  "wann": "2026-12-04 16:30 UTC"
  }
 }
