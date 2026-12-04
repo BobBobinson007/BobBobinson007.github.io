@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-04 16:30 UTC",
+ "aktualisiert": "2026-12-04 17:00 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -424,20 +424,20 @@
   {
    "name": "the_carlito_",
    "stats": {
-    "playtime_h": 96.3,
+    "playtime_h": 96.4,
     "deaths": 154,
     "mob_kills": 304,
-    "distance_km": 253.1,
-    "mined": 19550,
+    "distance_km": 253.2,
+    "mined": 19558,
     "crafted": 58529,
     "distanz": {
-     "fuss": 111.9,
+     "fuss": 112.0,
      "elytra": 124.3,
      "schwimmen": 9.8,
      "boot": 2.0,
      "minecart": 5.1
     },
-    "jumps": 19393,
+    "jumps": 19395,
     "damage_taken": 74307,
     "damage_dealt": 64690,
     "fish_caught": 0,
@@ -848,26 +848,26 @@
   {
    "name": "King313131",
    "stats": {
-    "playtime_h": 31.8,
+    "playtime_h": 32.2,
     "deaths": 140,
-    "mob_kills": 6256,
-    "distance_km": 376.4,
-    "mined": 6276,
-    "crafted": 10771,
+    "mob_kills": 6260,
+    "distance_km": 377.5,
+    "mined": 6403,
+    "crafted": 10904,
     "distanz": {
-     "fuss": 94.2,
+     "fuss": 95.2,
      "elytra": 266.4,
-     "schwimmen": 9.9,
+     "schwimmen": 10.0,
      "boot": 3.1,
      "minecart": 2.6,
      "pferd": 0.1
     },
-    "jumps": 42876,
-    "damage_taken": 90792,
-    "damage_dealt": 192991,
+    "jumps": 43629,
+    "damage_taken": 91447,
+    "damage_dealt": 193682,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 895,
+    "drops": 906,
     "trades": 0,
     "totems": 0,
     "player_kills": 32,
@@ -913,7 +913,7 @@
      ],
      [
       "dirt",
-      256
+      306
      ],
      [
       "deepslate diamond ore",
@@ -935,7 +935,7 @@
      ],
      [
       "oak planks",
-      796
+      880
      ],
      [
       "emerald",
@@ -1051,21 +1051,21 @@
   {
    "name": "Hagen13juhhuh",
    "stats": {
-    "playtime_h": 29.7,
+    "playtime_h": 29.9,
     "deaths": 114,
     "mob_kills": 1170,
-    "distance_km": 292.0,
-    "mined": 12128,
-    "crafted": 20598,
+    "distance_km": 293.2,
+    "mined": 12224,
+    "crafted": 20754,
     "distanz": {
-     "fuss": 89.2,
-     "elytra": 202.2,
+     "fuss": 89.6,
+     "elytra": 202.9,
      "schwimmen": 0.0,
      "boot": 0.1,
      "minecart": 0.5
     },
-    "jumps": 12863,
-    "damage_taken": 51675,
+    "jumps": 12900,
+    "damage_taken": 51685,
     "damage_dealt": 41607,
     "fish_caught": 0,
     "enchanted": 0,
@@ -1111,11 +1111,11 @@
      ],
      [
       "grass block",
-      865
+      924
      ],
      [
       "oak log",
-      795
+      808
      ],
      [
       "snow",
@@ -1129,7 +1129,7 @@
      ],
      [
       "oak planks",
-      2284
+      2436
      ],
      [
       "stick",
@@ -2220,24 +2220,24 @@
   {
    "name": "F0x_XY",
    "stats": {
-    "playtime_h": 1.2,
+    "playtime_h": 1.5,
     "deaths": 1,
-    "mob_kills": 96,
-    "distance_km": 26.6,
-    "mined": 103,
-    "crafted": 202,
+    "mob_kills": 102,
+    "distance_km": 29.9,
+    "mined": 319,
+    "crafted": 225,
     "distanz": {
-     "fuss": 2.9,
-     "elytra": 21.9,
+     "fuss": 3.8,
+     "elytra": 24.3,
      "schwimmen": 0.7,
      "minecart": 1.1
     },
-    "jumps": 1129,
-    "damage_taken": 1085,
-    "damage_dealt": 4491,
+    "jumps": 1538,
+    "damage_taken": 1196,
+    "damage_dealt": 5816,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 0,
+    "drops": 13,
     "trades": 0,
     "totems": 0,
     "player_kills": 0,
@@ -2245,34 +2245,38 @@
     "top_killed_by": [],
     "top_mined": [
      [
+      "stone",
+      94
+     ],
+     [
+      "oak log",
+      65
+     ],
+     [
+      "coal ore",
+      53
+     ],
+     [
       "dark oak log",
       44
      ],
      [
-      "stone",
-      16
+      "oak leaves",
+      14
      ],
      [
       "short grass",
-      8
-     ],
-     [
-      "oak log",
-      7
-     ],
-     [
-      "oak planks",
-      3
-     ],
-     [
-      "cobblestone",
-      3
+      9
      ]
     ],
     "top_crafted": [
      [
       "dark oak planks",
       176
+     ],
+     [
+      "cooked cod",
+      21
      ],
      [
       "oak planks",
@@ -2289,10 +2293,6 @@
      [
       "crafting table",
       2
-     ],
-     [
-      "shield",
-      1
      ]
     ]
    }
@@ -2551,6 +2551,66 @@
   }
  ],
  "ereignisse": [
+  {
+   "t": "2026-12-04T16:32:59Z",
+   "typ": "advancement",
+   "spieler": "F0x_XY",
+   "text": "chunk loader:recipes - chunk loader iron"
+  },
+  {
+   "t": "2026-12-04T16:32:59Z",
+   "typ": "advancement",
+   "spieler": "F0x_XY",
+   "text": "chunk loader:recipes - upgrade netherite"
+  },
+  {
+   "t": "2026-12-04T16:32:59Z",
+   "typ": "advancement",
+   "spieler": "F0x_XY",
+   "text": "chunk loader:recipes - chunk loader diamond"
+  },
+  {
+   "t": "2026-12-04T16:32:59Z",
+   "typ": "advancement",
+   "spieler": "F0x_XY",
+   "text": "chunk loader:recipes - upgrade diamond"
+  },
+  {
+   "t": "2026-12-04T16:32:59Z",
+   "typ": "advancement",
+   "spieler": "F0x_XY",
+   "text": "chunk loader:recipes - chunk checker"
+  },
+  {
+   "t": "2026-12-04T16:32:59Z",
+   "typ": "advancement",
+   "spieler": "F0x_XY",
+   "text": "chunk loader:recipes - chunk loader netherite"
+  },
+  {
+   "t": "2026-12-04T16:32:59Z",
+   "typ": "advancement",
+   "spieler": "F0x_XY",
+   "text": "chunk loader:recipes - chunk loader gold"
+  },
+  {
+   "t": "2026-12-04T16:32:59Z",
+   "typ": "advancement",
+   "spieler": "F0x_XY",
+   "text": "chunk loader:recipes - upgrade gold"
+  },
+  {
+   "t": "2026-12-04T16:32:59Z",
+   "typ": "advancement",
+   "spieler": "F0x_XY",
+   "text": "chunk loader:recipes - chunk loader copper"
+  },
+  {
+   "t": "2026-12-04T16:32:59Z",
+   "typ": "advancement",
+   "spieler": "F0x_XY",
+   "text": "chunk loader:recipes - upgrade iron"
+  },
   {
    "t": "2026-12-04T16:23:12Z",
    "typ": "advancement",
@@ -4290,66 +4350,6 @@
    "typ": "tod",
    "spieler": "King313131",
    "text": "was burned to a crisp while fighting Jaki_03"
-  },
-  {
-   "t": "2026-12-02T18:38:54Z",
-   "typ": "tod",
-   "spieler": "King313131",
-   "text": "was slain by Zombie"
-  },
-  {
-   "t": "2026-12-02T18:33:05Z",
-   "typ": "tod",
-   "spieler": "King313131",
-   "text": "was doomed to fall by [SC] ZickZackBoss"
-  },
-  {
-   "t": "2026-12-02T18:31:35Z",
-   "typ": "tod",
-   "spieler": "King313131",
-   "text": "was smashed by [SC] ZickZackBoss"
-  },
-  {
-   "t": "2026-12-02T18:30:52Z",
-   "typ": "tod",
-   "spieler": "King313131",
-   "text": "was slain by Qmatteo"
-  },
-  {
-   "t": "2026-12-02T18:30:52Z",
-   "typ": "kill",
-   "spieler": "Qmatteo",
-   "text": "hat King313131 erledigt (was slain by Qmatteo)"
-  },
-  {
-   "t": "2026-12-02T18:26:46Z",
-   "typ": "tod",
-   "spieler": "King313131",
-   "text": "fell from a high place"
-  },
-  {
-   "t": "2026-12-02T18:21:33Z",
-   "typ": "tod",
-   "spieler": "King313131",
-   "text": "was smashed by [SC] ZickZackBoss"
-  },
-  {
-   "t": "2026-12-02T18:13:42Z",
-   "typ": "tod",
-   "spieler": "King313131",
-   "text": "was slain by [SC] ZickZackBoss"
-  },
-  {
-   "t": "2026-12-02T18:11:46Z",
-   "typ": "tod",
-   "spieler": "King313131",
-   "text": "was burned to a crisp while fighting [SC] ZickZackBoss"
-  },
-  {
-   "t": "2026-12-02T18:11:30Z",
-   "typ": "tod",
-   "spieler": "King313131",
-   "text": "fell from a high place"
   }
  ],
  "server": {
@@ -4357,6 +4357,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 8.6,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-04 16:30 UTC"
+  "wann": "2026-12-04 17:00 UTC"
  }
 }
