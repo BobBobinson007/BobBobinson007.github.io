@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-04 06:00 UTC",
+ "aktualisiert": "2026-12-04 06:30 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -318,21 +318,21 @@
   {
    "name": "Wemmbuuufaker",
    "stats": {
-    "playtime_h": 114.1,
+    "playtime_h": 114.4,
     "deaths": 64,
     "mob_kills": 13584,
-    "distance_km": 1489.4,
-    "mined": 48179,
-    "crafted": 44583,
+    "distance_km": 1490.6,
+    "mined": 48216,
+    "crafted": 44685,
     "distanz": {
-     "fuss": 367.0,
-     "elytra": 1112.3,
+     "fuss": 368.0,
+     "elytra": 1112.5,
      "schwimmen": 7.5,
      "boot": 2.2,
      "minecart": 0.4
     },
-    "jumps": 80589,
-    "damage_taken": 242496,
+    "jumps": 80758,
+    "damage_taken": 242549,
     "damage_dealt": 756918,
     "fish_caught": 0,
     "enchanted": 0,
@@ -382,7 +382,7 @@
      ],
      [
       "grass block",
-      5251
+      5252
      ],
      [
       "deepslate",
@@ -390,13 +390,13 @@
      ],
      [
       "dark oak log",
-      1958
+      1960
      ]
     ],
     "top_crafted": [
      [
       "dark oak planks",
-      6142
+      6210
      ],
      [
       "spruce planks",
@@ -412,7 +412,7 @@
      ],
      [
       "stick",
-      3390
+      3418
      ],
      [
       "gold nugget",
@@ -4341,6 +4341,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 8.5,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-04 06:00 UTC"
+  "wann": "2026-12-04 06:30 UTC"
  }
 }
