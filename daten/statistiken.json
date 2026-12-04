@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-04 11:30 UTC",
+ "aktualisiert": "2026-12-04 12:00 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -934,6 +934,113 @@
    }
   },
   {
+   "name": "King313131",
+   "stats": {
+    "playtime_h": 29.2,
+    "deaths": 100,
+    "mob_kills": 6248,
+    "distance_km": 368.0,
+    "mined": 6055,
+    "crafted": 10709,
+    "distanz": {
+     "fuss": 86.5,
+     "elytra": 266.1,
+     "schwimmen": 9.4,
+     "boot": 3.1,
+     "minecart": 2.6,
+     "pferd": 0.1
+    },
+    "jumps": 38123,
+    "damage_taken": 73361,
+    "damage_dealt": 187832,
+    "fish_caught": 0,
+    "enchanted": 0,
+    "drops": 815,
+    "trades": 0,
+    "totems": 0,
+    "player_kills": 24,
+    "killed_by_player": 58,
+    "top_killed_by": [
+     [
+      "Spieler",
+      58
+     ],
+     [
+      "bogged",
+      10
+     ],
+     [
+      "zombie",
+      4
+     ],
+     [
+      "skeleton",
+      2
+     ],
+     [
+      "piglin brute",
+      1
+     ],
+     [
+      "creeper",
+      1
+     ]
+    ],
+    "top_mined": [
+     [
+      "netherrack",
+      1158
+     ],
+     [
+      "deepslate",
+      1037
+     ],
+     [
+      "stone",
+      991
+     ],
+     [
+      "deepslate diamond ore",
+      193
+     ],
+     [
+      "dirt",
+      179
+     ],
+     [
+      "polished blackstone bricks",
+      173
+     ]
+    ],
+    "top_crafted": [
+     [
+      "firework rocket",
+      3533
+     ],
+     [
+      "paper",
+      2541
+     ],
+     [
+      "oak planks",
+      796
+     ],
+     [
+      "emerald",
+      626
+     ],
+     [
+      "stick",
+      576
+     ],
+     [
+      "oak slab",
+      372
+     ]
+    ]
+   }
+  },
+  {
    "name": "Hagen13juhhuh",
    "stats": {
     "playtime_h": 28.9,
@@ -1031,113 +1138,6 @@
      [
       "cobblestone stairs",
       280
-     ]
-    ]
-   }
-  },
-  {
-   "name": "King313131",
-   "stats": {
-    "playtime_h": 28.8,
-    "deaths": 100,
-    "mob_kills": 6247,
-    "distance_km": 366.9,
-    "mined": 6027,
-    "crafted": 10438,
-    "distanz": {
-     "fuss": 85.5,
-     "elytra": 266.1,
-     "schwimmen": 9.4,
-     "boot": 3.1,
-     "minecart": 2.6,
-     "pferd": 0.1
-    },
-    "jumps": 37560,
-    "damage_taken": 73003,
-    "damage_dealt": 187643,
-    "fish_caught": 0,
-    "enchanted": 0,
-    "drops": 811,
-    "trades": 0,
-    "totems": 0,
-    "player_kills": 24,
-    "killed_by_player": 58,
-    "top_killed_by": [
-     [
-      "Spieler",
-      58
-     ],
-     [
-      "bogged",
-      10
-     ],
-     [
-      "zombie",
-      4
-     ],
-     [
-      "skeleton",
-      2
-     ],
-     [
-      "piglin brute",
-      1
-     ],
-     [
-      "creeper",
-      1
-     ]
-    ],
-    "top_mined": [
-     [
-      "netherrack",
-      1158
-     ],
-     [
-      "deepslate",
-      1037
-     ],
-     [
-      "stone",
-      991
-     ],
-     [
-      "deepslate diamond ore",
-      193
-     ],
-     [
-      "polished blackstone bricks",
-      173
-     ],
-     [
-      "andesite",
-      171
-     ]
-    ],
-    "top_crafted": [
-     [
-      "firework rocket",
-      3533
-     ],
-     [
-      "paper",
-      2334
-     ],
-     [
-      "oak planks",
-      796
-     ],
-     [
-      "emerald",
-      578
-     ],
-     [
-      "stick",
-      576
-     ],
-     [
-      "oak slab",
-      372
      ]
     ]
    }
@@ -1340,24 +1340,24 @@
   {
    "name": "Devolos2358",
    "stats": {
-    "playtime_h": 19.2,
+    "playtime_h": 19.7,
     "deaths": 5,
-    "mob_kills": 4317,
-    "distance_km": 363.3,
-    "mined": 23769,
-    "crafted": 12061,
+    "mob_kills": 4324,
+    "distance_km": 371.7,
+    "mined": 24034,
+    "crafted": 12373,
     "distanz": {
-     "fuss": 58.1,
-     "elytra": 303.5,
+     "fuss": 60.0,
+     "elytra": 310.0,
      "schwimmen": 1.6,
      "minecart": 0.1
     },
-    "jumps": 18247,
-    "damage_taken": 60804,
-    "damage_dealt": 101883,
+    "jumps": 18725,
+    "damage_taken": 61898,
+    "damage_dealt": 103741,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 1154,
+    "drops": 1174,
     "trades": 0,
     "totems": 0,
     "player_kills": 14,
@@ -1379,7 +1379,7 @@
      ],
      [
       "stone",
-      680
+      767
      ],
      [
       "blackstone",
@@ -1405,7 +1405,7 @@
      ],
      [
       "emerald",
-      630
+      918
      ],
      [
       "gold ingot",
@@ -1593,23 +1593,23 @@
   {
    "name": "Bommel723",
    "stats": {
-    "playtime_h": 9.7,
+    "playtime_h": 10.1,
     "deaths": 8,
-    "mob_kills": 1348,
-    "distance_km": 158.8,
-    "mined": 2551,
-    "crafted": 3466,
+    "mob_kills": 1436,
+    "distance_km": 165.2,
+    "mined": 2746,
+    "crafted": 3490,
     "distanz": {
-     "fuss": 29.5,
-     "elytra": 126.2,
+     "fuss": 32.2,
+     "elytra": 129.8,
      "schwimmen": 3.1
     },
-    "jumps": 5391,
-    "damage_taken": 16321,
-    "damage_dealt": 15610,
+    "jumps": 6230,
+    "damage_taken": 16856,
+    "damage_dealt": 19496,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 1436,
+    "drops": 1467,
     "trades": 0,
     "totems": 0,
     "player_kills": 1,
@@ -1635,19 +1635,19 @@
      ],
      [
       "dirt",
-      196
+      203
+     ],
+     [
+      "deepslate",
+      187
      ],
      [
       "stone",
-      108
+      161
      ],
      [
       "gravel",
       96
-     ],
-     [
-      "sand",
-      90
      ]
     ],
     "top_crafted": [
@@ -2535,6 +2535,12 @@
   }
  ],
  "ereignisse": [
+  {
+   "t": "2026-12-04T11:51:00Z",
+   "typ": "advancement",
+   "spieler": "Bommel723",
+   "text": "nether - netherite armor"
+  },
   {
    "t": "2026-12-04T11:19:31Z",
    "typ": "advancement",
@@ -4328,12 +4334,6 @@
    "typ": "kill",
    "spieler": "Hagen13juhhuh",
    "text": "hat Jaki_03 erledigt (was slain by Hagen13juhhuh)"
-  },
-  {
-   "t": "2026-12-01T11:02:49Z",
-   "typ": "advancement",
-   "spieler": "Jaki_03",
-   "text": "story - obtain armor"
   }
  ],
  "server": {
@@ -4341,6 +4341,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 8.5,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-04 11:30 UTC"
+  "wann": "2026-12-04 12:00 UTC"
  }
 }
