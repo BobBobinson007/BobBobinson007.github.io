@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-05 20:30 UTC",
+ "aktualisiert": "2026-12-05 21:00 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -1153,24 +1153,24 @@
   {
    "name": "Qmatteo",
    "stats": {
-    "playtime_h": 26.3,
+    "playtime_h": 26.8,
     "deaths": 145,
-    "mob_kills": 184,
-    "distance_km": 272.3,
-    "mined": 5710,
-    "crafted": 4658,
+    "mob_kills": 186,
+    "distance_km": 275.8,
+    "mined": 5943,
+    "crafted": 4659,
     "distanz": {
-     "fuss": 141.1,
-     "elytra": 119.5,
+     "fuss": 143.1,
+     "elytra": 121.1,
      "schwimmen": 2.6,
      "minecart": 9.1
     },
-    "jumps": 29281,
-    "damage_taken": 64503,
-    "damage_dealt": 34969,
+    "jumps": 29911,
+    "damage_taken": 64906,
+    "damage_dealt": 35436,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 1166,
+    "drops": 1169,
     "trades": 0,
     "totems": 0,
     "player_kills": 17,
@@ -1204,23 +1204,23 @@
     "top_mined": [
      [
       "stone",
-      2372
+      2540
      ],
      [
       "short grass",
-      738
+      742
      ],
      [
       "sand",
-      419
-     ],
-     [
-      "cobblestone",
-      276
+      421
      ],
      [
       "dirt",
-      276
+      302
+     ],
+     [
+      "cobblestone",
+      277
      ],
      [
       "acacia log",
@@ -4357,6 +4357,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 9.1,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-05 20:30 UTC"
+  "wann": "2026-12-05 21:00 UTC"
  }
 }
