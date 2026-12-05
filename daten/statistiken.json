@@ -1,30 +1,30 @@
 {
- "aktualisiert": "2026-12-05 17:30 UTC",
+ "aktualisiert": "2026-12-05 18:00 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
    "name": "BobBobinson007",
    "stats": {
-    "playtime_h": 388.3,
+    "playtime_h": 388.8,
     "deaths": 185,
-    "mob_kills": 56829,
-    "distance_km": 3207.6,
-    "mined": 196084,
+    "mob_kills": 56838,
+    "distance_km": 3210.9,
+    "mined": 196667,
     "crafted": 173025,
     "distanz": {
-     "fuss": 829.8,
-     "elytra": 2333.3,
+     "fuss": 831.9,
+     "elytra": 2334.5,
      "schwimmen": 30.4,
      "boot": 11.8,
      "minecart": 1.8,
      "pferd": 0.5
     },
-    "jumps": 241032,
-    "damage_taken": 395176,
-    "damage_dealt": 1221199,
+    "jumps": 241623,
+    "damage_taken": 395346,
+    "damage_dealt": 1222989,
     "fish_caught": 129,
     "enchanted": 0,
-    "drops": 9370,
+    "drops": 9372,
     "trades": 0,
     "totems": 0,
     "player_kills": 55,
@@ -58,7 +58,7 @@
     "top_mined": [
      [
       "stone",
-      46589
+      46661
      ],
      [
       "netherrack",
@@ -70,7 +70,7 @@
      ],
      [
       "dirt",
-      14503
+      14559
      ],
      [
       "sandstone",
@@ -1689,25 +1689,25 @@
   {
    "name": "BooklyTooCozy",
    "stats": {
-    "playtime_h": 9.5,
+    "playtime_h": 9.7,
     "deaths": 8,
-    "mob_kills": 172,
-    "distance_km": 34.9,
-    "mined": 1616,
-    "crafted": 3365,
+    "mob_kills": 173,
+    "distance_km": 35.2,
+    "mined": 1659,
+    "crafted": 3502,
     "distanz": {
-     "fuss": 22.4,
+     "fuss": 22.7,
      "elytra": 7.9,
      "schwimmen": 2.0,
      "boot": 2.4,
      "minecart": 0.2
     },
-    "jumps": 13544,
-    "damage_taken": 15027,
-    "damage_dealt": 27180,
+    "jumps": 13802,
+    "damage_taken": 15148,
+    "damage_dealt": 27380,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 218,
+    "drops": 220,
     "trades": 0,
     "totems": 0,
     "player_kills": 0,
@@ -1749,7 +1749,7 @@
      ],
      [
       "grass block",
-      85
+      86
      ],
      [
       "nether wart",
@@ -1774,12 +1774,12 @@
       253
      ],
      [
-      "bread",
-      119
+      "gold nugget",
+      128
      ],
      [
-      "iron ingot",
-      92
+      "bread",
+      119
      ]
     ]
    }
@@ -4357,6 +4357,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 9.1,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-05 17:30 UTC"
+  "wann": "2026-12-05 18:00 UTC"
  }
 }
