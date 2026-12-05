@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-05 22:00 UTC",
+ "aktualisiert": "2026-12-05 22:30 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -112,22 +112,22 @@
   {
    "name": "ZickZackBoss",
    "stats": {
-    "playtime_h": 342.4,
+    "playtime_h": 342.5,
     "deaths": 55,
     "mob_kills": 12300,
-    "distance_km": 2228.0,
-    "mined": 82456,
+    "distance_km": 2228.9,
+    "mined": 82590,
     "crafted": 44419,
     "distanz": {
-     "fuss": 466.5,
-     "elytra": 1698.7,
+     "fuss": 467.0,
+     "elytra": 1699.1,
      "schwimmen": 60.3,
      "boot": 0.4,
      "minecart": 2.1,
      "pferd": 0.0
     },
-    "jumps": 175711,
-    "damage_taken": 168792,
+    "jumps": 175766,
+    "damage_taken": 168804,
     "damage_dealt": 751585,
     "fish_caught": 0,
     "enchanted": 0,
@@ -4357,6 +4357,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 9.1,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-05 22:00 UTC"
+  "wann": "2026-12-05 22:30 UTC"
  }
 }
