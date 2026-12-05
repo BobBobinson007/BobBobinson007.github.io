@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-05 20:00 UTC",
+ "aktualisiert": "2026-12-05 20:30 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -112,23 +112,23 @@
   {
    "name": "ZickZackBoss",
    "stats": {
-    "playtime_h": 342.2,
+    "playtime_h": 342.4,
     "deaths": 55,
-    "mob_kills": 12288,
-    "distance_km": 2226.3,
+    "mob_kills": 12300,
+    "distance_km": 2228.0,
     "mined": 82456,
     "crafted": 44419,
     "distanz": {
      "fuss": 466.5,
-     "elytra": 1697.1,
-     "schwimmen": 60.2,
+     "elytra": 1698.7,
+     "schwimmen": 60.3,
      "boot": 0.4,
      "minecart": 2.1,
      "pferd": 0.0
     },
-    "jumps": 175660,
-    "damage_taken": 168588,
-    "damage_dealt": 748875,
+    "jumps": 175711,
+    "damage_taken": 168792,
+    "damage_dealt": 751585,
     "fish_caught": 0,
     "enchanted": 0,
     "drops": 5657,
@@ -1153,24 +1153,24 @@
   {
    "name": "Qmatteo",
    "stats": {
-    "playtime_h": 26.0,
+    "playtime_h": 26.3,
     "deaths": 145,
     "mob_kills": 184,
-    "distance_km": 270.4,
-    "mined": 5529,
-    "crafted": 4311,
+    "distance_km": 272.3,
+    "mined": 5710,
+    "crafted": 4658,
     "distanz": {
-     "fuss": 140.2,
-     "elytra": 118.9,
+     "fuss": 141.1,
+     "elytra": 119.5,
      "schwimmen": 2.6,
-     "minecart": 8.6
+     "minecart": 9.1
     },
-    "jumps": 29221,
-    "damage_taken": 64452,
+    "jumps": 29281,
+    "damage_taken": 64503,
     "damage_dealt": 34969,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 1156,
+    "drops": 1166,
     "trades": 0,
     "totems": 0,
     "player_kills": 17,
@@ -1204,7 +1204,7 @@
     "top_mined": [
      [
       "stone",
-      2206
+      2372
      ],
      [
       "short grass",
@@ -1215,16 +1215,16 @@
       419
      ],
      [
+      "cobblestone",
+      276
+     ],
+     [
       "dirt",
       276
      ],
      [
-      "cobblestone",
-      274
-     ],
-     [
       "acacia log",
-      202
+      203
      ]
     ],
     "top_crafted": [
@@ -1238,11 +1238,11 @@
      ],
      [
       "rail",
-      656
+      672
      ],
      [
       "iron ingot",
-      263
+      542
      ],
      [
       "glass",
@@ -2551,6 +2551,24 @@
   }
  ],
  "ereignisse": [
+  {
+   "t": "2026-12-05T20:03:58Z",
+   "typ": "advancement",
+   "spieler": "Qmatteo",
+   "text": "chunk loader:recipes - chunk checker"
+  },
+  {
+   "t": "2026-12-05T19:55:37Z",
+   "typ": "advancement",
+   "spieler": "Qmatteo",
+   "text": "chunk loader:recipes - chunk loader iron"
+  },
+  {
+   "t": "2026-12-05T19:55:37Z",
+   "typ": "advancement",
+   "spieler": "Qmatteo",
+   "text": "chunk loader:recipes - upgrade iron"
+  },
   {
    "t": "2026-12-05T17:57:34Z",
    "typ": "advancement",
@@ -4332,24 +4350,6 @@
    "typ": "advancement",
    "spieler": "Wemmbuuufaker",
    "text": "chunk loader:recipes - upgrade diamond"
-  },
-  {
-   "t": "2026-12-03T13:56:58Z",
-   "typ": "advancement",
-   "spieler": "Wemmbuuufaker",
-   "text": "chunk loader:recipes - chunk checker"
-  },
-  {
-   "t": "2026-12-03T13:56:58Z",
-   "typ": "advancement",
-   "spieler": "Wemmbuuufaker",
-   "text": "chunk loader:recipes - chunk loader netherite"
-  },
-  {
-   "t": "2026-12-03T13:56:58Z",
-   "typ": "advancement",
-   "spieler": "Wemmbuuufaker",
-   "text": "chunk loader:recipes - chunk loader gold"
   }
  ],
  "server": {
@@ -4357,6 +4357,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 9.1,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-05 20:00 UTC"
+  "wann": "2026-12-05 20:30 UTC"
  }
 }
