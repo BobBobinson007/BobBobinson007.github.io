@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-05 12:30 UTC",
+ "aktualisiert": "2026-12-05 13:00 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -636,23 +636,23 @@
   {
    "name": "King313131",
    "stats": {
-    "playtime_h": 37.4,
+    "playtime_h": 37.9,
     "deaths": 141,
-    "mob_kills": 6752,
-    "distance_km": 458.5,
-    "mined": 9128,
-    "crafted": 12748,
+    "mob_kills": 6975,
+    "distance_km": 471.8,
+    "mined": 9142,
+    "crafted": 12781,
     "distanz": {
-     "fuss": 107.7,
-     "elytra": 333.8,
-     "schwimmen": 10.9,
+     "fuss": 108.5,
+     "elytra": 346.2,
+     "schwimmen": 11.0,
      "boot": 3.1,
      "minecart": 2.8,
      "pferd": 0.1
     },
-    "jumps": 49373,
-    "damage_taken": 98215,
-    "damage_dealt": 226401,
+    "jumps": 49524,
+    "damage_taken": 98476,
+    "damage_dealt": 229385,
     "fish_caught": 1,
     "enchanted": 0,
     "drops": 1030,
@@ -955,22 +955,22 @@
   {
    "name": "Hagen13juhhuh",
    "stats": {
-    "playtime_h": 31.2,
+    "playtime_h": 31.3,
     "deaths": 114,
-    "mob_kills": 1175,
-    "distance_km": 317.7,
+    "mob_kills": 1345,
+    "distance_km": 319.2,
     "mined": 12470,
     "crafted": 21162,
     "distanz": {
-     "fuss": 92.8,
-     "elytra": 224.3,
+     "fuss": 92.9,
+     "elytra": 225.7,
      "schwimmen": 0.0,
      "boot": 0.1,
      "minecart": 0.5
     },
-    "jumps": 13253,
-    "damage_taken": 51936,
-    "damage_dealt": 42758,
+    "jumps": 13273,
+    "damage_taken": 52238,
+    "damage_dealt": 43468,
     "fish_caught": 0,
     "enchanted": 0,
     "drops": 226,
@@ -4355,8 +4355,8 @@
  "server": {
   "cpu": "Intel Core i5-8500T CPU @ 2.10GHz",
   "ram_gb": 6.8,
-  "welt_aktuell_gb": 8.8,
+  "welt_aktuell_gb": 8.9,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-05 12:30 UTC"
+  "wann": "2026-12-05 13:00 UTC"
  }
 }
