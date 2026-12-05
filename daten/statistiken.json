@@ -1,30 +1,30 @@
 {
- "aktualisiert": "2026-12-05 13:00 UTC",
+ "aktualisiert": "2026-12-05 13:30 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
    "name": "BobBobinson007",
    "stats": {
-    "playtime_h": 387.3,
+    "playtime_h": 387.6,
     "deaths": 185,
-    "mob_kills": 56826,
-    "distance_km": 3198.3,
-    "mined": 194593,
+    "mob_kills": 56828,
+    "distance_km": 3201.6,
+    "mined": 194595,
     "crafted": 173022,
     "distanz": {
-     "fuss": 827.7,
-     "elytra": 2326.1,
+     "fuss": 828.1,
+     "elytra": 2329.0,
      "schwimmen": 30.4,
      "boot": 11.8,
      "minecart": 1.8,
      "pferd": 0.5
     },
-    "jumps": 240291,
-    "damage_taken": 394594,
-    "damage_dealt": 1220436,
+    "jumps": 240627,
+    "damage_taken": 395058,
+    "damage_dealt": 1220844,
     "fish_caught": 129,
     "enchanted": 0,
-    "drops": 9351,
+    "drops": 9355,
     "trades": 0,
     "totems": 0,
     "player_kills": 55,
@@ -112,26 +112,26 @@
   {
    "name": "ZickZackBoss",
    "stats": {
-    "playtime_h": 341.9,
+    "playtime_h": 342.1,
     "deaths": 55,
-    "mob_kills": 12282,
-    "distance_km": 2217.5,
-    "mined": 82347,
+    "mob_kills": 12285,
+    "distance_km": 2223.3,
+    "mined": 82447,
     "crafted": 44419,
     "distanz": {
-     "fuss": 465.8,
-     "elytra": 1689.0,
+     "fuss": 466.3,
+     "elytra": 1694.2,
      "schwimmen": 60.2,
      "boot": 0.4,
      "minecart": 2.1,
      "pferd": 0.0
     },
-    "jumps": 175254,
-    "damage_taken": 168297,
-    "damage_dealt": 747490,
+    "jumps": 175518,
+    "damage_taken": 168428,
+    "damage_dealt": 747940,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 5649,
+    "drops": 5654,
     "trades": 0,
     "totems": 0,
     "player_kills": 127,
@@ -636,26 +636,26 @@
   {
    "name": "King313131",
    "stats": {
-    "playtime_h": 37.9,
+    "playtime_h": 38.4,
     "deaths": 141,
-    "mob_kills": 6975,
-    "distance_km": 471.8,
-    "mined": 9142,
-    "crafted": 12781,
+    "mob_kills": 6977,
+    "distance_km": 483.7,
+    "mined": 9610,
+    "crafted": 12981,
     "distanz": {
-     "fuss": 108.5,
-     "elytra": 346.2,
+     "fuss": 109.6,
+     "elytra": 357.0,
      "schwimmen": 11.0,
      "boot": 3.1,
      "minecart": 2.8,
      "pferd": 0.1
     },
-    "jumps": 49524,
-    "damage_taken": 98476,
-    "damage_dealt": 229385,
+    "jumps": 50145,
+    "damage_taken": 98621,
+    "damage_dealt": 229915,
     "fish_caught": 1,
     "enchanted": 0,
-    "drops": 1030,
+    "drops": 1041,
     "trades": 0,
     "totems": 0,
     "player_kills": 33,
@@ -693,23 +693,23 @@
      ],
      [
       "deepslate",
-      1328
+      1402
      ],
      [
       "stone",
-      1052
+      1234
      ],
      [
       "dirt",
-      352
+      363
+     ],
+     [
+      "pale oak log",
+      313
      ],
      [
       "grass block",
-      269
-     ],
-     [
-      "deepslate diamond ore",
-      251
+      270
      ]
     ],
     "top_crafted": [
@@ -955,22 +955,22 @@
   {
    "name": "Hagen13juhhuh",
    "stats": {
-    "playtime_h": 31.3,
+    "playtime_h": 31.8,
     "deaths": 114,
-    "mob_kills": 1345,
-    "distance_km": 319.2,
-    "mined": 12470,
-    "crafted": 21162,
+    "mob_kills": 1348,
+    "distance_km": 323.4,
+    "mined": 12532,
+    "crafted": 21490,
     "distanz": {
-     "fuss": 92.9,
-     "elytra": 225.7,
+     "fuss": 93.8,
+     "elytra": 228.9,
      "schwimmen": 0.0,
      "boot": 0.1,
      "minecart": 0.5
     },
-    "jumps": 13273,
-    "damage_taken": 52238,
-    "damage_dealt": 43468,
+    "jumps": 13368,
+    "damage_taken": 52388,
+    "damage_dealt": 43998,
     "fish_caught": 0,
     "enchanted": 0,
     "drops": 226,
@@ -1015,7 +1015,7 @@
      ],
      [
       "grass block",
-      932
+      935
      ],
      [
       "oak log",
@@ -1048,8 +1048,8 @@
       474
      ],
      [
-      "cobblestone stairs",
-      280
+      "gold nugget",
+      315
      ]
     ]
    }
@@ -1689,22 +1689,22 @@
   {
    "name": "BooklyTooCozy",
    "stats": {
-    "playtime_h": 8.3,
+    "playtime_h": 8.4,
     "deaths": 8,
-    "mob_kills": 121,
-    "distance_km": 31.4,
-    "mined": 1153,
+    "mob_kills": 133,
+    "distance_km": 31.7,
+    "mined": 1159,
     "crafted": 3038,
     "distanz": {
-     "fuss": 19.9,
+     "fuss": 20.2,
      "elytra": 7.9,
      "schwimmen": 1.8,
      "boot": 1.7,
      "minecart": 0.2
     },
-    "jumps": 10817,
-    "damage_taken": 12449,
-    "damage_dealt": 20739,
+    "jumps": 11185,
+    "damage_taken": 12707,
+    "damage_dealt": 21869,
     "fish_caught": 0,
     "enchanted": 0,
     "drops": 198,
@@ -4357,6 +4357,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 8.9,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-05 13:00 UTC"
+  "wann": "2026-12-05 13:30 UTC"
  }
 }
