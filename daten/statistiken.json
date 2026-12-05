@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-05 21:00 UTC",
+ "aktualisiert": "2026-12-05 21:30 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -1153,24 +1153,24 @@
   {
    "name": "Qmatteo",
    "stats": {
-    "playtime_h": 26.8,
-    "deaths": 145,
-    "mob_kills": 186,
-    "distance_km": 275.8,
-    "mined": 5943,
-    "crafted": 4659,
+    "playtime_h": 27.3,
+    "deaths": 149,
+    "mob_kills": 187,
+    "distance_km": 281.9,
+    "mined": 5955,
+    "crafted": 4660,
     "distanz": {
-     "fuss": 143.1,
-     "elytra": 121.1,
-     "schwimmen": 2.6,
+     "fuss": 144.8,
+     "elytra": 125.3,
+     "schwimmen": 2.8,
      "minecart": 9.1
     },
-    "jumps": 29911,
-    "damage_taken": 64906,
-    "damage_dealt": 35436,
+    "jumps": 30448,
+    "damage_taken": 66188,
+    "damage_dealt": 35616,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 1169,
+    "drops": 1174,
     "trades": 0,
     "totems": 0,
     "player_kills": 17,
@@ -1208,7 +1208,7 @@
      ],
      [
       "short grass",
-      742
+      747
      ],
      [
       "sand",
@@ -1220,7 +1220,7 @@
      ],
      [
       "cobblestone",
-      277
+      280
      ],
      [
       "acacia log",
@@ -2551,6 +2551,30 @@
   }
  ],
  "ereignisse": [
+  {
+   "t": "2026-12-05T21:21:14Z",
+   "typ": "tod",
+   "spieler": "Qmatteo",
+   "text": "fell from a high place"
+  },
+  {
+   "t": "2026-12-05T21:20:23Z",
+   "typ": "tod",
+   "spieler": "Qmatteo",
+   "text": "drowned"
+  },
+  {
+   "t": "2026-12-05T21:18:00Z",
+   "typ": "tod",
+   "spieler": "Qmatteo",
+   "text": "drowned"
+  },
+  {
+   "t": "2026-12-05T21:14:50Z",
+   "typ": "tod",
+   "spieler": "Qmatteo",
+   "text": "fell from a high place"
+  },
   {
    "t": "2026-12-05T20:03:58Z",
    "typ": "advancement",
@@ -4326,30 +4350,6 @@
    "typ": "advancement",
    "spieler": "2_Much_Marloo",
    "text": "story - mine diamond"
-  },
-  {
-   "t": "2026-12-03T13:56:58Z",
-   "typ": "advancement",
-   "spieler": "Wemmbuuufaker",
-   "text": "chunk loader:recipes - chunk loader iron"
-  },
-  {
-   "t": "2026-12-03T13:56:58Z",
-   "typ": "advancement",
-   "spieler": "Wemmbuuufaker",
-   "text": "chunk loader:recipes - upgrade netherite"
-  },
-  {
-   "t": "2026-12-03T13:56:58Z",
-   "typ": "advancement",
-   "spieler": "Wemmbuuufaker",
-   "text": "chunk loader:recipes - chunk loader diamond"
-  },
-  {
-   "t": "2026-12-03T13:56:58Z",
-   "typ": "advancement",
-   "spieler": "Wemmbuuufaker",
-   "text": "chunk loader:recipes - upgrade diamond"
   }
  ],
  "server": {
@@ -4357,6 +4357,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 9.1,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-05 21:00 UTC"
+  "wann": "2026-12-05 21:30 UTC"
  }
 }
