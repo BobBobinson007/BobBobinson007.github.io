@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-05 18:30 UTC",
+ "aktualisiert": "2026-12-05 19:00 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -8,23 +8,23 @@
     "playtime_h": 389.3,
     "deaths": 185,
     "mob_kills": 56905,
-    "distance_km": 3215.2,
+    "distance_km": 3215.9,
     "mined": 196734,
-    "crafted": 173025,
+    "crafted": 173041,
     "distanz": {
-     "fuss": 832.1,
-     "elytra": 2338.6,
+     "fuss": 832.2,
+     "elytra": 2339.3,
      "schwimmen": 30.4,
      "boot": 11.8,
      "minecart": 1.8,
      "pferd": 0.5
     },
-    "jumps": 241718,
+    "jumps": 241729,
     "damage_taken": 395501,
     "damage_dealt": 1224595,
     "fish_caught": 129,
     "enchanted": 0,
-    "drops": 9372,
+    "drops": 9380,
     "trades": 0,
     "totems": 0,
     "player_kills": 55,
@@ -1348,24 +1348,24 @@
   {
    "name": "Devolos2358",
    "stats": {
-    "playtime_h": 22.3,
+    "playtime_h": 22.4,
     "deaths": 5,
-    "mob_kills": 4637,
-    "distance_km": 406.6,
-    "mined": 24684,
+    "mob_kills": 4640,
+    "distance_km": 407.5,
+    "mined": 24685,
     "crafted": 12666,
     "distanz": {
-     "fuss": 65.9,
-     "elytra": 338.5,
+     "fuss": 66.4,
+     "elytra": 339.0,
      "schwimmen": 2.1,
      "minecart": 0.1
     },
-    "jumps": 21585,
-    "damage_taken": 70241,
-    "damage_dealt": 127071,
+    "jumps": 21947,
+    "damage_taken": 70586,
+    "damage_dealt": 127645,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 1309,
+    "drops": 1311,
     "trades": 0,
     "totems": 0,
     "player_kills": 36,
@@ -4357,6 +4357,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 9.1,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-05 18:30 UTC"
+  "wann": "2026-12-05 19:00 UTC"
  }
 }
