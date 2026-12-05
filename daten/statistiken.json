@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-05 19:30 UTC",
+ "aktualisiert": "2026-12-05 20:00 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -114,24 +114,24 @@
    "stats": {
     "playtime_h": 342.2,
     "deaths": 55,
-    "mob_kills": 12285,
-    "distance_km": 2223.5,
-    "mined": 82447,
+    "mob_kills": 12288,
+    "distance_km": 2226.3,
+    "mined": 82456,
     "crafted": 44419,
     "distanz": {
-     "fuss": 466.3,
-     "elytra": 1694.3,
+     "fuss": 466.5,
+     "elytra": 1697.1,
      "schwimmen": 60.2,
      "boot": 0.4,
      "minecart": 2.1,
      "pferd": 0.0
     },
-    "jumps": 175530,
-    "damage_taken": 168428,
-    "damage_dealt": 747940,
+    "jumps": 175660,
+    "damage_taken": 168588,
+    "damage_dealt": 748875,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 5654,
+    "drops": 5657,
     "trades": 0,
     "totems": 0,
     "player_kills": 127,
@@ -165,7 +165,7 @@
     "top_mined": [
      [
       "stone",
-      31218
+      31227
      ],
      [
       "dirt",
@@ -1153,24 +1153,24 @@
   {
    "name": "Qmatteo",
    "stats": {
-    "playtime_h": 25.9,
+    "playtime_h": 26.0,
     "deaths": 145,
     "mob_kills": 184,
-    "distance_km": 268.3,
+    "distance_km": 270.4,
     "mined": 5529,
     "crafted": 4311,
     "distanz": {
-     "fuss": 139.9,
-     "elytra": 117.2,
+     "fuss": 140.2,
+     "elytra": 118.9,
      "schwimmen": 2.6,
      "minecart": 8.6
     },
-    "jumps": 29175,
-    "damage_taken": 64318,
+    "jumps": 29221,
+    "damage_taken": 64452,
     "damage_dealt": 34969,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 1155,
+    "drops": 1156,
     "trades": 0,
     "totems": 0,
     "player_kills": 17,
@@ -4357,6 +4357,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 9.1,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-05 19:30 UTC"
+  "wann": "2026-12-05 20:00 UTC"
  }
 }
