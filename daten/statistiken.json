@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-06 03:00 UTC",
+ "aktualisiert": "2026-12-06 03:30 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -1689,25 +1689,25 @@
   {
    "name": "BooklyTooCozy",
    "stats": {
-    "playtime_h": 9.8,
-    "deaths": 8,
-    "mob_kills": 176,
-    "distance_km": 35.5,
-    "mined": 1719,
+    "playtime_h": 10.3,
+    "deaths": 12,
+    "mob_kills": 188,
+    "distance_km": 36.4,
+    "mined": 1986,
     "crafted": 3531,
     "distanz": {
-     "fuss": 23.0,
+     "fuss": 23.8,
      "elytra": 7.9,
-     "schwimmen": 2.0,
+     "schwimmen": 2.1,
      "boot": 2.4,
      "minecart": 0.2
     },
-    "jumps": 14185,
-    "damage_taken": 15783,
-    "damage_dealt": 28082,
+    "jumps": 15334,
+    "damage_taken": 17730,
+    "damage_dealt": 30373,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 248,
+    "drops": 253,
     "trades": 0,
     "totems": 0,
     "player_kills": 0,
@@ -1718,6 +1718,14 @@
       2
      ],
      [
+      "zombie",
+      2
+     ],
+     [
+      "skeleton",
+      1
+     ],
+     [
       "Spieler",
       1
      ],
@@ -1726,18 +1734,22 @@
       1
      ],
      [
-      "zombie",
+      "spider",
       1
      ]
     ],
     "top_mined": [
      [
+      "stone",
+      350
+     ],
+     [
       "oak log",
       308
      ],
      [
-      "stone",
-      247
+      "dark oak log",
+      138
      ],
      [
       "deepslate",
@@ -1745,15 +1757,11 @@
      ],
      [
       "oak leaves",
-      99
+      100
      ],
      [
       "grass block",
       87
-     ],
-     [
-      "nether wart",
-      66
      ]
     ],
     "top_crafted": [
@@ -2551,6 +2559,30 @@
   }
  ],
  "ereignisse": [
+  {
+   "t": "2026-12-06T03:22:26Z",
+   "typ": "tod",
+   "spieler": "BooklyTooCozy",
+   "text": "was shot by Skeleton"
+  },
+  {
+   "t": "2026-12-06T03:20:29Z",
+   "typ": "tod",
+   "spieler": "BooklyTooCozy",
+   "text": "was slain by Spider"
+  },
+  {
+   "t": "2026-12-06T03:17:27Z",
+   "typ": "tod",
+   "spieler": "BooklyTooCozy",
+   "text": "was slain by Zombie"
+  },
+  {
+   "t": "2026-12-06T03:16:54Z",
+   "typ": "tod",
+   "spieler": "BooklyTooCozy",
+   "text": "fell from a high place"
+  },
   {
    "t": "2026-12-05T21:21:14Z",
    "typ": "tod",
@@ -4326,30 +4358,6 @@
    "typ": "advancement",
    "spieler": "Bommel723",
    "text": "story - mine stone"
-  },
-  {
-   "t": "2026-12-03T15:02:40Z",
-   "typ": "advancement",
-   "spieler": "Bommel723",
-   "text": "nether - obtain ancient debris"
-  },
-  {
-   "t": "2026-12-03T14:46:11Z",
-   "typ": "advancement",
-   "spieler": "Manumel12",
-   "text": "chunk loader:recipes - chunk loader gold"
-  },
-  {
-   "t": "2026-12-03T14:46:11Z",
-   "typ": "advancement",
-   "spieler": "Manumel12",
-   "text": "chunk loader:recipes - upgrade gold"
-  },
-  {
-   "t": "2026-12-03T13:57:16Z",
-   "typ": "advancement",
-   "spieler": "2_Much_Marloo",
-   "text": "story - mine diamond"
   }
  ],
  "server": {
@@ -4357,6 +4365,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 9.1,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-06 03:00 UTC"
+  "wann": "2026-12-06 03:30 UTC"
  }
 }
