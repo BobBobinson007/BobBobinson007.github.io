@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-06 12:30 UTC",
+ "aktualisiert": "2026-12-06 13:00 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -636,26 +636,26 @@
   {
    "name": "King313131",
    "stats": {
-    "playtime_h": 41.6,
-    "deaths": 143,
-    "mob_kills": 7256,
-    "distance_km": 564.1,
-    "mined": 11250,
+    "playtime_h": 42.1,
+    "deaths": 148,
+    "mob_kills": 7258,
+    "distance_km": 583.3,
+    "mined": 11487,
     "crafted": 14135,
     "distanz": {
-     "fuss": 117.0,
-     "elytra": 429.9,
+     "fuss": 117.9,
+     "elytra": 448.2,
      "schwimmen": 11.1,
      "boot": 3.1,
      "minecart": 2.8,
      "pferd": 0.1
     },
-    "jumps": 53398,
-    "damage_taken": 103260,
-    "damage_dealt": 251177,
+    "jumps": 54040,
+    "damage_taken": 104979,
+    "damage_dealt": 251566,
     "fish_caught": 1,
     "enchanted": 0,
-    "drops": 1085,
+    "drops": 1093,
     "trades": 0,
     "totems": 0,
     "player_kills": 33,
@@ -670,6 +670,10 @@
       10
      ],
      [
+      "warden",
+      6
+     ],
+     [
       "zombie",
       4
      ],
@@ -680,10 +684,6 @@
      [
       "creeper",
       2
-     ],
-     [
-      "piglin brute",
-      1
      ]
     ],
     "top_mined": [
@@ -693,15 +693,15 @@
      ],
      [
       "deepslate",
-      1460
+      1583
      ],
      [
       "stone",
-      1318
+      1361
      ],
      [
       "dirt",
-      366
+      373
      ],
      [
       "pale oak log",
@@ -2560,6 +2560,36 @@
  ],
  "ereignisse": [
   {
+   "t": "2026-12-06T12:41:27Z",
+   "typ": "tod",
+   "spieler": "King313131",
+   "text": "was slain by Warden"
+  },
+  {
+   "t": "2026-12-06T12:41:00Z",
+   "typ": "tod",
+   "spieler": "King313131",
+   "text": "was obliterated by a sonically-charged shriek"
+  },
+  {
+   "t": "2026-12-06T12:38:57Z",
+   "typ": "tod",
+   "spieler": "King313131",
+   "text": "was slain by Warden"
+  },
+  {
+   "t": "2026-12-06T12:37:05Z",
+   "typ": "tod",
+   "spieler": "King313131",
+   "text": "was slain by Warden"
+  },
+  {
+   "t": "2026-12-06T12:35:45Z",
+   "typ": "tod",
+   "spieler": "King313131",
+   "text": "was obliterated by a sonically-charged shriek"
+  },
+  {
    "t": "2026-12-06T12:04:06Z",
    "typ": "tod",
    "spieler": "King313131",
@@ -4328,43 +4358,13 @@
    "typ": "tod",
    "spieler": "Qmatteo",
    "text": "was slain by [SC] ZickZackBoss"
-  },
-  {
-   "t": "2026-12-03T16:47:48Z",
-   "typ": "tod",
-   "spieler": "Qmatteo",
-   "text": "was slain by [SC] ZickZackBoss"
-  },
-  {
-   "t": "2026-12-03T16:44:55Z",
-   "typ": "tod",
-   "spieler": "BobBobinson007",
-   "text": "was shot by Skeleton"
-  },
-  {
-   "t": "2026-12-03T16:43:13Z",
-   "typ": "tod",
-   "spieler": "BobBobinson007",
-   "text": "experienced kinetic energy"
-  },
-  {
-   "t": "2026-12-03T16:41:53Z",
-   "typ": "tod",
-   "spieler": "Qmatteo",
-   "text": "was slain by [SC] ZickZackBoss"
-  },
-  {
-   "t": "2026-12-03T16:40:59Z",
-   "typ": "tod",
-   "spieler": "BobBobinson007",
-   "text": "was slain by [SC] ZickZackBoss"
   }
  ],
  "server": {
   "cpu": "Intel Core i5-8500T CPU @ 2.10GHz",
   "ram_gb": 6.8,
-  "welt_aktuell_gb": 9.6,
+  "welt_aktuell_gb": 9.7,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-06 12:30 UTC"
+  "wann": "2026-12-06 13:00 UTC"
  }
 }
