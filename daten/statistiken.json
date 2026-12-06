@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-06 03:30 UTC",
+ "aktualisiert": "2026-12-06 04:00 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -1689,25 +1689,25 @@
   {
    "name": "BooklyTooCozy",
    "stats": {
-    "playtime_h": 10.3,
-    "deaths": 12,
-    "mob_kills": 188,
-    "distance_km": 36.4,
-    "mined": 1986,
-    "crafted": 3531,
+    "playtime_h": 10.6,
+    "deaths": 13,
+    "mob_kills": 191,
+    "distance_km": 37.5,
+    "mined": 2052,
+    "crafted": 3679,
     "distanz": {
-     "fuss": 23.8,
+     "fuss": 24.9,
      "elytra": 7.9,
      "schwimmen": 2.1,
-     "boot": 2.4,
+     "boot": 2.5,
      "minecart": 0.2
     },
-    "jumps": 15334,
-    "damage_taken": 17730,
-    "damage_dealt": 30373,
+    "jumps": 16148,
+    "damage_taken": 18368,
+    "damage_dealt": 31335,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 253,
+    "drops": 259,
     "trades": 0,
     "totems": 0,
     "player_kills": 0,
@@ -1757,11 +1757,11 @@
      ],
      [
       "oak leaves",
-      100
+      107
      ],
      [
       "grass block",
-      87
+      91
      ]
     ],
     "top_crafted": [
@@ -1775,19 +1775,19 @@
      ],
      [
       "wheat",
-      306
+      405
      ],
      [
       "stick",
       253
      ],
      [
-      "gold nugget",
-      146
+      "bread",
+      156
      ],
      [
-      "bread",
-      119
+      "gold nugget",
+      146
      ]
     ]
    }
@@ -2559,6 +2559,12 @@
   }
  ],
  "ereignisse": [
+  {
+   "t": "2026-12-06T03:34:53Z",
+   "typ": "tod",
+   "spieler": "BooklyTooCozy",
+   "text": "was poked to death by a sweet berry bush"
+  },
   {
    "t": "2026-12-06T03:22:26Z",
    "typ": "tod",
@@ -4352,12 +4358,6 @@
    "typ": "tod",
    "spieler": "King313131",
    "text": "fell from a high place"
-  },
-  {
-   "t": "2026-12-03T15:03:42Z",
-   "typ": "advancement",
-   "spieler": "Bommel723",
-   "text": "story - mine stone"
   }
  ],
  "server": {
@@ -4365,6 +4365,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 9.1,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-06 03:30 UTC"
+  "wann": "2026-12-06 04:00 UTC"
  }
 }
