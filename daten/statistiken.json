@@ -1,30 +1,30 @@
 {
- "aktualisiert": "2026-12-06 12:00 UTC",
+ "aktualisiert": "2026-12-06 12:30 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
    "name": "BobBobinson007",
    "stats": {
-    "playtime_h": 389.3,
+    "playtime_h": 389.7,
     "deaths": 185,
-    "mob_kills": 56905,
-    "distance_km": 3215.9,
-    "mined": 196734,
+    "mob_kills": 56975,
+    "distance_km": 3222.4,
+    "mined": 196742,
     "crafted": 173041,
     "distanz": {
-     "fuss": 832.2,
-     "elytra": 2339.3,
-     "schwimmen": 30.4,
+     "fuss": 833.2,
+     "elytra": 2343.6,
+     "schwimmen": 31.5,
      "boot": 11.8,
      "minecart": 1.8,
      "pferd": 0.5
     },
-    "jumps": 241729,
-    "damage_taken": 395501,
-    "damage_dealt": 1224595,
+    "jumps": 242920,
+    "damage_taken": 396384,
+    "damage_dealt": 1238978,
     "fish_caught": 129,
     "enchanted": 0,
-    "drops": 9380,
+    "drops": 9386,
     "trades": 0,
     "totems": 0,
     "player_kills": 55,
@@ -636,26 +636,26 @@
   {
    "name": "King313131",
    "stats": {
-    "playtime_h": 41.1,
-    "deaths": 142,
-    "mob_kills": 7249,
-    "distance_km": 533.3,
-    "mined": 11064,
-    "crafted": 13751,
+    "playtime_h": 41.6,
+    "deaths": 143,
+    "mob_kills": 7256,
+    "distance_km": 564.1,
+    "mined": 11250,
+    "crafted": 14135,
     "distanz": {
-     "fuss": 116.4,
-     "elytra": 399.8,
-     "schwimmen": 11.0,
+     "fuss": 117.0,
+     "elytra": 429.9,
+     "schwimmen": 11.1,
      "boot": 3.1,
      "minecart": 2.8,
      "pferd": 0.1
     },
-    "jumps": 53193,
-    "damage_taken": 102532,
-    "damage_dealt": 250617,
+    "jumps": 53398,
+    "damage_taken": 103260,
+    "damage_dealt": 251177,
     "fish_caught": 1,
     "enchanted": 0,
-    "drops": 1082,
+    "drops": 1085,
     "trades": 0,
     "totems": 0,
     "player_kills": 33,
@@ -693,11 +693,11 @@
      ],
      [
       "deepslate",
-      1402
+      1460
      ],
      [
       "stone",
-      1234
+      1318
      ],
      [
       "dirt",
@@ -708,14 +708,14 @@
       313
      ],
      [
-      "grass block",
-      271
+      "gravel",
+      274
      ]
     ],
     "top_crafted": [
      [
       "firework rocket",
-      4493
+      4877
      ],
      [
       "paper",
@@ -2560,6 +2560,12 @@
  ],
  "ereignisse": [
   {
+   "t": "2026-12-06T12:04:06Z",
+   "typ": "tod",
+   "spieler": "King313131",
+   "text": "was obliterated by a sonically-charged shriek"
+  },
+  {
    "t": "2026-12-06T11:53:16Z",
    "typ": "advancement",
    "spieler": "King313131",
@@ -4352,19 +4358,13 @@
    "typ": "tod",
    "spieler": "BobBobinson007",
    "text": "was slain by [SC] ZickZackBoss"
-  },
-  {
-   "t": "2026-12-03T16:39:12Z",
-   "typ": "tod",
-   "spieler": "Qmatteo",
-   "text": "was slain by Enderman"
   }
  ],
  "server": {
   "cpu": "Intel Core i5-8500T CPU @ 2.10GHz",
   "ram_gb": 6.8,
-  "welt_aktuell_gb": 9.2,
+  "welt_aktuell_gb": 9.6,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-06 12:00 UTC"
+  "wann": "2026-12-06 12:30 UTC"
  }
 }
