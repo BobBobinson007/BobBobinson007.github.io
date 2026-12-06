@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-06 04:00 UTC",
+ "aktualisiert": "2026-12-06 04:30 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -1689,25 +1689,25 @@
   {
    "name": "BooklyTooCozy",
    "stats": {
-    "playtime_h": 10.6,
-    "deaths": 13,
+    "playtime_h": 10.9,
+    "deaths": 15,
     "mob_kills": 191,
-    "distance_km": 37.5,
-    "mined": 2052,
+    "distance_km": 38.9,
+    "mined": 2072,
     "crafted": 3679,
     "distanz": {
-     "fuss": 24.9,
+     "fuss": 25.1,
      "elytra": 7.9,
-     "schwimmen": 2.1,
+     "schwimmen": 3.3,
      "boot": 2.5,
      "minecart": 0.2
     },
-    "jumps": 16148,
-    "damage_taken": 18368,
+    "jumps": 16381,
+    "damage_taken": 18988,
     "damage_dealt": 31335,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 259,
+    "drops": 260,
     "trades": 0,
     "totems": 0,
     "player_kills": 0,
@@ -1715,7 +1715,7 @@
     "top_killed_by": [
      [
       "enderman",
-      2
+      3
      ],
      [
       "zombie",
@@ -1734,7 +1734,7 @@
       1
      ],
      [
-      "spider",
+      "zombified piglin",
       1
      ]
     ],
@@ -2559,6 +2559,42 @@
   }
  ],
  "ereignisse": [
+  {
+   "t": "2026-12-06T04:08:32Z",
+   "typ": "advancement",
+   "spieler": "BooklyTooCozy",
+   "text": "adventure - ol betsy"
+  },
+  {
+   "t": "2026-12-06T04:01:37Z",
+   "typ": "tod",
+   "spieler": "BooklyTooCozy",
+   "text": "was slain by Zombified Piglin"
+  },
+  {
+   "t": "2026-12-06T04:01:01Z",
+   "typ": "tod",
+   "spieler": "BooklyTooCozy",
+   "text": "was slain by Enderman"
+  },
+  {
+   "t": "2026-12-06T04:00:11Z",
+   "typ": "advancement",
+   "spieler": "BooklyTooCozy",
+   "text": "end - root"
+  },
+  {
+   "t": "2026-12-06T04:00:11Z",
+   "typ": "advancement",
+   "spieler": "BooklyTooCozy",
+   "text": "story - enter the end"
+  },
+  {
+   "t": "2026-12-06T03:58:40Z",
+   "typ": "advancement",
+   "spieler": "BooklyTooCozy",
+   "text": "story - follow ender eye"
+  },
   {
    "t": "2026-12-06T03:34:53Z",
    "typ": "tod",
@@ -4322,42 +4358,6 @@
    "typ": "advancement",
    "spieler": "King313131",
    "text": "nether - loot bastion"
-  },
-  {
-   "t": "2026-12-03T15:58:36Z",
-   "typ": "advancement",
-   "spieler": "King313131",
-   "text": "nether - obtain blaze rod"
-  },
-  {
-   "t": "2026-12-03T15:56:18Z",
-   "typ": "advancement",
-   "spieler": "King313131",
-   "text": "nether - find fortress"
-  },
-  {
-   "t": "2026-12-03T15:55:17Z",
-   "typ": "advancement",
-   "spieler": "King313131",
-   "text": "nether - explore nether"
-  },
-  {
-   "t": "2026-12-03T15:21:24Z",
-   "typ": "tod",
-   "spieler": "King313131",
-   "text": "fell from a high place"
-  },
-  {
-   "t": "2026-12-03T15:20:16Z",
-   "typ": "tod",
-   "spieler": "King313131",
-   "text": "drowned"
-  },
-  {
-   "t": "2026-12-03T15:19:35Z",
-   "typ": "tod",
-   "spieler": "King313131",
-   "text": "fell from a high place"
   }
  ],
  "server": {
@@ -4365,6 +4365,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 9.1,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-06 04:00 UTC"
+  "wann": "2026-12-06 04:30 UTC"
  }
 }
