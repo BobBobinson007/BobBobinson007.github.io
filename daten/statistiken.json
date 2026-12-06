@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-06 11:30 UTC",
+ "aktualisiert": "2026-12-06 12:00 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -636,23 +636,23 @@
   {
    "name": "King313131",
    "stats": {
-    "playtime_h": 40.9,
+    "playtime_h": 41.1,
     "deaths": 142,
-    "mob_kills": 7238,
-    "distance_km": 529.0,
-    "mined": 10987,
+    "mob_kills": 7249,
+    "distance_km": 533.3,
+    "mined": 11064,
     "crafted": 13751,
     "distanz": {
-     "fuss": 115.8,
-     "elytra": 396.0,
+     "fuss": 116.4,
+     "elytra": 399.8,
      "schwimmen": 11.0,
      "boot": 3.1,
      "minecart": 2.8,
      "pferd": 0.1
     },
-    "jumps": 52982,
-    "damage_taken": 102207,
-    "damage_dealt": 247956,
+    "jumps": 53193,
+    "damage_taken": 102532,
+    "damage_dealt": 250617,
     "fish_caught": 1,
     "enchanted": 0,
     "drops": 1082,
@@ -689,7 +689,7 @@
     "top_mined": [
      [
       "netherrack",
-      3612
+      3635
      ],
      [
       "deepslate",
@@ -2560,6 +2560,12 @@
  ],
  "ereignisse": [
   {
+   "t": "2026-12-06T11:53:16Z",
+   "typ": "advancement",
+   "spieler": "King313131",
+   "text": "nether - fast travel"
+  },
+  {
    "t": "2026-12-06T11:07:26Z",
    "typ": "advancement",
    "spieler": "Devolos2358",
@@ -4352,19 +4358,13 @@
    "typ": "tod",
    "spieler": "Qmatteo",
    "text": "was slain by Enderman"
-  },
-  {
-   "t": "2026-12-03T16:37:10Z",
-   "typ": "advancement",
-   "spieler": "King313131",
-   "text": "nether - obtain crying obsidian"
   }
  ],
  "server": {
   "cpu": "Intel Core i5-8500T CPU @ 2.10GHz",
   "ram_gb": 6.8,
-  "welt_aktuell_gb": 9.1,
+  "welt_aktuell_gb": 9.2,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-06 11:30 UTC"
+  "wann": "2026-12-06 12:00 UTC"
  }
 }
