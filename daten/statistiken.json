@@ -1,30 +1,30 @@
 {
- "aktualisiert": "2026-12-06 14:30 UTC",
+ "aktualisiert": "2026-12-06 15:00 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
    "name": "BobBobinson007",
    "stats": {
-    "playtime_h": 390.7,
+    "playtime_h": 390.9,
     "deaths": 185,
-    "mob_kills": 56994,
-    "distance_km": 3230.1,
-    "mined": 196752,
+    "mob_kills": 57003,
+    "distance_km": 3234.8,
+    "mined": 196766,
     "crafted": 173041,
     "distanz": {
-     "fuss": 834.7,
-     "elytra": 2349.3,
-     "schwimmen": 32.0,
+     "fuss": 835.5,
+     "elytra": 2353.1,
+     "schwimmen": 32.1,
      "boot": 11.8,
      "minecart": 1.8,
      "pferd": 0.5
     },
-    "jumps": 243472,
-    "damage_taken": 396809,
-    "damage_dealt": 1242516,
+    "jumps": 243746,
+    "damage_taken": 397008,
+    "damage_dealt": 1244757,
     "fish_caught": 129,
     "enchanted": 0,
-    "drops": 9396,
+    "drops": 9397,
     "trades": 0,
     "totems": 0,
     "player_kills": 55,
@@ -58,7 +58,7 @@
     "top_mined": [
      [
       "stone",
-      46726
+      46734
      ],
      [
       "netherrack",
@@ -636,26 +636,26 @@
   {
    "name": "King313131",
    "stats": {
-    "playtime_h": 43.6,
+    "playtime_h": 44.0,
     "deaths": 148,
-    "mob_kills": 8139,
-    "distance_km": 618.1,
-    "mined": 12488,
-    "crafted": 14399,
+    "mob_kills": 8212,
+    "distance_km": 626.1,
+    "mined": 13255,
+    "crafted": 14448,
     "distanz": {
-     "fuss": 120.5,
-     "elytra": 480.2,
-     "schwimmen": 11.2,
+     "fuss": 121.5,
+     "elytra": 487.2,
+     "schwimmen": 11.3,
      "boot": 3.1,
      "minecart": 2.8,
      "pferd": 0.1
     },
-    "jumps": 55350,
-    "damage_taken": 106446,
-    "damage_dealt": 261528,
+    "jumps": 55823,
+    "damage_taken": 107012,
+    "damage_dealt": 264917,
     "fish_caught": 1,
     "enchanted": 0,
-    "drops": 1134,
+    "drops": 1144,
     "trades": 0,
     "totems": 0,
     "player_kills": 33,
@@ -689,7 +689,7 @@
     "top_mined": [
      [
       "netherrack",
-      4212
+      4912
      ],
      [
       "deepslate",
@@ -849,23 +849,23 @@
   {
    "name": "Manumel12",
    "stats": {
-    "playtime_h": 33.7,
+    "playtime_h": 34.3,
     "deaths": 11,
-    "mob_kills": 15321,
-    "distance_km": 423.8,
-    "mined": 36851,
+    "mob_kills": 15842,
+    "distance_km": 433.9,
+    "mined": 38549,
     "crafted": 29410,
     "distanz": {
-     "fuss": 108.2,
-     "elytra": 308.2,
-     "schwimmen": 7.4
+     "fuss": 109.4,
+     "elytra": 317.0,
+     "schwimmen": 7.5
     },
-    "jumps": 19554,
-    "damage_taken": 60534,
-    "damage_dealt": 205311,
+    "jumps": 19865,
+    "damage_taken": 61958,
+    "damage_dealt": 209023,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 6562,
+    "drops": 6606,
     "trades": 0,
     "totems": 0,
     "player_kills": 10,
@@ -891,11 +891,11 @@
     "top_mined": [
      [
       "netherrack",
-      20758
+      22299
      ],
      [
       "gravel",
-      3144
+      3185
      ],
      [
       "sand",
@@ -911,7 +911,7 @@
      ],
      [
       "nether quartz ore",
-      1139
+      1153
      ]
     ],
     "top_crafted": [
@@ -1525,16 +1525,16 @@
     "playtime_h": 14.5,
     "deaths": 35,
     "mob_kills": 1856,
-    "distance_km": 237.1,
-    "mined": 3399,
+    "distance_km": 237.5,
+    "mined": 3468,
     "crafted": 3894,
     "distanz": {
      "fuss": 43.5,
-     "elytra": 189.9,
+     "elytra": 190.2,
      "schwimmen": 3.8
     },
-    "jumps": 9351,
-    "damage_taken": 31410,
+    "jumps": 9442,
+    "damage_taken": 31426,
     "damage_dealt": 44366,
     "fish_caught": 0,
     "enchanted": 0,
@@ -1564,7 +1564,7 @@
      ],
      [
       "stone",
-      483
+      531
      ],
      [
       "deepslate",
@@ -1572,11 +1572,11 @@
      ],
      [
       "dirt",
-      219
+      222
      ],
      [
       "gravel",
-      102
+      104
      ]
     ],
     "top_crafted": [
@@ -2559,6 +2559,18 @@
   }
  ],
  "ereignisse": [
+  {
+   "t": "2026-12-06T14:33:00Z",
+   "typ": "advancement",
+   "spieler": "BobBobinson007",
+   "text": "chunk loader:recipes - chunk loader netherite"
+  },
+  {
+   "t": "2026-12-06T14:33:00Z",
+   "typ": "advancement",
+   "spieler": "BobBobinson007",
+   "text": "chunk loader:recipes - chunk loader copper"
+  },
   {
    "t": "2026-12-06T14:24:21Z",
    "typ": "advancement",
@@ -4346,18 +4358,6 @@
    "typ": "tod",
    "spieler": "Qmatteo",
    "text": "was blown up by Creeper"
-  },
-  {
-   "t": "2026-12-03T17:45:14Z",
-   "typ": "tod",
-   "spieler": "the_carlito_",
-   "text": "fell from a high place"
-  },
-  {
-   "t": "2026-12-03T17:38:48Z",
-   "typ": "tod",
-   "spieler": "the_carlito_",
-   "text": "fell from a high place"
   }
  ],
  "server": {
@@ -4365,6 +4365,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 9.7,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-06 14:30 UTC"
+  "wann": "2026-12-06 15:00 UTC"
  }
 }
