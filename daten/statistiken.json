@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-06 10:30 UTC",
+ "aktualisiert": "2026-12-06 11:00 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -636,26 +636,26 @@
   {
    "name": "King313131",
    "stats": {
-    "playtime_h": 40.4,
+    "playtime_h": 40.6,
     "deaths": 142,
     "mob_kills": 7226,
-    "distance_km": 522.0,
-    "mined": 9923,
-    "crafted": 13597,
+    "distance_km": 525.4,
+    "mined": 10222,
+    "crafted": 13751,
     "distanz": {
-     "fuss": 114.4,
-     "elytra": 390.4,
+     "fuss": 114.9,
+     "elytra": 393.3,
      "schwimmen": 11.0,
      "boot": 3.1,
      "minecart": 2.8,
      "pferd": 0.1
     },
-    "jumps": 52390,
-    "damage_taken": 100852,
+    "jumps": 52535,
+    "damage_taken": 101019,
     "damage_dealt": 244949,
     "fish_caught": 1,
     "enchanted": 0,
-    "drops": 1074,
+    "drops": 1077,
     "trades": 0,
     "totems": 0,
     "player_kills": 33,
@@ -689,7 +689,7 @@
     "top_mined": [
      [
       "netherrack",
-      2669
+      2962
      ],
      [
       "deepslate",
@@ -1256,6 +1256,91 @@
    }
   },
   {
+   "name": "Devolos2358",
+   "stats": {
+    "playtime_h": 22.6,
+    "deaths": 5,
+    "mob_kills": 4640,
+    "distance_km": 408.0,
+    "mined": 24786,
+    "crafted": 12666,
+    "distanz": {
+     "fuss": 66.7,
+     "elytra": 339.2,
+     "schwimmen": 2.1,
+     "minecart": 0.1
+    },
+    "jumps": 21981,
+    "damage_taken": 70634,
+    "damage_dealt": 127645,
+    "fish_caught": 0,
+    "enchanted": 0,
+    "drops": 1316,
+    "trades": 0,
+    "totems": 0,
+    "player_kills": 36,
+    "killed_by_player": 5,
+    "top_killed_by": [
+     [
+      "Spieler",
+      5
+     ]
+    ],
+    "top_mined": [
+     [
+      "netherrack",
+      18459
+     ],
+     [
+      "basalt",
+      2122
+     ],
+     [
+      "stone",
+      1038
+     ],
+     [
+      "blackstone",
+      593
+     ],
+     [
+      "nether quartz ore",
+      404
+     ],
+     [
+      "gravel",
+      220
+     ]
+    ],
+    "top_crafted": [
+     [
+      "paper",
+      7222
+     ],
+     [
+      "gold nugget",
+      2522
+     ],
+     [
+      "emerald",
+      918
+     ],
+     [
+      "gold ingot",
+      333
+     ],
+     [
+      "wind charge",
+      332
+     ],
+     [
+      "golden carrot",
+      303
+     ]
+    ]
+   }
+  },
+  {
    "name": "Captifipo",
    "stats": {
     "playtime_h": 22.5,
@@ -1341,91 +1426,6 @@
      [
       "stone",
       202
-     ]
-    ]
-   }
-  },
-  {
-   "name": "Devolos2358",
-   "stats": {
-    "playtime_h": 22.4,
-    "deaths": 5,
-    "mob_kills": 4640,
-    "distance_km": 407.5,
-    "mined": 24685,
-    "crafted": 12666,
-    "distanz": {
-     "fuss": 66.4,
-     "elytra": 339.0,
-     "schwimmen": 2.1,
-     "minecart": 0.1
-    },
-    "jumps": 21947,
-    "damage_taken": 70586,
-    "damage_dealt": 127645,
-    "fish_caught": 0,
-    "enchanted": 0,
-    "drops": 1311,
-    "trades": 0,
-    "totems": 0,
-    "player_kills": 36,
-    "killed_by_player": 5,
-    "top_killed_by": [
-     [
-      "Spieler",
-      5
-     ]
-    ],
-    "top_mined": [
-     [
-      "netherrack",
-      18459
-     ],
-     [
-      "basalt",
-      2122
-     ],
-     [
-      "stone",
-      1038
-     ],
-     [
-      "blackstone",
-      593
-     ],
-     [
-      "nether quartz ore",
-      404
-     ],
-     [
-      "gravel",
-      218
-     ]
-    ],
-    "top_crafted": [
-     [
-      "paper",
-      7222
-     ],
-     [
-      "gold nugget",
-      2522
-     ],
-     [
-      "emerald",
-      918
-     ],
-     [
-      "gold ingot",
-      333
-     ],
-     [
-      "wind charge",
-      332
-     ],
-     [
-      "golden carrot",
-      303
      ]
     ]
    }
@@ -2559,6 +2559,18 @@
   }
  ],
  "ereignisse": [
+  {
+   "t": "2026-12-06T10:49:48Z",
+   "typ": "advancement",
+   "spieler": "Devolos2358",
+   "text": "nether - create beacon"
+  },
+  {
+   "t": "2026-12-06T10:49:48Z",
+   "typ": "advancement",
+   "spieler": "Devolos2358",
+   "text": "nether - create full beacon"
+  },
   {
    "t": "2026-12-06T04:08:32Z",
    "typ": "advancement",
@@ -4346,18 +4358,6 @@
    "typ": "tod",
    "spieler": "Qmatteo",
    "text": "was doomed to fall by Zombie"
-  },
-  {
-   "t": "2026-12-03T16:27:45Z",
-   "typ": "advancement",
-   "spieler": "King313131",
-   "text": "nether - distract piglin"
-  },
-  {
-   "t": "2026-12-03T16:11:16Z",
-   "typ": "advancement",
-   "spieler": "King313131",
-   "text": "nether - loot bastion"
   }
  ],
  "server": {
@@ -4365,6 +4365,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 9.1,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-06 10:30 UTC"
+  "wann": "2026-12-06 11:00 UTC"
  }
 }
