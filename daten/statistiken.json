@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-06 11:00 UTC",
+ "aktualisiert": "2026-12-06 11:30 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -636,26 +636,26 @@
   {
    "name": "King313131",
    "stats": {
-    "playtime_h": 40.6,
+    "playtime_h": 40.9,
     "deaths": 142,
-    "mob_kills": 7226,
-    "distance_km": 525.4,
-    "mined": 10222,
+    "mob_kills": 7238,
+    "distance_km": 529.0,
+    "mined": 10987,
     "crafted": 13751,
     "distanz": {
-     "fuss": 114.9,
-     "elytra": 393.3,
+     "fuss": 115.8,
+     "elytra": 396.0,
      "schwimmen": 11.0,
      "boot": 3.1,
      "minecart": 2.8,
      "pferd": 0.1
     },
-    "jumps": 52535,
-    "damage_taken": 101019,
-    "damage_dealt": 244949,
+    "jumps": 52982,
+    "damage_taken": 102207,
+    "damage_dealt": 247956,
     "fish_caught": 1,
     "enchanted": 0,
-    "drops": 1077,
+    "drops": 1082,
     "trades": 0,
     "totems": 0,
     "player_kills": 33,
@@ -689,7 +689,7 @@
     "top_mined": [
      [
       "netherrack",
-      2962
+      3612
      ],
      [
       "deepslate",
@@ -1258,24 +1258,24 @@
   {
    "name": "Devolos2358",
    "stats": {
-    "playtime_h": 22.6,
+    "playtime_h": 22.9,
     "deaths": 5,
     "mob_kills": 4640,
-    "distance_km": 408.0,
-    "mined": 24786,
-    "crafted": 12666,
+    "distance_km": 409.2,
+    "mined": 24819,
+    "crafted": 14602,
     "distanz": {
-     "fuss": 66.7,
-     "elytra": 339.2,
+     "fuss": 67.2,
+     "elytra": 339.9,
      "schwimmen": 2.1,
      "minecart": 0.1
     },
-    "jumps": 21981,
-    "damage_taken": 70634,
-    "damage_dealt": 127645,
+    "jumps": 22052,
+    "damage_taken": 70752,
+    "damage_dealt": 127805,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 1316,
+    "drops": 1349,
     "trades": 0,
     "totems": 0,
     "player_kills": 36,
@@ -1319,7 +1319,7 @@
      ],
      [
       "gold nugget",
-      2522
+      3976
      ],
      [
       "emerald",
@@ -1327,15 +1327,15 @@
      ],
      [
       "gold ingot",
-      333
+      621
+     ],
+     [
+      "golden carrot",
+      477
      ],
      [
       "wind charge",
       332
-     ],
-     [
-      "golden carrot",
-      303
      ]
     ]
    }
@@ -2559,6 +2559,12 @@
   }
  ],
  "ereignisse": [
+  {
+   "t": "2026-12-06T11:07:26Z",
+   "typ": "advancement",
+   "spieler": "Devolos2358",
+   "text": "nether - brew potion"
+  },
   {
    "t": "2026-12-06T10:49:48Z",
    "typ": "advancement",
@@ -4352,12 +4358,6 @@
    "typ": "advancement",
    "spieler": "King313131",
    "text": "nether - obtain crying obsidian"
-  },
-  {
-   "t": "2026-12-03T16:34:49Z",
-   "typ": "tod",
-   "spieler": "Qmatteo",
-   "text": "was doomed to fall by Zombie"
   }
  ],
  "server": {
@@ -4365,6 +4365,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 9.1,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-06 11:00 UTC"
+  "wann": "2026-12-06 11:30 UTC"
  }
 }
