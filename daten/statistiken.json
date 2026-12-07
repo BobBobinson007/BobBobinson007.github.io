@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-07 16:30 UTC",
+ "aktualisiert": "2026-12-07 17:00 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -528,6 +528,113 @@
    }
   },
   {
+   "name": "King313131",
+   "stats": {
+    "playtime_h": 46.8,
+    "deaths": 148,
+    "mob_kills": 8630,
+    "distance_km": 733.2,
+    "mined": 16397,
+    "crafted": 15475,
+    "distanz": {
+     "fuss": 128.5,
+     "elytra": 587.3,
+     "schwimmen": 11.3,
+     "boot": 3.1,
+     "minecart": 2.8,
+     "pferd": 0.1
+    },
+    "jumps": 59059,
+    "damage_taken": 114273,
+    "damage_dealt": 294373,
+    "fish_caught": 1,
+    "enchanted": 0,
+    "drops": 1208,
+    "trades": 0,
+    "totems": 0,
+    "player_kills": 33,
+    "killed_by_player": 96,
+    "top_killed_by": [
+     [
+      "Spieler",
+      96
+     ],
+     [
+      "bogged",
+      10
+     ],
+     [
+      "warden",
+      6
+     ],
+     [
+      "zombie",
+      4
+     ],
+     [
+      "skeleton",
+      2
+     ],
+     [
+      "creeper",
+      2
+     ]
+    ],
+    "top_mined": [
+     [
+      "netherrack",
+      7204
+     ],
+     [
+      "deepslate",
+      1751
+     ],
+     [
+      "stone",
+      1517
+     ],
+     [
+      "sand",
+      451
+     ],
+     [
+      "gravel",
+      427
+     ],
+     [
+      "dirt",
+      384
+     ]
+    ],
+    "top_crafted": [
+     [
+      "firework rocket",
+      5741
+     ],
+     [
+      "paper",
+      3498
+     ],
+     [
+      "oak planks",
+      884
+     ],
+     [
+      "emerald",
+      788
+     ],
+     [
+      "stick",
+      608
+     ],
+     [
+      "oak slab",
+      372
+     ]
+    ]
+   }
+  },
+  {
    "name": "LuisCrafter92",
    "stats": {
     "playtime_h": 46.3,
@@ -629,113 +736,6 @@
      [
       "firework rocket",
       2860
-     ]
-    ]
-   }
-  },
-  {
-   "name": "King313131",
-   "stats": {
-    "playtime_h": 46.3,
-    "deaths": 148,
-    "mob_kills": 8411,
-    "distance_km": 709.7,
-    "mined": 16069,
-    "crafted": 14872,
-    "distanz": {
-     "fuss": 127.4,
-     "elytra": 564.9,
-     "schwimmen": 11.3,
-     "boot": 3.1,
-     "minecart": 2.8,
-     "pferd": 0.1
-    },
-    "jumps": 58757,
-    "damage_taken": 113957,
-    "damage_dealt": 289235,
-    "fish_caught": 1,
-    "enchanted": 0,
-    "drops": 1182,
-    "trades": 0,
-    "totems": 0,
-    "player_kills": 33,
-    "killed_by_player": 96,
-    "top_killed_by": [
-     [
-      "Spieler",
-      96
-     ],
-     [
-      "bogged",
-      10
-     ],
-     [
-      "warden",
-      6
-     ],
-     [
-      "zombie",
-      4
-     ],
-     [
-      "skeleton",
-      2
-     ],
-     [
-      "creeper",
-      2
-     ]
-    ],
-    "top_mined": [
-     [
-      "netherrack",
-      6921
-     ],
-     [
-      "deepslate",
-      1751
-     ],
-     [
-      "stone",
-      1517
-     ],
-     [
-      "sand",
-      451
-     ],
-     [
-      "gravel",
-      417
-     ],
-     [
-      "dirt",
-      384
-     ]
-    ],
-    "top_crafted": [
-     [
-      "firework rocket",
-      5261
-     ],
-     [
-      "paper",
-      3465
-     ],
-     [
-      "oak planks",
-      880
-     ],
-     [
-      "emerald",
-      788
-     ],
-     [
-      "stick",
-      608
-     ],
-     [
-      "oak slab",
-      372
      ]
     ]
    }
@@ -849,23 +849,23 @@
   {
    "name": "Manumel12",
    "stats": {
-    "playtime_h": 34.9,
+    "playtime_h": 35.0,
     "deaths": 11,
-    "mob_kills": 16443,
-    "distance_km": 439.5,
-    "mined": 38573,
-    "crafted": 29471,
+    "mob_kills": 16901,
+    "distance_km": 441.1,
+    "mined": 38579,
+    "crafted": 29506,
     "distanz": {
-     "fuss": 110.9,
-     "elytra": 320.7,
+     "fuss": 111.2,
+     "elytra": 322.1,
      "schwimmen": 7.8
     },
-    "jumps": 20642,
-    "damage_taken": 63285,
-    "damage_dealt": 217270,
+    "jumps": 20653,
+    "damage_taken": 63365,
+    "damage_dealt": 218880,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 6716,
+    "drops": 6724,
     "trades": 0,
     "totems": 0,
     "player_kills": 10,
@@ -4363,8 +4363,8 @@
  "server": {
   "cpu": "Intel Core i5-8500T CPU @ 2.10GHz",
   "ram_gb": 6.8,
-  "welt_aktuell_gb": 10.4,
+  "welt_aktuell_gb": 10.6,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-07 16:30 UTC"
+  "wann": "2026-12-07 17:00 UTC"
  }
 }
