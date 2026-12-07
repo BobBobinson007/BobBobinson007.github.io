@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-06 23:30 UTC",
+ "aktualisiert": "2026-12-07 00:00 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -1689,25 +1689,25 @@
   {
    "name": "BooklyTooCozy",
    "stats": {
-    "playtime_h": 10.9,
-    "deaths": 15,
+    "playtime_h": 11.3,
+    "deaths": 18,
     "mob_kills": 192,
-    "distance_km": 39.1,
-    "mined": 2077,
+    "distance_km": 39.3,
+    "mined": 2089,
     "crafted": 3679,
     "distanz": {
-     "fuss": 25.1,
+     "fuss": 25.2,
      "elytra": 7.9,
      "schwimmen": 3.5,
      "boot": 2.5,
      "minecart": 0.2
     },
-    "jumps": 16392,
-    "damage_taken": 18998,
+    "jumps": 16509,
+    "damage_taken": 19608,
     "damage_dealt": 31365,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 260,
+    "drops": 261,
     "trades": 0,
     "totems": 0,
     "player_kills": 0,
@@ -1719,7 +1719,7 @@
      ],
      [
       "zombie",
-      2
+      3
      ],
      [
       "skeleton",
@@ -1761,7 +1761,7 @@
      ],
      [
       "grass block",
-      91
+      92
      ]
     ],
     "top_crafted": [
@@ -2559,6 +2559,24 @@
   }
  ],
  "ereignisse": [
+  {
+   "t": "2026-12-07T23:35:46Z",
+   "typ": "tod",
+   "spieler": "BooklyTooCozy",
+   "text": "drowned"
+  },
+  {
+   "t": "2026-12-07T23:32:53Z",
+   "typ": "tod",
+   "spieler": "BooklyTooCozy",
+   "text": "was slain by Zombie"
+  },
+  {
+   "t": "2026-12-07T23:31:18Z",
+   "typ": "tod",
+   "spieler": "BooklyTooCozy",
+   "text": "drowned"
+  },
   {
    "t": "2026-12-06T14:33:00Z",
    "typ": "advancement",
@@ -4340,24 +4358,6 @@
    "typ": "tod",
    "spieler": "Qmatteo",
    "text": "was slain by [SC] ZickZackBoss"
-  },
-  {
-   "t": "2026-12-03T18:28:26Z",
-   "typ": "tod",
-   "spieler": "Qmatteo",
-   "text": "was doomed to fall"
-  },
-  {
-   "t": "2026-12-03T18:08:14Z",
-   "typ": "tod",
-   "spieler": "King313131",
-   "text": "fell from a high place"
-  },
-  {
-   "t": "2026-12-03T17:56:28Z",
-   "typ": "tod",
-   "spieler": "Qmatteo",
-   "text": "was blown up by Creeper"
   }
  ],
  "server": {
@@ -4365,6 +4365,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 9.9,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-06 23:30 UTC"
+  "wann": "2026-12-07 00:00 UTC"
  }
 }
