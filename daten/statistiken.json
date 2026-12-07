@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-07 00:00 UTC",
+ "aktualisiert": "2026-12-07 00:30 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -1689,25 +1689,25 @@
   {
    "name": "BooklyTooCozy",
    "stats": {
-    "playtime_h": 11.3,
+    "playtime_h": 11.8,
     "deaths": 18,
-    "mob_kills": 192,
-    "distance_km": 39.3,
-    "mined": 2089,
-    "crafted": 3679,
+    "mob_kills": 200,
+    "distance_km": 40.3,
+    "mined": 2284,
+    "crafted": 3683,
     "distanz": {
-     "fuss": 25.2,
+     "fuss": 26.3,
      "elytra": 7.9,
      "schwimmen": 3.5,
      "boot": 2.5,
      "minecart": 0.2
     },
-    "jumps": 16509,
-    "damage_taken": 19608,
-    "damage_dealt": 31365,
+    "jumps": 17171,
+    "damage_taken": 20344,
+    "damage_dealt": 32751,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 261,
+    "drops": 285,
     "trades": 0,
     "totems": 0,
     "player_kills": 0,
@@ -1748,20 +1748,20 @@
       308
      ],
      [
+      "deepslate",
+      245
+     ],
+     [
       "dark oak log",
       138
      ],
      [
-      "deepslate",
-      112
+      "grass block",
+      118
      ],
      [
       "oak leaves",
       107
-     ],
-     [
-      "grass block",
-      92
      ]
     ],
     "top_crafted": [
@@ -2576,6 +2576,18 @@
    "typ": "tod",
    "spieler": "BooklyTooCozy",
    "text": "drowned"
+  },
+  {
+   "t": "2026-12-07T00:06:08Z",
+   "typ": "advancement",
+   "spieler": "BooklyTooCozy",
+   "text": "nether - create beacon"
+  },
+  {
+   "t": "2026-12-07T00:06:08Z",
+   "typ": "advancement",
+   "spieler": "BooklyTooCozy",
+   "text": "nether - create full beacon"
   },
   {
    "t": "2026-12-06T14:33:00Z",
@@ -4346,18 +4358,6 @@
    "typ": "tod",
    "spieler": "Qmatteo",
    "text": "was slain by [SC] ZickZackBoss"
-  },
-  {
-   "t": "2026-12-03T18:39:32Z",
-   "typ": "tod",
-   "spieler": "Qmatteo",
-   "text": "burned to death"
-  },
-  {
-   "t": "2026-12-03T18:38:49Z",
-   "typ": "tod",
-   "spieler": "Qmatteo",
-   "text": "was slain by [SC] ZickZackBoss"
   }
  ],
  "server": {
@@ -4365,6 +4365,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 9.9,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-07 00:00 UTC"
+  "wann": "2026-12-07 00:30 UTC"
  }
 }
