@@ -1,27 +1,27 @@
 {
- "aktualisiert": "2026-12-07 16:00 UTC",
+ "aktualisiert": "2026-12-07 16:30 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
    "name": "BobBobinson007",
    "stats": {
-    "playtime_h": 392.1,
+    "playtime_h": 392.2,
     "deaths": 185,
-    "mob_kills": 57208,
-    "distance_km": 3250.8,
-    "mined": 199371,
+    "mob_kills": 57209,
+    "distance_km": 3251.5,
+    "mined": 199417,
     "crafted": 173041,
     "distanz": {
-     "fuss": 839.8,
-     "elytra": 2364.5,
+     "fuss": 840.3,
+     "elytra": 2364.8,
      "schwimmen": 32.4,
      "boot": 11.8,
      "minecart": 1.8,
      "pferd": 0.5
     },
-    "jumps": 245176,
-    "damage_taken": 398359,
-    "damage_dealt": 1252484,
+    "jumps": 245315,
+    "damage_taken": 398399,
+    "damage_dealt": 1252564,
     "fish_caught": 129,
     "enchanted": 0,
     "drops": 9445,
@@ -70,7 +70,7 @@
      ],
      [
       "dirt",
-      16236
+      16248
      ],
      [
       "sandstone",
@@ -636,26 +636,26 @@
   {
    "name": "King313131",
    "stats": {
-    "playtime_h": 46.0,
+    "playtime_h": 46.3,
     "deaths": 148,
-    "mob_kills": 8407,
-    "distance_km": 694.9,
-    "mined": 15856,
+    "mob_kills": 8411,
+    "distance_km": 709.7,
+    "mined": 16069,
     "crafted": 14872,
     "distanz": {
-     "fuss": 127.1,
-     "elytra": 550.4,
+     "fuss": 127.4,
+     "elytra": 564.9,
      "schwimmen": 11.3,
      "boot": 3.1,
      "minecart": 2.8,
      "pferd": 0.1
     },
-    "jumps": 58321,
-    "damage_taken": 113693,
-    "damage_dealt": 288635,
+    "jumps": 58757,
+    "damage_taken": 113957,
+    "damage_dealt": 289235,
     "fish_caught": 1,
     "enchanted": 0,
-    "drops": 1175,
+    "drops": 1182,
     "trades": 0,
     "totems": 0,
     "player_kills": 33,
@@ -693,11 +693,11 @@
      ],
      [
       "deepslate",
-      1750
+      1751
      ],
      [
       "stone",
-      1361
+      1517
      ],
      [
       "sand",
@@ -709,7 +709,7 @@
      ],
      [
       "dirt",
-      377
+      384
      ]
     ],
     "top_crafted": [
@@ -849,23 +849,23 @@
   {
    "name": "Manumel12",
    "stats": {
-    "playtime_h": 34.4,
+    "playtime_h": 34.9,
     "deaths": 11,
-    "mob_kills": 15842,
-    "distance_km": 434.3,
-    "mined": 38566,
-    "crafted": 29410,
+    "mob_kills": 16443,
+    "distance_km": 439.5,
+    "mined": 38573,
+    "crafted": 29471,
     "distanz": {
-     "fuss": 109.8,
-     "elytra": 317.0,
-     "schwimmen": 7.5
+     "fuss": 110.9,
+     "elytra": 320.7,
+     "schwimmen": 7.8
     },
-    "jumps": 20404,
-    "damage_taken": 62249,
-    "damage_dealt": 209463,
+    "jumps": 20642,
+    "damage_taken": 63285,
+    "damage_dealt": 217270,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 6607,
+    "drops": 6716,
     "trades": 0,
     "totems": 0,
     "player_kills": 10,
@@ -945,28 +945,28 @@
   {
    "name": "Hagen13juhhuh",
    "stats": {
-    "playtime_h": 33.8,
-    "deaths": 116,
-    "mob_kills": 1509,
-    "distance_km": 350.6,
-    "mined": 12796,
+    "playtime_h": 34.1,
+    "deaths": 118,
+    "mob_kills": 1510,
+    "distance_km": 356.0,
+    "mined": 12810,
     "crafted": 22524,
     "distanz": {
-     "fuss": 100.5,
-     "elytra": 248.9,
+     "fuss": 101.7,
+     "elytra": 253.0,
      "schwimmen": 0.0,
      "boot": 0.7,
      "minecart": 0.5
     },
-    "jumps": 14333,
-    "damage_taken": 54235,
-    "damage_dealt": 48338,
+    "jumps": 14639,
+    "damage_taken": 55185,
+    "damage_dealt": 48797,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 246,
+    "drops": 261,
     "trades": 0,
     "totems": 0,
-    "player_kills": 3,
+    "player_kills": 4,
     "killed_by_player": 86,
     "top_killed_by": [
      [
@@ -975,7 +975,7 @@
      ],
      [
       "skeleton",
-      8
+      9
      ],
      [
       "creeper",
@@ -1001,11 +1001,11 @@
      ],
      [
       "stone",
-      2001
+      2007
      ],
      [
       "grass block",
-      943
+      945
      ],
      [
       "oak log",
@@ -1153,32 +1153,32 @@
   {
    "name": "Qmatteo",
    "stats": {
-    "playtime_h": 27.5,
-    "deaths": 153,
+    "playtime_h": 27.8,
+    "deaths": 157,
     "mob_kills": 187,
-    "distance_km": 285.2,
-    "mined": 5956,
+    "distance_km": 290.5,
+    "mined": 5964,
     "crafted": 4660,
     "distanz": {
-     "fuss": 146.1,
-     "elytra": 127.1,
-     "schwimmen": 2.8,
+     "fuss": 147.4,
+     "elytra": 131.1,
+     "schwimmen": 2.9,
      "minecart": 9.1
     },
-    "jumps": 30899,
-    "damage_taken": 67576,
-    "damage_dealt": 35830,
+    "jumps": 31582,
+    "damage_taken": 68727,
+    "damage_dealt": 36018,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 1180,
+    "drops": 1192,
     "trades": 0,
     "totems": 0,
     "player_kills": 17,
-    "killed_by_player": 78,
+    "killed_by_player": 82,
     "top_killed_by": [
      [
       "Spieler",
-      78
+      82
      ],
      [
       "zombie",
@@ -1208,7 +1208,7 @@
      ],
      [
       "short grass",
-      747
+      753
      ],
      [
       "sand",
@@ -1433,23 +1433,23 @@
   {
    "name": "Bommel723",
    "stats": {
-    "playtime_h": 16.8,
+    "playtime_h": 17.0,
     "deaths": 36,
-    "mob_kills": 2175,
-    "distance_km": 279.9,
-    "mined": 3878,
+    "mob_kills": 2179,
+    "distance_km": 285.9,
+    "mined": 3889,
     "crafted": 4058,
     "distanz": {
-     "fuss": 49.3,
-     "elytra": 226.2,
-     "schwimmen": 4.3
+     "fuss": 49.9,
+     "elytra": 231.7,
+     "schwimmen": 4.4
     },
-    "jumps": 10872,
-    "damage_taken": 34856,
-    "damage_dealt": 58972,
+    "jumps": 11209,
+    "damage_taken": 36133,
+    "damage_dealt": 60313,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 1954,
+    "drops": 1966,
     "trades": 0,
     "totems": 0,
     "player_kills": 19,
@@ -2576,6 +2576,48 @@
    "typ": "tod",
    "spieler": "BooklyTooCozy",
    "text": "drowned"
+  },
+  {
+   "t": "2026-12-07T16:16:17Z",
+   "typ": "tod",
+   "spieler": "Qmatteo",
+   "text": "was slain by Hagen13juhhuh"
+  },
+  {
+   "t": "2026-12-07T16:16:17Z",
+   "typ": "kill",
+   "spieler": "Hagen13juhhuh",
+   "text": "hat Qmatteo erledigt (was slain by Hagen13juhhuh)"
+  },
+  {
+   "t": "2026-12-07T16:12:58Z",
+   "typ": "tod",
+   "spieler": "Qmatteo",
+   "text": "experienced kinetic energy while trying to escape Hagen13juhhuh"
+  },
+  {
+   "t": "2026-12-07T16:08:46Z",
+   "typ": "tod",
+   "spieler": "Hagen13juhhuh",
+   "text": "was shot by Skeleton"
+  },
+  {
+   "t": "2026-12-07T16:07:42Z",
+   "typ": "tod",
+   "spieler": "Qmatteo",
+   "text": "was burned to a crisp while fighting Bommel723"
+  },
+  {
+   "t": "2026-12-07T16:03:16Z",
+   "typ": "tod",
+   "spieler": "Hagen13juhhuh",
+   "text": "fell from a high place"
+  },
+  {
+   "t": "2026-12-07T16:01:59Z",
+   "typ": "tod",
+   "spieler": "Qmatteo",
+   "text": "was burned to a crisp while fighting Hagen13juhhuh"
   },
   {
    "t": "2026-12-07T15:57:23Z",
@@ -4316,55 +4358,13 @@
    "typ": "advancement",
    "spieler": "King313131",
    "text": "chunk loader:recipes - chunk checker"
-  },
-  {
-   "t": "2026-12-03T19:54:37Z",
-   "typ": "advancement",
-   "spieler": "King313131",
-   "text": "chunk loader:recipes - chunk loader netherite"
-  },
-  {
-   "t": "2026-12-03T19:54:37Z",
-   "typ": "advancement",
-   "spieler": "King313131",
-   "text": "chunk loader:recipes - chunk loader gold"
-  },
-  {
-   "t": "2026-12-03T19:54:37Z",
-   "typ": "advancement",
-   "spieler": "King313131",
-   "text": "chunk loader:recipes - upgrade gold"
-  },
-  {
-   "t": "2026-12-03T19:54:37Z",
-   "typ": "advancement",
-   "spieler": "King313131",
-   "text": "chunk loader:recipes - chunk loader copper"
-  },
-  {
-   "t": "2026-12-03T19:18:17Z",
-   "typ": "tod",
-   "spieler": "Qmatteo",
-   "text": "was shot by Skeleton"
-  },
-  {
-   "t": "2026-12-03T19:15:57Z",
-   "typ": "tod",
-   "spieler": "Qmatteo",
-   "text": "fell from a high place"
-  },
-  {
-   "t": "2026-12-03T18:59:17Z",
-   "typ": "tod",
-   "spieler": "Qmatteo",
-   "text": "fell from a high place"
   }
  ],
  "server": {
   "cpu": "Intel Core i5-8500T CPU @ 2.10GHz",
   "ram_gb": 6.8,
-  "welt_aktuell_gb": 10.2,
+  "welt_aktuell_gb": 10.4,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-07 16:00 UTC"
+  "wann": "2026-12-07 16:30 UTC"
  }
 }
