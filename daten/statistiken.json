@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-07 20:00 UTC",
+ "aktualisiert": "2026-12-07 20:30 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -530,29 +530,29 @@
   {
    "name": "King313131",
    "stats": {
-    "playtime_h": 47.2,
+    "playtime_h": 47.7,
     "deaths": 148,
-    "mob_kills": 8709,
-    "distance_km": 735.2,
-    "mined": 17796,
-    "crafted": 15479,
+    "mob_kills": 8717,
+    "distance_km": 743.0,
+    "mined": 17835,
+    "crafted": 15655,
     "distanz": {
-     "fuss": 129.4,
-     "elytra": 588.3,
+     "fuss": 130.6,
+     "elytra": 594.8,
      "schwimmen": 11.4,
      "boot": 3.1,
      "minecart": 2.8,
      "pferd": 0.1
     },
-    "jumps": 59308,
-    "damage_taken": 115217,
-    "damage_dealt": 295686,
+    "jumps": 59714,
+    "damage_taken": 115405,
+    "damage_dealt": 297097,
     "fish_caught": 1,
     "enchanted": 0,
-    "drops": 1225,
+    "drops": 1266,
     "trades": 0,
     "totems": 0,
-    "player_kills": 33,
+    "player_kills": 34,
     "killed_by_player": 96,
     "top_killed_by": [
      [
@@ -583,7 +583,7 @@
     "top_mined": [
      [
       "netherrack",
-      8547
+      8567
      ],
      [
       "deepslate",
@@ -603,7 +603,7 @@
      ],
      [
       "dirt",
-      384
+      388
      ]
     ],
     "top_crafted": [
@@ -743,33 +743,33 @@
   {
    "name": "Jaki_03",
    "stats": {
-    "playtime_h": 36.3,
-    "deaths": 29,
-    "mob_kills": 339,
-    "distance_km": 394.4,
-    "mined": 9492,
-    "crafted": 8744,
+    "playtime_h": 36.8,
+    "deaths": 31,
+    "mob_kills": 361,
+    "distance_km": 403.2,
+    "mined": 9501,
+    "crafted": 9000,
     "distanz": {
-     "fuss": 158.3,
-     "elytra": 225.7,
+     "fuss": 160.3,
+     "elytra": 232.6,
      "schwimmen": 0.8,
      "boot": 3.1,
      "minecart": 6.5
     },
-    "jumps": 18008,
-    "damage_taken": 28630,
-    "damage_dealt": 62558,
+    "jumps": 18320,
+    "damage_taken": 29830,
+    "damage_dealt": 63678,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 592,
+    "drops": 621,
     "trades": 0,
     "totems": 0,
     "player_kills": 0,
-    "killed_by_player": 12,
+    "killed_by_player": 13,
     "top_killed_by": [
      [
       "Spieler",
-      12
+      13
      ],
      [
       "skeleton",
@@ -829,7 +829,7 @@
      ],
      [
       "jungle planks",
-      1096
+      1352
      ],
      [
       "stone brick slab",
@@ -2579,6 +2579,72 @@
    "text": "drowned"
   },
   {
+   "t": "2026-12-07T20:15:33Z",
+   "typ": "tod",
+   "spieler": "Jaki_03",
+   "text": "fell from a high place"
+  },
+  {
+   "t": "2026-12-07T20:08:37Z",
+   "typ": "advancement",
+   "spieler": "Jaki_03",
+   "text": "chunk loader:recipes - chunk loader iron"
+  },
+  {
+   "t": "2026-12-07T20:08:37Z",
+   "typ": "advancement",
+   "spieler": "Jaki_03",
+   "text": "chunk loader:recipes - upgrade netherite"
+  },
+  {
+   "t": "2026-12-07T20:08:37Z",
+   "typ": "advancement",
+   "spieler": "Jaki_03",
+   "text": "chunk loader:recipes - chunk loader diamond"
+  },
+  {
+   "t": "2026-12-07T20:08:37Z",
+   "typ": "advancement",
+   "spieler": "Jaki_03",
+   "text": "chunk loader:recipes - upgrade diamond"
+  },
+  {
+   "t": "2026-12-07T20:08:37Z",
+   "typ": "advancement",
+   "spieler": "Jaki_03",
+   "text": "chunk loader:recipes - chunk checker"
+  },
+  {
+   "t": "2026-12-07T20:08:37Z",
+   "typ": "advancement",
+   "spieler": "Jaki_03",
+   "text": "chunk loader:recipes - chunk loader netherite"
+  },
+  {
+   "t": "2026-12-07T20:08:37Z",
+   "typ": "advancement",
+   "spieler": "Jaki_03",
+   "text": "chunk loader:recipes - chunk loader gold"
+  },
+  {
+   "t": "2026-12-07T20:08:37Z",
+   "typ": "advancement",
+   "spieler": "Jaki_03",
+   "text": "chunk loader:recipes - upgrade gold"
+  },
+  {
+   "t": "2026-12-07T20:08:37Z",
+   "typ": "advancement",
+   "spieler": "Jaki_03",
+   "text": "chunk loader:recipes - chunk loader copper"
+  },
+  {
+   "t": "2026-12-07T20:08:37Z",
+   "typ": "advancement",
+   "spieler": "Jaki_03",
+   "text": "chunk loader:recipes - upgrade iron"
+  },
+  {
    "t": "2026-12-07T19:47:12Z",
    "typ": "tod",
    "spieler": "Qmatteo",
@@ -4293,72 +4359,6 @@
    "typ": "advancement",
    "spieler": "Hagen13juhhuh",
    "text": "chunk loader:recipes - chunk loader iron"
-  },
-  {
-   "t": "2026-12-04T09:12:36Z",
-   "typ": "advancement",
-   "spieler": "Hagen13juhhuh",
-   "text": "chunk loader:recipes - chunk loader diamond"
-  },
-  {
-   "t": "2026-12-04T09:12:36Z",
-   "typ": "advancement",
-   "spieler": "Hagen13juhhuh",
-   "text": "chunk loader:recipes - chunk checker"
-  },
-  {
-   "t": "2026-12-04T09:12:36Z",
-   "typ": "advancement",
-   "spieler": "Hagen13juhhuh",
-   "text": "chunk loader:recipes - chunk loader netherite"
-  },
-  {
-   "t": "2026-12-04T09:12:36Z",
-   "typ": "advancement",
-   "spieler": "Hagen13juhhuh",
-   "text": "chunk loader:recipes - chunk loader gold"
-  },
-  {
-   "t": "2026-12-04T09:12:36Z",
-   "typ": "advancement",
-   "spieler": "Hagen13juhhuh",
-   "text": "chunk loader:recipes - upgrade gold"
-  },
-  {
-   "t": "2026-12-04T09:12:36Z",
-   "typ": "advancement",
-   "spieler": "Hagen13juhhuh",
-   "text": "chunk loader:recipes - chunk loader copper"
-  },
-  {
-   "t": "2026-12-03T23:20:22Z",
-   "typ": "tod",
-   "spieler": "BooklyTooCozy",
-   "text": "was slain by Enderman"
-  },
-  {
-   "t": "2026-12-03T20:53:33Z",
-   "typ": "tod",
-   "spieler": "King313131",
-   "text": "was slain by Piglin Brute"
-  },
-  {
-   "t": "2026-12-03T20:42:15Z",
-   "typ": "advancement",
-   "spieler": "King313131",
-   "text": "nether - obtain ancient debris"
-  },
-  {
-   "t": "2026-12-03T19:54:37Z",
-   "typ": "advancement",
-   "spieler": "King313131",
-   "text": "chunk loader:recipes - chunk loader iron"
-  },
-  {
-   "t": "2026-12-03T19:54:37Z",
-   "typ": "advancement",
-   "spieler": "King313131",
-   "text": "chunk loader:recipes - chunk loader diamond"
   }
  ],
  "server": {
@@ -4366,6 +4366,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 10.6,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-07 20:00 UTC"
+  "wann": "2026-12-07 20:30 UTC"
  }
 }
