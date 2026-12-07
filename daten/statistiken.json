@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-07 20:30 UTC",
+ "aktualisiert": "2026-12-07 21:00 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -530,26 +530,26 @@
   {
    "name": "King313131",
    "stats": {
-    "playtime_h": 47.7,
+    "playtime_h": 48.0,
     "deaths": 148,
-    "mob_kills": 8717,
-    "distance_km": 743.0,
-    "mined": 17835,
+    "mob_kills": 8727,
+    "distance_km": 745.1,
+    "mined": 17849,
     "crafted": 15655,
     "distanz": {
-     "fuss": 130.6,
-     "elytra": 594.8,
+     "fuss": 131.4,
+     "elytra": 596.2,
      "schwimmen": 11.4,
      "boot": 3.1,
      "minecart": 2.8,
      "pferd": 0.1
     },
-    "jumps": 59714,
-    "damage_taken": 115405,
-    "damage_dealt": 297097,
+    "jumps": 60014,
+    "damage_taken": 115768,
+    "damage_dealt": 298728,
     "fish_caught": 1,
     "enchanted": 0,
-    "drops": 1266,
+    "drops": 1270,
     "trades": 0,
     "totems": 0,
     "player_kills": 34,
@@ -583,7 +583,7 @@
     "top_mined": [
      [
       "netherrack",
-      8567
+      8568
      ],
      [
       "deepslate",
@@ -591,7 +591,7 @@
      ],
      [
       "stone",
-      1517
+      1518
      ],
      [
       "sand",
@@ -743,25 +743,25 @@
   {
    "name": "Jaki_03",
    "stats": {
-    "playtime_h": 36.8,
+    "playtime_h": 37.0,
     "deaths": 31,
-    "mob_kills": 361,
-    "distance_km": 403.2,
-    "mined": 9501,
+    "mob_kills": 362,
+    "distance_km": 408.7,
+    "mined": 9518,
     "crafted": 9000,
     "distanz": {
-     "fuss": 160.3,
-     "elytra": 232.6,
+     "fuss": 161.0,
+     "elytra": 237.3,
      "schwimmen": 0.8,
      "boot": 3.1,
      "minecart": 6.5
     },
-    "jumps": 18320,
-    "damage_taken": 29830,
-    "damage_dealt": 63678,
+    "jumps": 18474,
+    "damage_taken": 29935,
+    "damage_dealt": 63778,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 621,
+    "drops": 622,
     "trades": 0,
     "totems": 0,
     "player_kills": 0,
@@ -4366,6 +4366,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 10.6,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-07 20:30 UTC"
+  "wann": "2026-12-07 21:00 UTC"
  }
 }
