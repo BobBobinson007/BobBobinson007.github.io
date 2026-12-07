@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-07 19:30 UTC",
+ "aktualisiert": "2026-12-07 20:00 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -530,26 +530,26 @@
   {
    "name": "King313131",
    "stats": {
-    "playtime_h": 46.8,
+    "playtime_h": 47.2,
     "deaths": 148,
-    "mob_kills": 8630,
-    "distance_km": 733.2,
-    "mined": 16397,
-    "crafted": 15475,
+    "mob_kills": 8709,
+    "distance_km": 735.2,
+    "mined": 17796,
+    "crafted": 15479,
     "distanz": {
-     "fuss": 128.5,
-     "elytra": 587.3,
-     "schwimmen": 11.3,
+     "fuss": 129.4,
+     "elytra": 588.3,
+     "schwimmen": 11.4,
      "boot": 3.1,
      "minecart": 2.8,
      "pferd": 0.1
     },
-    "jumps": 59059,
-    "damage_taken": 114273,
-    "damage_dealt": 294373,
+    "jumps": 59308,
+    "damage_taken": 115217,
+    "damage_dealt": 295686,
     "fish_caught": 1,
     "enchanted": 0,
-    "drops": 1208,
+    "drops": 1225,
     "trades": 0,
     "totems": 0,
     "player_kills": 33,
@@ -583,7 +583,7 @@
     "top_mined": [
      [
       "netherrack",
-      7204
+      8547
      ],
      [
       "deepslate",
@@ -599,7 +599,7 @@
      ],
      [
       "gravel",
-      427
+      429
      ],
      [
       "dirt",
@@ -743,25 +743,25 @@
   {
    "name": "Jaki_03",
    "stats": {
-    "playtime_h": 35.8,
+    "playtime_h": 36.3,
     "deaths": 29,
-    "mob_kills": 333,
-    "distance_km": 389.1,
-    "mined": 9471,
-    "crafted": 8525,
+    "mob_kills": 339,
+    "distance_km": 394.4,
+    "mined": 9492,
+    "crafted": 8744,
     "distanz": {
-     "fuss": 155.9,
-     "elytra": 222.8,
+     "fuss": 158.3,
+     "elytra": 225.7,
      "schwimmen": 0.8,
      "boot": 3.1,
      "minecart": 6.5
     },
-    "jumps": 17721,
-    "damage_taken": 27830,
-    "damage_dealt": 61339,
+    "jumps": 18008,
+    "damage_taken": 28630,
+    "damage_dealt": 62558,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 587,
+    "drops": 592,
     "trades": 0,
     "totems": 0,
     "player_kills": 0,
@@ -795,7 +795,7 @@
     "top_mined": [
      [
       "grass block",
-      2337
+      2340
      ],
      [
       "stone",
@@ -821,7 +821,7 @@
     "top_crafted": [
      [
       "acacia planks",
-      1992
+      2056
      ],
      [
       "stone bricks",
@@ -1153,24 +1153,24 @@
   {
    "name": "Qmatteo",
    "stats": {
-    "playtime_h": 27.8,
-    "deaths": 157,
+    "playtime_h": 28.1,
+    "deaths": 158,
     "mob_kills": 187,
-    "distance_km": 290.5,
-    "mined": 5964,
-    "crafted": 4660,
+    "distance_km": 294.3,
+    "mined": 5967,
+    "crafted": 4661,
     "distanz": {
-     "fuss": 147.4,
-     "elytra": 131.1,
+     "fuss": 149.3,
+     "elytra": 133.1,
      "schwimmen": 2.9,
      "minecart": 9.1
     },
-    "jumps": 31582,
-    "damage_taken": 68727,
+    "jumps": 32121,
+    "damage_taken": 69192,
     "damage_dealt": 36018,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 1192,
+    "drops": 1193,
     "trades": 0,
     "totems": 0,
     "player_kills": 17,
@@ -1190,7 +1190,7 @@
      ],
      [
       "creeper",
-      3
+      4
      ],
      [
       "enderman",
@@ -1208,7 +1208,7 @@
      ],
      [
       "short grass",
-      753
+      756
      ],
      [
       "sand",
@@ -2577,6 +2577,12 @@
    "typ": "tod",
    "spieler": "BooklyTooCozy",
    "text": "drowned"
+  },
+  {
+   "t": "2026-12-07T19:47:12Z",
+   "typ": "tod",
+   "spieler": "Qmatteo",
+   "text": "was blown up by Creeper"
   },
   {
    "t": "2026-12-07T16:16:17Z",
@@ -4353,12 +4359,6 @@
    "typ": "advancement",
    "spieler": "King313131",
    "text": "chunk loader:recipes - chunk loader diamond"
-  },
-  {
-   "t": "2026-12-03T19:54:37Z",
-   "typ": "advancement",
-   "spieler": "King313131",
-   "text": "chunk loader:recipes - chunk checker"
   }
  ],
  "server": {
@@ -4366,6 +4366,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 10.6,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-07 19:30 UTC"
+  "wann": "2026-12-07 20:00 UTC"
  }
 }
