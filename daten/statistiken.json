@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-07 14:00 UTC",
+ "aktualisiert": "2026-12-07 14:30 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -639,19 +639,19 @@
     "playtime_h": 44.9,
     "deaths": 148,
     "mob_kills": 8262,
-    "distance_km": 658.2,
+    "distance_km": 660.3,
     "mined": 14059,
     "crafted": 14833,
     "distanz": {
      "fuss": 124.1,
-     "elytra": 516.6,
+     "elytra": 518.7,
      "schwimmen": 11.3,
      "boot": 3.1,
      "minecart": 2.8,
      "pferd": 0.1
     },
-    "jumps": 56984,
-    "damage_taken": 110805,
+    "jumps": 56996,
+    "damage_taken": 110852,
     "damage_dealt": 275591,
     "fish_caught": 1,
     "enchanted": 0,
@@ -1258,24 +1258,24 @@
   {
    "name": "Devolos2358",
    "stats": {
-    "playtime_h": 24.6,
+    "playtime_h": 25.0,
     "deaths": 5,
-    "mob_kills": 4759,
-    "distance_km": 432.1,
-    "mined": 25213,
-    "crafted": 14649,
+    "mob_kills": 4848,
+    "distance_km": 436.9,
+    "mined": 25220,
+    "crafted": 14658,
     "distanz": {
-     "fuss": 69.9,
-     "elytra": 359.9,
+     "fuss": 71.6,
+     "elytra": 362.8,
      "schwimmen": 2.3,
      "minecart": 0.1
     },
-    "jumps": 23759,
-    "damage_taken": 74069,
-    "damage_dealt": 137840,
+    "jumps": 24951,
+    "damage_taken": 74967,
+    "damage_dealt": 138940,
     "fish_caught": 3,
     "enchanted": 0,
-    "drops": 1446,
+    "drops": 1454,
     "trades": 0,
     "totems": 0,
     "player_kills": 36,
@@ -1433,23 +1433,23 @@
   {
    "name": "Bommel723",
    "stats": {
-    "playtime_h": 14.9,
+    "playtime_h": 15.3,
     "deaths": 35,
-    "mob_kills": 1862,
-    "distance_km": 245.8,
-    "mined": 3486,
-    "crafted": 3897,
+    "mob_kills": 1982,
+    "distance_km": 249.7,
+    "mined": 3498,
+    "crafted": 3905,
     "distanz": {
-     "fuss": 44.2,
-     "elytra": 197.3,
+     "fuss": 45.0,
+     "elytra": 200.4,
      "schwimmen": 4.3
     },
-    "jumps": 9574,
-    "damage_taken": 32336,
-    "damage_dealt": 45385,
+    "jumps": 9608,
+    "damage_taken": 32431,
+    "damage_dealt": 46868,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 1864,
+    "drops": 1893,
     "trades": 0,
     "totems": 0,
     "player_kills": 18,
@@ -4363,8 +4363,8 @@
  "server": {
   "cpu": "Intel Core i5-8500T CPU @ 2.10GHz",
   "ram_gb": 6.8,
-  "welt_aktuell_gb": 9.9,
+  "welt_aktuell_gb": 10.0,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-07 14:00 UTC"
+  "wann": "2026-12-07 14:30 UTC"
  }
 }
