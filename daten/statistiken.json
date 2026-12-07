@@ -1,30 +1,30 @@
 {
- "aktualisiert": "2026-12-07 15:00 UTC",
+ "aktualisiert": "2026-12-07 15:30 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
    "name": "BobBobinson007",
    "stats": {
-    "playtime_h": 391.1,
+    "playtime_h": 391.6,
     "deaths": 185,
-    "mob_kills": 57005,
-    "distance_km": 3236.6,
-    "mined": 196879,
+    "mob_kills": 57197,
+    "distance_km": 3244.7,
+    "mined": 197084,
     "crafted": 173041,
     "distanz": {
-     "fuss": 836.0,
-     "elytra": 2354.4,
-     "schwimmen": 32.1,
+     "fuss": 837.9,
+     "elytra": 2360.5,
+     "schwimmen": 32.2,
      "boot": 11.8,
      "minecart": 1.8,
      "pferd": 0.5
     },
-    "jumps": 244002,
-    "damage_taken": 397242,
-    "damage_dealt": 1245157,
+    "jumps": 244681,
+    "damage_taken": 397852,
+    "damage_dealt": 1250238,
     "fish_caught": 129,
     "enchanted": 0,
-    "drops": 9400,
+    "drops": 9416,
     "trades": 0,
     "totems": 0,
     "player_kills": 55,
@@ -636,26 +636,26 @@
   {
    "name": "King313131",
    "stats": {
-    "playtime_h": 45.4,
+    "playtime_h": 45.9,
     "deaths": 148,
-    "mob_kills": 8381,
-    "distance_km": 675.0,
-    "mined": 15596,
-    "crafted": 14838,
+    "mob_kills": 8405,
+    "distance_km": 689.0,
+    "mined": 15747,
+    "crafted": 14872,
     "distanz": {
-     "fuss": 125.3,
-     "elytra": 532.2,
+     "fuss": 126.7,
+     "elytra": 544.9,
      "schwimmen": 11.3,
      "boot": 3.1,
      "minecart": 2.8,
      "pferd": 0.1
     },
-    "jumps": 57766,
-    "damage_taken": 112429,
-    "damage_dealt": 281103,
+    "jumps": 58170,
+    "damage_taken": 113509,
+    "damage_dealt": 288075,
     "fish_caught": 1,
     "enchanted": 0,
-    "drops": 1163,
+    "drops": 1175,
     "trades": 0,
     "totems": 0,
     "player_kills": 33,
@@ -693,7 +693,7 @@
      ],
      [
       "deepslate",
-      1583
+      1641
      ],
      [
       "stone",
@@ -705,7 +705,7 @@
      ],
      [
       "gravel",
-      387
+      417
      ],
      [
       "dirt",
@@ -1433,23 +1433,23 @@
   {
    "name": "Bommel723",
    "stats": {
-    "playtime_h": 15.8,
+    "playtime_h": 16.3,
     "deaths": 35,
-    "mob_kills": 2093,
-    "distance_km": 257.6,
-    "mined": 3564,
-    "crafted": 4050,
+    "mob_kills": 2123,
+    "distance_km": 269.0,
+    "mined": 3711,
+    "crafted": 4051,
     "distanz": {
-     "fuss": 46.7,
-     "elytra": 206.6,
+     "fuss": 48.0,
+     "elytra": 216.7,
      "schwimmen": 4.3
     },
-    "jumps": 10029,
-    "damage_taken": 32961,
-    "damage_dealt": 48397,
+    "jumps": 10315,
+    "damage_taken": 33492,
+    "damage_dealt": 57504,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 1929,
+    "drops": 1937,
     "trades": 0,
     "totems": 0,
     "player_kills": 18,
@@ -1479,7 +1479,7 @@
      ],
      [
       "deepslate",
-      242
+      321
      ],
      [
       "dirt",
@@ -1487,7 +1487,7 @@
      ],
      [
       "gravel",
-      104
+      107
      ]
     ],
     "top_crafted": [
@@ -1608,6 +1608,112 @@
    }
   },
   {
+   "name": "BooklyTooCozy",
+   "stats": {
+    "playtime_h": 12.9,
+    "deaths": 18,
+    "mob_kills": 211,
+    "distance_km": 43.6,
+    "mined": 2296,
+    "crafted": 3709,
+    "distanz": {
+     "fuss": 28.3,
+     "elytra": 8.9,
+     "schwimmen": 3.6,
+     "boot": 2.5,
+     "minecart": 0.2
+    },
+    "jumps": 18143,
+    "damage_taken": 21653,
+    "damage_dealt": 35136,
+    "fish_caught": 10,
+    "enchanted": 0,
+    "drops": 288,
+    "trades": 0,
+    "totems": 0,
+    "player_kills": 0,
+    "killed_by_player": 1,
+    "top_killed_by": [
+     [
+      "enderman",
+      3
+     ],
+     [
+      "zombie",
+      3
+     ],
+     [
+      "skeleton",
+      1
+     ],
+     [
+      "Spieler",
+      1
+     ],
+     [
+      "creeper",
+      1
+     ],
+     [
+      "zombified piglin",
+      1
+     ]
+    ],
+    "top_mined": [
+     [
+      "stone",
+      350
+     ],
+     [
+      "oak log",
+      308
+     ],
+     [
+      "deepslate",
+      245
+     ],
+     [
+      "dark oak log",
+      138
+     ],
+     [
+      "grass block",
+      122
+     ],
+     [
+      "oak leaves",
+      107
+     ]
+    ],
+    "top_crafted": [
+     [
+      "oak planks",
+      1216
+     ],
+     [
+      "paper",
+      1111
+     ],
+     [
+      "wheat",
+      405
+     ],
+     [
+      "stick",
+      253
+     ],
+     [
+      "bread",
+      156
+     ],
+     [
+      "gold nugget",
+      146
+     ]
+    ]
+   }
+  },
+  {
    "name": "maxderbeste1234",
    "stats": {
     "playtime_h": 12.6,
@@ -1682,112 +1788,6 @@
      [
       "spruce planks",
       248
-     ]
-    ]
-   }
-  },
-  {
-   "name": "BooklyTooCozy",
-   "stats": {
-    "playtime_h": 12.4,
-    "deaths": 18,
-    "mob_kills": 208,
-    "distance_km": 41.4,
-    "mined": 2288,
-    "crafted": 3709,
-    "distanz": {
-     "fuss": 27.3,
-     "elytra": 7.9,
-     "schwimmen": 3.6,
-     "boot": 2.5,
-     "minecart": 0.2
-    },
-    "jumps": 17601,
-    "damage_taken": 21266,
-    "damage_dealt": 34652,
-    "fish_caught": 10,
-    "enchanted": 0,
-    "drops": 285,
-    "trades": 0,
-    "totems": 0,
-    "player_kills": 0,
-    "killed_by_player": 1,
-    "top_killed_by": [
-     [
-      "enderman",
-      3
-     ],
-     [
-      "zombie",
-      3
-     ],
-     [
-      "skeleton",
-      1
-     ],
-     [
-      "Spieler",
-      1
-     ],
-     [
-      "creeper",
-      1
-     ],
-     [
-      "zombified piglin",
-      1
-     ]
-    ],
-    "top_mined": [
-     [
-      "stone",
-      350
-     ],
-     [
-      "oak log",
-      308
-     ],
-     [
-      "deepslate",
-      245
-     ],
-     [
-      "dark oak log",
-      138
-     ],
-     [
-      "grass block",
-      121
-     ],
-     [
-      "oak leaves",
-      107
-     ]
-    ],
-    "top_crafted": [
-     [
-      "oak planks",
-      1216
-     ],
-     [
-      "paper",
-      1111
-     ],
-     [
-      "wheat",
-      405
-     ],
-     [
-      "stick",
-      253
-     ],
-     [
-      "bread",
-      156
-     ],
-     [
-      "gold nugget",
-      146
      ]
     ]
    }
@@ -2576,6 +2576,12 @@
    "typ": "tod",
    "spieler": "BooklyTooCozy",
    "text": "drowned"
+  },
+  {
+   "t": "2026-12-07T15:26:32Z",
+   "typ": "advancement",
+   "spieler": "Bommel723",
+   "text": "nether - brew potion"
   },
   {
    "t": "2026-12-07T00:39:04Z",
@@ -4352,12 +4358,6 @@
    "typ": "tod",
    "spieler": "Jaki_03",
    "text": "was slain by [SC] ZickZackBoss"
-  },
-  {
-   "t": "2026-12-03T18:41:15Z",
-   "typ": "tod",
-   "spieler": "Qmatteo",
-   "text": "was slain by [SC] ZickZackBoss"
   }
  ],
  "server": {
@@ -4365,6 +4365,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 10.1,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-07 15:00 UTC"
+  "wann": "2026-12-07 15:30 UTC"
  }
 }
