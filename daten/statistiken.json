@@ -1,11 +1,11 @@
 {
- "aktualisiert": "2026-12-08 16:30 UTC",
+ "aktualisiert": "2026-12-08 17:00 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
    "name": "BobBobinson007",
    "stats": {
-    "playtime_h": 393.9,
+    "playtime_h": 394.4,
     "deaths": 185,
     "mob_kills": 57431,
     "distance_km": 3263.5,
@@ -530,23 +530,23 @@
   {
    "name": "King313131",
    "stats": {
-    "playtime_h": 48.7,
+    "playtime_h": 48.8,
     "deaths": 148,
-    "mob_kills": 8779,
-    "distance_km": 759.3,
-    "mined": 19137,
+    "mob_kills": 8791,
+    "distance_km": 759.6,
+    "mined": 19138,
     "crafted": 15706,
     "distanz": {
-     "fuss": 133.6,
+     "fuss": 133.9,
      "elytra": 608.1,
      "schwimmen": 11.5,
      "boot": 3.1,
      "minecart": 2.8,
      "pferd": 0.1
     },
-    "jumps": 61074,
-    "damage_taken": 118948,
-    "damage_dealt": 308314,
+    "jumps": 61178,
+    "damage_taken": 119397,
+    "damage_dealt": 311032,
     "fish_caught": 1,
     "enchanted": 0,
     "drops": 1281,
@@ -743,22 +743,22 @@
   {
    "name": "Jaki_03",
    "stats": {
-    "playtime_h": 38.2,
-    "deaths": 34,
-    "mob_kills": 376,
-    "distance_km": 424.9,
-    "mined": 9662,
-    "crafted": 9580,
+    "playtime_h": 38.7,
+    "deaths": 35,
+    "mob_kills": 380,
+    "distance_km": 430.9,
+    "mined": 9678,
+    "crafted": 9653,
     "distanz": {
-     "fuss": 166.8,
-     "elytra": 247.7,
+     "fuss": 169.5,
+     "elytra": 251.0,
      "schwimmen": 0.8,
      "boot": 3.1,
      "minecart": 6.5
     },
-    "jumps": 19347,
-    "damage_taken": 31302,
-    "damage_dealt": 66187,
+    "jumps": 19787,
+    "damage_taken": 31944,
+    "damage_dealt": 66995,
     "fish_caught": 0,
     "enchanted": 0,
     "drops": 638,
@@ -784,11 +784,11 @@
       3
      ],
      [
-      "wolf",
+      "enderman",
       1
      ],
      [
-      "zombie",
+      "wolf",
       1
      ]
     ],
@@ -803,7 +803,7 @@
      ],
      [
       "dirt",
-      1205
+      1206
      ],
      [
       "acacia log",
@@ -811,7 +811,7 @@
      ],
      [
       "stone bricks",
-      524
+      537
      ],
      [
       "cobblestone",
@@ -945,20 +945,20 @@
   {
    "name": "Hagen13juhhuh",
    "stats": {
-    "playtime_h": 34.1,
+    "playtime_h": 34.3,
     "deaths": 118,
     "mob_kills": 1510,
-    "distance_km": 356.0,
-    "mined": 12810,
+    "distance_km": 358.3,
+    "mined": 12849,
     "crafted": 22524,
     "distanz": {
-     "fuss": 101.7,
-     "elytra": 253.0,
+     "fuss": 102.3,
+     "elytra": 254.8,
      "schwimmen": 0.0,
      "boot": 0.7,
      "minecart": 0.5
     },
-    "jumps": 14639,
+    "jumps": 14682,
     "damage_taken": 55185,
     "damage_dealt": 48797,
     "fish_caught": 0,
@@ -2560,6 +2560,12 @@
   }
  ],
  "ereignisse": [
+  {
+   "t": "2026-12-08T16:35:00Z",
+   "typ": "tod",
+   "spieler": "Jaki_03",
+   "text": "was slain by Enderman"
+  },
   {
    "t": "2026-12-08T16:12:12Z",
    "typ": "tod",
@@ -4353,12 +4359,6 @@
    "typ": "advancement",
    "spieler": "BobBobinson007",
    "text": "chunk loader:recipes - upgrade netherite"
-  },
-  {
-   "t": "2026-12-04T09:25:21Z",
-   "typ": "advancement",
-   "spieler": "BobBobinson007",
-   "text": "chunk loader:recipes - upgrade diamond"
   }
  ],
  "server": {
@@ -4366,6 +4366,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 10.7,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-08 16:30 UTC"
+  "wann": "2026-12-08 17:00 UTC"
  }
 }
