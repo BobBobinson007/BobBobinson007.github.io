@@ -1,11 +1,11 @@
 {
- "aktualisiert": "2026-12-08 16:00 UTC",
+ "aktualisiert": "2026-12-08 16:30 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
    "name": "BobBobinson007",
    "stats": {
-    "playtime_h": 393.4,
+    "playtime_h": 393.9,
     "deaths": 185,
     "mob_kills": 57431,
     "distance_km": 3263.5,
@@ -112,26 +112,26 @@
   {
    "name": "ZickZackBoss",
    "stats": {
-    "playtime_h": 343.4,
+    "playtime_h": 343.6,
     "deaths": 55,
-    "mob_kills": 12360,
-    "distance_km": 2238.7,
-    "mined": 82785,
-    "crafted": 48373,
+    "mob_kills": 12364,
+    "distance_km": 2242.5,
+    "mined": 82988,
+    "crafted": 51394,
     "distanz": {
-     "fuss": 469.2,
-     "elytra": 1706.7,
+     "fuss": 469.9,
+     "elytra": 1709.7,
      "schwimmen": 60.3,
      "boot": 0.4,
      "minecart": 2.1,
      "pferd": 0.0
     },
-    "jumps": 176612,
-    "damage_taken": 169762,
-    "damage_dealt": 755290,
+    "jumps": 176816,
+    "damage_taken": 169981,
+    "damage_dealt": 755880,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 5679,
+    "drops": 5681,
     "trades": 0,
     "totems": 0,
     "player_kills": 127,
@@ -190,12 +190,12 @@
     ],
     "top_crafted": [
      [
-      "iron block",
-      10494
+      "gold nugget",
+      11870
      ],
      [
-      "gold nugget",
-      9454
+      "iron block",
+      10494
      ],
      [
       "stick",
@@ -530,26 +530,26 @@
   {
    "name": "King313131",
    "stats": {
-    "playtime_h": 48.2,
+    "playtime_h": 48.7,
     "deaths": 148,
-    "mob_kills": 8728,
-    "distance_km": 747.5,
-    "mined": 18419,
+    "mob_kills": 8779,
+    "distance_km": 759.3,
+    "mined": 19137,
     "crafted": 15706,
     "distanz": {
-     "fuss": 132.1,
-     "elytra": 597.7,
+     "fuss": 133.6,
+     "elytra": 608.1,
      "schwimmen": 11.5,
      "boot": 3.1,
      "minecart": 2.8,
      "pferd": 0.1
     },
-    "jumps": 60593,
-    "damage_taken": 116496,
-    "damage_dealt": 298828,
+    "jumps": 61074,
+    "damage_taken": 118948,
+    "damage_dealt": 308314,
     "fish_caught": 1,
     "enchanted": 0,
-    "drops": 1279,
+    "drops": 1281,
     "trades": 0,
     "totems": 0,
     "player_kills": 34,
@@ -583,7 +583,7 @@
     "top_mined": [
      [
       "netherrack",
-      9093
+      9659
      ],
      [
       "deepslate",
@@ -599,7 +599,7 @@
      ],
      [
       "gravel",
-      432
+      447
      ],
      [
       "dirt",
@@ -743,25 +743,25 @@
   {
    "name": "Jaki_03",
    "stats": {
-    "playtime_h": 37.7,
-    "deaths": 33,
-    "mob_kills": 372,
-    "distance_km": 418.5,
-    "mined": 9645,
-    "crafted": 9353,
+    "playtime_h": 38.2,
+    "deaths": 34,
+    "mob_kills": 376,
+    "distance_km": 424.9,
+    "mined": 9662,
+    "crafted": 9580,
     "distanz": {
-     "fuss": 163.9,
-     "elytra": 244.2,
+     "fuss": 166.8,
+     "elytra": 247.7,
      "schwimmen": 0.8,
      "boot": 3.1,
      "minecart": 6.5
     },
-    "jumps": 18881,
-    "damage_taken": 30610,
-    "damage_dealt": 65303,
+    "jumps": 19347,
+    "damage_taken": 31302,
+    "damage_dealt": 66187,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 633,
+    "drops": 638,
     "trades": 0,
     "totems": 0,
     "player_kills": 0,
@@ -811,7 +811,7 @@
      ],
      [
       "stone bricks",
-      513
+      524
      ],
      [
       "cobblestone",
@@ -824,12 +824,12 @@
       2056
      ],
      [
-      "stone bricks",
-      1612
+      "jungle planks",
+      1760
      ],
      [
-      "jungle planks",
-      1608
+      "stone bricks",
+      1612
      ],
      [
       "stone brick slab",
@@ -2560,6 +2560,12 @@
   }
  ],
  "ereignisse": [
+  {
+   "t": "2026-12-08T16:12:12Z",
+   "typ": "tod",
+   "spieler": "Jaki_03",
+   "text": "experienced kinetic energy"
+  },
   {
    "t": "2026-12-08T15:33:56Z",
    "typ": "tod",
@@ -4353,19 +4359,13 @@
    "typ": "advancement",
    "spieler": "BobBobinson007",
    "text": "chunk loader:recipes - upgrade diamond"
-  },
-  {
-   "t": "2026-12-04T09:24:21Z",
-   "typ": "tod",
-   "spieler": "BobBobinson007",
-   "text": "was doomed to fall by Ravager"
   }
  ],
  "server": {
   "cpu": "Intel Core i5-8500T CPU @ 2.10GHz",
   "ram_gb": 6.8,
-  "welt_aktuell_gb": 10.6,
+  "welt_aktuell_gb": 10.7,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-08 16:00 UTC"
+  "wann": "2026-12-08 16:30 UTC"
  }
 }
