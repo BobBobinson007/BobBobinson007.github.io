@@ -1,30 +1,30 @@
 {
- "aktualisiert": "2026-12-08 13:00 UTC",
+ "aktualisiert": "2026-12-08 13:30 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
    "name": "BobBobinson007",
    "stats": {
-    "playtime_h": 392.3,
+    "playtime_h": 392.8,
     "deaths": 185,
-    "mob_kills": 57209,
-    "distance_km": 3251.7,
-    "mined": 199417,
-    "crafted": 173041,
+    "mob_kills": 57429,
+    "distance_km": 3259.4,
+    "mined": 199507,
+    "crafted": 173053,
     "distanz": {
-     "fuss": 840.5,
-     "elytra": 2364.8,
-     "schwimmen": 32.4,
+     "fuss": 842.4,
+     "elytra": 2370.4,
+     "schwimmen": 32.5,
      "boot": 11.8,
      "minecart": 1.8,
      "pferd": 0.5
     },
-    "jumps": 245490,
-    "damage_taken": 398411,
-    "damage_dealt": 1252564,
+    "jumps": 246057,
+    "damage_taken": 398977,
+    "damage_dealt": 1256521,
     "fish_caught": 129,
     "enchanted": 0,
-    "drops": 9445,
+    "drops": 9451,
     "trades": 0,
     "totems": 0,
     "player_kills": 56,
@@ -58,7 +58,7 @@
     "top_mined": [
      [
       "stone",
-      46801
+      46867
      ],
      [
       "netherrack",
@@ -2561,6 +2561,12 @@
  ],
  "ereignisse": [
   {
+   "t": "2026-12-08T13:07:58Z",
+   "typ": "advancement",
+   "spieler": "BobBobinson007",
+   "text": "end - dragon egg"
+  },
+  {
    "t": "2026-12-07T23:35:46Z",
    "typ": "tod",
    "spieler": "BooklyTooCozy",
@@ -4353,12 +4359,6 @@
    "typ": "kill",
    "spieler": "Wemmbuuufaker",
    "text": "hat BobBobinson007 erledigt (was slain by Wemmbuuufaker using [Calamity])"
-  },
-  {
-   "t": "2026-12-04T09:12:36Z",
-   "typ": "advancement",
-   "spieler": "Hagen13juhhuh",
-   "text": "chunk loader:recipes - chunk loader iron"
   }
  ],
  "server": {
@@ -4366,6 +4366,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 10.6,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-08 13:00 UTC"
+  "wann": "2026-12-08 13:30 UTC"
  }
 }
