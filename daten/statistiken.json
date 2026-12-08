@@ -1,30 +1,30 @@
 {
- "aktualisiert": "2026-12-08 15:30 UTC",
+ "aktualisiert": "2026-12-08 16:00 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
    "name": "BobBobinson007",
    "stats": {
-    "playtime_h": 393.1,
+    "playtime_h": 393.4,
     "deaths": 185,
-    "mob_kills": 57429,
-    "distance_km": 3262.8,
-    "mined": 199518,
+    "mob_kills": 57431,
+    "distance_km": 3263.5,
+    "mined": 199520,
     "crafted": 173054,
     "distanz": {
-     "fuss": 843.6,
-     "elytra": 2372.4,
+     "fuss": 843.7,
+     "elytra": 2372.9,
      "schwimmen": 32.8,
      "boot": 11.8,
      "minecart": 1.8,
      "pferd": 0.5
     },
-    "jumps": 246252,
-    "damage_taken": 399155,
-    "damage_dealt": 1256521,
+    "jumps": 246277,
+    "damage_taken": 399227,
+    "damage_dealt": 1256971,
     "fish_caught": 129,
     "enchanted": 0,
-    "drops": 9451,
+    "drops": 9452,
     "trades": 0,
     "totems": 0,
     "player_kills": 56,
@@ -530,26 +530,26 @@
   {
    "name": "King313131",
    "stats": {
-    "playtime_h": 48.0,
+    "playtime_h": 48.2,
     "deaths": 148,
-    "mob_kills": 8727,
-    "distance_km": 745.1,
-    "mined": 17849,
-    "crafted": 15655,
+    "mob_kills": 8728,
+    "distance_km": 747.5,
+    "mined": 18419,
+    "crafted": 15706,
     "distanz": {
-     "fuss": 131.4,
-     "elytra": 596.2,
-     "schwimmen": 11.4,
+     "fuss": 132.1,
+     "elytra": 597.7,
+     "schwimmen": 11.5,
      "boot": 3.1,
      "minecart": 2.8,
      "pferd": 0.1
     },
-    "jumps": 60014,
-    "damage_taken": 115768,
-    "damage_dealt": 298728,
+    "jumps": 60593,
+    "damage_taken": 116496,
+    "damage_dealt": 298828,
     "fish_caught": 1,
     "enchanted": 0,
-    "drops": 1270,
+    "drops": 1279,
     "trades": 0,
     "totems": 0,
     "player_kills": 34,
@@ -583,7 +583,7 @@
     "top_mined": [
      [
       "netherrack",
-      8568
+      9093
      ],
      [
       "deepslate",
@@ -599,7 +599,7 @@
      ],
      [
       "gravel",
-      429
+      432
      ],
      [
       "dirt",
@@ -628,8 +628,8 @@
       608
      ],
      [
-      "oak slab",
-      372
+      "tnt",
+      408
      ]
     ]
    }
@@ -743,25 +743,25 @@
   {
    "name": "Jaki_03",
    "stats": {
-    "playtime_h": 37.2,
-    "deaths": 32,
-    "mob_kills": 363,
-    "distance_km": 412.6,
-    "mined": 9627,
-    "crafted": 9000,
+    "playtime_h": 37.7,
+    "deaths": 33,
+    "mob_kills": 372,
+    "distance_km": 418.5,
+    "mined": 9645,
+    "crafted": 9353,
     "distanz": {
-     "fuss": 161.6,
-     "elytra": 240.7,
+     "fuss": 163.9,
+     "elytra": 244.2,
      "schwimmen": 0.8,
      "boot": 3.1,
      "minecart": 6.5
     },
-    "jumps": 18589,
-    "damage_taken": 30199,
-    "damage_dealt": 63793,
+    "jumps": 18881,
+    "damage_taken": 30610,
+    "damage_dealt": 65303,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 623,
+    "drops": 633,
     "trades": 0,
     "totems": 0,
     "player_kills": 0,
@@ -795,7 +795,7 @@
     "top_mined": [
      [
       "grass block",
-      2340
+      2341
      ],
      [
       "stone",
@@ -803,7 +803,7 @@
      ],
      [
       "dirt",
-      1196
+      1205
      ],
      [
       "acacia log",
@@ -829,7 +829,7 @@
      ],
      [
       "jungle planks",
-      1352
+      1608
      ],
      [
       "stone brick slab",
@@ -2560,6 +2560,12 @@
   }
  ],
  "ereignisse": [
+  {
+   "t": "2026-12-08T15:33:56Z",
+   "typ": "tod",
+   "spieler": "Jaki_03",
+   "text": "fell from a high place"
+  },
   {
    "t": "2026-12-08T15:19:17Z",
    "typ": "tod",
@@ -4353,12 +4359,6 @@
    "typ": "tod",
    "spieler": "BobBobinson007",
    "text": "was doomed to fall by Ravager"
-  },
-  {
-   "t": "2026-12-04T09:18:25Z",
-   "typ": "tod",
-   "spieler": "BobBobinson007",
-   "text": "was slain by Wemmbuuufaker using [Calamity]"
   }
  ],
  "server": {
@@ -4366,6 +4366,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 10.6,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-08 15:30 UTC"
+  "wann": "2026-12-08 16:00 UTC"
  }
 }
