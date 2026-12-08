@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-08 19:30 UTC",
+ "aktualisiert": "2026-12-08 20:00 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -530,26 +530,26 @@
   {
    "name": "King313131",
    "stats": {
-    "playtime_h": 50.3,
+    "playtime_h": 50.5,
     "deaths": 148,
-    "mob_kills": 8911,
-    "distance_km": 785.4,
+    "mob_kills": 8924,
+    "distance_km": 786.7,
     "mined": 21385,
-    "crafted": 15945,
+    "crafted": 15976,
     "distanz": {
-     "fuss": 139.3,
-     "elytra": 628.4,
+     "fuss": 139.7,
+     "elytra": 629.4,
      "schwimmen": 11.5,
      "boot": 3.1,
      "minecart": 2.8,
      "pferd": 0.1
     },
-    "jumps": 63035,
-    "damage_taken": 125019,
-    "damage_dealt": 336395,
+    "jumps": 63186,
+    "damage_taken": 125078,
+    "damage_dealt": 337583,
     "fish_caught": 1,
     "enchanted": 0,
-    "drops": 1298,
+    "drops": 1301,
     "trades": 0,
     "totems": 0,
     "player_kills": 34,
@@ -629,7 +629,7 @@
      ],
      [
       "tnt",
-      408
+      439
      ]
     ]
    }
@@ -1611,41 +1611,41 @@
   {
    "name": "BooklyTooCozy",
    "stats": {
-    "playtime_h": 13.2,
-    "deaths": 20,
-    "mob_kills": 213,
-    "distance_km": 48.6,
-    "mined": 2308,
-    "crafted": 3709,
+    "playtime_h": 13.6,
+    "deaths": 22,
+    "mob_kills": 221,
+    "distance_km": 53.3,
+    "mined": 2398,
+    "crafted": 3749,
     "distanz": {
-     "fuss": 29.1,
-     "elytra": 13.2,
+     "fuss": 30.0,
+     "elytra": 17.0,
      "schwimmen": 3.7,
      "boot": 2.5,
      "minecart": 0.2
     },
-    "jumps": 18601,
-    "damage_taken": 22377,
-    "damage_dealt": 35306,
+    "jumps": 18995,
+    "damage_taken": 23323,
+    "damage_dealt": 36123,
     "fish_caught": 10,
     "enchanted": 0,
-    "drops": 329,
+    "drops": 362,
     "trades": 0,
     "totems": 0,
     "player_kills": 0,
     "killed_by_player": 1,
     "top_killed_by": [
      [
+      "zombie",
+      4
+     ],
+     [
       "enderman",
       3
      ],
      [
-      "zombie",
-      3
-     ],
-     [
       "skeleton",
-      1
+      2
      ],
      [
       "Spieler",
@@ -1679,11 +1679,11 @@
      ],
      [
       "grass block",
-      122
+      123
      ],
      [
-      "oak leaves",
-      107
+      "wheat",
+      122
      ]
     ],
     "top_crafted": [
@@ -1697,7 +1697,7 @@
      ],
      [
       "wheat",
-      405
+      414
      ],
      [
       "stick",
@@ -1705,7 +1705,7 @@
      ],
      [
       "bread",
-      156
+      187
      ],
      [
       "gold nugget",
@@ -2560,6 +2560,18 @@
   }
  ],
  "ereignisse": [
+  {
+   "t": "2026-12-08T19:52:09Z",
+   "typ": "tod",
+   "spieler": "BooklyTooCozy",
+   "text": "was slain by Zombie"
+  },
+  {
+   "t": "2026-12-08T19:50:10Z",
+   "typ": "tod",
+   "spieler": "BooklyTooCozy",
+   "text": "was shot by Skeleton"
+  },
   {
    "t": "2026-12-08T19:13:31Z",
    "typ": "tod",
@@ -4347,18 +4359,6 @@
    "typ": "advancement",
    "spieler": "Devolos2358",
    "text": "chunk loader:recipes - chunk loader netherite"
-  },
-  {
-   "t": "2026-12-04T10:30:42Z",
-   "typ": "advancement",
-   "spieler": "Devolos2358",
-   "text": "chunk loader:recipes - chunk loader gold"
-  },
-  {
-   "t": "2026-12-04T10:30:42Z",
-   "typ": "advancement",
-   "spieler": "Devolos2358",
-   "text": "chunk loader:recipes - upgrade gold"
   }
  ],
  "server": {
@@ -4366,6 +4366,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 10.8,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-08 19:30 UTC"
+  "wann": "2026-12-08 20:00 UTC"
  }
 }
