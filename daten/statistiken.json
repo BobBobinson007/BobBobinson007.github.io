@@ -1,25 +1,25 @@
 {
- "aktualisiert": "2026-12-08 17:00 UTC",
+ "aktualisiert": "2026-12-08 17:30 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
    "name": "BobBobinson007",
    "stats": {
-    "playtime_h": 394.4,
+    "playtime_h": 394.7,
     "deaths": 185,
     "mob_kills": 57431,
-    "distance_km": 3263.5,
-    "mined": 199520,
+    "distance_km": 3263.7,
+    "mined": 199522,
     "crafted": 173054,
     "distanz": {
-     "fuss": 843.7,
-     "elytra": 2372.9,
+     "fuss": 843.8,
+     "elytra": 2373.0,
      "schwimmen": 32.8,
      "boot": 11.8,
      "minecart": 1.8,
      "pferd": 0.5
     },
-    "jumps": 246277,
+    "jumps": 246287,
     "damage_taken": 399227,
     "damage_dealt": 1256971,
     "fish_caught": 129,
@@ -743,25 +743,25 @@
   {
    "name": "Jaki_03",
    "stats": {
-    "playtime_h": 38.7,
-    "deaths": 35,
-    "mob_kills": 380,
-    "distance_km": 430.9,
-    "mined": 9678,
-    "crafted": 9653,
+    "playtime_h": 39.2,
+    "deaths": 37,
+    "mob_kills": 383,
+    "distance_km": 437.1,
+    "mined": 9690,
+    "crafted": 10099,
     "distanz": {
-     "fuss": 169.5,
-     "elytra": 251.0,
+     "fuss": 171.8,
+     "elytra": 254.9,
      "schwimmen": 0.8,
      "boot": 3.1,
      "minecart": 6.5
     },
-    "jumps": 19787,
-    "damage_taken": 31944,
-    "damage_dealt": 66995,
+    "jumps": 20091,
+    "damage_taken": 32506,
+    "damage_dealt": 67315,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 638,
+    "drops": 639,
     "trades": 0,
     "totems": 0,
     "player_kills": 0,
@@ -773,7 +773,7 @@
      ],
      [
       "skeleton",
-      4
+      5
      ],
      [
       "creeper",
@@ -784,11 +784,11 @@
       3
      ],
      [
-      "enderman",
-      1
+      "zombie",
+      2
      ],
      [
-      "wolf",
+      "enderman",
       1
      ]
     ],
@@ -811,7 +811,7 @@
      ],
      [
       "stone bricks",
-      537
+      548
      ],
      [
       "cobblestone",
@@ -824,12 +824,12 @@
       2056
      ],
      [
-      "jungle planks",
-      1760
+      "stone bricks",
+      1932
      ],
      [
-      "stone bricks",
-      1612
+      "jungle planks",
+      1760
      ],
      [
       "stone brick slab",
@@ -840,8 +840,8 @@
       576
      ],
      [
-      "rail",
-      512
+      "stone brick wall",
+      534
      ]
     ]
    }
@@ -945,25 +945,25 @@
   {
    "name": "Hagen13juhhuh",
    "stats": {
-    "playtime_h": 34.3,
+    "playtime_h": 34.6,
     "deaths": 118,
-    "mob_kills": 1510,
-    "distance_km": 358.3,
-    "mined": 12849,
-    "crafted": 22524,
+    "mob_kills": 1514,
+    "distance_km": 363.7,
+    "mined": 12906,
+    "crafted": 22877,
     "distanz": {
-     "fuss": 102.3,
-     "elytra": 254.8,
+     "fuss": 103.4,
+     "elytra": 259.1,
      "schwimmen": 0.0,
      "boot": 0.7,
      "minecart": 0.5
     },
-    "jumps": 14682,
-    "damage_taken": 55185,
-    "damage_dealt": 48797,
+    "jumps": 14939,
+    "damage_taken": 55524,
+    "damage_dealt": 49447,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 261,
+    "drops": 272,
     "trades": 0,
     "totems": 0,
     "player_kills": 4,
@@ -993,7 +993,7 @@
     "top_mined": [
      [
       "deepslate",
-      2781
+      2813
      ],
      [
       "netherrack",
@@ -1001,11 +1001,11 @@
      ],
      [
       "stone",
-      2007
+      2009
      ],
      [
       "grass block",
-      945
+      946
      ],
      [
       "oak log",
@@ -1030,16 +1030,16 @@
       800
      ],
      [
+      "gold nugget",
+      675
+     ],
+     [
       "emerald",
       595
      ],
      [
       "iron ingot",
       576
-     ],
-     [
-      "stone brick slab",
-      474
      ]
     ]
    }
@@ -2560,6 +2560,18 @@
   }
  ],
  "ereignisse": [
+  {
+   "t": "2026-12-08T17:12:59Z",
+   "typ": "tod",
+   "spieler": "Jaki_03",
+   "text": "was slain by Zombie"
+  },
+  {
+   "t": "2026-12-08T17:00:17Z",
+   "typ": "tod",
+   "spieler": "Jaki_03",
+   "text": "was shot by Skeleton"
+  },
   {
    "t": "2026-12-08T16:35:00Z",
    "typ": "tod",
@@ -4347,18 +4359,6 @@
    "typ": "tod",
    "spieler": "King313131",
    "text": "was slain by Enderman"
-  },
-  {
-   "t": "2026-12-04T09:26:53Z",
-   "typ": "advancement",
-   "spieler": "BobBobinson007",
-   "text": "chunk loader:recipes - chunk checker"
-  },
-  {
-   "t": "2026-12-04T09:25:21Z",
-   "typ": "advancement",
-   "spieler": "BobBobinson007",
-   "text": "chunk loader:recipes - upgrade netherite"
   }
  ],
  "server": {
@@ -4366,6 +4366,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 10.7,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-08 17:00 UTC"
+  "wann": "2026-12-08 17:30 UTC"
  }
 }
