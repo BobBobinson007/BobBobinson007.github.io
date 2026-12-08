@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-08 11:30 UTC",
+ "aktualisiert": "2026-12-08 12:00 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -1258,25 +1258,25 @@
   {
    "name": "Devolos2358",
    "stats": {
-    "playtime_h": 25.4,
+    "playtime_h": 25.8,
     "deaths": 5,
-    "mob_kills": 4889,
-    "distance_km": 441.5,
-    "mined": 25237,
+    "mob_kills": 4894,
+    "distance_km": 445.2,
+    "mined": 26895,
     "crafted": 14658,
     "distanz": {
-     "fuss": 72.9,
-     "elytra": 366.1,
-     "schwimmen": 2.3,
+     "fuss": 74.0,
+     "elytra": 368.7,
+     "schwimmen": 2.4,
      "boot": 0.0,
      "minecart": 0.1
     },
-    "jumps": 25501,
-    "damage_taken": 78240,
-    "damage_dealt": 153190,
+    "jumps": 25819,
+    "damage_taken": 78849,
+    "damage_dealt": 154065,
     "fish_caught": 3,
     "enchanted": 0,
-    "drops": 1464,
+    "drops": 1495,
     "trades": 0,
     "totems": 0,
     "player_kills": 36,
@@ -1290,7 +1290,7 @@
     "top_mined": [
      [
       "netherrack",
-      18459
+      19848
      ],
      [
       "basalt",
@@ -1298,19 +1298,19 @@
      ],
      [
       "stone",
-      1200
+      1202
      ],
      [
       "blackstone",
-      593
+      598
      ],
      [
       "nether quartz ore",
-      404
+      447
      ],
      [
-      "sand",
-      257
+      "gravel",
+      331
      ]
     ],
     "top_crafted": [
@@ -1434,20 +1434,20 @@
   {
    "name": "Bommel723",
    "stats": {
-    "playtime_h": 17.8,
+    "playtime_h": 18.0,
     "deaths": 36,
     "mob_kills": 2382,
-    "distance_km": 290.0,
-    "mined": 3906,
+    "distance_km": 291.4,
+    "mined": 3925,
     "crafted": 4148,
     "distanz": {
-     "fuss": 50.9,
-     "elytra": 234.5,
+     "fuss": 51.3,
+     "elytra": 235.5,
      "schwimmen": 4.6
     },
-    "jumps": 11350,
-    "damage_taken": 36429,
-    "damage_dealt": 63073,
+    "jumps": 11440,
+    "damage_taken": 36553,
+    "damage_dealt": 63289,
     "fish_caught": 0,
     "enchanted": 0,
     "drops": 1972,
@@ -4366,6 +4366,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 10.6,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-08 11:30 UTC"
+  "wann": "2026-12-08 12:00 UTC"
  }
 }
