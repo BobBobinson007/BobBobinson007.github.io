@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-08 19:00 UTC",
+ "aktualisiert": "2026-12-08 19:30 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -424,21 +424,21 @@
   {
    "name": "the_carlito_",
    "stats": {
-    "playtime_h": 98.7,
-    "deaths": 159,
+    "playtime_h": 98.8,
+    "deaths": 160,
     "mob_kills": 377,
-    "distance_km": 271.8,
+    "distance_km": 272.1,
     "mined": 19599,
     "crafted": 58702,
     "distanz": {
-     "fuss": 116.0,
+     "fuss": 116.4,
      "elytra": 137.1,
      "schwimmen": 11.6,
      "boot": 2.0,
      "minecart": 5.1
     },
-    "jumps": 20074,
-    "damage_taken": 77731,
+    "jumps": 20097,
+    "damage_taken": 78001,
     "damage_dealt": 91507,
     "fish_caught": 7,
     "enchanted": 0,
@@ -530,26 +530,26 @@
   {
    "name": "King313131",
    "stats": {
-    "playtime_h": 50.2,
+    "playtime_h": 50.3,
     "deaths": 148,
-    "mob_kills": 8909,
-    "distance_km": 783.6,
-    "mined": 21382,
-    "crafted": 15753,
+    "mob_kills": 8911,
+    "distance_km": 785.4,
+    "mined": 21385,
+    "crafted": 15945,
     "distanz": {
-     "fuss": 139.0,
-     "elytra": 626.9,
+     "fuss": 139.3,
+     "elytra": 628.4,
      "schwimmen": 11.5,
      "boot": 3.1,
      "minecart": 2.8,
      "pferd": 0.1
     },
-    "jumps": 62833,
-    "damage_taken": 124930,
-    "damage_dealt": 336275,
+    "jumps": 63035,
+    "damage_taken": 125019,
+    "damage_dealt": 336395,
     "fish_caught": 1,
     "enchanted": 0,
-    "drops": 1290,
+    "drops": 1298,
     "trades": 0,
     "totems": 0,
     "player_kills": 34,
@@ -609,7 +609,7 @@
     "top_crafted": [
      [
       "firework rocket",
-      5741
+      5933
      ],
      [
       "paper",
@@ -1611,25 +1611,25 @@
   {
    "name": "BooklyTooCozy",
    "stats": {
-    "playtime_h": 12.9,
-    "deaths": 19,
-    "mob_kills": 211,
-    "distance_km": 45.8,
-    "mined": 2296,
+    "playtime_h": 13.2,
+    "deaths": 20,
+    "mob_kills": 213,
+    "distance_km": 48.6,
+    "mined": 2308,
     "crafted": 3709,
     "distanz": {
-     "fuss": 28.5,
-     "elytra": 11.0,
+     "fuss": 29.1,
+     "elytra": 13.2,
      "schwimmen": 3.7,
      "boot": 2.5,
      "minecart": 0.2
     },
-    "jumps": 18168,
-    "damage_taken": 21743,
-    "damage_dealt": 35136,
+    "jumps": 18601,
+    "damage_taken": 22377,
+    "damage_dealt": 35306,
     "fish_caught": 10,
     "enchanted": 0,
-    "drops": 291,
+    "drops": 329,
     "trades": 0,
     "totems": 0,
     "player_kills": 0,
@@ -2560,6 +2560,18 @@
   }
  ],
  "ereignisse": [
+  {
+   "t": "2026-12-08T19:13:31Z",
+   "typ": "tod",
+   "spieler": "the_carlito_",
+   "text": "fell from a high place"
+  },
+  {
+   "t": "2026-12-08T19:01:23Z",
+   "typ": "tod",
+   "spieler": "BooklyTooCozy",
+   "text": "fell from a high place"
+  },
   {
    "t": "2026-12-08T18:56:14Z",
    "typ": "tod",
@@ -4347,18 +4359,6 @@
    "typ": "advancement",
    "spieler": "Devolos2358",
    "text": "chunk loader:recipes - upgrade gold"
-  },
-  {
-   "t": "2026-12-04T10:30:42Z",
-   "typ": "advancement",
-   "spieler": "Devolos2358",
-   "text": "chunk loader:recipes - chunk loader copper"
-  },
-  {
-   "t": "2026-12-04T10:30:42Z",
-   "typ": "advancement",
-   "spieler": "Devolos2358",
-   "text": "chunk loader:recipes - upgrade iron"
   }
  ],
  "server": {
@@ -4366,6 +4366,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 10.8,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-08 19:00 UTC"
+  "wann": "2026-12-08 19:30 UTC"
  }
 }
