@@ -1,25 +1,25 @@
 {
- "aktualisiert": "2026-12-08 15:00 UTC",
+ "aktualisiert": "2026-12-08 15:30 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
    "name": "BobBobinson007",
    "stats": {
-    "playtime_h": 393.0,
+    "playtime_h": 393.1,
     "deaths": 185,
     "mob_kills": 57429,
-    "distance_km": 3262.7,
+    "distance_km": 3262.8,
     "mined": 199518,
     "crafted": 173054,
     "distanz": {
-     "fuss": 843.5,
+     "fuss": 843.6,
      "elytra": 2372.4,
      "schwimmen": 32.8,
      "boot": 11.8,
      "minecart": 1.8,
      "pferd": 0.5
     },
-    "jumps": 246225,
+    "jumps": 246252,
     "damage_taken": 399155,
     "damage_dealt": 1256521,
     "fish_caught": 129,
@@ -743,25 +743,25 @@
   {
    "name": "Jaki_03",
    "stats": {
-    "playtime_h": 37.0,
-    "deaths": 31,
-    "mob_kills": 362,
-    "distance_km": 408.7,
-    "mined": 9518,
+    "playtime_h": 37.2,
+    "deaths": 32,
+    "mob_kills": 363,
+    "distance_km": 412.6,
+    "mined": 9627,
     "crafted": 9000,
     "distanz": {
-     "fuss": 161.0,
-     "elytra": 237.3,
+     "fuss": 161.6,
+     "elytra": 240.7,
      "schwimmen": 0.8,
      "boot": 3.1,
      "minecart": 6.5
     },
-    "jumps": 18474,
-    "damage_taken": 29935,
-    "damage_dealt": 63778,
+    "jumps": 18589,
+    "damage_taken": 30199,
+    "damage_dealt": 63793,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 622,
+    "drops": 623,
     "trades": 0,
     "totems": 0,
     "player_kills": 0,
@@ -2561,6 +2561,12 @@
  ],
  "ereignisse": [
   {
+   "t": "2026-12-08T15:19:17Z",
+   "typ": "tod",
+   "spieler": "Jaki_03",
+   "text": "fell from a high place"
+  },
+  {
    "t": "2026-12-08T13:07:58Z",
    "typ": "advancement",
    "spieler": "BobBobinson007",
@@ -4353,12 +4359,6 @@
    "typ": "tod",
    "spieler": "BobBobinson007",
    "text": "was slain by Wemmbuuufaker using [Calamity]"
-  },
-  {
-   "t": "2026-12-04T09:18:25Z",
-   "typ": "kill",
-   "spieler": "Wemmbuuufaker",
-   "text": "hat BobBobinson007 erledigt (was slain by Wemmbuuufaker using [Calamity])"
   }
  ],
  "server": {
@@ -4366,6 +4366,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 10.6,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-08 15:00 UTC"
+  "wann": "2026-12-08 15:30 UTC"
  }
 }
