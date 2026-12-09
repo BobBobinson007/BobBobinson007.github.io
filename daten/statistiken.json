@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-09 20:30 UTC",
+ "aktualisiert": "2026-12-09 21:00 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -530,26 +530,26 @@
   {
    "name": "King313131",
    "stats": {
-    "playtime_h": 55.1,
+    "playtime_h": 55.6,
     "deaths": 152,
-    "mob_kills": 9276,
-    "distance_km": 845.2,
-    "mined": 23905,
-    "crafted": 17215,
+    "mob_kills": 9364,
+    "distance_km": 848.2,
+    "mined": 24384,
+    "crafted": 17506,
     "distanz": {
-     "fuss": 154.0,
-     "elytra": 672.7,
+     "fuss": 154.8,
+     "elytra": 674.8,
      "schwimmen": 11.7,
      "boot": 3.1,
      "minecart": 2.8,
      "pferd": 0.8
     },
-    "jumps": 68553,
-    "damage_taken": 136142,
-    "damage_dealt": 385403,
+    "jumps": 69086,
+    "damage_taken": 136545,
+    "damage_dealt": 388037,
     "fish_caught": 1,
     "enchanted": 0,
-    "drops": 1406,
+    "drops": 1414,
     "trades": 0,
     "totems": 0,
     "player_kills": 34,
@@ -583,27 +583,27 @@
     "top_mined": [
      [
       "netherrack",
-      13051
+      13223
+     ],
+     [
+      "stone",
+      1889
      ],
      [
       "deepslate",
       1806
      ],
      [
-      "stone",
-      1783
-     ],
-     [
       "blackstone",
       517
      ],
      [
-      "sand",
-      451
+      "gravel",
+      490
      ],
      [
-      "gravel",
-      448
+      "dirt",
+      460
      ]
     ],
     "top_crafted": [
@@ -629,7 +629,7 @@
      ],
      [
       "pale oak planks",
-      508
+      564
      ]
     ]
    }
@@ -4367,6 +4367,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 11.3,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-09 20:30 UTC"
+  "wann": "2026-12-09 21:00 UTC"
  }
 }
