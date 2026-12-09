@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-09 14:00 UTC",
+ "aktualisiert": "2026-12-09 14:30 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -114,21 +114,21 @@
    "stats": {
     "playtime_h": 343.7,
     "deaths": 55,
-    "mob_kills": 12364,
-    "distance_km": 2243.0,
-    "mined": 82988,
+    "mob_kills": 12365,
+    "distance_km": 2243.4,
+    "mined": 82989,
     "crafted": 51394,
     "distanz": {
-     "fuss": 470.0,
-     "elytra": 1710.1,
+     "fuss": 470.4,
+     "elytra": 1710.2,
      "schwimmen": 60.3,
      "boot": 0.4,
      "minecart": 2.1,
      "pferd": 0.0
     },
-    "jumps": 176827,
-    "damage_taken": 169987,
-    "damage_dealt": 755880,
+    "jumps": 177012,
+    "damage_taken": 170121,
+    "damage_dealt": 756069,
     "fish_caught": 0,
     "enchanted": 0,
     "drops": 5681,
@@ -165,7 +165,7 @@
     "top_mined": [
      [
       "stone",
-      31233
+      31234
      ],
      [
       "dirt",
@@ -530,26 +530,26 @@
   {
    "name": "King313131",
    "stats": {
-    "playtime_h": 51.6,
+    "playtime_h": 52.1,
     "deaths": 148,
-    "mob_kills": 9007,
-    "distance_km": 810.5,
-    "mined": 22585,
-    "crafted": 16020,
+    "mob_kills": 9151,
+    "distance_km": 825.7,
+    "mined": 23497,
+    "crafted": 16038,
     "distanz": {
-     "fuss": 142.9,
-     "elytra": 649.9,
+     "fuss": 144.3,
+     "elytra": 663.7,
      "schwimmen": 11.6,
      "boot": 3.1,
      "minecart": 2.8,
      "pferd": 0.1
     },
-    "jumps": 64478,
-    "damage_taken": 128140,
-    "damage_dealt": 354352,
+    "jumps": 65058,
+    "damage_taken": 130158,
+    "damage_dealt": 364598,
     "fish_caught": 1,
     "enchanted": 0,
-    "drops": 1319,
+    "drops": 1322,
     "trades": 0,
     "totems": 0,
     "player_kills": 34,
@@ -583,7 +583,7 @@
     "top_mined": [
      [
       "netherrack",
-      12210
+      13044
      ],
      [
       "deepslate",
@@ -595,7 +595,7 @@
      ],
      [
       "blackstone",
-      509
+      517
      ],
      [
       "sand",
@@ -743,25 +743,25 @@
   {
    "name": "Jaki_03",
    "stats": {
-    "playtime_h": 39.9,
+    "playtime_h": 40.2,
     "deaths": 37,
-    "mob_kills": 388,
-    "distance_km": 446.9,
-    "mined": 9995,
-    "crafted": 10621,
+    "mob_kills": 395,
+    "distance_km": 454.0,
+    "mined": 10061,
+    "crafted": 10927,
     "distanz": {
-     "fuss": 174.5,
-     "elytra": 262.0,
+     "fuss": 175.9,
+     "elytra": 267.7,
      "schwimmen": 0.8,
      "boot": 3.1,
      "minecart": 6.5
     },
-    "jumps": 20656,
-    "damage_taken": 33057,
-    "damage_dealt": 68359,
+    "jumps": 20843,
+    "damage_taken": 33397,
+    "damage_dealt": 69763,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 645,
+    "drops": 648,
     "trades": 0,
     "totems": 0,
     "player_kills": 0,
@@ -807,7 +807,7 @@
      ],
      [
       "acacia log",
-      1052
+      1107
      ],
      [
       "stone bricks",
@@ -825,7 +825,7 @@
      ],
      [
       "acacia planks",
-      2064
+      2276
      ],
      [
       "jungle planks",
@@ -849,23 +849,23 @@
   {
    "name": "Manumel12",
    "stats": {
-    "playtime_h": 35.5,
+    "playtime_h": 36.0,
     "deaths": 11,
-    "mob_kills": 16904,
-    "distance_km": 444.1,
-    "mined": 38746,
-    "crafted": 30368,
+    "mob_kills": 16914,
+    "distance_km": 448.0,
+    "mined": 39225,
+    "crafted": 30989,
     "distanz": {
-     "fuss": 113.2,
-     "elytra": 323.1,
-     "schwimmen": 7.8
+     "fuss": 115.4,
+     "elytra": 324.7,
+     "schwimmen": 7.9
     },
-    "jumps": 21061,
-    "damage_taken": 63935,
-    "damage_dealt": 219526,
+    "jumps": 21215,
+    "damage_taken": 64297,
+    "damage_dealt": 221610,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 6737,
+    "drops": 6758,
     "trades": 0,
     "totems": 0,
     "player_kills": 10,
@@ -903,7 +903,7 @@
      ],
      [
       "stone",
-      1602
+      1928
      ],
      [
       "blue concrete",
@@ -1153,21 +1153,21 @@
   {
    "name": "Qmatteo",
    "stats": {
-    "playtime_h": 28.2,
+    "playtime_h": 28.3,
     "deaths": 158,
-    "mob_kills": 187,
-    "distance_km": 294.7,
-    "mined": 5967,
+    "mob_kills": 192,
+    "distance_km": 297.6,
+    "mined": 6019,
     "crafted": 4661,
     "distanz": {
-     "fuss": 149.4,
-     "elytra": 133.3,
+     "fuss": 150.3,
+     "elytra": 135.3,
      "schwimmen": 2.9,
      "minecart": 9.1
     },
-    "jumps": 32149,
-    "damage_taken": 69247,
-    "damage_dealt": 36164,
+    "jumps": 32403,
+    "damage_taken": 69461,
+    "damage_dealt": 36758,
     "fish_caught": 0,
     "enchanted": 0,
     "drops": 1193,
@@ -1208,11 +1208,11 @@
      ],
      [
       "short grass",
-      756
+      757
      ],
      [
       "sand",
-      421
+      422
      ],
      [
       "dirt",
@@ -1223,8 +1223,8 @@
       280
      ],
      [
-      "acacia log",
-      203
+      "carrots",
+      220
      ]
     ],
     "top_crafted": [
@@ -2560,6 +2560,12 @@
   }
  ],
  "ereignisse": [
+  {
+   "t": "2026-12-09T14:26:50Z",
+   "typ": "advancement",
+   "spieler": "Manumel12",
+   "text": "end - dragon egg"
+  },
   {
    "t": "2026-12-09T12:44:26Z",
    "typ": "advancement",
@@ -4353,12 +4359,6 @@
    "typ": "advancement",
    "spieler": "Devolos2358",
    "text": "chunk loader:recipes - upgrade diamond"
-  },
-  {
-   "t": "2026-12-04T10:30:42Z",
-   "typ": "advancement",
-   "spieler": "Devolos2358",
-   "text": "chunk loader:recipes - chunk checker"
   }
  ],
  "server": {
@@ -4366,6 +4366,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 11.0,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-09 14:00 UTC"
+  "wann": "2026-12-09 14:30 UTC"
  }
 }
