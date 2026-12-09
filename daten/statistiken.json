@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-09 22:30 UTC",
+ "aktualisiert": "2026-12-09 23:00 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -1612,38 +1612,38 @@
   {
    "name": "BooklyTooCozy",
    "stats": {
-    "playtime_h": 13.9,
-    "deaths": 23,
-    "mob_kills": 223,
-    "distance_km": 54.8,
-    "mined": 2406,
-    "crafted": 3749,
+    "playtime_h": 14.4,
+    "deaths": 24,
+    "mob_kills": 234,
+    "distance_km": 56.7,
+    "mined": 2424,
+    "crafted": 4134,
     "distanz": {
-     "fuss": 30.5,
-     "elytra": 17.9,
-     "schwimmen": 3.7,
-     "boot": 2.5,
+     "fuss": 31.8,
+     "elytra": 18.0,
+     "schwimmen": 3.8,
+     "boot": 2.9,
      "minecart": 0.2,
      "pferd": 0.0
     },
-    "jumps": 19476,
-    "damage_taken": 23864,
-    "damage_dealt": 36491,
+    "jumps": 20070,
+    "damage_taken": 25402,
+    "damage_dealt": 39482,
     "fish_caught": 10,
     "enchanted": 0,
-    "drops": 362,
+    "drops": 368,
     "trades": 0,
     "totems": 0,
     "player_kills": 0,
     "killed_by_player": 1,
     "top_killed_by": [
      [
-      "zombie",
+      "enderman",
       4
      ],
      [
-      "enderman",
-      3
+      "zombie",
+      4
      ],
      [
       "skeleton",
@@ -1665,7 +1665,7 @@
     "top_mined": [
      [
       "stone",
-      350
+      351
      ],
      [
       "oak log",
@@ -1702,16 +1702,16 @@
       414
      ],
      [
+      "dark oak wood",
+      327
+     ],
+     [
       "stick",
       253
      ],
      [
       "bread",
       187
-     ],
-     [
-      "gold nugget",
-      146
      ]
     ]
    }
@@ -2562,6 +2562,12 @@
   }
  ],
  "ereignisse": [
+  {
+   "t": "2026-12-09T22:48:08Z",
+   "typ": "tod",
+   "spieler": "BooklyTooCozy",
+   "text": "was slain by Enderman"
+  },
   {
    "t": "2026-12-09T22:15:55Z",
    "typ": "tod",
@@ -4355,12 +4361,6 @@
    "typ": "kill",
    "spieler": "Bommel723",
    "text": "hat King313131 erledigt (was smashed by Bommel723)"
-  },
-  {
-   "t": "2026-12-04T12:04:20Z",
-   "typ": "tod",
-   "spieler": "Bommel723",
-   "text": "was smashed by Devolos2358 with [Gambling]"
   }
  ],
  "server": {
@@ -4368,6 +4368,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 11.3,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-09 22:30 UTC"
+  "wann": "2026-12-09 23:00 UTC"
  }
 }
