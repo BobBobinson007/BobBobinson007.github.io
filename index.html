@@ -1452,24 +1452,6 @@ laden();
 
 
 
-<!-- Cookie-/AdSense-Einwilligung (DSGVO) -->
-<div id="consentBox" style="display:none;position:fixed;left:50%;bottom:14px;transform:translateX(-50%);z-index:9999;max-width:600px;width:calc(100% - 24px);background:rgba(16,16,16,.97);border:1px solid var(--line2);border-radius:12px;padding:16px 18px;color:var(--text);box-shadow:0 10px 40px rgba(0,0,0,.75)">
-  <p style="margin:0 0 14px;font-size:.88rem;line-height:1.55;color:var(--dim)">Diese Website zeigt Werbung über Google AdSense. Google und Partner können dabei Cookies setzen und Daten (z.&nbsp;B. IP-Adresse) zur personalisierten Anzeigen- und Reichweitenmessung verarbeiten. Details: <a href="/datenschutz.html" style="color:#8cf">Datenschutz</a>.</p>
-  <div style="display:flex;gap:10px">
-    <button onclick="consentSave(1)" style="flex:1;padding:10px 0;background:var(--mmxgreen);color:#000;border:0;border-radius:8px;font-weight:700;font-size:.9rem;cursor:pointer">Alle akzeptieren</button>
-    <button onclick="consentSave(0)" style="flex:1;padding:10px 0;background:var(--panel2);color:var(--text);border:1px solid var(--line2);border-radius:8px;font-size:.9rem;cursor:pointer">Ablehnen</button>
-  </div>
-</div>
-<script>
-function consentSave(ok){try{localStorage.setItem('adsConsent',ok?'yes':'no')}catch(e){}
-  document.getElementById('consentBox').style.display='none';
-  if(ok)loadAds();}
-function loadAds(){var s=document.createElement('script');s.async=true;s.crossOrigin='anonymous';
-  s.src='https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7948190841516802';
-  document.head.appendChild(s);}
-(function(){var c=null;try{c=localStorage.getItem('adsConsent')}catch(e){}
-  if(c==='yes')loadAds();
-  else if(c!=='no')document.getElementById('consentBox').style.display='block';})();
-</script>
+
 </body>
 </html>
