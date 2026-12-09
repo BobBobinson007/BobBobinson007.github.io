@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-09 13:30 UTC",
+ "aktualisiert": "2026-12-09 14:00 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -530,26 +530,26 @@
   {
    "name": "King313131",
    "stats": {
-    "playtime_h": 51.1,
+    "playtime_h": 51.6,
     "deaths": 148,
-    "mob_kills": 8952,
-    "distance_km": 798.6,
-    "mined": 21825,
-    "crafted": 16018,
+    "mob_kills": 9007,
+    "distance_km": 810.5,
+    "mined": 22585,
+    "crafted": 16020,
     "distanz": {
-     "fuss": 141.3,
-     "elytra": 639.5,
+     "fuss": 142.9,
+     "elytra": 649.9,
      "schwimmen": 11.6,
      "boot": 3.1,
      "minecart": 2.8,
      "pferd": 0.1
     },
-    "jumps": 64037,
-    "damage_taken": 125778,
-    "damage_dealt": 342154,
+    "jumps": 64478,
+    "damage_taken": 128140,
+    "damage_dealt": 354352,
     "fish_caught": 1,
     "enchanted": 0,
-    "drops": 1316,
+    "drops": 1319,
     "trades": 0,
     "totems": 0,
     "player_kills": 34,
@@ -583,7 +583,7 @@
     "top_mined": [
      [
       "netherrack",
-      11700
+      12210
      ],
      [
       "deepslate",
@@ -594,16 +594,16 @@
       1725
      ],
      [
+      "blackstone",
+      509
+     ],
+     [
       "sand",
       451
      ],
      [
       "gravel",
       448
-     ],
-     [
-      "blackstone",
-      422
      ]
     ],
     "top_crafted": [
@@ -849,23 +849,23 @@
   {
    "name": "Manumel12",
    "stats": {
-    "playtime_h": 35.0,
+    "playtime_h": 35.5,
     "deaths": 11,
-    "mob_kills": 16901,
-    "distance_km": 441.1,
-    "mined": 38579,
-    "crafted": 29506,
+    "mob_kills": 16904,
+    "distance_km": 444.1,
+    "mined": 38746,
+    "crafted": 30368,
     "distanz": {
-     "fuss": 111.2,
-     "elytra": 322.1,
+     "fuss": 113.2,
+     "elytra": 323.1,
      "schwimmen": 7.8
     },
-    "jumps": 20653,
-    "damage_taken": 63365,
-    "damage_dealt": 218880,
+    "jumps": 21061,
+    "damage_taken": 63935,
+    "damage_dealt": 219526,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 6724,
+    "drops": 6737,
     "trades": 0,
     "totems": 0,
     "player_kills": 10,
@@ -903,7 +903,7 @@
      ],
      [
       "stone",
-      1465
+      1602
      ],
      [
       "blue concrete",
@@ -4366,6 +4366,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 11.0,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-09 13:30 UTC"
+  "wann": "2026-12-09 14:00 UTC"
  }
 }
