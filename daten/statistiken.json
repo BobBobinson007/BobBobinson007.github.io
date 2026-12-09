@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-09 15:00 UTC",
+ "aktualisiert": "2026-12-09 15:30 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -530,34 +530,34 @@
   {
    "name": "King313131",
    "stats": {
-    "playtime_h": 52.6,
-    "deaths": 150,
-    "mob_kills": 9208,
-    "distance_km": 829.3,
-    "mined": 23557,
-    "crafted": 16053,
+    "playtime_h": 53.0,
+    "deaths": 152,
+    "mob_kills": 9238,
+    "distance_km": 833.1,
+    "mined": 23616,
+    "crafted": 16081,
     "distanz": {
-     "fuss": 146.4,
-     "elytra": 665.1,
-     "schwimmen": 11.6,
+     "fuss": 148.0,
+     "elytra": 667.3,
+     "schwimmen": 11.7,
      "boot": 3.1,
      "minecart": 2.8,
      "pferd": 0.1
     },
-    "jumps": 65614,
-    "damage_taken": 131607,
-    "damage_dealt": 372872,
+    "jumps": 66354,
+    "damage_taken": 133705,
+    "damage_dealt": 378495,
     "fish_caught": 1,
     "enchanted": 0,
-    "drops": 1346,
+    "drops": 1365,
     "trades": 0,
     "totems": 0,
     "player_kills": 34,
-    "killed_by_player": 97,
+    "killed_by_player": 98,
     "top_killed_by": [
      [
       "Spieler",
-      97
+      98
      ],
      [
       "bogged",
@@ -591,7 +591,7 @@
      ],
      [
       "stone",
-      1725
+      1754
      ],
      [
       "blackstone",
@@ -621,7 +621,7 @@
      ],
      [
       "emerald",
-      788
+      797
      ],
      [
       "stick",
@@ -743,25 +743,25 @@
   {
    "name": "Jaki_03",
    "stats": {
-    "playtime_h": 40.7,
+    "playtime_h": 41.2,
     "deaths": 37,
-    "mob_kills": 400,
-    "distance_km": 459.8,
-    "mined": 10282,
-    "crafted": 11236,
+    "mob_kills": 406,
+    "distance_km": 463.9,
+    "mined": 10525,
+    "crafted": 11845,
     "distanz": {
-     "fuss": 177.9,
-     "elytra": 271.5,
+     "fuss": 180.0,
+     "elytra": 273.5,
      "schwimmen": 0.8,
      "boot": 3.1,
      "minecart": 6.5
     },
-    "jumps": 21058,
-    "damage_taken": 33625,
-    "damage_dealt": 70767,
+    "jumps": 21413,
+    "damage_taken": 33730,
+    "damage_dealt": 71907,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 656,
+    "drops": 659,
     "trades": 0,
     "totems": 0,
     "player_kills": 0,
@@ -802,12 +802,12 @@
       1444
      ],
      [
-      "dirt",
-      1206
+      "acacia log",
+      1294
      ],
      [
-      "acacia log",
-      1172
+      "dirt",
+      1206
      ],
      [
       "stone bricks",
@@ -821,7 +821,7 @@
     "top_crafted": [
      [
       "acacia planks",
-      2464
+      2940
      ],
      [
       "stone bricks",
@@ -849,26 +849,26 @@
   {
    "name": "Manumel12",
    "stats": {
-    "playtime_h": 36.5,
+    "playtime_h": 37.0,
     "deaths": 11,
-    "mob_kills": 16981,
-    "distance_km": 452.2,
-    "mined": 39343,
-    "crafted": 31003,
+    "mob_kills": 16998,
+    "distance_km": 458.8,
+    "mined": 39416,
+    "crafted": 31008,
     "distanz": {
-     "fuss": 117.3,
-     "elytra": 327.1,
+     "fuss": 118.6,
+     "elytra": 332.3,
      "schwimmen": 7.9
     },
-    "jumps": 21526,
-    "damage_taken": 65674,
-    "damage_dealt": 231625,
+    "jumps": 21794,
+    "damage_taken": 66214,
+    "damage_dealt": 234777,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 6777,
+    "drops": 6796,
     "trades": 0,
     "totems": 0,
-    "player_kills": 11,
+    "player_kills": 12,
     "killed_by_player": 7,
     "top_killed_by": [
      [
@@ -903,7 +903,7 @@
      ],
      [
       "stone",
-      1980
+      2022
      ],
      [
       "blue concrete",
@@ -1258,25 +1258,25 @@
   {
    "name": "Devolos2358",
    "stats": {
-    "playtime_h": 27.5,
+    "playtime_h": 28.0,
     "deaths": 5,
-    "mob_kills": 4935,
-    "distance_km": 475.4,
-    "mined": 34977,
-    "crafted": 14741,
+    "mob_kills": 4938,
+    "distance_km": 499.1,
+    "mined": 35029,
+    "crafted": 14878,
     "distanz": {
-     "fuss": 78.5,
-     "elytra": 394.2,
-     "schwimmen": 2.5,
+     "fuss": 79.1,
+     "elytra": 417.3,
+     "schwimmen": 2.6,
      "boot": 0.0,
      "minecart": 0.1
     },
-    "jumps": 28031,
-    "damage_taken": 83245,
-    "damage_dealt": 162116,
+    "jumps": 28271,
+    "damage_taken": 84695,
+    "damage_dealt": 162804,
     "fish_caught": 3,
     "enchanted": 0,
-    "drops": 1588,
+    "drops": 1597,
     "trades": 0,
     "totems": 0,
     "player_kills": 36,
@@ -1298,7 +1298,7 @@
      ],
      [
       "stone",
-      1381
+      1398
      ],
      [
       "blackstone",
@@ -1316,7 +1316,7 @@
     "top_crafted": [
      [
       "paper",
-      7222
+      7234
      ],
      [
       "gold nugget",
@@ -1328,7 +1328,7 @@
      ],
      [
       "gold ingot",
-      621
+      639
      ],
      [
       "golden carrot",
@@ -2560,6 +2560,48 @@
   }
  ],
  "ereignisse": [
+  {
+   "t": "2026-12-09T15:22:40Z",
+   "typ": "advancement",
+   "spieler": "King313131",
+   "text": "adventure - overoverkill"
+  },
+  {
+   "t": "2026-12-09T15:21:49Z",
+   "typ": "tod",
+   "spieler": "King313131",
+   "text": "fell from a high place"
+  },
+  {
+   "t": "2026-12-09T15:21:16Z",
+   "typ": "tod",
+   "spieler": "King313131",
+   "text": "was smashed by [SC] Manumel12"
+  },
+  {
+   "t": "2026-12-09T15:08:14Z",
+   "typ": "advancement",
+   "spieler": "Manumel12",
+   "text": "chunk loader:recipes - chunk loader diamond"
+  },
+  {
+   "t": "2026-12-09T15:08:14Z",
+   "typ": "advancement",
+   "spieler": "Manumel12",
+   "text": "chunk loader:recipes - chunk checker"
+  },
+  {
+   "t": "2026-12-09T15:08:14Z",
+   "typ": "advancement",
+   "spieler": "Manumel12",
+   "text": "chunk loader:recipes - chunk loader netherite"
+  },
+  {
+   "t": "2026-12-09T15:08:14Z",
+   "typ": "advancement",
+   "spieler": "Manumel12",
+   "text": "chunk loader:recipes - chunk loader copper"
+  },
   {
    "t": "2026-12-09T14:49:12Z",
    "typ": "advancement",
@@ -4317,55 +4359,13 @@
    "typ": "kill",
    "spieler": "Devolos2358",
    "text": "hat Bommel723 erledigt (was smashed by Devolos2358 with [Gambling])"
-  },
-  {
-   "t": "2026-12-04T12:03:27Z",
-   "typ": "tod",
-   "spieler": "Bommel723",
-   "text": "was smashed by Devolos2358 with [Gambling]"
-  },
-  {
-   "t": "2026-12-04T12:03:27Z",
-   "typ": "kill",
-   "spieler": "Devolos2358",
-   "text": "hat Bommel723 erledigt (was smashed by Devolos2358 with [Gambling])"
-  },
-  {
-   "t": "2026-12-04T12:03:20Z",
-   "typ": "tod",
-   "spieler": "King313131",
-   "text": "was slain by Bommel723"
-  },
-  {
-   "t": "2026-12-04T12:03:20Z",
-   "typ": "kill",
-   "spieler": "Bommel723",
-   "text": "hat King313131 erledigt (was slain by Bommel723)"
-  },
-  {
-   "t": "2026-12-04T12:02:17Z",
-   "typ": "tod",
-   "spieler": "King313131",
-   "text": "was slain by Devolos2358"
-  },
-  {
-   "t": "2026-12-04T12:02:17Z",
-   "typ": "kill",
-   "spieler": "Devolos2358",
-   "text": "hat King313131 erledigt (was slain by Devolos2358)"
-  },
-  {
-   "t": "2026-12-04T12:00:56Z",
-   "typ": "tod",
-   "spieler": "King313131",
-   "text": "was smashed by Devolos2358 with [Gambling]"
   }
  ],
  "server": {
   "cpu": "Intel Core i5-8500T CPU @ 2.10GHz",
   "ram_gb": 6.8,
-  "welt_aktuell_gb": 11.1,
+  "welt_aktuell_gb": 11.3,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-09 15:00 UTC"
+  "wann": "2026-12-09 15:30 UTC"
  }
 }
