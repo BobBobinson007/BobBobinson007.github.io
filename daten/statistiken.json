@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-09 13:00 UTC",
+ "aktualisiert": "2026-12-09 13:30 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -530,26 +530,26 @@
   {
    "name": "King313131",
    "stats": {
-    "playtime_h": 50.6,
+    "playtime_h": 51.1,
     "deaths": 148,
-    "mob_kills": 8927,
-    "distance_km": 789.4,
-    "mined": 21578,
-    "crafted": 15976,
+    "mob_kills": 8952,
+    "distance_km": 798.6,
+    "mined": 21825,
+    "crafted": 16018,
     "distanz": {
-     "fuss": 140.0,
-     "elytra": 631.7,
-     "schwimmen": 11.5,
+     "fuss": 141.3,
+     "elytra": 639.5,
+     "schwimmen": 11.6,
      "boot": 3.1,
      "minecart": 2.8,
      "pferd": 0.1
     },
-    "jumps": 63304,
-    "damage_taken": 125330,
-    "damage_dealt": 338392,
+    "jumps": 64037,
+    "damage_taken": 125778,
+    "damage_dealt": 342154,
     "fish_caught": 1,
     "enchanted": 0,
-    "drops": 1304,
+    "drops": 1316,
     "trades": 0,
     "totems": 0,
     "player_kills": 34,
@@ -587,11 +587,11 @@
      ],
      [
       "deepslate",
-      1804
+      1806
      ],
      [
       "stone",
-      1626
+      1725
      ],
      [
       "sand",
@@ -599,7 +599,7 @@
      ],
      [
       "gravel",
-      447
+      448
      ],
      [
       "blackstone",
@@ -1258,25 +1258,25 @@
   {
    "name": "Devolos2358",
    "stats": {
-    "playtime_h": 27.1,
+    "playtime_h": 27.4,
     "deaths": 5,
-    "mob_kills": 4931,
-    "distance_km": 465.2,
-    "mined": 34549,
-    "crafted": 14703,
+    "mob_kills": 4935,
+    "distance_km": 475.3,
+    "mined": 34929,
+    "crafted": 14741,
     "distanz": {
-     "fuss": 78.0,
-     "elytra": 384.6,
+     "fuss": 78.5,
+     "elytra": 394.2,
      "schwimmen": 2.5,
      "boot": 0.0,
      "minecart": 0.1
     },
-    "jumps": 27584,
-    "damage_taken": 81994,
-    "damage_dealt": 161327,
+    "jumps": 27952,
+    "damage_taken": 83217,
+    "damage_dealt": 162116,
     "fish_caught": 3,
     "enchanted": 0,
-    "drops": 1568,
+    "drops": 1588,
     "trades": 0,
     "totems": 0,
     "player_kills": 36,
@@ -1298,7 +1298,7 @@
      ],
      [
       "stone",
-      1284
+      1349
      ],
      [
       "blackstone",
@@ -4364,8 +4364,8 @@
  "server": {
   "cpu": "Intel Core i5-8500T CPU @ 2.10GHz",
   "ram_gb": 6.8,
-  "welt_aktuell_gb": 10.9,
+  "welt_aktuell_gb": 11.0,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-09 13:00 UTC"
+  "wann": "2026-12-09 13:30 UTC"
  }
 }
