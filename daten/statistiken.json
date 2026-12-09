@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-09 15:30 UTC",
+ "aktualisiert": "2026-12-09 16:00 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -530,26 +530,26 @@
   {
    "name": "King313131",
    "stats": {
-    "playtime_h": 53.0,
+    "playtime_h": 53.5,
     "deaths": 152,
-    "mob_kills": 9238,
-    "distance_km": 833.1,
-    "mined": 23616,
-    "crafted": 16081,
+    "mob_kills": 9251,
+    "distance_km": 837.6,
+    "mined": 23658,
+    "crafted": 16266,
     "distanz": {
-     "fuss": 148.0,
-     "elytra": 667.3,
+     "fuss": 149.5,
+     "elytra": 669.8,
      "schwimmen": 11.7,
      "boot": 3.1,
      "minecart": 2.8,
-     "pferd": 0.1
+     "pferd": 0.6
     },
-    "jumps": 66354,
-    "damage_taken": 133705,
-    "damage_dealt": 378495,
+    "jumps": 66972,
+    "damage_taken": 134303,
+    "damage_dealt": 380712,
     "fish_caught": 1,
     "enchanted": 0,
-    "drops": 1365,
+    "drops": 1378,
     "trades": 0,
     "totems": 0,
     "player_kills": 34,
@@ -625,7 +625,7 @@
      ],
      [
       "stick",
-      608
+      620
      ],
      [
       "tnt",
@@ -743,25 +743,25 @@
   {
    "name": "Jaki_03",
    "stats": {
-    "playtime_h": 41.2,
+    "playtime_h": 41.7,
     "deaths": 37,
-    "mob_kills": 406,
-    "distance_km": 463.9,
-    "mined": 10525,
-    "crafted": 11845,
+    "mob_kills": 409,
+    "distance_km": 466.4,
+    "mined": 10566,
+    "crafted": 12479,
     "distanz": {
-     "fuss": 180.0,
-     "elytra": 273.5,
+     "fuss": 182.3,
+     "elytra": 273.7,
      "schwimmen": 0.8,
      "boot": 3.1,
      "minecart": 6.5
     },
-    "jumps": 21413,
-    "damage_taken": 33730,
-    "damage_dealt": 71907,
+    "jumps": 21612,
+    "damage_taken": 33837,
+    "damage_dealt": 72815,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 659,
+    "drops": 662,
     "trades": 0,
     "totems": 0,
     "player_kills": 0,
@@ -803,7 +803,7 @@
      ],
      [
       "acacia log",
-      1294
+      1295
      ],
      [
       "dirt",
@@ -836,12 +836,12 @@
       846
      ],
      [
-      "paper",
-      576
+      "acacia slab",
+      756
      ],
      [
-      "stone brick wall",
-      534
+      "paper",
+      576
      ]
     ]
    }
@@ -1261,22 +1261,22 @@
     "playtime_h": 28.0,
     "deaths": 5,
     "mob_kills": 4938,
-    "distance_km": 499.1,
-    "mined": 35029,
-    "crafted": 14878,
+    "distance_km": 501.0,
+    "mined": 35034,
+    "crafted": 14880,
     "distanz": {
-     "fuss": 79.1,
-     "elytra": 417.3,
+     "fuss": 79.2,
+     "elytra": 419.1,
      "schwimmen": 2.6,
      "boot": 0.0,
      "minecart": 0.1
     },
-    "jumps": 28271,
-    "damage_taken": 84695,
+    "jumps": 28284,
+    "damage_taken": 84737,
     "damage_dealt": 162804,
     "fish_caught": 3,
     "enchanted": 0,
-    "drops": 1597,
+    "drops": 1600,
     "trades": 0,
     "totems": 0,
     "player_kills": 36,
@@ -4366,6 +4366,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 11.3,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-09 15:30 UTC"
+  "wann": "2026-12-09 16:00 UTC"
  }
 }
