@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-09 22:00 UTC",
+ "aktualisiert": "2026-12-09 22:30 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -1612,22 +1612,23 @@
   {
    "name": "BooklyTooCozy",
    "stats": {
-    "playtime_h": 13.6,
-    "deaths": 22,
-    "mob_kills": 221,
-    "distance_km": 53.3,
-    "mined": 2398,
+    "playtime_h": 13.9,
+    "deaths": 23,
+    "mob_kills": 223,
+    "distance_km": 54.8,
+    "mined": 2406,
     "crafted": 3749,
     "distanz": {
-     "fuss": 30.0,
-     "elytra": 17.0,
+     "fuss": 30.5,
+     "elytra": 17.9,
      "schwimmen": 3.7,
      "boot": 2.5,
-     "minecart": 0.2
+     "minecart": 0.2,
+     "pferd": 0.0
     },
-    "jumps": 18995,
-    "damage_taken": 23323,
-    "damage_dealt": 36123,
+    "jumps": 19476,
+    "damage_taken": 23864,
+    "damage_dealt": 36491,
     "fish_caught": 10,
     "enchanted": 0,
     "drops": 362,
@@ -1649,15 +1650,15 @@
       2
      ],
      [
+      "witch",
+      1
+     ],
+     [
       "Spieler",
       1
      ],
      [
       "creeper",
-      1
-     ],
-     [
-      "zombified piglin",
       1
      ]
     ],
@@ -1680,7 +1681,7 @@
      ],
      [
       "grass block",
-      123
+      124
      ],
      [
       "wheat",
@@ -2561,6 +2562,12 @@
   }
  ],
  "ereignisse": [
+  {
+   "t": "2026-12-09T22:15:55Z",
+   "typ": "tod",
+   "spieler": "BooklyTooCozy",
+   "text": "was killed by Witch using magic"
+  },
   {
    "t": "2026-12-09T15:22:40Z",
    "typ": "advancement",
@@ -4354,12 +4361,6 @@
    "typ": "tod",
    "spieler": "Bommel723",
    "text": "was smashed by Devolos2358 with [Gambling]"
-  },
-  {
-   "t": "2026-12-04T12:04:20Z",
-   "typ": "kill",
-   "spieler": "Devolos2358",
-   "text": "hat Bommel723 erledigt (was smashed by Devolos2358 with [Gambling])"
   }
  ],
  "server": {
@@ -4367,6 +4368,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 11.3,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-09 22:00 UTC"
+  "wann": "2026-12-09 22:30 UTC"
  }
 }
