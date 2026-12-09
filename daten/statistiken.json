@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-09 16:00 UTC",
+ "aktualisiert": "2026-12-09 16:30 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -530,26 +530,26 @@
   {
    "name": "King313131",
    "stats": {
-    "playtime_h": 53.5,
+    "playtime_h": 54.0,
     "deaths": 152,
-    "mob_kills": 9251,
-    "distance_km": 837.6,
-    "mined": 23658,
-    "crafted": 16266,
+    "mob_kills": 9259,
+    "distance_km": 839.9,
+    "mined": 23687,
+    "crafted": 16776,
     "distanz": {
-     "fuss": 149.5,
-     "elytra": 669.8,
+     "fuss": 151.0,
+     "elytra": 670.7,
      "schwimmen": 11.7,
      "boot": 3.1,
      "minecart": 2.8,
      "pferd": 0.6
     },
-    "jumps": 66972,
-    "damage_taken": 134303,
-    "damage_dealt": 380712,
+    "jumps": 67596,
+    "damage_taken": 135480,
+    "damage_dealt": 382026,
     "fish_caught": 1,
     "enchanted": 0,
-    "drops": 1378,
+    "drops": 1385,
     "trades": 0,
     "totems": 0,
     "player_kills": 34,
@@ -609,11 +609,11 @@
     "top_crafted": [
      [
       "firework rocket",
-      5933
+      5969
      ],
      [
       "paper",
-      3498
+      3798
      ],
      [
       "oak planks",
@@ -621,15 +621,15 @@
      ],
      [
       "emerald",
-      797
+      809
      ],
      [
       "stick",
       620
      ],
      [
-      "tnt",
-      439
+      "pale oak planks",
+      440
      ]
     ]
    }
@@ -1151,6 +1151,93 @@
    }
   },
   {
+   "name": "Devolos2358",
+   "stats": {
+    "playtime_h": 28.3,
+    "deaths": 5,
+    "mob_kills": 4939,
+    "distance_km": 506.8,
+    "mined": 35398,
+    "crafted": 14880,
+    "distanz": {
+     "fuss": 80.3,
+     "elytra": 423.8,
+     "schwimmen": 2.6,
+     "boot": 0.0,
+     "minecart": 0.1,
+     "pferd": 0.0
+    },
+    "jumps": 28541,
+    "damage_taken": 85192,
+    "damage_dealt": 163221,
+    "fish_caught": 3,
+    "enchanted": 0,
+    "drops": 1610,
+    "trades": 0,
+    "totems": 0,
+    "player_kills": 36,
+    "killed_by_player": 5,
+    "top_killed_by": [
+     [
+      "Spieler",
+      5
+     ]
+    ],
+    "top_mined": [
+     [
+      "netherrack",
+      26658
+     ],
+     [
+      "basalt",
+      2122
+     ],
+     [
+      "stone",
+      1412
+     ],
+     [
+      "blackstone",
+      829
+     ],
+     [
+      "nether quartz ore",
+      596
+     ],
+     [
+      "gravel",
+      443
+     ]
+    ],
+    "top_crafted": [
+     [
+      "paper",
+      7234
+     ],
+     [
+      "gold nugget",
+      3976
+     ],
+     [
+      "emerald",
+      918
+     ],
+     [
+      "gold ingot",
+      639
+     ],
+     [
+      "golden carrot",
+      477
+     ],
+     [
+      "wind charge",
+      332
+     ]
+    ]
+   }
+  },
+  {
    "name": "Qmatteo",
    "stats": {
     "playtime_h": 28.3,
@@ -1251,92 +1338,6 @@
      [
       "ladder",
       129
-     ]
-    ]
-   }
-  },
-  {
-   "name": "Devolos2358",
-   "stats": {
-    "playtime_h": 28.0,
-    "deaths": 5,
-    "mob_kills": 4938,
-    "distance_km": 501.0,
-    "mined": 35034,
-    "crafted": 14880,
-    "distanz": {
-     "fuss": 79.2,
-     "elytra": 419.1,
-     "schwimmen": 2.6,
-     "boot": 0.0,
-     "minecart": 0.1
-    },
-    "jumps": 28284,
-    "damage_taken": 84737,
-    "damage_dealt": 162804,
-    "fish_caught": 3,
-    "enchanted": 0,
-    "drops": 1600,
-    "trades": 0,
-    "totems": 0,
-    "player_kills": 36,
-    "killed_by_player": 5,
-    "top_killed_by": [
-     [
-      "Spieler",
-      5
-     ]
-    ],
-    "top_mined": [
-     [
-      "netherrack",
-      26658
-     ],
-     [
-      "basalt",
-      2122
-     ],
-     [
-      "stone",
-      1398
-     ],
-     [
-      "blackstone",
-      829
-     ],
-     [
-      "nether quartz ore",
-      596
-     ],
-     [
-      "gravel",
-      443
-     ]
-    ],
-    "top_crafted": [
-     [
-      "paper",
-      7234
-     ],
-     [
-      "gold nugget",
-      3976
-     ],
-     [
-      "emerald",
-      918
-     ],
-     [
-      "gold ingot",
-      639
-     ],
-     [
-      "golden carrot",
-      477
-     ],
-     [
-      "wind charge",
-      332
      ]
     ]
    }
@@ -4366,6 +4367,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 11.3,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-09 16:00 UTC"
+  "wann": "2026-12-09 16:30 UTC"
  }
 }
