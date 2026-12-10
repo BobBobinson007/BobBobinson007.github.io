@@ -1,13 +1,13 @@
 {
- "aktualisiert": "2026-12-10 16:30 UTC",
+ "aktualisiert": "2026-12-10 17:00 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
    "name": "BobBobinson007",
    "stats": {
-    "playtime_h": 398.3,
+    "playtime_h": 398.7,
     "deaths": 185,
-    "mob_kills": 57780,
+    "mob_kills": 58501,
     "distance_km": 3283.1,
     "mined": 200416,
     "crafted": 173240,
@@ -19,9 +19,9 @@
      "minecart": 1.8,
      "pferd": 0.5
     },
-    "jumps": 247910,
-    "damage_taken": 400460,
-    "damage_dealt": 1265100,
+    "jumps": 247911,
+    "damage_taken": 400608,
+    "damage_dealt": 1266470,
     "fish_caught": 129,
     "enchanted": 0,
     "drops": 9549,
@@ -945,25 +945,25 @@
   {
    "name": "Hagen13juhhuh",
    "stats": {
-    "playtime_h": 34.7,
-    "deaths": 118,
-    "mob_kills": 1514,
-    "distance_km": 363.7,
-    "mined": 12906,
-    "crafted": 22877,
+    "playtime_h": 35.2,
+    "deaths": 119,
+    "mob_kills": 1515,
+    "distance_km": 369.4,
+    "mined": 13235,
+    "crafted": 22982,
     "distanz": {
-     "fuss": 103.4,
-     "elytra": 259.1,
+     "fuss": 105.0,
+     "elytra": 263.2,
      "schwimmen": 0.0,
      "boot": 0.7,
      "minecart": 0.5
     },
-    "jumps": 14939,
-    "damage_taken": 55524,
-    "damage_dealt": 49447,
+    "jumps": 15084,
+    "damage_taken": 55916,
+    "damage_dealt": 49507,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 272,
+    "drops": 273,
     "trades": 0,
     "totems": 0,
     "player_kills": 4,
@@ -997,7 +997,7 @@
      ],
      [
       "netherrack",
-      2415
+      2676
      ],
      [
       "stone",
@@ -1031,7 +1031,7 @@
      ],
      [
       "gold nugget",
-      675
+      765
      ],
      [
       "emerald",
@@ -2562,6 +2562,12 @@
   }
  ],
  "ereignisse": [
+  {
+   "t": "2026-12-10T16:42:22Z",
+   "typ": "tod",
+   "spieler": "Hagen13juhhuh",
+   "text": "fell from a high place"
+  },
   {
    "t": "2026-12-10T15:08:07Z",
    "typ": "advancement",
@@ -4355,12 +4361,6 @@
    "typ": "tod",
    "spieler": "Bommel723",
    "text": "was slain by King313131"
-  },
-  {
-   "t": "2026-12-04T12:12:40Z",
-   "typ": "kill",
-   "spieler": "King313131",
-   "text": "hat Bommel723 erledigt (was slain by King313131)"
   }
  ],
  "server": {
@@ -4368,6 +4368,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 11.3,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-10 16:30 UTC"
+  "wann": "2026-12-10 17:00 UTC"
  }
 }
