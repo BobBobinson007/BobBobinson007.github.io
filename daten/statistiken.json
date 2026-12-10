@@ -1,26 +1,26 @@
 {
- "aktualisiert": "2026-12-10 12:30 UTC",
+ "aktualisiert": "2026-12-10 13:00 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
    "name": "BobBobinson007",
    "stats": {
-    "playtime_h": 394.7,
+    "playtime_h": 394.8,
     "deaths": 185,
     "mob_kills": 57431,
-    "distance_km": 3263.7,
+    "distance_km": 3264.3,
     "mined": 199522,
     "crafted": 173054,
     "distanz": {
-     "fuss": 843.8,
+     "fuss": 844.4,
      "elytra": 2373.0,
      "schwimmen": 32.8,
      "boot": 11.8,
      "minecart": 1.8,
      "pferd": 0.5
     },
-    "jumps": 246287,
-    "damage_taken": 399227,
+    "jumps": 246397,
+    "damage_taken": 399237,
     "damage_dealt": 1256971,
     "fish_caught": 129,
     "enchanted": 0,
@@ -1153,26 +1153,26 @@
   {
    "name": "Devolos2358",
    "stats": {
-    "playtime_h": 28.3,
+    "playtime_h": 28.5,
     "deaths": 5,
-    "mob_kills": 4939,
-    "distance_km": 506.8,
-    "mined": 35398,
-    "crafted": 14880,
+    "mob_kills": 4983,
+    "distance_km": 508.2,
+    "mined": 35419,
+    "crafted": 15240,
     "distanz": {
-     "fuss": 80.3,
-     "elytra": 423.8,
+     "fuss": 80.5,
+     "elytra": 425.1,
      "schwimmen": 2.6,
      "boot": 0.0,
      "minecart": 0.1,
      "pferd": 0.0
     },
-    "jumps": 28541,
-    "damage_taken": 85192,
-    "damage_dealt": 163221,
+    "jumps": 28605,
+    "damage_taken": 85538,
+    "damage_dealt": 165217,
     "fish_caught": 3,
     "enchanted": 0,
-    "drops": 1610,
+    "drops": 1611,
     "trades": 0,
     "totems": 0,
     "player_kills": 36,
@@ -1212,7 +1212,7 @@
     "top_crafted": [
      [
       "paper",
-      7234
+      7324
      ],
      [
       "gold nugget",
@@ -1231,8 +1231,8 @@
       477
      ],
      [
-      "wind charge",
-      332
+      "firework rocket",
+      399
      ]
     ]
    }
@@ -4368,6 +4368,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 11.3,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-10 12:30 UTC"
+  "wann": "2026-12-10 13:00 UTC"
  }
 }
