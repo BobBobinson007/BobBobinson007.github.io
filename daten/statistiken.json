@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-10 19:00 UTC",
+ "aktualisiert": "2026-12-10 19:30 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -743,25 +743,25 @@
   {
    "name": "Jaki_03",
    "stats": {
-    "playtime_h": 42.4,
+    "playtime_h": 42.9,
     "deaths": 37,
-    "mob_kills": 421,
-    "distance_km": 472.4,
-    "mined": 10656,
-    "crafted": 13715,
+    "mob_kills": 423,
+    "distance_km": 477.9,
+    "mined": 10762,
+    "crafted": 13794,
     "distanz": {
-     "fuss": 185.1,
-     "elytra": 276.9,
+     "fuss": 187.4,
+     "elytra": 280.1,
      "schwimmen": 0.8,
      "boot": 3.1,
      "minecart": 6.5
     },
-    "jumps": 21873,
-    "damage_taken": 34062,
-    "damage_dealt": 74867,
+    "jumps": 22148,
+    "damage_taken": 34168,
+    "damage_dealt": 75257,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 665,
+    "drops": 666,
     "trades": 0,
     "totems": 0,
     "player_kills": 0,
@@ -795,11 +795,11 @@
     "top_mined": [
      [
       "grass block",
-      2341
+      2354
      ],
      [
       "stone",
-      1444
+      1449
      ],
      [
       "acacia log",
@@ -807,11 +807,11 @@
      ],
      [
       "dirt",
-      1206
+      1229
      ],
      [
       "stone bricks",
-      558
+      582
      ],
      [
       "cobblestone",
@@ -840,8 +840,8 @@
       846
      ],
      [
-      "paper",
-      576
+      "stone brick wall",
+      606
      ]
     ]
    }
@@ -4368,6 +4368,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 11.3,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-10 19:00 UTC"
+  "wann": "2026-12-10 19:30 UTC"
  }
 }
