@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-10 17:00 UTC",
+ "aktualisiert": "2026-12-10 17:30 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -424,25 +424,25 @@
   {
    "name": "the_carlito_",
    "stats": {
-    "playtime_h": 98.8,
-    "deaths": 160,
+    "playtime_h": 99.0,
+    "deaths": 161,
     "mob_kills": 377,
-    "distance_km": 272.1,
-    "mined": 19599,
+    "distance_km": 272.7,
+    "mined": 19684,
     "crafted": 58702,
     "distanz": {
-     "fuss": 116.4,
+     "fuss": 116.9,
      "elytra": 137.1,
      "schwimmen": 11.6,
      "boot": 2.0,
      "minecart": 5.1
     },
-    "jumps": 20097,
-    "damage_taken": 78001,
+    "jumps": 20252,
+    "damage_taken": 78251,
     "damage_dealt": 91507,
     "fish_caught": 7,
     "enchanted": 0,
-    "drops": 1497,
+    "drops": 1500,
     "trades": 0,
     "totems": 0,
     "player_kills": 4,
@@ -480,7 +480,7 @@
      ],
      [
       "stone",
-      1296
+      1303
      ],
      [
       "tuff",
@@ -945,25 +945,25 @@
   {
    "name": "Hagen13juhhuh",
    "stats": {
-    "playtime_h": 35.2,
+    "playtime_h": 35.7,
     "deaths": 119,
-    "mob_kills": 1515,
-    "distance_km": 369.4,
-    "mined": 13235,
-    "crafted": 22982,
+    "mob_kills": 1517,
+    "distance_km": 372.6,
+    "mined": 13635,
+    "crafted": 23225,
     "distanz": {
-     "fuss": 105.0,
-     "elytra": 263.2,
+     "fuss": 106.6,
+     "elytra": 264.8,
      "schwimmen": 0.0,
      "boot": 0.7,
      "minecart": 0.5
     },
-    "jumps": 15084,
-    "damage_taken": 55916,
-    "damage_dealt": 49507,
+    "jumps": 15298,
+    "damage_taken": 56020,
+    "damage_dealt": 49867,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 273,
+    "drops": 274,
     "trades": 0,
     "totems": 0,
     "player_kills": 4,
@@ -992,12 +992,12 @@
     ],
     "top_mined": [
      [
-      "deepslate",
-      2813
+      "netherrack",
+      3056
      ],
      [
-      "netherrack",
-      2676
+      "deepslate",
+      2813
      ],
      [
       "stone",
@@ -1023,11 +1023,11 @@
      ],
      [
       "oak planks",
-      2456
+      2676
      ],
      [
       "stick",
-      800
+      816
      ],
      [
       "gold nugget",
@@ -2562,6 +2562,12 @@
   }
  ],
  "ereignisse": [
+  {
+   "t": "2026-12-10T17:24:56Z",
+   "typ": "tod",
+   "spieler": "the_carlito_",
+   "text": "fell from a high place"
+  },
   {
    "t": "2026-12-10T16:42:22Z",
    "typ": "tod",
@@ -4355,12 +4361,6 @@
    "typ": "kill",
    "spieler": "Bommel723",
    "text": "hat King313131 erledigt (was slain by Bommel723)"
-  },
-  {
-   "t": "2026-12-04T12:12:40Z",
-   "typ": "tod",
-   "spieler": "Bommel723",
-   "text": "was slain by King313131"
   }
  ],
  "server": {
@@ -4368,6 +4368,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 11.3,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-10 17:00 UTC"
+  "wann": "2026-12-10 17:30 UTC"
  }
 }
