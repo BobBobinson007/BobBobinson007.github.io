@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-10 18:30 UTC",
+ "aktualisiert": "2026-12-10 19:00 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -743,25 +743,25 @@
   {
    "name": "Jaki_03",
    "stats": {
-    "playtime_h": 41.9,
+    "playtime_h": 42.4,
     "deaths": 37,
-    "mob_kills": 409,
-    "distance_km": 467.4,
-    "mined": 10575,
-    "crafted": 12479,
+    "mob_kills": 421,
+    "distance_km": 472.4,
+    "mined": 10656,
+    "crafted": 13715,
     "distanz": {
-     "fuss": 183.2,
-     "elytra": 273.8,
+     "fuss": 185.1,
+     "elytra": 276.9,
      "schwimmen": 0.8,
      "boot": 3.1,
      "minecart": 6.5
     },
-    "jumps": 21668,
-    "damage_taken": 33845,
-    "damage_dealt": 72815,
+    "jumps": 21873,
+    "damage_taken": 34062,
+    "damage_dealt": 74867,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 662,
+    "drops": 665,
     "trades": 0,
     "totems": 0,
     "player_kills": 0,
@@ -803,7 +803,7 @@
      ],
      [
       "acacia log",
-      1295
+      1328
      ],
      [
       "dirt",
@@ -820,24 +820,24 @@
     ],
     "top_crafted": [
      [
-      "acacia planks",
-      2940
+      "stone bricks",
+      3212
      ],
      [
-      "stone bricks",
-      2380
+      "acacia planks",
+      3056
      ],
      [
       "jungle planks",
       1864
      ],
      [
-      "stone brick slab",
-      846
+      "acacia slab",
+      1044
      ],
      [
-      "acacia slab",
-      756
+      "stone brick slab",
+      846
      ],
      [
       "paper",
@@ -4368,6 +4368,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 11.3,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-10 18:30 UTC"
+  "wann": "2026-12-10 19:00 UTC"
  }
 }
