@@ -1,30 +1,30 @@
 {
- "aktualisiert": "2026-12-10 13:00 UTC",
+ "aktualisiert": "2026-12-10 13:30 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
    "name": "BobBobinson007",
    "stats": {
-    "playtime_h": 394.8,
+    "playtime_h": 395.3,
     "deaths": 185,
-    "mob_kills": 57431,
-    "distance_km": 3264.3,
-    "mined": 199522,
+    "mob_kills": 57443,
+    "distance_km": 3269.7,
+    "mined": 199838,
     "crafted": 173054,
     "distanz": {
-     "fuss": 844.4,
-     "elytra": 2373.0,
-     "schwimmen": 32.8,
+     "fuss": 845.7,
+     "elytra": 2377.0,
+     "schwimmen": 32.9,
      "boot": 11.8,
      "minecart": 1.8,
      "pferd": 0.5
     },
-    "jumps": 246397,
-    "damage_taken": 399237,
-    "damage_dealt": 1256971,
+    "jumps": 246867,
+    "damage_taken": 399662,
+    "damage_dealt": 1259517,
     "fish_caught": 129,
     "enchanted": 0,
-    "drops": 9452,
+    "drops": 9493,
     "trades": 0,
     "totems": 0,
     "player_kills": 56,
@@ -62,7 +62,7 @@
      ],
      [
       "netherrack",
-      20069
+      20233
      ],
      [
       "sand",
@@ -70,7 +70,7 @@
      ],
      [
       "dirt",
-      16248
+      16249
      ],
      [
       "sandstone",
@@ -530,26 +530,26 @@
   {
    "name": "King313131",
    "stats": {
-    "playtime_h": 55.6,
+    "playtime_h": 55.9,
     "deaths": 152,
-    "mob_kills": 9364,
-    "distance_km": 848.2,
-    "mined": 24384,
-    "crafted": 17506,
+    "mob_kills": 9588,
+    "distance_km": 850.4,
+    "mined": 24386,
+    "crafted": 17604,
     "distanz": {
-     "fuss": 154.8,
-     "elytra": 674.8,
+     "fuss": 155.4,
+     "elytra": 676.5,
      "schwimmen": 11.7,
      "boot": 3.1,
      "minecart": 2.8,
      "pferd": 0.8
     },
-    "jumps": 69086,
-    "damage_taken": 136545,
-    "damage_dealt": 388037,
+    "jumps": 69715,
+    "damage_taken": 136756,
+    "damage_dealt": 389167,
     "fish_caught": 1,
     "enchanted": 0,
-    "drops": 1414,
+    "drops": 1420,
     "trades": 0,
     "totems": 0,
     "player_kills": 34,
@@ -609,11 +609,11 @@
     "top_crafted": [
      [
       "firework rocket",
-      5969
+      6011
      ],
      [
       "paper",
-      3798
+      3846
      ],
      [
       "oak planks",
@@ -1153,40 +1153,40 @@
   {
    "name": "Devolos2358",
    "stats": {
-    "playtime_h": 28.5,
-    "deaths": 5,
-    "mob_kills": 4983,
-    "distance_km": 508.2,
-    "mined": 35419,
-    "crafted": 15240,
+    "playtime_h": 28.9,
+    "deaths": 7,
+    "mob_kills": 5086,
+    "distance_km": 513.9,
+    "mined": 35486,
+    "crafted": 15332,
     "distanz": {
-     "fuss": 80.5,
-     "elytra": 425.1,
-     "schwimmen": 2.6,
+     "fuss": 81.9,
+     "elytra": 429.2,
+     "schwimmen": 2.7,
      "boot": 0.0,
      "minecart": 0.1,
      "pferd": 0.0
     },
-    "jumps": 28605,
-    "damage_taken": 85538,
-    "damage_dealt": 165217,
+    "jumps": 29038,
+    "damage_taken": 87669,
+    "damage_dealt": 179757,
     "fish_caught": 3,
     "enchanted": 0,
-    "drops": 1611,
+    "drops": 1652,
     "trades": 0,
     "totems": 0,
     "player_kills": 36,
-    "killed_by_player": 5,
+    "killed_by_player": 6,
     "top_killed_by": [
      [
       "Spieler",
-      5
+      6
      ]
     ],
     "top_mined": [
      [
       "netherrack",
-      26658
+      26681
      ],
      [
       "basalt",
@@ -1194,7 +1194,7 @@
      ],
      [
       "stone",
-      1412
+      1425
      ],
      [
       "blackstone",
@@ -1231,8 +1231,8 @@
       477
      ],
      [
-      "firework rocket",
-      399
+      "wind charge",
+      424
      ]
     ]
    }
@@ -2562,6 +2562,24 @@
   }
  ],
  "ereignisse": [
+  {
+   "t": "2026-12-10T13:26:10Z",
+   "typ": "tod",
+   "spieler": "Devolos2358",
+   "text": "went up in flames"
+  },
+  {
+   "t": "2026-12-10T13:25:52Z",
+   "typ": "tod",
+   "spieler": "Devolos2358",
+   "text": "was slain by King313131"
+  },
+  {
+   "t": "2026-12-10T13:25:52Z",
+   "typ": "kill",
+   "spieler": "King313131",
+   "text": "hat Devolos2358 erledigt (was slain by King313131)"
+  },
   {
    "t": "2026-12-09T22:48:08Z",
    "typ": "tod",
@@ -4343,24 +4361,6 @@
    "typ": "tod",
    "spieler": "Bommel723",
    "text": "was slain by King313131"
-  },
-  {
-   "t": "2026-12-04T12:05:49Z",
-   "typ": "kill",
-   "spieler": "King313131",
-   "text": "hat Bommel723 erledigt (was slain by King313131)"
-  },
-  {
-   "t": "2026-12-04T12:05:06Z",
-   "typ": "tod",
-   "spieler": "King313131",
-   "text": "was smashed by Bommel723"
-  },
-  {
-   "t": "2026-12-04T12:05:06Z",
-   "typ": "kill",
-   "spieler": "Bommel723",
-   "text": "hat King313131 erledigt (was smashed by Bommel723)"
   }
  ],
  "server": {
@@ -4368,6 +4368,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 11.3,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-10 13:00 UTC"
+  "wann": "2026-12-10 13:30 UTC"
  }
 }
