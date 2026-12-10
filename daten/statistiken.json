@@ -1,11 +1,11 @@
 {
- "aktualisiert": "2026-12-10 15:00 UTC",
+ "aktualisiert": "2026-12-10 15:30 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
    "name": "BobBobinson007",
    "stats": {
-    "playtime_h": 396.8,
+    "playtime_h": 397.3,
     "deaths": 185,
     "mob_kills": 57529,
     "distance_km": 3281.3,
@@ -530,26 +530,26 @@
   {
    "name": "King313131",
    "stats": {
-    "playtime_h": 57.1,
+    "playtime_h": 57.5,
     "deaths": 160,
-    "mob_kills": 9631,
-    "distance_km": 872.8,
-    "mined": 24465,
-    "crafted": 17604,
+    "mob_kills": 9857,
+    "distance_km": 875.8,
+    "mined": 24495,
+    "crafted": 17760,
     "distanz": {
-     "fuss": 158.6,
-     "elytra": 695.5,
+     "fuss": 159.0,
+     "elytra": 698.1,
      "schwimmen": 11.9,
      "boot": 3.1,
      "minecart": 2.8,
      "pferd": 0.8
     },
-    "jumps": 71807,
-    "damage_taken": 140927,
-    "damage_dealt": 399798,
+    "jumps": 72086,
+    "damage_taken": 141257,
+    "damage_dealt": 401939,
     "fish_caught": 1,
     "enchanted": 0,
-    "drops": 1447,
+    "drops": 1460,
     "trades": 0,
     "totems": 0,
     "player_kills": 35,
@@ -598,18 +598,18 @@
       517
      ],
      [
-      "gravel",
-      490
+      "dirt",
+      495
      ],
      [
-      "dirt",
-      484
+      "gravel",
+      490
      ]
     ],
     "top_crafted": [
      [
       "firework rocket",
-      6011
+      6062
      ],
      [
       "paper",
@@ -625,11 +625,11 @@
      ],
      [
       "stick",
-      620
+      648
      ],
      [
       "pale oak planks",
-      564
+      592
      ]
     ]
    }
@@ -2563,6 +2563,12 @@
  ],
  "ereignisse": [
   {
+   "t": "2026-12-10T15:08:07Z",
+   "typ": "advancement",
+   "spieler": "King313131",
+   "text": "husbandry - place dried ghast in water"
+  },
+  {
    "t": "2026-12-10T14:01:07Z",
    "typ": "tod",
    "spieler": "King313131",
@@ -4355,12 +4361,6 @@
    "typ": "kill",
    "spieler": "King313131",
    "text": "hat Bommel723 erledigt (was slain by King313131)"
-  },
-  {
-   "t": "2026-12-04T12:12:22Z",
-   "typ": "tod",
-   "spieler": "Bommel723",
-   "text": "was slain by Devolos2358"
   }
  ],
  "server": {
@@ -4368,6 +4368,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 11.3,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-10 15:00 UTC"
+  "wann": "2026-12-10 15:30 UTC"
  }
 }
