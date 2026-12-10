@@ -1,27 +1,27 @@
 {
- "aktualisiert": "2026-12-10 17:30 UTC",
+ "aktualisiert": "2026-12-10 18:00 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
    "name": "BobBobinson007",
    "stats": {
-    "playtime_h": 398.7,
+    "playtime_h": 398.9,
     "deaths": 185,
-    "mob_kills": 58501,
-    "distance_km": 3283.1,
+    "mob_kills": 58510,
+    "distance_km": 3285.6,
     "mined": 200416,
     "crafted": 173240,
     "distanz": {
-     "fuss": 848.6,
-     "elytra": 2387.4,
+     "fuss": 848.7,
+     "elytra": 2389.8,
      "schwimmen": 33.0,
      "boot": 11.8,
      "minecart": 1.8,
      "pferd": 0.5
     },
-    "jumps": 247911,
-    "damage_taken": 400608,
-    "damage_dealt": 1266470,
+    "jumps": 247962,
+    "damage_taken": 400774,
+    "damage_dealt": 1266510,
     "fish_caught": 129,
     "enchanted": 0,
     "drops": 9549,
@@ -948,17 +948,17 @@
     "playtime_h": 35.7,
     "deaths": 119,
     "mob_kills": 1517,
-    "distance_km": 372.6,
-    "mined": 13635,
+    "distance_km": 373.8,
+    "mined": 13729,
     "crafted": 23225,
     "distanz": {
-     "fuss": 106.6,
-     "elytra": 264.8,
+     "fuss": 106.9,
+     "elytra": 265.6,
      "schwimmen": 0.0,
      "boot": 0.7,
      "minecart": 0.5
     },
-    "jumps": 15298,
+    "jumps": 15313,
     "damage_taken": 56020,
     "damage_dealt": 49867,
     "fish_caught": 0,
@@ -1005,15 +1005,15 @@
      ],
      [
       "grass block",
-      946
+      983
      ],
      [
       "oak log",
       813
      ],
      [
-      "snow",
-      570
+      "dirt",
+      577
      ]
     ],
     "top_crafted": [
@@ -4368,6 +4368,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 11.3,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-10 17:30 UTC"
+  "wann": "2026-12-10 18:00 UTC"
  }
 }
