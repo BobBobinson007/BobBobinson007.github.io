@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-11 14:30 UTC",
+ "aktualisiert": "2026-12-11 15:00 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -530,26 +530,26 @@
   {
    "name": "King313131",
    "stats": {
-    "playtime_h": 59.7,
+    "playtime_h": 60.1,
     "deaths": 160,
-    "mob_kills": 9995,
-    "distance_km": 887.5,
-    "mined": 26501,
-    "crafted": 18207,
+    "mob_kills": 10009,
+    "distance_km": 902.2,
+    "mined": 26532,
+    "crafted": 18297,
     "distanz": {
-     "fuss": 163.5,
-     "elytra": 704.9,
-     "schwimmen": 11.9,
+     "fuss": 164.3,
+     "elytra": 718.7,
+     "schwimmen": 12.0,
      "boot": 3.1,
      "minecart": 2.8,
      "pferd": 1.3
     },
-    "jumps": 73947,
-    "damage_taken": 142834,
-    "damage_dealt": 407477,
+    "jumps": 74147,
+    "damage_taken": 142954,
+    "damage_dealt": 408562,
     "fish_caught": 1,
     "enchanted": 0,
-    "drops": 1519,
+    "drops": 1520,
     "trades": 0,
     "totems": 0,
     "player_kills": 35,
@@ -583,7 +583,7 @@
     "top_mined": [
      [
       "netherrack",
-      14706
+      14736
      ],
      [
       "stone",
@@ -621,7 +621,7 @@
      ],
      [
       "emerald",
-      809
+      881
      ],
      [
       "pale oak planks",
@@ -743,25 +743,25 @@
   {
    "name": "Jaki_03",
    "stats": {
-    "playtime_h": 43.1,
+    "playtime_h": 43.5,
     "deaths": 37,
-    "mob_kills": 424,
-    "distance_km": 480.0,
-    "mined": 10897,
-    "crafted": 13926,
+    "mob_kills": 428,
+    "distance_km": 484.1,
+    "mined": 10926,
+    "crafted": 14065,
     "distanz": {
-     "fuss": 188.7,
-     "elytra": 280.9,
+     "fuss": 190.1,
+     "elytra": 283.7,
      "schwimmen": 0.8,
      "boot": 3.1,
      "minecart": 6.5
     },
-    "jumps": 22247,
-    "damage_taken": 34182,
-    "damage_dealt": 75417,
+    "jumps": 22408,
+    "damage_taken": 34291,
+    "damage_dealt": 76187,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 666,
+    "drops": 673,
     "trades": 0,
     "totems": 0,
     "player_kills": 0,
@@ -803,7 +803,7 @@
      ],
      [
       "acacia log",
-      1328
+      1336
      ],
      [
       "dirt",
@@ -833,7 +833,7 @@
      ],
      [
       "acacia slab",
-      1044
+      1182
      ],
      [
       "stone brick slab",
@@ -849,20 +849,20 @@
   {
    "name": "Manumel12",
    "stats": {
-    "playtime_h": 38.9,
+    "playtime_h": 39.1,
     "deaths": 11,
-    "mob_kills": 18126,
-    "distance_km": 480.2,
-    "mined": 39946,
-    "crafted": 31058,
+    "mob_kills": 18151,
+    "distance_km": 482.1,
+    "mined": 40066,
+    "crafted": 31164,
     "distanz": {
-     "fuss": 125.4,
-     "elytra": 346.3,
+     "fuss": 126.0,
+     "elytra": 347.5,
      "schwimmen": 8.5
     },
-    "jumps": 23428,
-    "damage_taken": 69931,
-    "damage_dealt": 261483,
+    "jumps": 23553,
+    "damage_taken": 70502,
+    "damage_dealt": 263094,
     "fish_caught": 0,
     "enchanted": 0,
     "drops": 6879,
@@ -891,7 +891,7 @@
     "top_mined": [
      [
       "netherrack",
-      22513
+      22631
      ],
      [
       "gravel",
@@ -4368,6 +4368,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 11.4,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-11 14:30 UTC"
+  "wann": "2026-12-11 15:00 UTC"
  }
 }
