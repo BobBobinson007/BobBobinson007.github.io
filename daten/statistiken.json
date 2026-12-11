@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-11 15:30 UTC",
+ "aktualisiert": "2026-12-11 16:00 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -530,26 +530,26 @@
   {
    "name": "King313131",
    "stats": {
-    "playtime_h": 60.5,
+    "playtime_h": 61.0,
     "deaths": 160,
-    "mob_kills": 10030,
-    "distance_km": 907.4,
-    "mined": 27059,
-    "crafted": 18428,
+    "mob_kills": 10063,
+    "distance_km": 921.2,
+    "mined": 27443,
+    "crafted": 18562,
     "distanz": {
-     "fuss": 165.5,
-     "elytra": 722.6,
+     "fuss": 166.3,
+     "elytra": 735.5,
      "schwimmen": 12.1,
      "boot": 3.1,
      "minecart": 2.8,
      "pferd": 1.3
     },
-    "jumps": 74869,
-    "damage_taken": 143421,
-    "damage_dealt": 412454,
+    "jumps": 75632,
+    "damage_taken": 143964,
+    "damage_dealt": 416868,
     "fish_caught": 1,
     "enchanted": 0,
-    "drops": 1528,
+    "drops": 1532,
     "trades": 0,
     "totems": 0,
     "player_kills": 35,
@@ -587,15 +587,15 @@
      ],
      [
       "stone",
-      2117
+      2239
      ],
      [
       "deepslate",
-      1962
+      2092
      ],
      [
       "dirt",
-      667
+      674
      ],
      [
       "blackstone",
@@ -603,21 +603,21 @@
      ],
      [
       "gravel",
-      499
+      506
      ]
     ],
     "top_crafted": [
      [
       "firework rocket",
-      6062
+      6158
      ],
      [
       "paper",
-      3846
+      3879
      ],
      [
       "oak planks",
-      884
+      888
      ],
      [
       "emerald",
@@ -743,25 +743,25 @@
   {
    "name": "Jaki_03",
    "stats": {
-    "playtime_h": 44.0,
+    "playtime_h": 44.5,
     "deaths": 37,
-    "mob_kills": 429,
-    "distance_km": 489.5,
-    "mined": 10941,
-    "crafted": 14641,
+    "mob_kills": 438,
+    "distance_km": 494.3,
+    "mined": 10950,
+    "crafted": 15473,
     "distanz": {
-     "fuss": 192.3,
-     "elytra": 286.8,
+     "fuss": 194.6,
+     "elytra": 289.4,
      "schwimmen": 0.8,
      "boot": 3.1,
      "minecart": 6.5
     },
-    "jumps": 22656,
-    "damage_taken": 34373,
-    "damage_dealt": 76317,
+    "jumps": 23018,
+    "damage_taken": 34620,
+    "damage_dealt": 77889,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 679,
+    "drops": 683,
     "trades": 0,
     "totems": 0,
     "player_kills": 0,
@@ -803,7 +803,7 @@
      ],
      [
       "acacia log",
-      1336
+      1337
      ],
      [
       "dirt",
@@ -811,7 +811,7 @@
      ],
      [
       "stone bricks",
-      583
+      586
      ],
      [
       "cobblestone",
@@ -821,7 +821,7 @@
     "top_crafted": [
      [
       "stone bricks",
-      3212
+      4044
      ],
      [
       "acacia planks",
@@ -945,22 +945,22 @@
   {
    "name": "Hagen13juhhuh",
    "stats": {
-    "playtime_h": 36.0,
+    "playtime_h": 36.1,
     "deaths": 119,
-    "mob_kills": 1517,
-    "distance_km": 375.8,
-    "mined": 13807,
+    "mob_kills": 1563,
+    "distance_km": 379.7,
+    "mined": 13820,
     "crafted": 23233,
     "distanz": {
-     "fuss": 107.2,
-     "elytra": 267.5,
+     "fuss": 107.6,
+     "elytra": 270.9,
      "schwimmen": 0.0,
      "boot": 0.7,
      "minecart": 0.5
     },
-    "jumps": 15329,
-    "damage_taken": 56054,
-    "damage_dealt": 49867,
+    "jumps": 15372,
+    "damage_taken": 56194,
+    "damage_dealt": 50227,
     "fish_caught": 0,
     "enchanted": 0,
     "drops": 274,
@@ -4366,8 +4366,8 @@
  "server": {
   "cpu": "Intel Core i5-8500T CPU @ 2.10GHz",
   "ram_gb": 6.8,
-  "welt_aktuell_gb": 11.5,
+  "welt_aktuell_gb": 11.7,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-11 15:30 UTC"
+  "wann": "2026-12-11 16:00 UTC"
  }
 }
