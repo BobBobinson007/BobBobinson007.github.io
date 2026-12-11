@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-11 13:00 UTC",
+ "aktualisiert": "2026-12-11 13:30 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -530,26 +530,26 @@
   {
    "name": "King313131",
    "stats": {
-    "playtime_h": 58.2,
+    "playtime_h": 58.6,
     "deaths": 160,
-    "mob_kills": 9862,
-    "distance_km": 879.5,
-    "mined": 24629,
-    "crafted": 17938,
+    "mob_kills": 9873,
+    "distance_km": 881.4,
+    "mined": 26072,
+    "crafted": 17992,
     "distanz": {
-     "fuss": 160.1,
-     "elytra": 700.7,
+     "fuss": 161.2,
+     "elytra": 701.2,
      "schwimmen": 11.9,
      "boot": 3.1,
      "minecart": 2.8,
-     "pferd": 0.8
+     "pferd": 1.3
     },
-    "jumps": 72783,
-    "damage_taken": 141816,
-    "damage_dealt": 402815,
+    "jumps": 73184,
+    "damage_taken": 142581,
+    "damage_dealt": 405092,
     "fish_caught": 1,
     "enchanted": 0,
-    "drops": 1502,
+    "drops": 1509,
     "trades": 0,
     "totems": 0,
     "player_kills": 35,
@@ -583,7 +583,7 @@
     "top_mined": [
      [
       "netherrack",
-      13343
+      14706
      ],
      [
       "stone",
@@ -595,15 +595,15 @@
      ],
      [
       "blackstone",
-      522
+      559
+     ],
+     [
+      "gravel",
+      499
      ],
      [
       "dirt",
       497
-     ],
-     [
-      "gravel",
-      490
      ]
     ],
     "top_crafted": [
@@ -852,15 +852,15 @@
     "playtime_h": 37.9,
     "deaths": 11,
     "mob_kills": 17370,
-    "distance_km": 471.8,
+    "distance_km": 471.9,
     "mined": 39700,
     "crafted": 31036,
     "distanz": {
      "fuss": 121.9,
-     "elytra": 341.5,
+     "elytra": 341.6,
      "schwimmen": 8.4
     },
-    "jumps": 22525,
+    "jumps": 22531,
     "damage_taken": 67159,
     "damage_dealt": 243529,
     "fish_caught": 0,
@@ -4368,6 +4368,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 11.3,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-11 13:00 UTC"
+  "wann": "2026-12-11 13:30 UTC"
  }
 }
