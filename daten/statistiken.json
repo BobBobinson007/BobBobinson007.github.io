@@ -1,13 +1,13 @@
 {
- "aktualisiert": "2026-12-11 20:30 UTC",
+ "aktualisiert": "2026-12-11 21:00 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
    "name": "BobBobinson007",
    "stats": {
-    "playtime_h": 399.1,
+    "playtime_h": 399.6,
     "deaths": 185,
-    "mob_kills": 59743,
+    "mob_kills": 60176,
     "distance_km": 3288.4,
     "mined": 200416,
     "crafted": 173240,
@@ -19,12 +19,12 @@
      "minecart": 1.8,
      "pferd": 0.5
     },
-    "jumps": 248036,
-    "damage_taken": 400854,
-    "damage_dealt": 1269070,
+    "jumps": 248045,
+    "damage_taken": 400964,
+    "damage_dealt": 1272340,
     "fish_caught": 129,
     "enchanted": 0,
-    "drops": 9549,
+    "drops": 9550,
     "trades": 0,
     "totems": 0,
     "player_kills": 56,
@@ -530,26 +530,26 @@
   {
    "name": "King313131",
    "stats": {
-    "playtime_h": 63.7,
+    "playtime_h": 63.8,
     "deaths": 160,
-    "mob_kills": 10691,
-    "distance_km": 951.2,
-    "mined": 28059,
-    "crafted": 19868,
+    "mob_kills": 10766,
+    "distance_km": 953.4,
+    "mined": 28131,
+    "crafted": 19886,
     "distanz": {
-     "fuss": 171.1,
-     "elytra": 759.7,
+     "fuss": 171.6,
+     "elytra": 761.4,
      "schwimmen": 13.1,
      "boot": 3.1,
      "minecart": 2.8,
      "pferd": 1.3
     },
-    "jumps": 77866,
-    "damage_taken": 145875,
-    "damage_dealt": 429552,
+    "jumps": 77966,
+    "damage_taken": 145926,
+    "damage_dealt": 430815,
     "fish_caught": 1,
     "enchanted": 0,
-    "drops": 1569,
+    "drops": 1570,
     "trades": 0,
     "totems": 0,
     "player_kills": 35,
@@ -602,8 +602,8 @@
       559
      ],
      [
-      "gravel",
-      508
+      "pale oak log",
+      530
      ]
     ],
     "top_crafted": [
@@ -4369,6 +4369,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 11.9,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-11 20:30 UTC"
+  "wann": "2026-12-11 21:00 UTC"
  }
 }
