@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-11 16:00 UTC",
+ "aktualisiert": "2026-12-11 16:30 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -530,26 +530,26 @@
   {
    "name": "King313131",
    "stats": {
-    "playtime_h": 61.0,
+    "playtime_h": 61.5,
     "deaths": 160,
-    "mob_kills": 10063,
-    "distance_km": 921.2,
-    "mined": 27443,
-    "crafted": 18562,
+    "mob_kills": 10079,
+    "distance_km": 936.1,
+    "mined": 27873,
+    "crafted": 18565,
     "distanz": {
-     "fuss": 166.3,
-     "elytra": 735.5,
-     "schwimmen": 12.1,
+     "fuss": 167.1,
+     "elytra": 749.1,
+     "schwimmen": 12.7,
      "boot": 3.1,
      "minecart": 2.8,
      "pferd": 1.3
     },
-    "jumps": 75632,
-    "damage_taken": 143964,
-    "damage_dealt": 416868,
+    "jumps": 76419,
+    "damage_taken": 144339,
+    "damage_dealt": 419405,
     "fish_caught": 1,
     "enchanted": 0,
-    "drops": 1532,
+    "drops": 1537,
     "trades": 0,
     "totems": 0,
     "player_kills": 35,
@@ -587,15 +587,15 @@
      ],
      [
       "stone",
-      2239
+      2480
      ],
      [
       "deepslate",
-      2092
+      2178
      ],
      [
       "dirt",
-      674
+      690
      ],
      [
       "blackstone",
@@ -603,13 +603,13 @@
      ],
      [
       "gravel",
-      506
+      508
      ]
     ],
     "top_crafted": [
      [
       "firework rocket",
-      6158
+      6161
      ],
      [
       "paper",
@@ -743,22 +743,23 @@
   {
    "name": "Jaki_03",
    "stats": {
-    "playtime_h": 44.5,
+    "playtime_h": 45.0,
     "deaths": 37,
-    "mob_kills": 438,
-    "distance_km": 494.3,
-    "mined": 10950,
-    "crafted": 15473,
+    "mob_kills": 441,
+    "distance_km": 500.8,
+    "mined": 11046,
+    "crafted": 15497,
     "distanz": {
-     "fuss": 194.6,
-     "elytra": 289.4,
+     "fuss": 196.6,
+     "elytra": 293.4,
      "schwimmen": 0.8,
      "boot": 3.1,
-     "minecart": 6.5
+     "minecart": 6.5,
+     "pferd": 0.3
     },
-    "jumps": 23018,
-    "damage_taken": 34620,
-    "damage_dealt": 77889,
+    "jumps": 23224,
+    "damage_taken": 34781,
+    "damage_dealt": 78409,
     "fish_caught": 0,
     "enchanted": 0,
     "drops": 683,
@@ -811,7 +812,7 @@
      ],
      [
       "stone bricks",
-      586
+      600
      ],
      [
       "cobblestone",
@@ -1435,19 +1436,19 @@
   {
    "name": "Bommel723",
    "stats": {
-    "playtime_h": 18.0,
+    "playtime_h": 18.1,
     "deaths": 36,
     "mob_kills": 2382,
-    "distance_km": 291.4,
-    "mined": 3925,
+    "distance_km": 293.1,
+    "mined": 3926,
     "crafted": 4148,
     "distanz": {
-     "fuss": 51.3,
-     "elytra": 235.5,
-     "schwimmen": 4.6
+     "fuss": 51.6,
+     "elytra": 236.8,
+     "schwimmen": 4.7
     },
-    "jumps": 11440,
-    "damage_taken": 36553,
+    "jumps": 11473,
+    "damage_taken": 36616,
     "damage_dealt": 63289,
     "fish_caught": 0,
     "enchanted": 0,
@@ -4366,8 +4367,8 @@
  "server": {
   "cpu": "Intel Core i5-8500T CPU @ 2.10GHz",
   "ram_gb": 6.8,
-  "welt_aktuell_gb": 11.7,
+  "welt_aktuell_gb": 11.9,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-11 16:00 UTC"
+  "wann": "2026-12-11 16:30 UTC"
  }
 }
