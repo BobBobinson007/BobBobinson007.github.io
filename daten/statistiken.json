@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-11 10:30 UTC",
+ "aktualisiert": "2026-12-11 11:00 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -1168,7 +1168,7 @@
      "pferd": 0.0
     },
     "jumps": 29914,
-    "damage_taken": 88679,
+    "damage_taken": 88684,
     "damage_dealt": 184219,
     "fish_caught": 3,
     "enchanted": 0,
@@ -4368,6 +4368,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 11.3,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-11 10:30 UTC"
+  "wann": "2026-12-11 11:00 UTC"
  }
 }
