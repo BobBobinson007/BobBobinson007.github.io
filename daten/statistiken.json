@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-11 17:00 UTC",
+ "aktualisiert": "2026-12-11 17:30 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -530,26 +530,26 @@
   {
    "name": "King313131",
    "stats": {
-    "playtime_h": 61.9,
+    "playtime_h": 62.3,
     "deaths": 160,
-    "mob_kills": 10582,
-    "distance_km": 940.9,
-    "mined": 27943,
-    "crafted": 18649,
+    "mob_kills": 10680,
+    "distance_km": 944.3,
+    "mined": 27994,
+    "crafted": 19030,
     "distanz": {
-     "fuss": 168.0,
-     "elytra": 752.8,
-     "schwimmen": 12.9,
+     "fuss": 168.9,
+     "elytra": 755.2,
+     "schwimmen": 13.1,
      "boot": 3.1,
      "minecart": 2.8,
      "pferd": 1.3
     },
-    "jumps": 77011,
-    "damage_taken": 144645,
-    "damage_dealt": 424424,
+    "jumps": 77210,
+    "damage_taken": 145338,
+    "damage_dealt": 427115,
     "fish_caught": 1,
     "enchanted": 0,
-    "drops": 1552,
+    "drops": 1557,
     "trades": 0,
     "totems": 0,
     "player_kills": 35,
@@ -587,7 +587,7 @@
      ],
      [
       "stone",
-      2480
+      2509
      ],
      [
       "deepslate",
@@ -595,7 +595,7 @@
      ],
      [
       "dirt",
-      696
+      702
      ],
      [
       "blackstone",
@@ -609,19 +609,19 @@
     "top_crafted": [
      [
       "firework rocket",
-      6197
+      6209
      ],
      [
       "paper",
-      3927
+      4182
+     ],
+     [
+      "emerald",
+      911
      ],
      [
       "oak planks",
       888
-     ],
-     [
-      "emerald",
-      881
      ],
      [
       "pale oak planks",
@@ -743,22 +743,22 @@
   {
    "name": "Jaki_03",
    "stats": {
-    "playtime_h": 45.5,
+    "playtime_h": 45.8,
     "deaths": 37,
     "mob_kills": 463,
-    "distance_km": 510.3,
-    "mined": 11127,
-    "crafted": 16497,
+    "distance_km": 514.4,
+    "mined": 11144,
+    "crafted": 16693,
     "distanz": {
-     "fuss": 198.7,
-     "elytra": 300.9,
+     "fuss": 200.7,
+     "elytra": 303.0,
      "schwimmen": 0.8,
      "boot": 3.1,
      "minecart": 6.5,
      "pferd": 0.3
     },
-    "jumps": 23463,
-    "damage_taken": 35087,
+    "jumps": 23591,
+    "damage_taken": 35120,
     "damage_dealt": 82038,
     "fish_caught": 0,
     "enchanted": 0,
@@ -812,7 +812,7 @@
      ],
      [
       "stone bricks",
-      609
+      613
      ],
      [
       "cobblestone",
@@ -822,7 +822,7 @@
     "top_crafted": [
      [
       "stone bricks",
-      4844
+      4876
      ],
      [
       "acacia planks",
@@ -842,7 +842,7 @@
      ],
      [
       "stone brick wall",
-      606
+      660
      ]
     ]
    }
@@ -4369,6 +4369,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 11.9,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-11 17:00 UTC"
+  "wann": "2026-12-11 17:30 UTC"
  }
 }
