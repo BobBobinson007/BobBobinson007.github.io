@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-11 15:00 UTC",
+ "aktualisiert": "2026-12-11 15:30 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -530,26 +530,26 @@
   {
    "name": "King313131",
    "stats": {
-    "playtime_h": 60.1,
+    "playtime_h": 60.5,
     "deaths": 160,
-    "mob_kills": 10009,
-    "distance_km": 902.2,
-    "mined": 26532,
-    "crafted": 18297,
+    "mob_kills": 10030,
+    "distance_km": 907.4,
+    "mined": 27059,
+    "crafted": 18428,
     "distanz": {
-     "fuss": 164.3,
-     "elytra": 718.7,
-     "schwimmen": 12.0,
+     "fuss": 165.5,
+     "elytra": 722.6,
+     "schwimmen": 12.1,
      "boot": 3.1,
      "minecart": 2.8,
      "pferd": 1.3
     },
-    "jumps": 74147,
-    "damage_taken": 142954,
-    "damage_dealt": 408562,
+    "jumps": 74869,
+    "damage_taken": 143421,
+    "damage_dealt": 412454,
     "fish_caught": 1,
     "enchanted": 0,
-    "drops": 1520,
+    "drops": 1528,
     "trades": 0,
     "totems": 0,
     "player_kills": 35,
@@ -587,15 +587,15 @@
      ],
      [
       "stone",
-      2001
+      2117
      ],
      [
       "deepslate",
-      1806
+      1962
      ],
      [
       "dirt",
-      657
+      667
      ],
      [
       "blackstone",
@@ -743,25 +743,25 @@
   {
    "name": "Jaki_03",
    "stats": {
-    "playtime_h": 43.5,
+    "playtime_h": 44.0,
     "deaths": 37,
-    "mob_kills": 428,
-    "distance_km": 484.1,
-    "mined": 10926,
-    "crafted": 14065,
+    "mob_kills": 429,
+    "distance_km": 489.5,
+    "mined": 10941,
+    "crafted": 14641,
     "distanz": {
-     "fuss": 190.1,
-     "elytra": 283.7,
+     "fuss": 192.3,
+     "elytra": 286.8,
      "schwimmen": 0.8,
      "boot": 3.1,
      "minecart": 6.5
     },
-    "jumps": 22408,
-    "damage_taken": 34291,
-    "damage_dealt": 76187,
+    "jumps": 22656,
+    "damage_taken": 34373,
+    "damage_dealt": 76317,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 673,
+    "drops": 679,
     "trades": 0,
     "totems": 0,
     "player_kills": 0,
@@ -811,7 +811,7 @@
      ],
      [
       "stone bricks",
-      582
+      583
      ],
      [
       "cobblestone",
@@ -829,7 +829,7 @@
      ],
      [
       "jungle planks",
-      1864
+      2236
      ],
      [
       "acacia slab",
@@ -945,21 +945,21 @@
   {
    "name": "Hagen13juhhuh",
    "stats": {
-    "playtime_h": 35.7,
+    "playtime_h": 36.0,
     "deaths": 119,
     "mob_kills": 1517,
-    "distance_km": 373.8,
-    "mined": 13729,
-    "crafted": 23225,
+    "distance_km": 375.8,
+    "mined": 13807,
+    "crafted": 23233,
     "distanz": {
-     "fuss": 106.9,
-     "elytra": 265.6,
+     "fuss": 107.2,
+     "elytra": 267.5,
      "schwimmen": 0.0,
      "boot": 0.7,
      "minecart": 0.5
     },
-    "jumps": 15313,
-    "damage_taken": 56020,
+    "jumps": 15329,
+    "damage_taken": 56054,
     "damage_dealt": 49867,
     "fish_caught": 0,
     "enchanted": 0,
@@ -1001,7 +1001,7 @@
      ],
      [
       "stone",
-      2009
+      2074
      ],
      [
       "grass block",
@@ -1153,26 +1153,26 @@
   {
    "name": "Devolos2358",
    "stats": {
-    "playtime_h": 29.8,
+    "playtime_h": 29.9,
     "deaths": 7,
-    "mob_kills": 5101,
-    "distance_km": 530.8,
-    "mined": 35678,
+    "mob_kills": 5107,
+    "distance_km": 535.3,
+    "mined": 35681,
     "crafted": 16070,
     "distanz": {
-     "fuss": 83.3,
-     "elytra": 444.6,
-     "schwimmen": 2.8,
+     "fuss": 83.6,
+     "elytra": 448.8,
+     "schwimmen": 2.9,
      "boot": 0.0,
      "minecart": 0.1,
      "pferd": 0.0
     },
-    "jumps": 29956,
-    "damage_taken": 88756,
-    "damage_dealt": 184419,
+    "jumps": 30072,
+    "damage_taken": 88895,
+    "damage_dealt": 185656,
     "fish_caught": 3,
     "enchanted": 0,
-    "drops": 1673,
+    "drops": 1679,
     "trades": 0,
     "totems": 0,
     "player_kills": 38,
@@ -4366,8 +4366,8 @@
  "server": {
   "cpu": "Intel Core i5-8500T CPU @ 2.10GHz",
   "ram_gb": 6.8,
-  "welt_aktuell_gb": 11.4,
+  "welt_aktuell_gb": 11.5,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-11 15:00 UTC"
+  "wann": "2026-12-11 15:30 UTC"
  }
 }
