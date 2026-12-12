@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-12 10:00 UTC",
+ "aktualisiert": "2026-12-12 10:30 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -530,26 +530,26 @@
   {
    "name": "King313131",
    "stats": {
-    "playtime_h": 64.8,
+    "playtime_h": 65.2,
     "deaths": 160,
-    "mob_kills": 10834,
-    "distance_km": 976.2,
-    "mined": 28375,
-    "crafted": 19908,
+    "mob_kills": 10985,
+    "distance_km": 978.2,
+    "mined": 28456,
+    "crafted": 20074,
     "distanz": {
-     "fuss": 173.7,
-     "elytra": 782.1,
+     "fuss": 174.1,
+     "elytra": 783.6,
      "schwimmen": 13.2,
      "boot": 3.1,
      "minecart": 2.8,
      "pferd": 1.3
     },
-    "jumps": 78761,
-    "damage_taken": 147061,
-    "damage_dealt": 439018,
+    "jumps": 78998,
+    "damage_taken": 147431,
+    "damage_dealt": 448648,
     "fish_caught": 1,
     "enchanted": 0,
-    "drops": 1581,
+    "drops": 1587,
     "trades": 0,
     "totems": 0,
     "player_kills": 35,
@@ -587,15 +587,15 @@
      ],
      [
       "stone",
-      2588
+      2628
      ],
      [
       "deepslate",
-      2246
+      2263
      ],
      [
       "dirt",
-      702
+      704
      ],
      [
       "blackstone",
@@ -609,11 +609,11 @@
     "top_crafted": [
      [
       "firework rocket",
-      6437
+      6521
      ],
      [
       "paper",
-      4266
+      4320
      ],
      [
       "emerald",
@@ -946,21 +946,21 @@
   {
    "name": "Hagen13juhhuh",
    "stats": {
-    "playtime_h": 36.2,
+    "playtime_h": 36.7,
     "deaths": 119,
     "mob_kills": 1563,
-    "distance_km": 382.0,
-    "mined": 13820,
-    "crafted": 23235,
+    "distance_km": 385.1,
+    "mined": 14163,
+    "crafted": 23296,
     "distanz": {
-     "fuss": 107.7,
-     "elytra": 273.1,
+     "fuss": 108.6,
+     "elytra": 275.3,
      "schwimmen": 0.1,
      "boot": 0.7,
      "minecart": 0.5
     },
-    "jumps": 15388,
-    "damage_taken": 56231,
+    "jumps": 15667,
+    "damage_taken": 56239,
     "damage_dealt": 50227,
     "fish_caught": 0,
     "enchanted": 0,
@@ -993,16 +993,16 @@
     ],
     "top_mined": [
      [
+      "deepslate",
+      3127
+     ],
+     [
       "netherrack",
       3056
      ],
      [
-      "deepslate",
-      2813
-     ],
-     [
       "stone",
-      2074
+      2076
      ],
      [
       "grass block",
@@ -1014,7 +1014,7 @@
      ],
      [
       "dirt",
-      577
+      580
      ]
     ],
     "top_crafted": [
@@ -2563,6 +2563,12 @@
   }
  ],
  "ereignisse": [
+  {
+   "t": "2026-12-12T09:59:07Z",
+   "typ": "advancement",
+   "spieler": "Hagen13juhhuh",
+   "text": "nether - netherite armor"
+  },
   {
    "t": "2026-12-10T17:24:56Z",
    "typ": "tod",
@@ -4356,12 +4362,6 @@
    "typ": "tod",
    "spieler": "King313131",
    "text": "was slain by Bommel723"
-  },
-  {
-   "t": "2026-12-04T12:31:04Z",
-   "typ": "kill",
-   "spieler": "Bommel723",
-   "text": "hat King313131 erledigt (was slain by Bommel723)"
   }
  ],
  "server": {
@@ -4369,6 +4369,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 12.2,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-12 10:00 UTC"
+  "wann": "2026-12-12 10:30 UTC"
  }
 }
