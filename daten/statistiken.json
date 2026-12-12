@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-12 09:00 UTC",
+ "aktualisiert": "2026-12-12 09:30 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -530,26 +530,26 @@
   {
    "name": "King313131",
    "stats": {
-    "playtime_h": 64.3,
+    "playtime_h": 64.4,
     "deaths": 160,
-    "mob_kills": 10824,
-    "distance_km": 962.7,
-    "mined": 28184,
+    "mob_kills": 10829,
+    "distance_km": 971.4,
+    "mined": 28279,
     "crafted": 19904,
     "distanz": {
-     "fuss": 172.7,
-     "elytra": 769.6,
+     "fuss": 172.9,
+     "elytra": 778.1,
      "schwimmen": 13.1,
      "boot": 3.1,
      "minecart": 2.8,
      "pferd": 1.3
     },
-    "jumps": 78370,
-    "damage_taken": 146519,
-    "damage_dealt": 437466,
+    "jumps": 78485,
+    "damage_taken": 146642,
+    "damage_dealt": 438342,
     "fish_caught": 1,
     "enchanted": 0,
-    "drops": 1574,
+    "drops": 1577,
     "trades": 0,
     "totems": 0,
     "player_kills": 35,
@@ -587,11 +587,11 @@
      ],
      [
       "stone",
-      2511
+      2545
      ],
      [
       "deepslate",
-      2180
+      2215
      ],
      [
       "dirt",
@@ -850,23 +850,23 @@
   {
    "name": "Manumel12",
    "stats": {
-    "playtime_h": 39.3,
+    "playtime_h": 39.8,
     "deaths": 11,
-    "mob_kills": 18155,
-    "distance_km": 483.3,
-    "mined": 40162,
-    "crafted": 31167,
+    "mob_kills": 18200,
+    "distance_km": 487.8,
+    "mined": 40235,
+    "crafted": 31209,
     "distanz": {
-     "fuss": 126.6,
-     "elytra": 348.3,
+     "fuss": 128.0,
+     "elytra": 351.3,
      "schwimmen": 8.5
     },
-    "jumps": 23625,
-    "damage_taken": 70595,
-    "damage_dealt": 263884,
+    "jumps": 23953,
+    "damage_taken": 70846,
+    "damage_dealt": 267331,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 6881,
+    "drops": 6882,
     "trades": 0,
     "totems": 0,
     "player_kills": 17,
@@ -892,7 +892,7 @@
     "top_mined": [
      [
       "netherrack",
-      22638
+      22651
      ],
      [
       "gravel",
@@ -904,7 +904,7 @@
      ],
      [
       "stone",
-      2154
+      2155
      ],
      [
       "blue concrete",
@@ -922,7 +922,7 @@
      ],
      [
       "paper",
-      3030
+      3042
      ],
      [
       "blue concrete powder",
@@ -4367,8 +4367,8 @@
  "server": {
   "cpu": "Intel Core i5-8500T CPU @ 2.10GHz",
   "ram_gb": 6.8,
-  "welt_aktuell_gb": 12.0,
+  "welt_aktuell_gb": 12.2,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-12 09:00 UTC"
+  "wann": "2026-12-12 09:30 UTC"
  }
 }
