@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-12 12:00 UTC",
+ "aktualisiert": "2026-12-12 12:30 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -530,26 +530,26 @@
   {
    "name": "King313131",
    "stats": {
-    "playtime_h": 66.6,
+    "playtime_h": 67.1,
     "deaths": 160,
-    "mob_kills": 11482,
-    "distance_km": 1002.9,
-    "mined": 31256,
-    "crafted": 20392,
+    "mob_kills": 11529,
+    "distance_km": 1006.8,
+    "mined": 32951,
+    "crafted": 20464,
     "distanz": {
-     "fuss": 179.1,
-     "elytra": 803.4,
+     "fuss": 180.5,
+     "elytra": 805.9,
      "schwimmen": 13.2,
      "boot": 3.1,
      "minecart": 2.8,
      "pferd": 1.3
     },
-    "jumps": 80052,
-    "damage_taken": 150235,
-    "damage_dealt": 468180,
+    "jumps": 80899,
+    "damage_taken": 152377,
+    "damage_dealt": 475653,
     "fish_caught": 1,
     "enchanted": 0,
-    "drops": 1602,
+    "drops": 1617,
     "trades": 0,
     "totems": 0,
     "player_kills": 35,
@@ -583,7 +583,7 @@
     "top_mined": [
      [
       "netherrack",
-      17316
+      18698
      ],
      [
       "stone",
@@ -599,11 +599,11 @@
      ],
      [
       "blackstone",
-      597
+      677
      ],
      [
-      "pale oak log",
-      530
+      "basalt",
+      596
      ]
     ],
     "top_crafted": [
@@ -4367,8 +4367,8 @@
  "server": {
   "cpu": "Intel Core i5-8500T CPU @ 2.10GHz",
   "ram_gb": 6.8,
-  "welt_aktuell_gb": 12.4,
+  "welt_aktuell_gb": 12.5,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-12 12:00 UTC"
+  "wann": "2026-12-12 12:30 UTC"
  }
 }
