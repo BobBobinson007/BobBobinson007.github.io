@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-12 16:00 UTC",
+ "aktualisiert": "2026-12-12 16:30 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -112,22 +112,22 @@
   {
    "name": "ZickZackBoss",
    "stats": {
-    "playtime_h": 343.7,
+    "playtime_h": 343.8,
     "deaths": 55,
     "mob_kills": 12365,
-    "distance_km": 2243.4,
-    "mined": 82989,
+    "distance_km": 2244.0,
+    "mined": 82990,
     "crafted": 51394,
     "distanz": {
      "fuss": 470.4,
-     "elytra": 1710.2,
+     "elytra": 1710.8,
      "schwimmen": 60.3,
      "boot": 0.4,
      "minecart": 2.1,
      "pferd": 0.0
     },
-    "jumps": 177012,
-    "damage_taken": 170121,
+    "jumps": 177023,
+    "damage_taken": 170141,
     "damage_dealt": 756069,
     "fish_caught": 0,
     "enchanted": 0,
@@ -169,7 +169,7 @@
      ],
      [
       "dirt",
-      9400
+      9401
      ],
      [
       "grass block",
@@ -219,26 +219,26 @@
   {
    "name": "TheRealDmseife",
    "stats": {
-    "playtime_h": 126.7,
+    "playtime_h": 127.2,
     "deaths": 55,
-    "mob_kills": 20153,
-    "distance_km": 1432.3,
-    "mined": 54448,
+    "mob_kills": 20628,
+    "distance_km": 1436.6,
+    "mined": 54450,
     "crafted": 137186,
     "distanz": {
-     "fuss": 329.5,
-     "elytra": 1091.5,
+     "fuss": 330.7,
+     "elytra": 1094.7,
      "schwimmen": 8.1,
      "boot": 2.0,
      "minecart": 1.2,
      "pferd": 0.0
     },
-    "jumps": 81270,
-    "damage_taken": 161018,
-    "damage_dealt": 625805,
+    "jumps": 81422,
+    "damage_taken": 162370,
+    "damage_dealt": 638406,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 3566,
+    "drops": 3570,
     "trades": 0,
     "totems": 0,
     "player_kills": 55,
@@ -276,7 +276,7 @@
      ],
      [
       "dirt",
-      1610
+      1611
      ],
      [
       "gravel",
@@ -530,26 +530,26 @@
   {
    "name": "King313131",
    "stats": {
-    "playtime_h": 70.5,
+    "playtime_h": 70.7,
     "deaths": 163,
-    "mob_kills": 12238,
-    "distance_km": 1049.4,
-    "mined": 33939,
+    "mob_kills": 12287,
+    "distance_km": 1052.0,
+    "mined": 33940,
     "crafted": 21011,
     "distanz": {
-     "fuss": 189.4,
-     "elytra": 839.5,
+     "fuss": 190.1,
+     "elytra": 841.4,
      "schwimmen": 13.3,
      "boot": 3.1,
      "minecart": 2.8,
      "pferd": 1.3
     },
-    "jumps": 84578,
-    "damage_taken": 160582,
-    "damage_dealt": 490693,
+    "jumps": 84818,
+    "damage_taken": 161204,
+    "damage_dealt": 492850,
     "fish_caught": 1,
     "enchanted": 0,
-    "drops": 1684,
+    "drops": 1692,
     "trades": 0,
     "totems": 0,
     "player_kills": 43,
@@ -850,24 +850,24 @@
   {
    "name": "Manumel12",
    "stats": {
-    "playtime_h": 40.9,
+    "playtime_h": 41.1,
     "deaths": 12,
-    "mob_kills": 18375,
-    "distance_km": 497.2,
-    "mined": 40437,
-    "crafted": 31379,
+    "mob_kills": 18499,
+    "distance_km": 499.2,
+    "mined": 40754,
+    "crafted": 31413,
     "distanz": {
-     "fuss": 131.7,
-     "elytra": 356.8,
+     "fuss": 132.7,
+     "elytra": 357.8,
      "schwimmen": 8.6,
      "boot": 0.1
     },
-    "jumps": 24615,
-    "damage_taken": 74243,
-    "damage_dealt": 274952,
+    "jumps": 24735,
+    "damage_taken": 74488,
+    "damage_dealt": 276362,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 6918,
+    "drops": 6923,
     "trades": 0,
     "totems": 0,
     "player_kills": 17,
@@ -893,7 +893,7 @@
     "top_mined": [
      [
       "netherrack",
-      22767
+      22824
      ],
      [
       "gravel",
@@ -901,7 +901,7 @@
      ],
      [
       "sand",
-      2616
+      2865
      ],
      [
       "stone",
@@ -1155,26 +1155,26 @@
   {
    "name": "Devolos2358",
    "stats": {
-    "playtime_h": 31.1,
+    "playtime_h": 31.2,
     "deaths": 7,
-    "mob_kills": 5635,
-    "distance_km": 552.7,
-    "mined": 35788,
+    "mob_kills": 5650,
+    "distance_km": 553.8,
+    "mined": 35793,
     "crafted": 17113,
     "distanz": {
-     "fuss": 86.6,
-     "elytra": 463.1,
+     "fuss": 86.8,
+     "elytra": 463.9,
      "schwimmen": 2.9,
      "boot": 0.0,
      "minecart": 0.1,
      "pferd": 0.0
     },
-    "jumps": 30941,
-    "damage_taken": 90657,
-    "damage_dealt": 193382,
+    "jumps": 30978,
+    "damage_taken": 90779,
+    "damage_dealt": 193579,
     "fish_caught": 3,
     "enchanted": 0,
-    "drops": 1761,
+    "drops": 1762,
     "trades": 0,
     "totems": 0,
     "player_kills": 39,
@@ -2564,6 +2564,12 @@
   }
  ],
  "ereignisse": [
+  {
+   "t": "2026-12-12T15:59:35Z",
+   "typ": "advancement",
+   "spieler": "TheRealDmseife",
+   "text": "adventure - spear many mobs"
+  },
   {
    "t": "2026-12-12T15:52:40Z",
    "typ": "tod",
@@ -4357,12 +4363,6 @@
    "typ": "tod",
    "spieler": "Bommel723",
    "text": "was slain by King313131"
-  },
-  {
-   "t": "2026-12-04T12:41:15Z",
-   "typ": "kill",
-   "spieler": "King313131",
-   "text": "hat Bommel723 erledigt (was slain by King313131)"
   }
  ],
  "server": {
@@ -4370,6 +4370,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 12.5,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-12 16:00 UTC"
+  "wann": "2026-12-12 16:30 UTC"
  }
 }
