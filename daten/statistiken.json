@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-12 09:30 UTC",
+ "aktualisiert": "2026-12-12 10:00 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -530,26 +530,26 @@
   {
    "name": "King313131",
    "stats": {
-    "playtime_h": 64.4,
+    "playtime_h": 64.8,
     "deaths": 160,
-    "mob_kills": 10829,
-    "distance_km": 971.4,
-    "mined": 28279,
-    "crafted": 19904,
+    "mob_kills": 10834,
+    "distance_km": 976.2,
+    "mined": 28375,
+    "crafted": 19908,
     "distanz": {
-     "fuss": 172.9,
-     "elytra": 778.1,
-     "schwimmen": 13.1,
+     "fuss": 173.7,
+     "elytra": 782.1,
+     "schwimmen": 13.2,
      "boot": 3.1,
      "minecart": 2.8,
      "pferd": 1.3
     },
-    "jumps": 78485,
-    "damage_taken": 146642,
-    "damage_dealt": 438342,
+    "jumps": 78761,
+    "damage_taken": 147061,
+    "damage_dealt": 439018,
     "fish_caught": 1,
     "enchanted": 0,
-    "drops": 1577,
+    "drops": 1581,
     "trades": 0,
     "totems": 0,
     "player_kills": 35,
@@ -587,11 +587,11 @@
      ],
      [
       "stone",
-      2545
+      2588
      ],
      [
       "deepslate",
-      2215
+      2246
      ],
      [
       "dirt",
@@ -850,23 +850,23 @@
   {
    "name": "Manumel12",
    "stats": {
-    "playtime_h": 39.8,
+    "playtime_h": 40.1,
     "deaths": 11,
-    "mob_kills": 18200,
-    "distance_km": 487.8,
-    "mined": 40235,
-    "crafted": 31209,
+    "mob_kills": 18208,
+    "distance_km": 489.7,
+    "mined": 40277,
+    "crafted": 31319,
     "distanz": {
-     "fuss": 128.0,
-     "elytra": 351.3,
+     "fuss": 129.1,
+     "elytra": 352.0,
      "schwimmen": 8.5
     },
-    "jumps": 23953,
-    "damage_taken": 70846,
-    "damage_dealt": 267331,
+    "jumps": 24126,
+    "damage_taken": 71070,
+    "damage_dealt": 269328,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 6882,
+    "drops": 6897,
     "trades": 0,
     "totems": 0,
     "player_kills": 17,
@@ -904,7 +904,7 @@
      ],
      [
       "stone",
-      2155
+      2165
      ],
      [
       "blue concrete",
@@ -946,21 +946,21 @@
   {
    "name": "Hagen13juhhuh",
    "stats": {
-    "playtime_h": 36.1,
+    "playtime_h": 36.2,
     "deaths": 119,
     "mob_kills": 1563,
-    "distance_km": 379.7,
+    "distance_km": 382.0,
     "mined": 13820,
-    "crafted": 23233,
+    "crafted": 23235,
     "distanz": {
-     "fuss": 107.6,
-     "elytra": 270.9,
-     "schwimmen": 0.0,
+     "fuss": 107.7,
+     "elytra": 273.1,
+     "schwimmen": 0.1,
      "boot": 0.7,
      "minecart": 0.5
     },
-    "jumps": 15372,
-    "damage_taken": 56194,
+    "jumps": 15388,
+    "damage_taken": 56231,
     "damage_dealt": 50227,
     "fish_caught": 0,
     "enchanted": 0,
@@ -4369,6 +4369,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 12.2,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-12 09:30 UTC"
+  "wann": "2026-12-12 10:00 UTC"
  }
 }
