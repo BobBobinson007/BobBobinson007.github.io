@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-12 20:00 UTC",
+ "aktualisiert": "2026-12-12 20:30 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -1155,26 +1155,26 @@
   {
    "name": "Devolos2358",
    "stats": {
-    "playtime_h": 31.3,
+    "playtime_h": 31.6,
     "deaths": 7,
-    "mob_kills": 5650,
-    "distance_km": 554.4,
-    "mined": 35793,
-    "crafted": 17113,
+    "mob_kills": 5702,
+    "distance_km": 559.8,
+    "mined": 35928,
+    "crafted": 17688,
     "distanz": {
-     "fuss": 86.8,
-     "elytra": 464.5,
-     "schwimmen": 2.9,
+     "fuss": 87.6,
+     "elytra": 469.0,
+     "schwimmen": 3.1,
      "boot": 0.0,
      "minecart": 0.1,
      "pferd": 0.0
     },
-    "jumps": 31001,
-    "damage_taken": 90855,
-    "damage_dealt": 193579,
+    "jumps": 31176,
+    "damage_taken": 91689,
+    "damage_dealt": 194429,
     "fish_caught": 3,
     "enchanted": 0,
-    "drops": 1762,
+    "drops": 1777,
     "trades": 0,
     "totems": 0,
     "player_kills": 39,
@@ -1196,7 +1196,7 @@
      ],
      [
       "stone",
-      1425
+      1492
      ],
      [
       "blackstone",
@@ -1208,13 +1208,13 @@
      ],
      [
       "dirt",
-      464
+      482
      ]
     ],
     "top_crafted": [
      [
       "paper",
-      8188
+      8698
      ],
      [
       "gold nugget",
@@ -1222,7 +1222,7 @@
      ],
      [
       "emerald",
-      984
+      1004
      ],
      [
       "gold ingot",
@@ -2564,6 +2564,12 @@
   }
  ],
  "ereignisse": [
+  {
+   "t": "2026-12-12T19:58:21Z",
+   "typ": "advancement",
+   "spieler": "Devolos2358",
+   "text": "adventure - spear many mobs"
+  },
   {
    "t": "2026-12-12T15:59:35Z",
    "typ": "advancement",
@@ -4357,12 +4363,6 @@
    "typ": "tod",
    "spieler": "Bommel723",
    "text": "burned to death"
-  },
-  {
-   "t": "2026-12-04T12:41:15Z",
-   "typ": "tod",
-   "spieler": "Bommel723",
-   "text": "was slain by King313131"
   }
  ],
  "server": {
@@ -4370,6 +4370,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 12.5,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-12 20:00 UTC"
+  "wann": "2026-12-12 20:30 UTC"
  }
 }
