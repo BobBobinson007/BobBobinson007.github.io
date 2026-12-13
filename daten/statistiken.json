@@ -1,33 +1,33 @@
 {
- "aktualisiert": "2026-12-13 18:00 UTC",
+ "aktualisiert": "2026-12-13 18:30 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
    "name": "BobBobinson007",
    "stats": {
-    "playtime_h": 402.3,
+    "playtime_h": 402.5,
     "deaths": 185,
-    "mob_kills": 63391,
-    "distance_km": 3311.0,
-    "mined": 200435,
+    "mob_kills": 63418,
+    "distance_km": 3313.4,
+    "mined": 200478,
     "crafted": 173240,
     "distanz": {
-     "fuss": 854.1,
-     "elytra": 2409.6,
-     "schwimmen": 33.2,
+     "fuss": 854.6,
+     "elytra": 2411.5,
+     "schwimmen": 33.3,
      "boot": 11.8,
      "minecart": 1.8,
      "pferd": 0.5
     },
-    "jumps": 250991,
-    "damage_taken": 406046,
-    "damage_dealt": 1299345,
+    "jumps": 251322,
+    "damage_taken": 406998,
+    "damage_dealt": 1304597,
     "fish_caught": 129,
     "enchanted": 0,
     "drops": 9623,
     "trades": 0,
     "totems": 0,
-    "player_kills": 56,
+    "player_kills": 57,
     "killed_by_player": 85,
     "top_killed_by": [
      [
@@ -58,7 +58,7 @@
     "top_mined": [
      [
       "stone",
-      46867
+      46902
      ],
      [
       "netherrack",
@@ -1525,34 +1525,34 @@
   {
    "name": "BooklyTooCozy",
    "stats": {
-    "playtime_h": 15.6,
-    "deaths": 31,
+    "playtime_h": 15.9,
+    "deaths": 32,
     "mob_kills": 246,
-    "distance_km": 65.0,
-    "mined": 2559,
-    "crafted": 6027,
+    "distance_km": 67.2,
+    "mined": 2737,
+    "crafted": 6721,
     "distanz": {
-     "fuss": 34.2,
-     "elytra": 23.6,
+     "fuss": 34.9,
+     "elytra": 25.1,
      "schwimmen": 4.1,
      "boot": 2.9,
      "minecart": 0.2,
      "pferd": 0.0
     },
-    "jumps": 21823,
-    "damage_taken": 29938,
-    "damage_dealt": 44080,
+    "jumps": 22397,
+    "damage_taken": 30425,
+    "damage_dealt": 44150,
     "fish_caught": 10,
     "enchanted": 0,
-    "drops": 377,
+    "drops": 384,
     "trades": 0,
     "totems": 0,
     "player_kills": 0,
-    "killed_by_player": 5,
+    "killed_by_player": 6,
     "top_killed_by": [
      [
       "Spieler",
-      5
+      6
      ],
      [
       "enderman",
@@ -1578,7 +1578,7 @@
     "top_mined": [
      [
       "stone",
-      353
+      431
      ],
      [
       "oak log",
@@ -1589,15 +1589,15 @@
       245
      ],
      [
+      "grass block",
+      139
+     ],
+     [
       "dark oak log",
       138
      ],
      [
-      "grass block",
-      126
-     ],
-     [
-      "wheat",
+      "dirt",
       122
      ]
     ],
@@ -1608,7 +1608,11 @@
      ],
      [
       "oak planks",
-      1216
+      1264
+     ],
+     [
+      "dark oak planks",
+      512
      ],
      [
       "wheat",
@@ -1620,11 +1624,7 @@
      ],
      [
       "stick",
-      253
-     ],
-     [
-      "bread",
-      187
+      257
      ]
     ]
    }
@@ -2564,6 +2564,12 @@
   }
  ],
  "ereignisse": [
+  {
+   "t": "2026-12-13T18:07:56Z",
+   "typ": "tod",
+   "spieler": "BooklyTooCozy",
+   "text": "was slain by [SC] BobBobinson007"
+  },
   {
    "t": "2026-12-13T17:49:28Z",
    "typ": "tod",
@@ -4357,12 +4363,6 @@
    "typ": "tod",
    "spieler": "King313131",
    "text": "was slain by Wemmbuuufaker using [Calamity]"
-  },
-  {
-   "t": "2026-12-04T14:15:19Z",
-   "typ": "kill",
-   "spieler": "Wemmbuuufaker",
-   "text": "hat King313131 erledigt (was slain by Wemmbuuufaker using [Calamity])"
   }
  ],
  "server": {
@@ -4370,6 +4370,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 13.3,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-13 18:00 UTC"
+  "wann": "2026-12-13 18:30 UTC"
  }
 }
