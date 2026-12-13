@@ -1,30 +1,30 @@
 {
- "aktualisiert": "2026-12-13 19:30 UTC",
+ "aktualisiert": "2026-12-13 20:00 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
    "name": "BobBobinson007",
    "stats": {
-    "playtime_h": 402.7,
+    "playtime_h": 403.2,
     "deaths": 185,
-    "mob_kills": 63483,
-    "distance_km": 3314.9,
-    "mined": 200479,
+    "mob_kills": 63485,
+    "distance_km": 3320.9,
+    "mined": 200485,
     "crafted": 173240,
     "distanz": {
-     "fuss": 855.3,
-     "elytra": 2412.2,
+     "fuss": 856.2,
+     "elytra": 2417.3,
      "schwimmen": 33.3,
      "boot": 11.8,
      "minecart": 1.8,
      "pferd": 0.5
     },
-    "jumps": 251540,
-    "damage_taken": 407132,
-    "damage_dealt": 1306666,
+    "jumps": 252044,
+    "damage_taken": 407244,
+    "damage_dealt": 1307016,
     "fish_caught": 129,
     "enchanted": 0,
-    "drops": 9699,
+    "drops": 9707,
     "trades": 0,
     "totems": 0,
     "player_kills": 57,
@@ -1437,23 +1437,23 @@
   {
    "name": "Bommel723",
    "stats": {
-    "playtime_h": 21.0,
+    "playtime_h": 21.1,
     "deaths": 52,
     "mob_kills": 2622,
-    "distance_km": 339.4,
-    "mined": 5023,
+    "distance_km": 340.6,
+    "mined": 5032,
     "crafted": 5251,
     "distanz": {
-     "fuss": 61.8,
-     "elytra": 272.2,
+     "fuss": 62.2,
+     "elytra": 273.0,
      "schwimmen": 5.4
     },
-    "jumps": 13222,
-    "damage_taken": 47936,
+    "jumps": 13269,
+    "damage_taken": 48004,
     "damage_dealt": 70664,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 2052,
+    "drops": 2053,
     "trades": 0,
     "totems": 0,
     "player_kills": 24,
@@ -4370,6 +4370,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 13.3,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-13 19:30 UTC"
+  "wann": "2026-12-13 20:00 UTC"
  }
 }
