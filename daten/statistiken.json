@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-13 17:00 UTC",
+ "aktualisiert": "2026-12-13 17:30 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -530,34 +530,34 @@
   {
    "name": "King313131",
    "stats": {
-    "playtime_h": 73.1,
-    "deaths": 163,
-    "mob_kills": 12440,
-    "distance_km": 1124.1,
-    "mined": 38038,
-    "crafted": 21670,
+    "playtime_h": 73.6,
+    "deaths": 164,
+    "mob_kills": 12705,
+    "distance_km": 1128.6,
+    "mined": 38060,
+    "crafted": 21884,
     "distanz": {
-     "fuss": 196.1,
-     "elytra": 907.3,
+     "fuss": 197.6,
+     "elytra": 910.3,
      "schwimmen": 13.5,
      "boot": 3.1,
      "minecart": 2.8,
      "pferd": 1.3
     },
-    "jumps": 86674,
-    "damage_taken": 169167,
-    "damage_dealt": 521900,
+    "jumps": 87312,
+    "damage_taken": 170408,
+    "damage_dealt": 527053,
     "fish_caught": 1,
     "enchanted": 0,
-    "drops": 1739,
+    "drops": 1754,
     "trades": 0,
     "totems": 0,
-    "player_kills": 43,
-    "killed_by_player": 108,
+    "player_kills": 54,
+    "killed_by_player": 109,
     "top_killed_by": [
      [
       "Spieler",
-      108
+      109
      ],
      [
       "bogged",
@@ -852,22 +852,22 @@
    "stats": {
     "playtime_h": 43.4,
     "deaths": 12,
-    "mob_kills": 18999,
-    "distance_km": 538.1,
-    "mined": 44658,
-    "crafted": 32050,
+    "mob_kills": 19292,
+    "distance_km": 539.4,
+    "mined": 44659,
+    "crafted": 32051,
     "distanz": {
-     "fuss": 141.1,
-     "elytra": 388.3,
+     "fuss": 141.2,
+     "elytra": 389.4,
      "schwimmen": 8.7,
      "boot": 0.1
     },
-    "jumps": 26742,
-    "damage_taken": 79296,
-    "damage_dealt": 302216,
+    "jumps": 26759,
+    "damage_taken": 79354,
+    "damage_dealt": 303126,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 7047,
+    "drops": 7048,
     "trades": 0,
     "totems": 0,
     "player_kills": 17,
@@ -1437,31 +1437,31 @@
   {
    "name": "Bommel723",
    "stats": {
-    "playtime_h": 19.8,
-    "deaths": 37,
-    "mob_kills": 2431,
-    "distance_km": 314.1,
-    "mined": 4967,
+    "playtime_h": 20.2,
+    "deaths": 50,
+    "mob_kills": 2505,
+    "distance_km": 320.6,
+    "mined": 4994,
     "crafted": 5251,
     "distanz": {
-     "fuss": 57.7,
-     "elytra": 251.2,
+     "fuss": 59.4,
+     "elytra": 256.0,
      "schwimmen": 5.2
     },
-    "jumps": 12257,
-    "damage_taken": 38777,
-    "damage_dealt": 66471,
+    "jumps": 12652,
+    "damage_taken": 44661,
+    "damage_dealt": 67711,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 1991,
+    "drops": 2028,
     "trades": 0,
     "totems": 0,
-    "player_kills": 19,
-    "killed_by_player": 34,
+    "player_kills": 20,
+    "killed_by_player": 46,
     "top_killed_by": [
      [
       "Spieler",
-      34
+      46
      ],
      [
       "zombie",
@@ -1475,7 +1475,7 @@
      ],
      [
       "gray concrete",
-      1008
+      1023
      ],
      [
       "netherrack",
@@ -1525,26 +1525,26 @@
   {
    "name": "BooklyTooCozy",
    "stats": {
-    "playtime_h": 15.0,
+    "playtime_h": 15.1,
     "deaths": 24,
     "mob_kills": 246,
-    "distance_km": 59.3,
-    "mined": 2445,
-    "crafted": 4656,
+    "distance_km": 59.4,
+    "mined": 2447,
+    "crafted": 5097,
     "distanz": {
-     "fuss": 33.0,
+     "fuss": 33.2,
      "elytra": 19.1,
      "schwimmen": 4.0,
      "boot": 2.9,
      "minecart": 0.2,
      "pferd": 0.0
     },
-    "jumps": 20946,
+    "jumps": 21005,
     "damage_taken": 26718,
     "damage_dealt": 43429,
     "fish_caught": 10,
     "enchanted": 0,
-    "drops": 373,
+    "drops": 375,
     "trades": 0,
     "totems": 0,
     "player_kills": 0,
@@ -1604,7 +1604,7 @@
     "top_crafted": [
      [
       "paper",
-      1615
+      2055
      ],
      [
       "oak planks",
@@ -2564,6 +2564,108 @@
   }
  ],
  "ereignisse": [
+  {
+   "t": "2026-12-13T17:22:50Z",
+   "typ": "tod",
+   "spieler": "Bommel723",
+   "text": "was smashed by King313131"
+  },
+  {
+   "t": "2026-12-13T17:22:50Z",
+   "typ": "kill",
+   "spieler": "King313131",
+   "text": "hat Bommel723 erledigt (was smashed by King313131)"
+  },
+  {
+   "t": "2026-12-13T17:21:20Z",
+   "typ": "tod",
+   "spieler": "Bommel723",
+   "text": "was smashed by King313131"
+  },
+  {
+   "t": "2026-12-13T17:21:20Z",
+   "typ": "kill",
+   "spieler": "King313131",
+   "text": "hat Bommel723 erledigt (was smashed by King313131)"
+  },
+  {
+   "t": "2026-12-13T17:20:34Z",
+   "typ": "tod",
+   "spieler": "King313131",
+   "text": "was smashed by Bommel723"
+  },
+  {
+   "t": "2026-12-13T17:20:34Z",
+   "typ": "kill",
+   "spieler": "Bommel723",
+   "text": "hat King313131 erledigt (was smashed by Bommel723)"
+  },
+  {
+   "t": "2026-12-13T17:20:34Z",
+   "typ": "advancement",
+   "spieler": "Bommel723",
+   "text": "adventure - overoverkill"
+  },
+  {
+   "t": "2026-12-13T17:19:17Z",
+   "typ": "tod",
+   "spieler": "Bommel723",
+   "text": "was burned to a crisp while fighting King313131"
+  },
+  {
+   "t": "2026-12-13T17:17:23Z",
+   "typ": "tod",
+   "spieler": "Bommel723",
+   "text": "was smashed by King313131"
+  },
+  {
+   "t": "2026-12-13T17:17:23Z",
+   "typ": "kill",
+   "spieler": "King313131",
+   "text": "hat Bommel723 erledigt (was smashed by King313131)"
+  },
+  {
+   "t": "2026-12-13T17:16:44Z",
+   "typ": "tod",
+   "spieler": "Bommel723",
+   "text": "was smashed by King313131"
+  },
+  {
+   "t": "2026-12-13T17:16:44Z",
+   "typ": "kill",
+   "spieler": "King313131",
+   "text": "hat Bommel723 erledigt (was smashed by King313131)"
+  },
+  {
+   "t": "2026-12-13T17:15:08Z",
+   "typ": "tod",
+   "spieler": "Bommel723",
+   "text": "was smashed by King313131"
+  },
+  {
+   "t": "2026-12-13T17:15:08Z",
+   "typ": "kill",
+   "spieler": "King313131",
+   "text": "hat Bommel723 erledigt (was smashed by King313131)"
+  },
+  {
+   "t": "2026-12-13T17:14:49Z",
+   "typ": "tod",
+   "spieler": "Bommel723",
+   "text": "was slain by King313131"
+  },
+  {
+   "t": "2026-12-13T17:14:49Z",
+   "typ": "kill",
+   "spieler": "King313131",
+   "text": "hat Bommel723 erledigt (was slain by King313131)"
+  },
+  {
+   "t": "2026-12-13T17:14:11Z",
+   "typ": "tod",
+   "spieler": "Bommel723",
+   "text": "fell from a high place"
+  },
   {
    "t": "2026-12-13T11:38:16Z",
    "typ": "tod",
@@ -4261,108 +4363,6 @@
    "typ": "kill",
    "spieler": "Devolos2358",
    "text": "hat Bommel723 erledigt (was smashed by Devolos2358 with [Gambling])"
-  },
-  {
-   "t": "2026-12-04T13:00:18Z",
-   "typ": "tod",
-   "spieler": "Bommel723",
-   "text": "was doomed to fall"
-  },
-  {
-   "t": "2026-12-04T12:57:25Z",
-   "typ": "tod",
-   "spieler": "Bommel723",
-   "text": "was smashed by Devolos2358 with [Gambling]"
-  },
-  {
-   "t": "2026-12-04T12:57:25Z",
-   "typ": "kill",
-   "spieler": "Devolos2358",
-   "text": "hat Bommel723 erledigt (was smashed by Devolos2358 with [Gambling])"
-  },
-  {
-   "t": "2026-12-04T12:54:07Z",
-   "typ": "tod",
-   "spieler": "Bommel723",
-   "text": "was slain by King313131"
-  },
-  {
-   "t": "2026-12-04T12:54:07Z",
-   "typ": "kill",
-   "spieler": "King313131",
-   "text": "hat Bommel723 erledigt (was slain by King313131)"
-  },
-  {
-   "t": "2026-12-04T12:52:41Z",
-   "typ": "tod",
-   "spieler": "King313131",
-   "text": "was smashed by Devolos2358 with [Gambling]"
-  },
-  {
-   "t": "2026-12-04T12:52:41Z",
-   "typ": "kill",
-   "spieler": "Devolos2358",
-   "text": "hat King313131 erledigt (was smashed by Devolos2358 with [Gambling])"
-  },
-  {
-   "t": "2026-12-04T12:50:23Z",
-   "typ": "tod",
-   "spieler": "King313131",
-   "text": "was smashed by Devolos2358 with [Gambling]"
-  },
-  {
-   "t": "2026-12-04T12:50:23Z",
-   "typ": "kill",
-   "spieler": "Devolos2358",
-   "text": "hat King313131 erledigt (was smashed by Devolos2358 with [Gambling])"
-  },
-  {
-   "t": "2026-12-04T12:47:48Z",
-   "typ": "tod",
-   "spieler": "King313131",
-   "text": "was slain by Devolos2358 using [Gambling]"
-  },
-  {
-   "t": "2026-12-04T12:47:48Z",
-   "typ": "kill",
-   "spieler": "Devolos2358",
-   "text": "hat King313131 erledigt (was slain by Devolos2358 using [Gambling])"
-  },
-  {
-   "t": "2026-12-04T12:45:15Z",
-   "typ": "tod",
-   "spieler": "King313131",
-   "text": "was slain by Bommel723"
-  },
-  {
-   "t": "2026-12-04T12:45:15Z",
-   "typ": "kill",
-   "spieler": "Bommel723",
-   "text": "hat King313131 erledigt (was slain by Bommel723)"
-  },
-  {
-   "t": "2026-12-04T12:44:13Z",
-   "typ": "tod",
-   "spieler": "King313131",
-   "text": "was slain by Bommel723"
-  },
-  {
-   "t": "2026-12-04T12:44:13Z",
-   "typ": "kill",
-   "spieler": "Bommel723",
-   "text": "hat King313131 erledigt (was slain by Bommel723)"
-  },
-  {
-   "t": "2026-12-04T12:43:58Z",
-   "typ": "tod",
-   "spieler": "King313131",
-   "text": "was slain by Bommel723"
-  },
-  {
-   "t": "2026-12-04T12:43:58Z",
-   "typ": "kill",
-   "spieler": "Bommel723",
-   "text": "hat King313131 erledigt (was slain by Bommel723)"
   }
  ],
  "server": {
@@ -4370,6 +4370,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 13.3,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-13 17:00 UTC"
+  "wann": "2026-12-13 17:30 UTC"
  }
 }
