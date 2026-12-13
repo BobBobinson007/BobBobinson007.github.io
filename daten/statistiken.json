@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-13 11:30 UTC",
+ "aktualisiert": "2026-12-13 12:00 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -427,18 +427,18 @@
     "playtime_h": 99.0,
     "deaths": 161,
     "mob_kills": 377,
-    "distance_km": 272.7,
+    "distance_km": 272.8,
     "mined": 19684,
     "crafted": 58702,
     "distanz": {
-     "fuss": 116.9,
+     "fuss": 117.0,
      "elytra": 137.1,
      "schwimmen": 11.6,
      "boot": 2.0,
      "minecart": 5.1
     },
-    "jumps": 20252,
-    "damage_taken": 78251,
+    "jumps": 20266,
+    "damage_taken": 78321,
     "damage_dealt": 91507,
     "fish_caught": 7,
     "enchanted": 0,
@@ -850,21 +850,21 @@
   {
    "name": "Manumel12",
    "stats": {
-    "playtime_h": 42.2,
+    "playtime_h": 42.5,
     "deaths": 12,
-    "mob_kills": 18923,
-    "distance_km": 509.8,
-    "mined": 40957,
-    "crafted": 32011,
+    "mob_kills": 18936,
+    "distance_km": 512.4,
+    "mined": 41001,
+    "crafted": 32029,
     "distanz": {
-     "fuss": 137.9,
-     "elytra": 363.1,
+     "fuss": 138.5,
+     "elytra": 365.2,
      "schwimmen": 8.6,
      "boot": 0.1
     },
-    "jumps": 25999,
-    "damage_taken": 76072,
-    "damage_dealt": 292819,
+    "jumps": 26111,
+    "damage_taken": 76942,
+    "damage_dealt": 294115,
     "fish_caught": 0,
     "enchanted": 0,
     "drops": 6993,
@@ -1155,29 +1155,29 @@
   {
    "name": "Devolos2358",
    "stats": {
-    "playtime_h": 31.9,
+    "playtime_h": 32.2,
     "deaths": 7,
-    "mob_kills": 5750,
-    "distance_km": 564.1,
-    "mined": 36001,
+    "mob_kills": 5814,
+    "distance_km": 568.6,
+    "mined": 36013,
     "crafted": 19798,
     "distanz": {
-     "fuss": 89.0,
-     "elytra": 472.0,
-     "schwimmen": 3.1,
+     "fuss": 89.5,
+     "elytra": 475.9,
+     "schwimmen": 3.2,
      "boot": 0.0,
      "minecart": 0.1,
      "pferd": 0.0
     },
-    "jumps": 31435,
-    "damage_taken": 92666,
-    "damage_dealt": 196906,
+    "jumps": 31646,
+    "damage_taken": 93650,
+    "damage_dealt": 203106,
     "fish_caught": 3,
     "enchanted": 0,
-    "drops": 1810,
+    "drops": 1824,
     "trades": 0,
     "totems": 0,
-    "player_kills": 39,
+    "player_kills": 40,
     "killed_by_player": 6,
     "top_killed_by": [
      [
@@ -1437,31 +1437,31 @@
   {
    "name": "Bommel723",
    "stats": {
-    "playtime_h": 18.5,
-    "deaths": 36,
-    "mob_kills": 2383,
-    "distance_km": 299.7,
-    "mined": 4126,
-    "crafted": 4598,
+    "playtime_h": 19.0,
+    "deaths": 37,
+    "mob_kills": 2420,
+    "distance_km": 304.9,
+    "mined": 4354,
+    "crafted": 4886,
     "distanz": {
-     "fuss": 53.0,
-     "elytra": 241.7,
-     "schwimmen": 4.9
+     "fuss": 54.6,
+     "elytra": 245.1,
+     "schwimmen": 5.2
     },
-    "jumps": 11734,
-    "damage_taken": 37055,
-    "damage_dealt": 63679,
+    "jumps": 11932,
+    "damage_taken": 38428,
+    "damage_dealt": 64168,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 1979,
+    "drops": 1984,
     "trades": 0,
     "totems": 0,
     "player_kills": 19,
-    "killed_by_player": 33,
+    "killed_by_player": 34,
     "top_killed_by": [
      [
       "Spieler",
-      33
+      34
      ],
      [
       "zombie",
@@ -1471,7 +1471,7 @@
     "top_mined": [
      [
       "gray concrete",
-      857
+      955
      ],
      [
       "netherrack",
@@ -1504,16 +1504,16 @@
       642
      ],
      [
+      "oak planks",
+      640
+     ],
+     [
       "spruce planks",
       512
      ],
      [
       "spruce slab",
       510
-     ],
-     [
-      "oak planks",
-      384
      ],
      [
       "glass",
@@ -2564,6 +2564,36 @@
   }
  ],
  "ereignisse": [
+  {
+   "t": "2026-12-13T11:38:16Z",
+   "typ": "tod",
+   "spieler": "Bommel723",
+   "text": "was slain by Devolos2358"
+  },
+  {
+   "t": "2026-12-13T11:38:16Z",
+   "typ": "kill",
+   "spieler": "Devolos2358",
+   "text": "hat Bommel723 erledigt (was slain by Devolos2358)"
+  },
+  {
+   "t": "2026-12-13T11:25:53Z",
+   "typ": "advancement",
+   "spieler": "Devolos2358",
+   "text": "nether - summon wither"
+  },
+  {
+   "t": "2026-12-13T11:25:53Z",
+   "typ": "advancement",
+   "spieler": "Manumel12",
+   "text": "nether - summon wither"
+  },
+  {
+   "t": "2026-12-13T11:25:53Z",
+   "typ": "advancement",
+   "spieler": "Bommel723",
+   "text": "nether - summon wither"
+  },
   {
    "t": "2026-12-13T11:20:05Z",
    "typ": "advancement",
@@ -4333,36 +4363,6 @@
    "typ": "kill",
    "spieler": "Bommel723",
    "text": "hat King313131 erledigt (was slain by Bommel723)"
-  },
-  {
-   "t": "2026-12-04T12:43:19Z",
-   "typ": "tod",
-   "spieler": "Bommel723",
-   "text": "was slain by Devolos2358"
-  },
-  {
-   "t": "2026-12-04T12:43:19Z",
-   "typ": "kill",
-   "spieler": "Devolos2358",
-   "text": "hat Bommel723 erledigt (was slain by Devolos2358)"
-  },
-  {
-   "t": "2026-12-04T12:43:12Z",
-   "typ": "tod",
-   "spieler": "Bommel723",
-   "text": "was slain by Devolos2358 using [Gambling]"
-  },
-  {
-   "t": "2026-12-04T12:43:12Z",
-   "typ": "kill",
-   "spieler": "Devolos2358",
-   "text": "hat Bommel723 erledigt (was slain by Devolos2358 using [Gambling])"
-  },
-  {
-   "t": "2026-12-04T12:42:48Z",
-   "typ": "tod",
-   "spieler": "King313131",
-   "text": "was slain by Bommel723"
   }
  ],
  "server": {
@@ -4370,6 +4370,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 12.8,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-13 11:30 UTC"
+  "wann": "2026-12-13 12:00 UTC"
  }
 }
