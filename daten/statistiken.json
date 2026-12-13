@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-13 14:30 UTC",
+ "aktualisiert": "2026-12-13 15:00 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -530,26 +530,26 @@
   {
    "name": "King313131",
    "stats": {
-    "playtime_h": 71.9,
+    "playtime_h": 72.2,
     "deaths": 163,
-    "mob_kills": 12345,
-    "distance_km": 1083.7,
-    "mined": 36187,
+    "mob_kills": 12350,
+    "distance_km": 1094.7,
+    "mined": 36543,
     "crafted": 21670,
     "distanz": {
-     "fuss": 192.8,
-     "elytra": 870.4,
-     "schwimmen": 13.3,
+     "fuss": 193.4,
+     "elytra": 880.6,
+     "schwimmen": 13.5,
      "boot": 3.1,
      "minecart": 2.8,
      "pferd": 1.3
     },
-    "jumps": 85643,
-    "damage_taken": 164656,
-    "damage_dealt": 503428,
+    "jumps": 85951,
+    "damage_taken": 165059,
+    "damage_dealt": 504513,
     "fish_caught": 1,
     "enchanted": 0,
-    "drops": 1714,
+    "drops": 1724,
     "trades": 0,
     "totems": 0,
     "player_kills": 43,
@@ -587,11 +587,11 @@
      ],
      [
       "stone",
-      2971
+      3178
      ],
      [
       "deepslate",
-      2434
+      2479
      ],
      [
       "blackstone",
@@ -599,7 +599,7 @@
      ],
      [
       "dirt",
-      713
+      726
      ],
      [
       "basalt",
@@ -1158,18 +1158,18 @@
     "playtime_h": 32.2,
     "deaths": 7,
     "mob_kills": 5814,
-    "distance_km": 568.6,
+    "distance_km": 568.8,
     "mined": 36013,
     "crafted": 19798,
     "distanz": {
      "fuss": 89.5,
-     "elytra": 475.9,
+     "elytra": 476.1,
      "schwimmen": 3.2,
      "boot": 0.0,
      "minecart": 0.1,
      "pferd": 0.0
     },
-    "jumps": 31646,
+    "jumps": 31648,
     "damage_taken": 93650,
     "damage_dealt": 203106,
     "fish_caught": 3,
@@ -4368,8 +4368,8 @@
  "server": {
   "cpu": "Intel Core i5-8500T CPU @ 2.10GHz",
   "ram_gb": 6.8,
-  "welt_aktuell_gb": 12.8,
+  "welt_aktuell_gb": 13.0,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-13 14:30 UTC"
+  "wann": "2026-12-13 15:00 UTC"
  }
 }
