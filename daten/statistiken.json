@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-13 12:00 UTC",
+ "aktualisiert": "2026-12-13 12:30 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -424,21 +424,21 @@
   {
    "name": "the_carlito_",
    "stats": {
-    "playtime_h": 99.0,
+    "playtime_h": 99.2,
     "deaths": 161,
     "mob_kills": 377,
-    "distance_km": 272.8,
-    "mined": 19684,
-    "crafted": 58702,
+    "distance_km": 273.6,
+    "mined": 19722,
+    "crafted": 58709,
     "distanz": {
-     "fuss": 117.0,
+     "fuss": 117.6,
      "elytra": 137.1,
      "schwimmen": 11.6,
      "boot": 2.0,
-     "minecart": 5.1
+     "minecart": 5.3
     },
-    "jumps": 20266,
-    "damage_taken": 78321,
+    "jumps": 20278,
+    "damage_taken": 78391,
     "damage_dealt": 91507,
     "fish_caught": 7,
     "enchanted": 0,
@@ -484,7 +484,7 @@
      ],
      [
       "tuff",
-      1156
+      1161
      ],
      [
       "cobbled deepslate",
@@ -1437,23 +1437,23 @@
   {
    "name": "Bommel723",
    "stats": {
-    "playtime_h": 19.0,
+    "playtime_h": 19.2,
     "deaths": 37,
-    "mob_kills": 2420,
-    "distance_km": 304.9,
-    "mined": 4354,
+    "mob_kills": 2427,
+    "distance_km": 306.6,
+    "mined": 4532,
     "crafted": 4886,
     "distanz": {
-     "fuss": 54.6,
-     "elytra": 245.1,
+     "fuss": 55.7,
+     "elytra": 245.8,
      "schwimmen": 5.2
     },
-    "jumps": 11932,
-    "damage_taken": 38428,
-    "damage_dealt": 64168,
+    "jumps": 12027,
+    "damage_taken": 38559,
+    "damage_dealt": 65581,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 1984,
+    "drops": 1991,
     "trades": 0,
     "totems": 0,
     "player_kills": 19,
@@ -1471,7 +1471,7 @@
     "top_mined": [
      [
       "gray concrete",
-      955
+      1008
      ],
      [
       "netherrack",
@@ -1490,8 +1490,8 @@
       226
      ],
      [
-      "gravel",
-      113
+      "oak log",
+      131
      ]
     ],
     "top_crafted": [
@@ -4370,6 +4370,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 12.8,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-13 12:00 UTC"
+  "wann": "2026-12-13 12:30 UTC"
  }
 }
