@@ -1,30 +1,30 @@
 {
- "aktualisiert": "2026-12-13 17:30 UTC",
+ "aktualisiert": "2026-12-13 18:00 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
    "name": "BobBobinson007",
    "stats": {
-    "playtime_h": 401.8,
+    "playtime_h": 402.3,
     "deaths": 185,
-    "mob_kills": 63231,
-    "distance_km": 3302.9,
-    "mined": 200432,
+    "mob_kills": 63391,
+    "distance_km": 3311.0,
+    "mined": 200435,
     "crafted": 173240,
     "distanz": {
-     "fuss": 852.2,
-     "elytra": 2403.4,
-     "schwimmen": 33.1,
+     "fuss": 854.1,
+     "elytra": 2409.6,
+     "schwimmen": 33.2,
      "boot": 11.8,
      "minecart": 1.8,
      "pferd": 0.5
     },
-    "jumps": 250132,
-    "damage_taken": 404545,
-    "damage_dealt": 1291329,
+    "jumps": 250991,
+    "damage_taken": 406046,
+    "damage_dealt": 1299345,
     "fish_caught": 129,
     "enchanted": 0,
-    "drops": 9620,
+    "drops": 9623,
     "trades": 0,
     "totems": 0,
     "player_kills": 56,
@@ -530,34 +530,34 @@
   {
    "name": "King313131",
    "stats": {
-    "playtime_h": 73.6,
-    "deaths": 164,
+    "playtime_h": 74.0,
+    "deaths": 166,
     "mob_kills": 12705,
-    "distance_km": 1128.6,
-    "mined": 38060,
+    "distance_km": 1135.5,
+    "mined": 38061,
     "crafted": 21884,
     "distanz": {
-     "fuss": 197.6,
-     "elytra": 910.3,
-     "schwimmen": 13.5,
+     "fuss": 199.3,
+     "elytra": 915.1,
+     "schwimmen": 13.9,
      "boot": 3.1,
      "minecart": 2.8,
      "pferd": 1.3
     },
-    "jumps": 87312,
-    "damage_taken": 170408,
-    "damage_dealt": 527053,
+    "jumps": 87847,
+    "damage_taken": 173280,
+    "damage_dealt": 528682,
     "fish_caught": 1,
     "enchanted": 0,
-    "drops": 1754,
+    "drops": 1760,
     "trades": 0,
     "totems": 0,
-    "player_kills": 54,
-    "killed_by_player": 109,
+    "player_kills": 57,
+    "killed_by_player": 111,
     "top_killed_by": [
      [
       "Spieler",
-      109
+      111
      ],
      [
       "bogged",
@@ -1437,31 +1437,31 @@
   {
    "name": "Bommel723",
    "stats": {
-    "playtime_h": 20.2,
-    "deaths": 50,
-    "mob_kills": 2505,
-    "distance_km": 320.6,
-    "mined": 4994,
+    "playtime_h": 20.6,
+    "deaths": 52,
+    "mob_kills": 2583,
+    "distance_km": 331.0,
+    "mined": 5003,
     "crafted": 5251,
     "distanz": {
-     "fuss": 59.4,
-     "elytra": 256.0,
-     "schwimmen": 5.2
+     "fuss": 60.9,
+     "elytra": 264.8,
+     "schwimmen": 5.3
     },
-    "jumps": 12652,
-    "damage_taken": 44661,
-    "damage_dealt": 67711,
+    "jumps": 13104,
+    "damage_taken": 47574,
+    "damage_dealt": 69180,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 2028,
+    "drops": 2035,
     "trades": 0,
     "totems": 0,
-    "player_kills": 20,
-    "killed_by_player": 46,
+    "player_kills": 24,
+    "killed_by_player": 47,
     "top_killed_by": [
      [
       "Spieler",
-      46
+      47
      ],
      [
       "zombie",
@@ -1525,38 +1525,42 @@
   {
    "name": "BooklyTooCozy",
    "stats": {
-    "playtime_h": 15.1,
-    "deaths": 24,
+    "playtime_h": 15.6,
+    "deaths": 31,
     "mob_kills": 246,
-    "distance_km": 59.4,
-    "mined": 2447,
-    "crafted": 5097,
+    "distance_km": 65.0,
+    "mined": 2559,
+    "crafted": 6027,
     "distanz": {
-     "fuss": 33.2,
-     "elytra": 19.1,
-     "schwimmen": 4.0,
+     "fuss": 34.2,
+     "elytra": 23.6,
+     "schwimmen": 4.1,
      "boot": 2.9,
      "minecart": 0.2,
      "pferd": 0.0
     },
-    "jumps": 21005,
-    "damage_taken": 26718,
-    "damage_dealt": 43429,
+    "jumps": 21823,
+    "damage_taken": 29938,
+    "damage_dealt": 44080,
     "fish_caught": 10,
     "enchanted": 0,
-    "drops": 375,
+    "drops": 377,
     "trades": 0,
     "totems": 0,
     "player_kills": 0,
-    "killed_by_player": 1,
+    "killed_by_player": 5,
     "top_killed_by": [
      [
+      "Spieler",
+      5
+     ],
+     [
       "enderman",
-      4
+      5
      ],
      [
       "zombie",
-      4
+      5
      ],
      [
       "skeleton",
@@ -1567,10 +1571,6 @@
       1
      ],
      [
-      "Spieler",
-      1
-     ],
-     [
       "creeper",
       1
      ]
@@ -1578,11 +1578,11 @@
     "top_mined": [
      [
       "stone",
-      351
+      353
      ],
      [
       "oak log",
-      308
+      320
      ],
      [
       "deepslate",
@@ -1594,7 +1594,7 @@
      ],
      [
       "grass block",
-      124
+      126
      ],
      [
       "wheat",
@@ -1604,7 +1604,7 @@
     "top_crafted": [
      [
       "paper",
-      2055
+      2878
      ],
      [
       "oak planks",
@@ -2564,6 +2564,90 @@
   }
  ],
  "ereignisse": [
+  {
+   "t": "2026-12-13T17:49:28Z",
+   "typ": "tod",
+   "spieler": "BooklyTooCozy",
+   "text": "was burned to a crisp while fighting Zombie"
+  },
+  {
+   "t": "2026-12-13T17:47:19Z",
+   "typ": "tod",
+   "spieler": "Bommel723",
+   "text": "was slain by King313131"
+  },
+  {
+   "t": "2026-12-13T17:47:19Z",
+   "typ": "kill",
+   "spieler": "King313131",
+   "text": "hat Bommel723 erledigt (was slain by King313131)"
+  },
+  {
+   "t": "2026-12-13T17:47:07Z",
+   "typ": "tod",
+   "spieler": "Bommel723",
+   "text": "fell from a high place"
+  },
+  {
+   "t": "2026-12-13T17:45:09Z",
+   "typ": "tod",
+   "spieler": "BooklyTooCozy",
+   "text": "was slain by Enderman"
+  },
+  {
+   "t": "2026-12-13T17:44:22Z",
+   "typ": "tod",
+   "spieler": "BooklyTooCozy",
+   "text": "was slain by King313131"
+  },
+  {
+   "t": "2026-12-13T17:44:22Z",
+   "typ": "kill",
+   "spieler": "King313131",
+   "text": "hat BooklyTooCozy erledigt (was slain by King313131)"
+  },
+  {
+   "t": "2026-12-13T17:37:22Z",
+   "typ": "tod",
+   "spieler": "King313131",
+   "text": "was smashed by Bommel723"
+  },
+  {
+   "t": "2026-12-13T17:37:22Z",
+   "typ": "kill",
+   "spieler": "Bommel723",
+   "text": "hat King313131 erledigt (was smashed by Bommel723)"
+  },
+  {
+   "t": "2026-12-13T17:35:08Z",
+   "typ": "tod",
+   "spieler": "BooklyTooCozy",
+   "text": "fell from a high place"
+  },
+  {
+   "t": "2026-12-13T17:31:45Z",
+   "typ": "tod",
+   "spieler": "BooklyTooCozy",
+   "text": "was slain by Bommel723"
+  },
+  {
+   "t": "2026-12-13T17:31:45Z",
+   "typ": "kill",
+   "spieler": "Bommel723",
+   "text": "hat BooklyTooCozy erledigt (was slain by Bommel723)"
+  },
+  {
+   "t": "2026-12-13T17:31:31Z",
+   "typ": "tod",
+   "spieler": "BooklyTooCozy",
+   "text": "was smashed by King313131"
+  },
+  {
+   "t": "2026-12-13T17:31:31Z",
+   "typ": "kill",
+   "spieler": "King313131",
+   "text": "hat BooklyTooCozy erledigt (was smashed by King313131)"
+  },
   {
    "t": "2026-12-13T17:22:50Z",
    "typ": "tod",
@@ -4279,90 +4363,6 @@
    "typ": "kill",
    "spieler": "Wemmbuuufaker",
    "text": "hat King313131 erledigt (was slain by Wemmbuuufaker using [Calamity])"
-  },
-  {
-   "t": "2026-12-04T14:15:07Z",
-   "typ": "tod",
-   "spieler": "BobBobinson007",
-   "text": "was slain by Wemmbuuufaker using [Calamity]"
-  },
-  {
-   "t": "2026-12-04T14:15:07Z",
-   "typ": "kill",
-   "spieler": "Wemmbuuufaker",
-   "text": "hat BobBobinson007 erledigt (was slain by Wemmbuuufaker using [Calamity])"
-  },
-  {
-   "t": "2026-12-04T14:07:03Z",
-   "typ": "tod",
-   "spieler": "King313131",
-   "text": "fell from a high place"
-  },
-  {
-   "t": "2026-12-04T13:46:58Z",
-   "typ": "tod",
-   "spieler": "Manumel12",
-   "text": "was slain by Zombie"
-  },
-  {
-   "t": "2026-12-04T13:41:50Z",
-   "typ": "tod",
-   "spieler": "King313131",
-   "text": "was blown up by Creeper"
-  },
-  {
-   "t": "2026-12-04T13:40:46Z",
-   "typ": "tod",
-   "spieler": "Wemmbuuufaker",
-   "text": "drowned"
-  },
-  {
-   "t": "2026-12-04T13:39:50Z",
-   "typ": "tod",
-   "spieler": "Wemmbuuufaker",
-   "text": "fell from a high place"
-  },
-  {
-   "t": "2026-12-04T13:36:08Z",
-   "typ": "tod",
-   "spieler": "Manumel12",
-   "text": "experienced kinetic energy"
-  },
-  {
-   "t": "2026-12-04T13:31:30Z",
-   "typ": "tod",
-   "spieler": "Manumel12",
-   "text": "experienced kinetic energy while trying to escape Warden"
-  },
-  {
-   "t": "2026-12-04T13:24:19Z",
-   "typ": "advancement",
-   "spieler": "Devolos2358",
-   "text": "adventure - avoid vibration"
-  },
-  {
-   "t": "2026-12-04T13:24:16Z",
-   "typ": "advancement",
-   "spieler": "Bommel723",
-   "text": "adventure - avoid vibration"
-  },
-  {
-   "t": "2026-12-04T13:08:46Z",
-   "typ": "advancement",
-   "spieler": "Manumel12",
-   "text": "adventure - shoot arrow"
-  },
-  {
-   "t": "2026-12-04T13:03:00Z",
-   "typ": "tod",
-   "spieler": "Bommel723",
-   "text": "was smashed by Devolos2358 with [Gambling]"
-  },
-  {
-   "t": "2026-12-04T13:03:00Z",
-   "typ": "kill",
-   "spieler": "Devolos2358",
-   "text": "hat Bommel723 erledigt (was smashed by Devolos2358 with [Gambling])"
   }
  ],
  "server": {
@@ -4370,6 +4370,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 13.3,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-13 17:30 UTC"
+  "wann": "2026-12-13 18:00 UTC"
  }
 }
