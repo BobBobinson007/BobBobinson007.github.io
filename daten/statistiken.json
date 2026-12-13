@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-13 13:30 UTC",
+ "aktualisiert": "2026-12-13 14:00 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -947,22 +947,22 @@
   {
    "name": "Hagen13juhhuh",
    "stats": {
-    "playtime_h": 37.2,
+    "playtime_h": 37.6,
     "deaths": 119,
-    "mob_kills": 1575,
-    "distance_km": 390.4,
-    "mined": 14219,
-    "crafted": 23400,
+    "mob_kills": 1576,
+    "distance_km": 396.6,
+    "mined": 14231,
+    "crafted": 24692,
     "distanz": {
-     "fuss": 110.3,
-     "elytra": 278.8,
+     "fuss": 111.7,
+     "elytra": 283.7,
      "schwimmen": 0.1,
      "boot": 0.7,
      "minecart": 0.5
     },
-    "jumps": 15790,
-    "damage_taken": 56450,
-    "damage_dealt": 52441,
+    "jumps": 15903,
+    "damage_taken": 56544,
+    "damage_dealt": 52641,
     "fish_caught": 0,
     "enchanted": 0,
     "drops": 274,
@@ -1021,7 +1021,7 @@
     "top_crafted": [
      [
       "paper",
-      14264
+      15416
      ],
      [
       "oak planks",
@@ -1037,7 +1037,7 @@
      ],
      [
       "emerald",
-      595
+      643
      ],
      [
       "iron ingot",
@@ -4370,6 +4370,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 12.8,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-13 13:30 UTC"
+  "wann": "2026-12-13 14:00 UTC"
  }
 }
