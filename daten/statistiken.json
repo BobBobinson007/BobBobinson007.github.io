@@ -1,33 +1,33 @@
 {
- "aktualisiert": "2026-12-14 17:00 UTC",
+ "aktualisiert": "2026-12-14 17:30 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
    "name": "BobBobinson007",
    "stats": {
-    "playtime_h": 406.1,
+    "playtime_h": 406.3,
     "deaths": 185,
-    "mob_kills": 63547,
-    "distance_km": 3330.6,
-    "mined": 200570,
+    "mob_kills": 63553,
+    "distance_km": 3332.9,
+    "mined": 200572,
     "crafted": 173240,
     "distanz": {
-     "fuss": 858.2,
-     "elytra": 2424.8,
+     "fuss": 858.8,
+     "elytra": 2426.5,
      "schwimmen": 33.5,
      "boot": 11.8,
      "minecart": 1.8,
      "pferd": 0.5
     },
-    "jumps": 252969,
-    "damage_taken": 410829,
-    "damage_dealt": 1320010,
+    "jumps": 253419,
+    "damage_taken": 411815,
+    "damage_dealt": 1321563,
     "fish_caught": 129,
     "enchanted": 0,
-    "drops": 9720,
+    "drops": 9727,
     "trades": 0,
     "totems": 0,
-    "player_kills": 57,
+    "player_kills": 59,
     "killed_by_player": 85,
     "top_killed_by": [
      [
@@ -219,26 +219,26 @@
   {
    "name": "TheRealDmseife",
    "stats": {
-    "playtime_h": 127.2,
+    "playtime_h": 127.4,
     "deaths": 55,
-    "mob_kills": 20628,
-    "distance_km": 1436.6,
-    "mined": 54450,
+    "mob_kills": 20634,
+    "distance_km": 1437.7,
+    "mined": 54542,
     "crafted": 137186,
     "distanz": {
-     "fuss": 330.7,
-     "elytra": 1094.7,
+     "fuss": 331.0,
+     "elytra": 1095.4,
      "schwimmen": 8.1,
      "boot": 2.0,
      "minecart": 1.2,
      "pferd": 0.0
     },
-    "jumps": 81422,
-    "damage_taken": 162370,
-    "damage_dealt": 638406,
-    "fish_caught": 0,
+    "jumps": 81523,
+    "damage_taken": 162754,
+    "damage_dealt": 638863,
+    "fish_caught": 6,
     "enchanted": 0,
-    "drops": 3570,
+    "drops": 3573,
     "trades": 0,
     "totems": 0,
     "player_kills": 55,
@@ -264,7 +264,7 @@
     "top_mined": [
      [
       "netherrack",
-      24579
+      24650
      ],
      [
       "stone",
@@ -530,34 +530,34 @@
   {
    "name": "King313131",
    "stats": {
-    "playtime_h": 75.9,
-    "deaths": 167,
-    "mob_kills": 13309,
-    "distance_km": 1181.6,
-    "mined": 38136,
+    "playtime_h": 76.4,
+    "deaths": 169,
+    "mob_kills": 13416,
+    "distance_km": 1185.3,
+    "mined": 38164,
     "crafted": 22001,
     "distanz": {
-     "fuss": 203.4,
-     "elytra": 957.0,
+     "fuss": 205.7,
+     "elytra": 958.5,
      "schwimmen": 14.0,
      "boot": 3.1,
      "minecart": 2.8,
      "pferd": 1.3
     },
-    "jumps": 89389,
-    "damage_taken": 178775,
-    "damage_dealt": 538891,
+    "jumps": 89872,
+    "damage_taken": 182084,
+    "damage_dealt": 552179,
     "fish_caught": 1,
     "enchanted": 0,
-    "drops": 1798,
+    "drops": 1809,
     "trades": 0,
     "totems": 0,
     "player_kills": 57,
-    "killed_by_player": 111,
+    "killed_by_player": 113,
     "top_killed_by": [
      [
       "Spieler",
-      111
+      113
      ],
      [
       "bogged",
@@ -850,24 +850,25 @@
   {
    "name": "Manumel12",
    "stats": {
-    "playtime_h": 45.2,
+    "playtime_h": 45.3,
     "deaths": 12,
-    "mob_kills": 19626,
-    "distance_km": 580.4,
+    "mob_kills": 19627,
+    "distance_km": 581.5,
     "mined": 44900,
     "crafted": 32394,
     "distanz": {
-     "fuss": 146.0,
-     "elytra": 425.4,
+     "fuss": 146.4,
+     "elytra": 426.1,
      "schwimmen": 8.9,
-     "boot": 0.1
+     "boot": 0.1,
+     "pferd": 0.0
     },
-    "jumps": 27525,
-    "damage_taken": 82053,
-    "damage_dealt": 315802,
+    "jumps": 27693,
+    "damage_taken": 83098,
+    "damage_dealt": 316202,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 7096,
+    "drops": 7098,
     "trades": 0,
     "totems": 0,
     "player_kills": 17,
@@ -2564,6 +2565,24 @@
   }
  ],
  "ereignisse": [
+  {
+   "t": "2026-12-14T17:27:37Z",
+   "typ": "tod",
+   "spieler": "TheRealDmseife",
+   "text": "was burned to a crisp while fighting [SC] BobBo..."
+  },
+  {
+   "t": "2026-12-14T17:22:44Z",
+   "typ": "advancement",
+   "spieler": "TheRealDmseife",
+   "text": "husbandry - fishy business"
+  },
+  {
+   "t": "2026-12-14T17:04:16Z",
+   "typ": "tod",
+   "spieler": "King313131",
+   "text": "was smashed by [SC] BobBobinson007"
+  },
   {
    "t": "2026-12-14T16:58:17Z",
    "typ": "tod",
@@ -4345,24 +4364,6 @@
    "typ": "tod",
    "spieler": "Wemmbuuufaker",
    "text": "was slain by [SC] BobBobinson007"
-  },
-  {
-   "t": "2026-12-04T14:16:40Z",
-   "typ": "tod",
-   "spieler": "Wemmbuuufaker",
-   "text": "was smashed by [SC] BobBobinson007"
-  },
-  {
-   "t": "2026-12-04T14:16:32Z",
-   "typ": "tod",
-   "spieler": "King313131",
-   "text": "was slain by Wemmbuuufaker using [ZA WARUDO]"
-  },
-  {
-   "t": "2026-12-04T14:16:32Z",
-   "typ": "kill",
-   "spieler": "Wemmbuuufaker",
-   "text": "hat King313131 erledigt (was slain by Wemmbuuufaker using [ZA WARUDO])"
   }
  ],
  "server": {
@@ -4370,6 +4371,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 13.7,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-14 17:00 UTC"
+  "wann": "2026-12-14 17:30 UTC"
  }
 }
