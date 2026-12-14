@@ -1,30 +1,30 @@
 {
- "aktualisiert": "2026-12-14 18:30 UTC",
+ "aktualisiert": "2026-12-14 19:00 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
    "name": "BobBobinson007",
    "stats": {
-    "playtime_h": 407.0,
+    "playtime_h": 407.3,
     "deaths": 188,
     "mob_kills": 63680,
-    "distance_km": 3344.7,
+    "distance_km": 3345.5,
     "mined": 200583,
     "crafted": 173240,
     "distanz": {
-     "fuss": 860.9,
-     "elytra": 2436.0,
+     "fuss": 861.0,
+     "elytra": 2436.7,
      "schwimmen": 33.7,
      "boot": 11.8,
      "minecart": 1.8,
      "pferd": 0.5
     },
-    "jumps": 255144,
-    "damage_taken": 418337,
+    "jumps": 255186,
+    "damage_taken": 418379,
     "damage_dealt": 1328194,
     "fish_caught": 129,
     "enchanted": 0,
-    "drops": 9749,
+    "drops": 9751,
     "trades": 0,
     "totems": 0,
     "player_kills": 60,
@@ -4371,6 +4371,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 13.7,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-14 18:30 UTC"
+  "wann": "2026-12-14 19:00 UTC"
  }
 }
