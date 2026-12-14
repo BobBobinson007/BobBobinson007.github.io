@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-14 19:30 UTC",
+ "aktualisiert": "2026-12-14 20:00 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -530,26 +530,26 @@
   {
    "name": "King313131",
    "stats": {
-    "playtime_h": 76.8,
+    "playtime_h": 77.2,
     "deaths": 169,
-    "mob_kills": 13460,
-    "distance_km": 1190.0,
-    "mined": 38522,
-    "crafted": 22015,
+    "mob_kills": 13492,
+    "distance_km": 1192.6,
+    "mined": 38649,
+    "crafted": 22017,
     "distanz": {
-     "fuss": 207.5,
-     "elytra": 961.3,
-     "schwimmen": 14.0,
+     "fuss": 208.6,
+     "elytra": 962.6,
+     "schwimmen": 14.1,
      "boot": 3.1,
      "minecart": 2.8,
      "pferd": 1.3
     },
-    "jumps": 90299,
-    "damage_taken": 183122,
-    "damage_dealt": 559598,
+    "jumps": 90543,
+    "damage_taken": 183629,
+    "damage_dealt": 565554,
     "fish_caught": 1,
     "enchanted": 0,
-    "drops": 1824,
+    "drops": 1860,
     "trades": 0,
     "totems": 0,
     "player_kills": 57,
@@ -587,11 +587,11 @@
      ],
      [
       "stone",
-      3429
+      3497
      ],
      [
       "deepslate",
-      2587
+      2589
      ],
      [
       "blackstone",
@@ -630,6 +630,113 @@
      [
       "stick",
       656
+     ]
+    ]
+   }
+  },
+  {
+   "name": "Jaki_03",
+   "stats": {
+    "playtime_h": 46.8,
+    "deaths": 37,
+    "mob_kills": 482,
+    "distance_km": 525.8,
+    "mined": 11296,
+    "crafted": 16815,
+    "distanz": {
+     "fuss": 205.0,
+     "elytra": 310.0,
+     "schwimmen": 0.8,
+     "boot": 3.1,
+     "minecart": 6.6,
+     "pferd": 0.3
+    },
+    "jumps": 24044,
+    "damage_taken": 35832,
+    "damage_dealt": 85738,
+    "fish_caught": 0,
+    "enchanted": 0,
+    "drops": 691,
+    "trades": 0,
+    "totems": 0,
+    "player_kills": 0,
+    "killed_by_player": 13,
+    "top_killed_by": [
+     [
+      "Spieler",
+      13
+     ],
+     [
+      "skeleton",
+      5
+     ],
+     [
+      "creeper",
+      4
+     ],
+     [
+      "drowned",
+      3
+     ],
+     [
+      "zombie",
+      2
+     ],
+     [
+      "enderman",
+      1
+     ]
+    ],
+    "top_mined": [
+     [
+      "grass block",
+      2359
+     ],
+     [
+      "stone",
+      1449
+     ],
+     [
+      "acacia log",
+      1337
+     ],
+     [
+      "dirt",
+      1231
+     ],
+     [
+      "stone bricks",
+      750
+     ],
+     [
+      "cobblestone",
+      484
+     ]
+    ],
+    "top_crafted": [
+     [
+      "stone bricks",
+      4876
+     ],
+     [
+      "acacia planks",
+      3124
+     ],
+     [
+      "jungle planks",
+      2236
+     ],
+     [
+      "acacia slab",
+      1182
+     ],
+     [
+      "stone brick slab",
+      864
+     ],
+     [
+      "glass",
+      706
      ]
     ]
    }
@@ -736,113 +843,6 @@
      [
       "firework rocket",
       2860
-     ]
-    ]
-   }
-  },
-  {
-   "name": "Jaki_03",
-   "stats": {
-    "playtime_h": 46.3,
-    "deaths": 37,
-    "mob_kills": 468,
-    "distance_km": 518.4,
-    "mined": 11177,
-    "crafted": 16793,
-    "distanz": {
-     "fuss": 202.9,
-     "elytra": 304.9,
-     "schwimmen": 0.8,
-     "boot": 3.1,
-     "minecart": 6.5,
-     "pferd": 0.3
-    },
-    "jumps": 23787,
-    "damage_taken": 35307,
-    "damage_dealt": 83012,
-    "fish_caught": 0,
-    "enchanted": 0,
-    "drops": 690,
-    "trades": 0,
-    "totems": 0,
-    "player_kills": 0,
-    "killed_by_player": 13,
-    "top_killed_by": [
-     [
-      "Spieler",
-      13
-     ],
-     [
-      "skeleton",
-      5
-     ],
-     [
-      "creeper",
-      4
-     ],
-     [
-      "drowned",
-      3
-     ],
-     [
-      "zombie",
-      2
-     ],
-     [
-      "enderman",
-      1
-     ]
-    ],
-    "top_mined": [
-     [
-      "grass block",
-      2358
-     ],
-     [
-      "stone",
-      1449
-     ],
-     [
-      "acacia log",
-      1337
-     ],
-     [
-      "dirt",
-      1231
-     ],
-     [
-      "stone bricks",
-      635
-     ],
-     [
-      "cobblestone",
-      484
-     ]
-    ],
-    "top_crafted": [
-     [
-      "stone bricks",
-      4876
-     ],
-     [
-      "acacia planks",
-      3124
-     ],
-     [
-      "jungle planks",
-      2236
-     ],
-     [
-      "acacia slab",
-      1182
-     ],
-     [
-      "stone brick slab",
-      846
-     ],
-     [
-      "glass",
-      706
      ]
     ]
    }
@@ -4371,6 +4371,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 13.7,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-14 19:30 UTC"
+  "wann": "2026-12-14 20:00 UTC"
  }
 }
