@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-14 15:30 UTC",
+ "aktualisiert": "2026-12-14 16:00 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -530,26 +530,26 @@
   {
    "name": "King313131",
    "stats": {
-    "playtime_h": 74.4,
+    "playtime_h": 74.9,
     "deaths": 166,
-    "mob_kills": 12984,
-    "distance_km": 1142.3,
-    "mined": 38066,
-    "crafted": 21888,
+    "mob_kills": 13040,
+    "distance_km": 1153.0,
+    "mined": 38087,
+    "crafted": 21931,
     "distanz": {
-     "fuss": 200.2,
-     "elytra": 920.9,
+     "fuss": 201.4,
+     "elytra": 930.5,
      "schwimmen": 13.9,
      "boot": 3.1,
      "minecart": 2.8,
      "pferd": 1.3
     },
-    "jumps": 88368,
-    "damage_taken": 173758,
-    "damage_dealt": 530822,
+    "jumps": 88752,
+    "damage_taken": 174201,
+    "damage_dealt": 534782,
     "fish_caught": 1,
     "enchanted": 0,
-    "drops": 1780,
+    "drops": 1788,
     "trades": 0,
     "totems": 0,
     "player_kills": 57,
@@ -625,7 +625,7 @@
      ],
      [
       "pale oak planks",
-      876
+      888
      ],
      [
       "stick",
@@ -850,24 +850,24 @@
   {
    "name": "Manumel12",
    "stats": {
-    "playtime_h": 43.7,
+    "playtime_h": 44.2,
     "deaths": 12,
-    "mob_kills": 19503,
-    "distance_km": 543.8,
-    "mined": 44662,
+    "mob_kills": 19513,
+    "distance_km": 553.9,
+    "mined": 44786,
     "crafted": 32095,
     "distanz": {
-     "fuss": 141.7,
-     "elytra": 393.2,
-     "schwimmen": 8.8,
+     "fuss": 143.1,
+     "elytra": 401.8,
+     "schwimmen": 8.9,
      "boot": 0.1
     },
-    "jumps": 26830,
-    "damage_taken": 79505,
-    "damage_dealt": 303736,
+    "jumps": 27046,
+    "damage_taken": 79815,
+    "damage_dealt": 306764,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 7053,
+    "drops": 7064,
     "trades": 0,
     "totems": 0,
     "player_kills": 17,
@@ -893,7 +893,7 @@
     "top_mined": [
      [
       "netherrack",
-      26212
+      26216
      ],
      [
       "gravel",
@@ -1347,23 +1347,23 @@
   {
    "name": "Bommel723",
    "stats": {
-    "playtime_h": 22.8,
+    "playtime_h": 23.3,
     "deaths": 52,
-    "mob_kills": 2647,
-    "distance_km": 369.1,
-    "mined": 5577,
-    "crafted": 5279,
+    "mob_kills": 2655,
+    "distance_km": 377.2,
+    "mined": 5587,
+    "crafted": 5567,
     "distanz": {
-     "fuss": 66.7,
-     "elytra": 296.6,
-     "schwimmen": 5.8
+     "fuss": 68.2,
+     "elytra": 303.1,
+     "schwimmen": 5.9
     },
-    "jumps": 14167,
-    "damage_taken": 49301,
-    "damage_dealt": 73264,
+    "jumps": 14437,
+    "damage_taken": 49983,
+    "damage_dealt": 73582,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 2068,
+    "drops": 2071,
     "trades": 0,
     "totems": 0,
     "player_kills": 24,
@@ -1385,7 +1385,7 @@
      ],
      [
       "stone",
-      1077
+      1078
      ],
      [
       "netherrack",
@@ -1414,6 +1414,10 @@
       800
      ],
      [
+      "glass",
+      665
+     ],
+     [
       "oak slab",
       648
      ],
@@ -1424,10 +1428,6 @@
      [
       "spruce slab",
       510
-     ],
-     [
-      "glass",
-      377
      ]
     ]
    }
@@ -4370,6 +4370,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 13.3,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-14 15:30 UTC"
+  "wann": "2026-12-14 16:00 UTC"
  }
 }
