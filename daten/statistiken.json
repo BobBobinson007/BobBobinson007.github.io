@@ -1,38 +1,38 @@
 {
- "aktualisiert": "2026-12-14 18:00 UTC",
+ "aktualisiert": "2026-12-14 18:30 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
    "name": "BobBobinson007",
    "stats": {
-    "playtime_h": 406.8,
-    "deaths": 185,
-    "mob_kills": 63678,
-    "distance_km": 3339.5,
+    "playtime_h": 407.0,
+    "deaths": 188,
+    "mob_kills": 63680,
+    "distance_km": 3344.7,
     "mined": 200583,
     "crafted": 173240,
     "distanz": {
-     "fuss": 860.3,
-     "elytra": 2431.5,
-     "schwimmen": 33.6,
+     "fuss": 860.9,
+     "elytra": 2436.0,
+     "schwimmen": 33.7,
      "boot": 11.8,
      "minecart": 1.8,
      "pferd": 0.5
     },
-    "jumps": 254695,
-    "damage_taken": 416210,
-    "damage_dealt": 1327363,
+    "jumps": 255144,
+    "damage_taken": 418337,
+    "damage_dealt": 1328194,
     "fish_caught": 129,
     "enchanted": 0,
-    "drops": 9738,
+    "drops": 9749,
     "trades": 0,
     "totems": 0,
-    "player_kills": 59,
-    "killed_by_player": 85,
+    "player_kills": 60,
+    "killed_by_player": 86,
     "top_killed_by": [
      [
       "Spieler",
-      85
+      86
      ],
      [
       "warden",
@@ -219,34 +219,34 @@
   {
    "name": "TheRealDmseife",
    "stats": {
-    "playtime_h": 127.9,
-    "deaths": 57,
-    "mob_kills": 20638,
-    "distance_km": 1446.4,
-    "mined": 54542,
+    "playtime_h": 128.1,
+    "deaths": 58,
+    "mob_kills": 20640,
+    "distance_km": 1451.4,
+    "mined": 54545,
     "crafted": 137186,
     "distanz": {
-     "fuss": 332.6,
-     "elytra": 1102.4,
-     "schwimmen": 8.3,
+     "fuss": 332.9,
+     "elytra": 1106.9,
+     "schwimmen": 8.4,
      "boot": 2.0,
      "minecart": 1.2,
      "pferd": 0.0
     },
-    "jumps": 82654,
-    "damage_taken": 168016,
-    "damage_dealt": 641036,
+    "jumps": 82891,
+    "damage_taken": 169780,
+    "damage_dealt": 641886,
     "fish_caught": 6,
     "enchanted": 0,
     "drops": 3589,
     "trades": 0,
     "totems": 0,
-    "player_kills": 55,
-    "killed_by_player": 46,
+    "player_kills": 56,
+    "killed_by_player": 47,
     "top_killed_by": [
      [
       "Spieler",
-      46
+      47
      ],
      [
       "warden",
@@ -2566,6 +2566,30 @@
  ],
  "ereignisse": [
   {
+   "t": "2026-12-14T18:09:22Z",
+   "typ": "tod",
+   "spieler": "BobBobinson007",
+   "text": "fell from a high place"
+  },
+  {
+   "t": "2026-12-14T18:06:37Z",
+   "typ": "tod",
+   "spieler": "BobBobinson007",
+   "text": "experienced kinetic energy"
+  },
+  {
+   "t": "2026-12-14T18:04:24Z",
+   "typ": "tod",
+   "spieler": "TheRealDmseife",
+   "text": "was smashed by [SC] BobBo..."
+  },
+  {
+   "t": "2026-12-14T18:03:27Z",
+   "typ": "tod",
+   "spieler": "BobBobinson007",
+   "text": "was smashed by [SC] TheRealD..."
+  },
+  {
    "t": "2026-12-14T17:49:00Z",
    "typ": "tod",
    "spieler": "TheRealDmseife",
@@ -4340,30 +4364,6 @@
    "typ": "tod",
    "spieler": "BobBobinson007",
    "text": "was slain by Wemmbuuufaker using [Calamity]"
-  },
-  {
-   "t": "2026-12-04T14:19:52Z",
-   "typ": "kill",
-   "spieler": "Wemmbuuufaker",
-   "text": "hat BobBobinson007 erledigt (was slain by Wemmbuuufaker using [Calamity])"
-  },
-  {
-   "t": "2026-12-04T14:18:57Z",
-   "typ": "tod",
-   "spieler": "King313131",
-   "text": "was slain by Wemmbuuufaker using [Calamity]"
-  },
-  {
-   "t": "2026-12-04T14:18:57Z",
-   "typ": "kill",
-   "spieler": "Wemmbuuufaker",
-   "text": "hat King313131 erledigt (was slain by Wemmbuuufaker using [Calamity])"
-  },
-  {
-   "t": "2026-12-04T14:17:00Z",
-   "typ": "tod",
-   "spieler": "Wemmbuuufaker",
-   "text": "was slain by [SC] BobBobinson007"
   }
  ],
  "server": {
@@ -4371,6 +4371,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 13.7,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-14 18:00 UTC"
+  "wann": "2026-12-14 18:30 UTC"
  }
 }
