@@ -1,30 +1,30 @@
 {
- "aktualisiert": "2026-12-14 17:30 UTC",
+ "aktualisiert": "2026-12-14 18:00 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
    "name": "BobBobinson007",
    "stats": {
-    "playtime_h": 406.3,
+    "playtime_h": 406.8,
     "deaths": 185,
-    "mob_kills": 63553,
-    "distance_km": 3332.9,
-    "mined": 200572,
+    "mob_kills": 63678,
+    "distance_km": 3339.5,
+    "mined": 200583,
     "crafted": 173240,
     "distanz": {
-     "fuss": 858.8,
-     "elytra": 2426.5,
-     "schwimmen": 33.5,
+     "fuss": 860.3,
+     "elytra": 2431.5,
+     "schwimmen": 33.6,
      "boot": 11.8,
      "minecart": 1.8,
      "pferd": 0.5
     },
-    "jumps": 253419,
-    "damage_taken": 411815,
-    "damage_dealt": 1321563,
+    "jumps": 254695,
+    "damage_taken": 416210,
+    "damage_dealt": 1327363,
     "fish_caught": 129,
     "enchanted": 0,
-    "drops": 9727,
+    "drops": 9738,
     "trades": 0,
     "totems": 0,
     "player_kills": 59,
@@ -58,7 +58,7 @@
     "top_mined": [
      [
       "stone",
-      46902
+      46907
      ],
      [
       "netherrack",
@@ -66,7 +66,7 @@
      ],
      [
       "sand",
-      19630
+      19631
      ],
      [
       "dirt",
@@ -219,34 +219,34 @@
   {
    "name": "TheRealDmseife",
    "stats": {
-    "playtime_h": 127.4,
-    "deaths": 55,
-    "mob_kills": 20634,
-    "distance_km": 1437.7,
+    "playtime_h": 127.9,
+    "deaths": 57,
+    "mob_kills": 20638,
+    "distance_km": 1446.4,
     "mined": 54542,
     "crafted": 137186,
     "distanz": {
-     "fuss": 331.0,
-     "elytra": 1095.4,
-     "schwimmen": 8.1,
+     "fuss": 332.6,
+     "elytra": 1102.4,
+     "schwimmen": 8.3,
      "boot": 2.0,
      "minecart": 1.2,
      "pferd": 0.0
     },
-    "jumps": 81523,
-    "damage_taken": 162754,
-    "damage_dealt": 638863,
+    "jumps": 82654,
+    "damage_taken": 168016,
+    "damage_dealt": 641036,
     "fish_caught": 6,
     "enchanted": 0,
-    "drops": 3573,
+    "drops": 3589,
     "trades": 0,
     "totems": 0,
     "player_kills": 55,
-    "killed_by_player": 44,
+    "killed_by_player": 46,
     "top_killed_by": [
      [
       "Spieler",
-      44
+      46
      ],
      [
       "warden",
@@ -530,26 +530,26 @@
   {
    "name": "King313131",
    "stats": {
-    "playtime_h": 76.4,
+    "playtime_h": 76.5,
     "deaths": 169,
-    "mob_kills": 13416,
-    "distance_km": 1185.3,
-    "mined": 38164,
-    "crafted": 22001,
+    "mob_kills": 13421,
+    "distance_km": 1186.0,
+    "mined": 38232,
+    "crafted": 22010,
     "distanz": {
-     "fuss": 205.7,
+     "fuss": 206.4,
      "elytra": 958.5,
      "schwimmen": 14.0,
      "boot": 3.1,
      "minecart": 2.8,
      "pferd": 1.3
     },
-    "jumps": 89872,
-    "damage_taken": 182084,
-    "damage_dealt": 552179,
+    "jumps": 89991,
+    "damage_taken": 182209,
+    "damage_dealt": 552913,
     "fish_caught": 1,
     "enchanted": 0,
-    "drops": 1809,
+    "drops": 1816,
     "trades": 0,
     "totems": 0,
     "player_kills": 57,
@@ -591,7 +591,7 @@
      ],
      [
       "deepslate",
-      2535
+      2550
      ],
      [
       "blackstone",
@@ -617,7 +617,7 @@
      ],
      [
       "emerald",
-      1166
+      1175
      ],
      [
       "oak planks",
@@ -2566,6 +2566,12 @@
  ],
  "ereignisse": [
   {
+   "t": "2026-12-14T17:49:00Z",
+   "typ": "tod",
+   "spieler": "TheRealDmseife",
+   "text": "was burned to a crisp while fighting [SC] BobBo..."
+  },
+  {
    "t": "2026-12-14T17:27:37Z",
    "typ": "tod",
    "spieler": "TheRealDmseife",
@@ -4358,12 +4364,6 @@
    "typ": "tod",
    "spieler": "Wemmbuuufaker",
    "text": "was slain by [SC] BobBobinson007"
-  },
-  {
-   "t": "2026-12-04T14:16:50Z",
-   "typ": "tod",
-   "spieler": "Wemmbuuufaker",
-   "text": "was slain by [SC] BobBobinson007"
   }
  ],
  "server": {
@@ -4371,6 +4371,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 13.7,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-14 17:30 UTC"
+  "wann": "2026-12-14 18:00 UTC"
  }
 }
