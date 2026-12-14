@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-14 14:30 UTC",
+ "aktualisiert": "2026-12-14 15:00 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -1437,20 +1437,20 @@
   {
    "name": "Bommel723",
    "stats": {
-    "playtime_h": 22.0,
+    "playtime_h": 22.4,
     "deaths": 52,
-    "mob_kills": 2646,
-    "distance_km": 360.5,
-    "mined": 5054,
+    "mob_kills": 2647,
+    "distance_km": 363.7,
+    "mined": 5366,
     "crafted": 5279,
     "distanz": {
-     "fuss": 64.1,
-     "elytra": 290.8,
-     "schwimmen": 5.6
+     "fuss": 65.6,
+     "elytra": 292.3,
+     "schwimmen": 5.7
     },
-    "jumps": 13648,
-    "damage_taken": 48430,
-    "damage_dealt": 73064,
+    "jumps": 13863,
+    "damage_taken": 48906,
+    "damage_dealt": 73264,
     "fish_caught": 0,
     "enchanted": 0,
     "drops": 2058,
@@ -1470,12 +1470,12 @@
     ],
     "top_mined": [
      [
-      "stone",
-      1077
+      "gray concrete",
+      1321
      ],
      [
-      "gray concrete",
-      1023
+      "stone",
+      1077
      ],
      [
       "netherrack",
@@ -4370,6 +4370,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 13.3,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-14 14:30 UTC"
+  "wann": "2026-12-14 15:00 UTC"
  }
 }
