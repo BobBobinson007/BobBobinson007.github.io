@@ -1,30 +1,30 @@
 {
- "aktualisiert": "2026-12-14 16:30 UTC",
+ "aktualisiert": "2026-12-14 17:00 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
    "name": "BobBobinson007",
    "stats": {
-    "playtime_h": 405.6,
+    "playtime_h": 406.1,
     "deaths": 185,
-    "mob_kills": 63485,
-    "distance_km": 3324.0,
-    "mined": 200567,
+    "mob_kills": 63547,
+    "distance_km": 3330.6,
+    "mined": 200570,
     "crafted": 173240,
     "distanz": {
-     "fuss": 856.8,
-     "elytra": 2419.6,
+     "fuss": 858.2,
+     "elytra": 2424.8,
      "schwimmen": 33.5,
      "boot": 11.8,
      "minecart": 1.8,
      "pferd": 0.5
     },
-    "jumps": 252230,
-    "damage_taken": 408048,
-    "damage_dealt": 1307076,
+    "jumps": 252969,
+    "damage_taken": 410829,
+    "damage_dealt": 1320010,
     "fish_caught": 129,
     "enchanted": 0,
-    "drops": 9714,
+    "drops": 9720,
     "trades": 0,
     "totems": 0,
     "player_kills": 57,
@@ -530,26 +530,26 @@
   {
    "name": "King313131",
    "stats": {
-    "playtime_h": 75.4,
-    "deaths": 166,
-    "mob_kills": 13047,
-    "distance_km": 1174.5,
-    "mined": 38125,
-    "crafted": 21931,
+    "playtime_h": 75.9,
+    "deaths": 167,
+    "mob_kills": 13309,
+    "distance_km": 1181.6,
+    "mined": 38136,
+    "crafted": 22001,
     "distanz": {
-     "fuss": 201.9,
-     "elytra": 951.5,
-     "schwimmen": 13.9,
+     "fuss": 203.4,
+     "elytra": 957.0,
+     "schwimmen": 14.0,
      "boot": 3.1,
      "minecart": 2.8,
      "pferd": 1.3
     },
-    "jumps": 88893,
-    "damage_taken": 175543,
-    "damage_dealt": 536678,
+    "jumps": 89389,
+    "damage_taken": 178775,
+    "damage_dealt": 538891,
     "fish_caught": 1,
     "enchanted": 0,
-    "drops": 1790,
+    "drops": 1798,
     "trades": 0,
     "totems": 0,
     "player_kills": 57,
@@ -587,7 +587,7 @@
      ],
      [
       "stone",
-      3302
+      3304
      ],
      [
       "deepslate",
@@ -850,24 +850,24 @@
   {
    "name": "Manumel12",
    "stats": {
-    "playtime_h": 44.7,
+    "playtime_h": 45.2,
     "deaths": 12,
-    "mob_kills": 19529,
-    "distance_km": 575.2,
-    "mined": 44884,
-    "crafted": 32111,
+    "mob_kills": 19626,
+    "distance_km": 580.4,
+    "mined": 44900,
+    "crafted": 32394,
     "distanz": {
-     "fuss": 144.1,
-     "elytra": 422.1,
+     "fuss": 146.0,
+     "elytra": 425.4,
      "schwimmen": 8.9,
      "boot": 0.1
     },
-    "jumps": 27153,
-    "damage_taken": 80421,
-    "damage_dealt": 310856,
+    "jumps": 27525,
+    "damage_taken": 82053,
+    "damage_dealt": 315802,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 7065,
+    "drops": 7096,
     "trades": 0,
     "totems": 0,
     "player_kills": 17,
@@ -913,7 +913,7 @@
      ],
      [
       "nether quartz ore",
-      1161
+      1164
      ]
     ],
     "top_crafted": [
@@ -2564,6 +2564,18 @@
   }
  ],
  "ereignisse": [
+  {
+   "t": "2026-12-14T16:58:17Z",
+   "typ": "tod",
+   "spieler": "King313131",
+   "text": "was slain by [SC] BobBobinson007"
+  },
+  {
+   "t": "2026-12-14T16:31:26Z",
+   "typ": "tod",
+   "spieler": "King313131",
+   "text": "fell from a high place"
+  },
   {
    "t": "2026-12-14T15:19:45Z",
    "typ": "advancement",
@@ -4351,18 +4363,6 @@
    "typ": "kill",
    "spieler": "Wemmbuuufaker",
    "text": "hat King313131 erledigt (was slain by Wemmbuuufaker using [ZA WARUDO])"
-  },
-  {
-   "t": "2026-12-04T14:15:53Z",
-   "typ": "tod",
-   "spieler": "BobBobinson007",
-   "text": "was smashed by Wemmbuuufaker with [Calamity]"
-  },
-  {
-   "t": "2026-12-04T14:15:53Z",
-   "typ": "kill",
-   "spieler": "Wemmbuuufaker",
-   "text": "hat BobBobinson007 erledigt (was smashed by Wemmbuuufaker with [Calamity])"
   }
  ],
  "server": {
@@ -4370,6 +4370,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 13.7,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-14 16:30 UTC"
+  "wann": "2026-12-14 17:00 UTC"
  }
 }
