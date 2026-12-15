@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-15 15:00 UTC",
+ "aktualisiert": "2026-12-15 15:30 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -530,23 +530,23 @@
   {
    "name": "King313131",
    "stats": {
-    "playtime_h": 77.2,
+    "playtime_h": 77.4,
     "deaths": 169,
-    "mob_kills": 13492,
-    "distance_km": 1192.6,
-    "mined": 38649,
+    "mob_kills": 13519,
+    "distance_km": 1198.4,
+    "mined": 39027,
     "crafted": 22017,
     "distanz": {
-     "fuss": 208.6,
-     "elytra": 962.6,
+     "fuss": 209.6,
+     "elytra": 967.5,
      "schwimmen": 14.1,
      "boot": 3.1,
      "minecart": 2.8,
      "pferd": 1.3
     },
-    "jumps": 90543,
-    "damage_taken": 183629,
-    "damage_dealt": 565554,
+    "jumps": 90744,
+    "damage_taken": 184720,
+    "damage_dealt": 570590,
     "fish_caught": 1,
     "enchanted": 0,
     "drops": 1860,
@@ -583,7 +583,7 @@
     "top_mined": [
      [
       "netherrack",
-      22139
+      22384
      ],
      [
       "stone",
@@ -595,7 +595,7 @@
      ],
      [
       "blackstone",
-      800
+      834
      ],
      [
       "dirt",
@@ -1156,26 +1156,26 @@
   {
    "name": "Devolos2358",
    "stats": {
-    "playtime_h": 32.4,
+    "playtime_h": 32.6,
     "deaths": 7,
-    "mob_kills": 5822,
-    "distance_km": 576.3,
-    "mined": 36014,
+    "mob_kills": 5829,
+    "distance_km": 581.3,
+    "mined": 36023,
     "crafted": 19798,
     "distanz": {
-     "fuss": 89.9,
-     "elytra": 483.1,
-     "schwimmen": 3.2,
+     "fuss": 90.4,
+     "elytra": 487.5,
+     "schwimmen": 3.4,
      "boot": 0.0,
      "minecart": 0.1,
      "pferd": 0.0
     },
-    "jumps": 31810,
-    "damage_taken": 94326,
-    "damage_dealt": 204735,
+    "jumps": 31914,
+    "damage_taken": 94951,
+    "damage_dealt": 205498,
     "fish_caught": 3,
     "enchanted": 0,
-    "drops": 1825,
+    "drops": 1831,
     "trades": 0,
     "totems": 0,
     "player_kills": 40,
@@ -1197,7 +1197,7 @@
      ],
      [
       "stone",
-      1495
+      1496
      ],
      [
       "blackstone",
@@ -1348,23 +1348,23 @@
   {
    "name": "Bommel723",
    "stats": {
-    "playtime_h": 23.6,
+    "playtime_h": 23.7,
     "deaths": 52,
-    "mob_kills": 2657,
-    "distance_km": 392.5,
+    "mob_kills": 2667,
+    "distance_km": 394.4,
     "mined": 5600,
     "crafted": 5578,
     "distanz": {
-     "fuss": 69.2,
-     "elytra": 317.4,
-     "schwimmen": 5.9
+     "fuss": 69.4,
+     "elytra": 319.0,
+     "schwimmen": 6.1
     },
-    "jumps": 14674,
-    "damage_taken": 50728,
-    "damage_dealt": 74060,
+    "jumps": 14720,
+    "damage_taken": 51258,
+    "damage_dealt": 75789,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 2071,
+    "drops": 2080,
     "trades": 0,
     "totems": 0,
     "player_kills": 24,
@@ -4371,6 +4371,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 13.7,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-15 15:00 UTC"
+  "wann": "2026-12-15 15:30 UTC"
  }
 }
