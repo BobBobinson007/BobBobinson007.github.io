@@ -1,30 +1,30 @@
 {
- "aktualisiert": "2026-12-15 13:00 UTC",
+ "aktualisiert": "2026-12-15 13:30 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
    "name": "BobBobinson007",
    "stats": {
-    "playtime_h": 407.7,
+    "playtime_h": 408.2,
     "deaths": 188,
-    "mob_kills": 63835,
-    "distance_km": 3351.9,
-    "mined": 200700,
-    "crafted": 175666,
+    "mob_kills": 63836,
+    "distance_km": 3355.1,
+    "mined": 201139,
+    "crafted": 175720,
     "distanz": {
-     "fuss": 862.5,
-     "elytra": 2441.7,
-     "schwimmen": 33.7,
+     "fuss": 864.2,
+     "elytra": 2443.0,
+     "schwimmen": 33.8,
      "boot": 11.8,
      "minecart": 1.8,
      "pferd": 0.5
     },
-    "jumps": 255622,
-    "damage_taken": 418587,
-    "damage_dealt": 1330014,
+    "jumps": 256055,
+    "damage_taken": 419016,
+    "damage_dealt": 1330174,
     "fish_caught": 129,
     "enchanted": 0,
-    "drops": 9803,
+    "drops": 9818,
     "trades": 0,
     "totems": 0,
     "player_kills": 60,
@@ -58,7 +58,7 @@
     "top_mined": [
      [
       "stone",
-      46910
+      47176
      ],
      [
       "netherrack",
@@ -104,7 +104,7 @@
      ],
      [
       "iron ingot",
-      4206
+      4251
      ]
     ]
    }
@@ -948,25 +948,25 @@
   {
    "name": "Hagen13juhhuh",
    "stats": {
-    "playtime_h": 37.6,
+    "playtime_h": 37.9,
     "deaths": 119,
-    "mob_kills": 1576,
-    "distance_km": 396.6,
-    "mined": 14231,
-    "crafted": 24692,
+    "mob_kills": 1583,
+    "distance_km": 403.5,
+    "mined": 14467,
+    "crafted": 24958,
     "distanz": {
-     "fuss": 111.7,
-     "elytra": 283.7,
+     "fuss": 112.6,
+     "elytra": 289.5,
      "schwimmen": 0.1,
      "boot": 0.7,
      "minecart": 0.5
     },
-    "jumps": 15903,
-    "damage_taken": 56544,
-    "damage_dealt": 52641,
+    "jumps": 16031,
+    "damage_taken": 56619,
+    "damage_dealt": 53621,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 274,
+    "drops": 276,
     "trades": 0,
     "totems": 0,
     "player_kills": 4,
@@ -1004,7 +1004,7 @@
      ],
      [
       "stone",
-      2076
+      2263
      ],
      [
       "grass block",
@@ -1022,7 +1022,7 @@
     "top_crafted": [
      [
       "paper",
-      15416
+      15671
      ],
      [
       "oak planks",
@@ -1038,7 +1038,7 @@
      ],
      [
       "emerald",
-      643
+      653
      ],
      [
       "iron ingot",
@@ -4371,6 +4371,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 13.7,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-15 13:00 UTC"
+  "wann": "2026-12-15 13:30 UTC"
  }
 }
