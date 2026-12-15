@@ -1,33 +1,33 @@
 {
- "aktualisiert": "2026-12-15 14:00 UTC",
+ "aktualisiert": "2026-12-15 14:30 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
    "name": "BobBobinson007",
    "stats": {
-    "playtime_h": 408.7,
+    "playtime_h": 409.0,
     "deaths": 188,
-    "mob_kills": 63837,
-    "distance_km": 3359.3,
+    "mob_kills": 63858,
+    "distance_km": 3361.7,
     "mined": 201240,
     "crafted": 175840,
     "distanz": {
-     "fuss": 866.4,
-     "elytra": 2445.0,
+     "fuss": 867.3,
+     "elytra": 2446.5,
      "schwimmen": 33.8,
      "boot": 11.8,
      "minecart": 1.8,
      "pferd": 0.5
     },
-    "jumps": 256794,
-    "damage_taken": 419554,
-    "damage_dealt": 1331223,
+    "jumps": 257264,
+    "damage_taken": 420575,
+    "damage_dealt": 1337520,
     "fish_caught": 129,
     "enchanted": 0,
-    "drops": 9829,
+    "drops": 9835,
     "trades": 0,
     "totems": 0,
-    "player_kills": 60,
+    "player_kills": 61,
     "killed_by_player": 86,
     "top_killed_by": [
      [
@@ -948,33 +948,33 @@
   {
    "name": "Hagen13juhhuh",
    "stats": {
-    "playtime_h": 38.4,
-    "deaths": 119,
-    "mob_kills": 1752,
-    "distance_km": 411.3,
+    "playtime_h": 38.6,
+    "deaths": 120,
+    "mob_kills": 1846,
+    "distance_km": 413.4,
     "mined": 14484,
-    "crafted": 25239,
+    "crafted": 25250,
     "distanz": {
-     "fuss": 114.6,
-     "elytra": 295.4,
+     "fuss": 115.0,
+     "elytra": 297.1,
      "schwimmen": 0.1,
      "boot": 0.7,
      "minecart": 0.5
     },
-    "jumps": 16270,
-    "damage_taken": 57537,
-    "damage_dealt": 54975,
+    "jumps": 16340,
+    "damage_taken": 58161,
+    "damage_dealt": 55464,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 277,
+    "drops": 280,
     "trades": 0,
     "totems": 0,
     "player_kills": 4,
-    "killed_by_player": 86,
+    "killed_by_player": 87,
     "top_killed_by": [
      [
       "Spieler",
-      86
+      87
      ],
      [
       "skeleton",
@@ -1038,7 +1038,7 @@
      ],
      [
       "emerald",
-      675
+      686
      ],
      [
       "iron ingot",
@@ -2565,6 +2565,12 @@
   }
  ],
  "ereignisse": [
+  {
+   "t": "2026-12-15T14:07:01Z",
+   "typ": "tod",
+   "spieler": "Hagen13juhhuh",
+   "text": "was slain by [SC] BobBobinson007 using [Bob's Frea..."
+  },
   {
    "t": "2026-12-14T18:09:22Z",
    "typ": "tod",
@@ -4358,12 +4364,6 @@
    "typ": "kill",
    "spieler": "Wemmbuuufaker",
    "text": "hat BobBobinson007 erledigt (was slain by Wemmbuuufaker using [Calamity])"
-  },
-  {
-   "t": "2026-12-04T14:19:52Z",
-   "typ": "tod",
-   "spieler": "BobBobinson007",
-   "text": "was slain by Wemmbuuufaker using [Calamity]"
   }
  ],
  "server": {
@@ -4371,6 +4371,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 13.7,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-15 14:00 UTC"
+  "wann": "2026-12-15 14:30 UTC"
  }
 }
