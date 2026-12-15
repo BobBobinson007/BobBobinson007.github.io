@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-15 19:00 UTC",
+ "aktualisiert": "2026-12-15 19:30 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -219,26 +219,26 @@
   {
    "name": "TheRealDmseife",
    "stats": {
-    "playtime_h": 128.1,
+    "playtime_h": 128.2,
     "deaths": 58,
-    "mob_kills": 20640,
-    "distance_km": 1451.4,
-    "mined": 54545,
+    "mob_kills": 20642,
+    "distance_km": 1453.0,
+    "mined": 54561,
     "crafted": 137186,
     "distanz": {
-     "fuss": 332.9,
-     "elytra": 1106.9,
+     "fuss": 333.1,
+     "elytra": 1108.3,
      "schwimmen": 8.4,
      "boot": 2.0,
      "minecart": 1.2,
      "pferd": 0.0
     },
-    "jumps": 82891,
-    "damage_taken": 169780,
-    "damage_dealt": 641886,
+    "jumps": 82933,
+    "damage_taken": 169830,
+    "damage_dealt": 642366,
     "fish_caught": 6,
     "enchanted": 0,
-    "drops": 3589,
+    "drops": 3591,
     "trades": 0,
     "totems": 0,
     "player_kills": 56,
@@ -637,23 +637,23 @@
   {
    "name": "Jaki_03",
    "stats": {
-    "playtime_h": 47.1,
+    "playtime_h": 47.6,
     "deaths": 37,
-    "mob_kills": 487,
-    "distance_km": 531.0,
-    "mined": 11300,
+    "mob_kills": 491,
+    "distance_km": 535.4,
+    "mined": 11379,
     "crafted": 16825,
     "distanz": {
-     "fuss": 206.0,
-     "elytra": 314.2,
+     "fuss": 207.9,
+     "elytra": 316.7,
      "schwimmen": 0.8,
      "boot": 3.1,
      "minecart": 6.6,
      "pferd": 0.3
     },
-    "jumps": 24143,
-    "damage_taken": 35989,
-    "damage_dealt": 86372,
+    "jumps": 24358,
+    "damage_taken": 36049,
+    "damage_dealt": 87101,
     "fish_caught": 0,
     "enchanted": 0,
     "drops": 691,
@@ -690,7 +690,7 @@
     "top_mined": [
      [
       "grass block",
-      2359
+      2362
      ],
      [
       "stone",
@@ -706,7 +706,7 @@
      ],
      [
       "stone bricks",
-      750
+      821
      ],
      [
       "cobblestone",
@@ -1636,16 +1636,16 @@
     "playtime_h": 14.6,
     "deaths": 4,
     "mob_kills": 3013,
-    "distance_km": 227.7,
+    "distance_km": 228.0,
     "mined": 8024,
     "crafted": 8954,
     "distanz": {
      "fuss": 27.9,
-     "elytra": 196.2,
+     "elytra": 196.5,
      "schwimmen": 3.0,
      "minecart": 0.6
     },
-    "jumps": 7251,
+    "jumps": 7254,
     "damage_taken": 19899,
     "damage_dealt": 64052,
     "fish_caught": 0,
@@ -4371,6 +4371,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 13.7,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-15 19:00 UTC"
+  "wann": "2026-12-15 19:30 UTC"
  }
 }
