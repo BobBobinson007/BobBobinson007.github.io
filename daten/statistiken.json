@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-15 19:30 UTC",
+ "aktualisiert": "2026-12-15 20:00 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -219,26 +219,26 @@
   {
    "name": "TheRealDmseife",
    "stats": {
-    "playtime_h": 128.2,
-    "deaths": 58,
-    "mob_kills": 20642,
-    "distance_km": 1453.0,
-    "mined": 54561,
+    "playtime_h": 128.5,
+    "deaths": 59,
+    "mob_kills": 20678,
+    "distance_km": 1456.9,
+    "mined": 54734,
     "crafted": 137186,
     "distanz": {
-     "fuss": 333.1,
-     "elytra": 1108.3,
+     "fuss": 334.2,
+     "elytra": 1111.2,
      "schwimmen": 8.4,
      "boot": 2.0,
      "minecart": 1.2,
      "pferd": 0.0
     },
-    "jumps": 82933,
-    "damage_taken": 169830,
-    "damage_dealt": 642366,
+    "jumps": 83338,
+    "damage_taken": 171621,
+    "damage_dealt": 647470,
     "fish_caught": 6,
     "enchanted": 0,
-    "drops": 3591,
+    "drops": 3594,
     "trades": 0,
     "totems": 0,
     "player_kills": 56,
@@ -254,7 +254,7 @@
      ],
      [
       "zombie",
-      2
+      3
      ],
      [
       "ravager",
@@ -268,7 +268,7 @@
      ],
      [
       "stone",
-      5040
+      5157
      ],
      [
       "oak leaves",
@@ -276,11 +276,11 @@
      ],
      [
       "dirt",
-      1611
+      1615
      ],
      [
       "gravel",
-      1360
+      1362
      ],
      [
       "dark oak log",
@@ -637,23 +637,23 @@
   {
    "name": "Jaki_03",
    "stats": {
-    "playtime_h": 47.6,
+    "playtime_h": 48.1,
     "deaths": 37,
-    "mob_kills": 491,
-    "distance_km": 535.4,
-    "mined": 11379,
-    "crafted": 16825,
+    "mob_kills": 504,
+    "distance_km": 539.4,
+    "mined": 11554,
+    "crafted": 16888,
     "distanz": {
-     "fuss": 207.9,
-     "elytra": 316.7,
+     "fuss": 210.1,
+     "elytra": 318.6,
      "schwimmen": 0.8,
      "boot": 3.1,
      "minecart": 6.6,
      "pferd": 0.3
     },
-    "jumps": 24358,
-    "damage_taken": 36049,
-    "damage_dealt": 87101,
+    "jumps": 24601,
+    "damage_taken": 36329,
+    "damage_dealt": 89503,
     "fish_caught": 0,
     "enchanted": 0,
     "drops": 691,
@@ -690,7 +690,7 @@
     "top_mined": [
      [
       "grass block",
-      2362
+      2388
      ],
      [
       "stone",
@@ -702,11 +702,11 @@
      ],
      [
       "dirt",
-      1231
+      1245
      ],
      [
       "stone bricks",
-      821
+      886
      ],
      [
       "cobblestone",
@@ -732,7 +732,7 @@
      ],
      [
       "stone brick slab",
-      864
+      927
      ],
      [
       "glass",
@@ -1636,16 +1636,16 @@
     "playtime_h": 14.6,
     "deaths": 4,
     "mob_kills": 3013,
-    "distance_km": 228.0,
+    "distance_km": 229.2,
     "mined": 8024,
     "crafted": 8954,
     "distanz": {
      "fuss": 27.9,
-     "elytra": 196.5,
+     "elytra": 197.6,
      "schwimmen": 3.0,
      "minecart": 0.6
     },
-    "jumps": 7254,
+    "jumps": 7262,
     "damage_taken": 19899,
     "damage_dealt": 64052,
     "fish_caught": 0,
@@ -4371,6 +4371,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 13.7,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-15 19:30 UTC"
+  "wann": "2026-12-15 20:00 UTC"
  }
 }
