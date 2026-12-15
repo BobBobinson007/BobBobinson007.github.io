@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-15 22:00 UTC",
+ "aktualisiert": "2026-12-15 22:30 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -1526,26 +1526,26 @@
   {
    "name": "BooklyTooCozy",
    "stats": {
-    "playtime_h": 15.9,
+    "playtime_h": 16.3,
     "deaths": 32,
-    "mob_kills": 246,
-    "distance_km": 67.2,
-    "mined": 2738,
-    "crafted": 6725,
+    "mob_kills": 253,
+    "distance_km": 68.6,
+    "mined": 2836,
+    "crafted": 7007,
     "distanz": {
-     "fuss": 34.9,
-     "elytra": 25.1,
-     "schwimmen": 4.1,
+     "fuss": 35.6,
+     "elytra": 25.7,
+     "schwimmen": 4.2,
      "boot": 2.9,
      "minecart": 0.2,
      "pferd": 0.0
     },
-    "jumps": 22434,
-    "damage_taken": 30425,
-    "damage_dealt": 44150,
+    "jumps": 22902,
+    "damage_taken": 30867,
+    "damage_dealt": 45630,
     "fish_caught": 10,
     "enchanted": 0,
-    "drops": 384,
+    "drops": 385,
     "trades": 0,
     "totems": 0,
     "player_kills": 0,
@@ -1583,7 +1583,7 @@
      ],
      [
       "oak log",
-      320
+      369
      ],
      [
       "deepslate",
@@ -1598,8 +1598,8 @@
       138
      ],
      [
-      "dirt",
-      122
+      "oak leaves",
+      135
      ]
     ],
     "top_crafted": [
@@ -1609,7 +1609,7 @@
      ],
      [
       "oak planks",
-      1264
+      1460
      ],
      [
       "dark oak planks",
@@ -1625,7 +1625,7 @@
      ],
      [
       "stick",
-      257
+      261
      ]
     ]
    }
@@ -4371,6 +4371,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 13.7,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-15 22:00 UTC"
+  "wann": "2026-12-15 22:30 UTC"
  }
 }
