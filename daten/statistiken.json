@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-15 20:30 UTC",
+ "aktualisiert": "2026-12-15 21:00 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -637,26 +637,26 @@
   {
    "name": "Jaki_03",
    "stats": {
-    "playtime_h": 48.6,
-    "deaths": 37,
-    "mob_kills": 516,
-    "distance_km": 548.5,
-    "mined": 11603,
+    "playtime_h": 48.8,
+    "deaths": 38,
+    "mob_kills": 518,
+    "distance_km": 553.7,
+    "mined": 11639,
     "crafted": 16897,
     "distanz": {
-     "fuss": 212.0,
-     "elytra": 325.6,
+     "fuss": 212.8,
+     "elytra": 330.0,
      "schwimmen": 0.8,
      "boot": 3.1,
      "minecart": 6.6,
      "pferd": 0.3
     },
-    "jumps": 24916,
-    "damage_taken": 36666,
-    "damage_dealt": 90440,
+    "jumps": 25010,
+    "damage_taken": 36949,
+    "damage_dealt": 90927,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 706,
+    "drops": 707,
     "trades": 0,
     "totems": 0,
     "player_kills": 0,
@@ -679,18 +679,18 @@
       3
      ],
      [
-      "zombie",
+      "enderman",
       2
      ],
      [
-      "enderman",
-      1
+      "zombie",
+      2
      ]
     ],
     "top_mined": [
      [
       "grass block",
-      2389
+      2405
      ],
      [
       "stone",
@@ -702,7 +702,7 @@
      ],
      [
       "dirt",
-      1245
+      1246
      ],
      [
       "stone bricks",
@@ -4371,6 +4371,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 13.7,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-15 20:30 UTC"
+  "wann": "2026-12-15 21:00 UTC"
  }
 }
