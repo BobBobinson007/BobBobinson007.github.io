@@ -1,30 +1,30 @@
 {
- "aktualisiert": "2026-12-16 09:30 UTC",
+ "aktualisiert": "2026-12-16 10:00 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
    "name": "BobBobinson007",
    "stats": {
-    "playtime_h": 409.2,
+    "playtime_h": 409.7,
     "deaths": 189,
-    "mob_kills": 63859,
-    "distance_km": 3363.1,
-    "mined": 201271,
-    "crafted": 175840,
+    "mob_kills": 63874,
+    "distance_km": 3375.1,
+    "mined": 201411,
+    "crafted": 176010,
     "distanz": {
-     "fuss": 868.2,
-     "elytra": 2447.0,
-     "schwimmen": 33.9,
+     "fuss": 869.3,
+     "elytra": 2457.8,
+     "schwimmen": 34.0,
      "boot": 11.8,
      "minecart": 1.8,
      "pferd": 0.5
     },
-    "jumps": 257537,
-    "damage_taken": 421068,
-    "damage_dealt": 1337954,
+    "jumps": 258075,
+    "damage_taken": 421308,
+    "damage_dealt": 1339213,
     "fish_caught": 129,
     "enchanted": 0,
-    "drops": 9849,
+    "drops": 9857,
     "trades": 0,
     "totems": 0,
     "player_kills": 62,
@@ -58,7 +58,7 @@
     "top_mined": [
      [
       "stone",
-      47203
+      47231
      ],
      [
       "netherrack",
@@ -70,7 +70,7 @@
      ],
      [
       "dirt",
-      16258
+      16266
      ],
      [
       "sandstone",
@@ -104,7 +104,7 @@
      ],
      [
       "iron ingot",
-      4251
+      4270
      ]
     ]
    }
@@ -219,26 +219,26 @@
   {
    "name": "TheRealDmseife",
    "stats": {
-    "playtime_h": 128.7,
+    "playtime_h": 129.2,
     "deaths": 60,
-    "mob_kills": 20679,
-    "distance_km": 1458.1,
-    "mined": 54738,
-    "crafted": 137238,
+    "mob_kills": 20686,
+    "distance_km": 1471.6,
+    "mined": 54895,
+    "crafted": 137356,
     "distanz": {
-     "fuss": 335.3,
-     "elytra": 1111.2,
-     "schwimmen": 8.4,
+     "fuss": 336.5,
+     "elytra": 1123.4,
+     "schwimmen": 8.5,
      "boot": 2.0,
      "minecart": 1.2,
      "pferd": 0.0
     },
-    "jumps": 83611,
-    "damage_taken": 172062,
-    "damage_dealt": 648273,
+    "jumps": 84166,
+    "damage_taken": 172383,
+    "damage_dealt": 649203,
     "fish_caught": 6,
     "enchanted": 0,
-    "drops": 3658,
+    "drops": 3669,
     "trades": 0,
     "totems": 0,
     "player_kills": 57,
@@ -268,7 +268,7 @@
      ],
      [
       "stone",
-      5157
+      5211
      ],
      [
       "oak leaves",
@@ -276,7 +276,7 @@
      ],
      [
       "dirt",
-      1615
+      1639
      ],
      [
       "gravel",
@@ -4369,8 +4369,8 @@
  "server": {
   "cpu": "Intel Core i5-8500T CPU @ 2.10GHz",
   "ram_gb": 6.8,
-  "welt_aktuell_gb": 13.7,
+  "welt_aktuell_gb": 13.8,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-16 09:30 UTC"
+  "wann": "2026-12-16 10:00 UTC"
  }
 }
