@@ -1,30 +1,30 @@
 {
- "aktualisiert": "2026-12-16 11:00 UTC",
+ "aktualisiert": "2026-12-16 11:30 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
    "name": "BobBobinson007",
    "stats": {
-    "playtime_h": 410.7,
+    "playtime_h": 411.2,
     "deaths": 190,
-    "mob_kills": 63910,
-    "distance_km": 3380.0,
-    "mined": 201878,
-    "crafted": 176143,
+    "mob_kills": 63966,
+    "distance_km": 3381.9,
+    "mined": 202044,
+    "crafted": 176191,
     "distanz": {
-     "fuss": 872.5,
+     "fuss": 874.4,
      "elytra": 2457.8,
-     "schwimmen": 34.2,
+     "schwimmen": 34.3,
      "boot": 13.2,
      "minecart": 1.8,
      "pferd": 0.5
     },
-    "jumps": 259516,
-    "damage_taken": 424757,
-    "damage_dealt": 1346101,
+    "jumps": 260648,
+    "damage_taken": 426773,
+    "damage_dealt": 1354242,
     "fish_caught": 129,
     "enchanted": 0,
-    "drops": 9897,
+    "drops": 9909,
     "trades": 0,
     "totems": 0,
     "player_kills": 62,
@@ -58,11 +58,11 @@
     "top_mined": [
      [
       "stone",
-      47242
+      47273
      ],
      [
       "netherrack",
-      20370
+      20384
      ],
      [
       "sand",
@@ -219,26 +219,26 @@
   {
    "name": "TheRealDmseife",
    "stats": {
-    "playtime_h": 130.2,
+    "playtime_h": 130.7,
     "deaths": 61,
-    "mob_kills": 20763,
-    "distance_km": 1477.0,
-    "mined": 55167,
-    "crafted": 137451,
+    "mob_kills": 20804,
+    "distance_km": 1479.3,
+    "mined": 55418,
+    "crafted": 137512,
     "distanz": {
-     "fuss": 340.2,
+     "fuss": 342.4,
      "elytra": 1123.4,
      "schwimmen": 8.7,
      "boot": 3.6,
      "minecart": 1.2,
      "pferd": 0.0
     },
-    "jumps": 85541,
-    "damage_taken": 174495,
-    "damage_dealt": 663201,
+    "jumps": 86103,
+    "damage_taken": 175372,
+    "damage_dealt": 669011,
     "fish_caught": 6,
     "enchanted": 0,
-    "drops": 3705,
+    "drops": 3723,
     "trades": 0,
     "totems": 0,
     "player_kills": 57,
@@ -268,11 +268,11 @@
     "top_mined": [
      [
       "netherrack",
-      24692
+      24695
      ],
      [
       "stone",
-      5216
+      5263
      ],
      [
       "oak leaves",
@@ -284,7 +284,7 @@
      ],
      [
       "gravel",
-      1377
+      1447
      ],
      [
       "dark oak log",
@@ -314,7 +314,7 @@
      ],
      [
       "gold ingot",
-      8091
+      8095
      ]
     ]
    }
@@ -952,20 +952,20 @@
   {
    "name": "Hagen13juhhuh",
    "stats": {
-    "playtime_h": 38.6,
+    "playtime_h": 38.7,
     "deaths": 120,
     "mob_kills": 1846,
-    "distance_km": 413.4,
+    "distance_km": 414.7,
     "mined": 14484,
-    "crafted": 25250,
+    "crafted": 25268,
     "distanz": {
-     "fuss": 115.0,
-     "elytra": 297.1,
+     "fuss": 115.3,
+     "elytra": 298.1,
      "schwimmen": 0.1,
      "boot": 0.7,
      "minecart": 0.5
     },
-    "jumps": 16340,
+    "jumps": 16373,
     "damage_taken": 58161,
     "damage_dealt": 55464,
     "fish_caught": 0,
@@ -1042,7 +1042,7 @@
      ],
      [
       "emerald",
-      686
+      704
      ],
      [
       "iron ingot",
@@ -4375,6 +4375,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 13.9,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-16 11:00 UTC"
+  "wann": "2026-12-16 11:30 UTC"
  }
 }
