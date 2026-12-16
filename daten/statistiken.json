@@ -1,30 +1,30 @@
 {
- "aktualisiert": "2026-12-16 10:30 UTC",
+ "aktualisiert": "2026-12-16 11:00 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
    "name": "BobBobinson007",
    "stats": {
-    "playtime_h": 410.2,
-    "deaths": 189,
-    "mob_kills": 63900,
-    "distance_km": 3378.3,
-    "mined": 201543,
-    "crafted": 176134,
+    "playtime_h": 410.7,
+    "deaths": 190,
+    "mob_kills": 63910,
+    "distance_km": 3380.0,
+    "mined": 201878,
+    "crafted": 176143,
     "distanz": {
-     "fuss": 870.8,
+     "fuss": 872.5,
      "elytra": 2457.8,
      "schwimmen": 34.2,
      "boot": 13.2,
      "minecart": 1.8,
      "pferd": 0.5
     },
-    "jumps": 258844,
-    "damage_taken": 423189,
-    "damage_dealt": 1344104,
+    "jumps": 259516,
+    "damage_taken": 424757,
+    "damage_dealt": 1346101,
     "fish_caught": 129,
     "enchanted": 0,
-    "drops": 9881,
+    "drops": 9897,
     "trades": 0,
     "totems": 0,
     "player_kills": 62,
@@ -62,7 +62,7 @@
      ],
      [
       "netherrack",
-      20309
+      20370
      ],
      [
       "sand",
@@ -70,7 +70,7 @@
      ],
      [
       "dirt",
-      16266
+      16270
      ],
      [
       "sandstone",
@@ -219,26 +219,26 @@
   {
    "name": "TheRealDmseife",
    "stats": {
-    "playtime_h": 129.7,
+    "playtime_h": 130.2,
     "deaths": 61,
-    "mob_kills": 20735,
-    "distance_km": 1475.1,
-    "mined": 54974,
-    "crafted": 137360,
+    "mob_kills": 20763,
+    "distance_km": 1477.0,
+    "mined": 55167,
+    "crafted": 137451,
     "distanz": {
-     "fuss": 338.2,
+     "fuss": 340.2,
      "elytra": 1123.4,
      "schwimmen": 8.7,
      "boot": 3.6,
      "minecart": 1.2,
      "pferd": 0.0
     },
-    "jumps": 84999,
-    "damage_taken": 173461,
-    "damage_dealt": 657405,
+    "jumps": 85541,
+    "damage_taken": 174495,
+    "damage_dealt": 663201,
     "fish_caught": 6,
     "enchanted": 0,
-    "drops": 3689,
+    "drops": 3705,
     "trades": 0,
     "totems": 0,
     "player_kills": 57,
@@ -268,7 +268,7 @@
     "top_mined": [
      [
       "netherrack",
-      24650
+      24692
      ],
      [
       "stone",
@@ -280,7 +280,7 @@
      ],
      [
       "dirt",
-      1639
+      1648
      ],
      [
       "gravel",
@@ -428,21 +428,21 @@
   {
    "name": "the_carlito_",
    "stats": {
-    "playtime_h": 99.4,
+    "playtime_h": 99.7,
     "deaths": 161,
     "mob_kills": 377,
-    "distance_km": 274.6,
-    "mined": 19857,
+    "distance_km": 276.2,
+    "mined": 19869,
     "crafted": 58713,
     "distanz": {
-     "fuss": 118.4,
+     "fuss": 119.1,
      "elytra": 137.1,
-     "schwimmen": 11.7,
-     "boot": 2.0,
+     "schwimmen": 11.9,
+     "boot": 2.7,
      "minecart": 5.3
     },
-    "jumps": 20417,
-    "damage_taken": 78653,
+    "jumps": 20546,
+    "damage_taken": 78785,
     "damage_dealt": 91507,
     "fish_caught": 7,
     "enchanted": 0,
@@ -2570,6 +2570,12 @@
  ],
  "ereignisse": [
   {
+   "t": "2026-12-16T10:32:22Z",
+   "typ": "tod",
+   "spieler": "BobBobinson007",
+   "text": "fell from a high place"
+  },
+  {
    "t": "2026-12-16T10:26:29Z",
    "typ": "tod",
    "spieler": "TheRealDmseife",
@@ -4362,12 +4368,6 @@
    "typ": "kill",
    "spieler": "Wemmbuuufaker",
    "text": "hat King313131 erledigt (was smashed by Wemmbuuufaker with [Calamity])"
-  },
-  {
-   "t": "2026-12-04T14:23:07Z",
-   "typ": "tod",
-   "spieler": "King313131",
-   "text": "was slain by Wemmbuuufaker using [Calamity]"
   }
  ],
  "server": {
@@ -4375,6 +4375,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 13.9,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-16 10:30 UTC"
+  "wann": "2026-12-16 11:00 UTC"
  }
 }
