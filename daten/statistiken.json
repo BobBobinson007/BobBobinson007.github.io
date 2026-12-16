@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-16 12:00 UTC",
+ "aktualisiert": "2026-12-16 12:30 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -219,26 +219,26 @@
   {
    "name": "TheRealDmseife",
    "stats": {
-    "playtime_h": 131.1,
-    "deaths": 62,
-    "mob_kills": 20858,
-    "distance_km": 1481.3,
-    "mined": 55459,
-    "crafted": 137554,
+    "playtime_h": 131.4,
+    "deaths": 64,
+    "mob_kills": 20918,
+    "distance_km": 1482.1,
+    "mined": 55537,
+    "crafted": 137565,
     "distanz": {
-     "fuss": 344.4,
+     "fuss": 345.2,
      "elytra": 1123.4,
      "schwimmen": 8.8,
      "boot": 3.6,
      "minecart": 1.2,
      "pferd": 0.0
     },
-    "jumps": 86589,
-    "damage_taken": 176977,
-    "damage_dealt": 676694,
+    "jumps": 86857,
+    "damage_taken": 177801,
+    "damage_dealt": 686915,
     "fish_caught": 6,
     "enchanted": 0,
-    "drops": 3740,
+    "drops": 3760,
     "trades": 0,
     "totems": 0,
     "player_kills": 57,
@@ -272,7 +272,7 @@
     "top_mined": [
      [
       "netherrack",
-      24695
+      24749
      ],
      [
       "stone",
@@ -318,7 +318,7 @@
      ],
      [
       "gold ingot",
-      8095
+      8097
      ]
     ]
    }
@@ -538,26 +538,26 @@
   {
    "name": "King313131",
    "stats": {
-    "playtime_h": 77.7,
+    "playtime_h": 77.8,
     "deaths": 169,
-    "mob_kills": 13540,
-    "distance_km": 1207.8,
+    "mob_kills": 13663,
+    "distance_km": 1209.2,
     "mined": 39492,
     "crafted": 22018,
     "distanz": {
      "fuss": 210.6,
-     "elytra": 975.9,
+     "elytra": 977.3,
      "schwimmen": 14.1,
      "boot": 3.1,
      "minecart": 2.8,
      "pferd": 1.3
     },
-    "jumps": 90986,
-    "damage_taken": 185823,
-    "damage_dealt": 574079,
+    "jumps": 90990,
+    "damage_taken": 185857,
+    "damage_dealt": 574749,
     "fish_caught": 1,
     "enchanted": 0,
-    "drops": 1864,
+    "drops": 1867,
     "trades": 0,
     "totems": 0,
     "player_kills": 57,
@@ -2574,6 +2574,12 @@
  ],
  "ereignisse": [
   {
+   "t": "2026-12-16T12:02:19Z",
+   "typ": "tod",
+   "spieler": "TheRealDmseife",
+   "text": "was slain by Zombified Piglin"
+  },
+  {
    "t": "2026-12-16T11:33:44Z",
    "typ": "tod",
    "spieler": "TheRealDmseife",
@@ -4366,12 +4372,6 @@
    "typ": "tod",
    "spieler": "King313131",
    "text": "was slain by Wemmbuuufaker using [Calamity]"
-  },
-  {
-   "t": "2026-12-04T14:28:36Z",
-   "typ": "kill",
-   "spieler": "Wemmbuuufaker",
-   "text": "hat King313131 erledigt (was slain by Wemmbuuufaker using [Calamity])"
   }
  ],
  "server": {
@@ -4379,6 +4379,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 13.9,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-16 12:00 UTC"
+  "wann": "2026-12-16 12:30 UTC"
  }
 }
