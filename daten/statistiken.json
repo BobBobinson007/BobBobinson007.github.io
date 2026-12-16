@@ -1,30 +1,30 @@
 {
- "aktualisiert": "2026-12-16 12:30 UTC",
+ "aktualisiert": "2026-12-16 13:00 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
    "name": "BobBobinson007",
    "stats": {
-    "playtime_h": 411.7,
-    "deaths": 191,
-    "mob_kills": 63977,
-    "distance_km": 3382.6,
-    "mined": 202058,
-    "crafted": 176202,
+    "playtime_h": 412.0,
+    "deaths": 192,
+    "mob_kills": 63980,
+    "distance_km": 3383.4,
+    "mined": 202881,
+    "crafted": 176212,
     "distanz": {
-     "fuss": 875.0,
+     "fuss": 875.8,
      "elytra": 2457.8,
      "schwimmen": 34.3,
      "boot": 13.2,
      "minecart": 1.8,
      "pferd": 0.5
     },
-    "jumps": 260909,
-    "damage_taken": 427508,
-    "damage_dealt": 1355734,
+    "jumps": 261262,
+    "damage_taken": 428188,
+    "damage_dealt": 1356694,
     "fish_caught": 129,
     "enchanted": 0,
-    "drops": 9919,
+    "drops": 9931,
     "trades": 0,
     "totems": 0,
     "player_kills": 62,
@@ -62,7 +62,7 @@
      ],
      [
       "netherrack",
-      20384
+      21123
      ],
      [
       "sand",
@@ -78,7 +78,7 @@
      ],
      [
       "magma block",
-      6934
+      6939
      ]
     ],
     "top_crafted": [
@@ -538,26 +538,26 @@
   {
    "name": "King313131",
    "stats": {
-    "playtime_h": 77.8,
+    "playtime_h": 78.0,
     "deaths": 169,
-    "mob_kills": 13663,
-    "distance_km": 1209.2,
-    "mined": 39492,
-    "crafted": 22018,
+    "mob_kills": 13759,
+    "distance_km": 1211.3,
+    "mined": 39525,
+    "crafted": 22023,
     "distanz": {
-     "fuss": 210.6,
-     "elytra": 977.3,
+     "fuss": 210.9,
+     "elytra": 979.0,
      "schwimmen": 14.1,
      "boot": 3.1,
      "minecart": 2.8,
      "pferd": 1.3
     },
-    "jumps": 90990,
-    "damage_taken": 185857,
-    "damage_dealt": 574749,
+    "jumps": 91065,
+    "damage_taken": 186546,
+    "damage_dealt": 585169,
     "fish_caught": 1,
     "enchanted": 0,
-    "drops": 1867,
+    "drops": 1870,
     "trades": 0,
     "totems": 0,
     "player_kills": 57,
@@ -599,7 +599,7 @@
      ],
      [
       "deepslate",
-      2589
+      2621
      ],
      [
       "blackstone",
@@ -4379,6 +4379,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 13.9,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-16 12:30 UTC"
+  "wann": "2026-12-16 13:00 UTC"
  }
 }
