@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-16 18:00 UTC",
+ "aktualisiert": "2026-12-16 18:30 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -1444,21 +1444,21 @@
   {
    "name": "Captifipo",
    "stats": {
-    "playtime_h": 22.5,
+    "playtime_h": 22.6,
     "deaths": 5,
     "mob_kills": 3245,
-    "distance_km": 378.6,
-    "mined": 18671,
+    "distance_km": 382.7,
+    "mined": 18675,
     "crafted": 3655,
     "distanz": {
-     "fuss": 79.9,
-     "elytra": 296.1,
+     "fuss": 80.1,
+     "elytra": 300.0,
      "schwimmen": 0.3,
      "minecart": 2.3,
      "pferd": 0.0
     },
-    "jumps": 11354,
-    "damage_taken": 14595,
+    "jumps": 11380,
+    "damage_taken": 14633,
     "damage_dealt": 54407,
     "fish_caught": 0,
     "enchanted": 0,
@@ -2573,6 +2573,18 @@
   }
  ],
  "ereignisse": [
+  {
+   "t": "2026-12-16T18:08:21Z",
+   "typ": "advancement",
+   "spieler": "Captifipo",
+   "text": "chunk loader:recipes - chunk loader diamond"
+  },
+  {
+   "t": "2026-12-16T18:08:21Z",
+   "typ": "advancement",
+   "spieler": "Captifipo",
+   "text": "chunk loader:recipes - upgrade diamond"
+  },
   {
    "t": "2026-12-16T12:02:19Z",
    "typ": "tod",
@@ -4360,18 +4372,6 @@
    "typ": "kill",
    "spieler": "Wemmbuuufaker",
    "text": "hat King313131 erledigt (was slain by Wemmbuuufaker using [Calamity])"
-  },
-  {
-   "t": "2026-12-04T14:30:06Z",
-   "typ": "tod",
-   "spieler": "King313131",
-   "text": "was burned to a crisp while fighting Bommel723"
-  },
-  {
-   "t": "2026-12-04T14:28:36Z",
-   "typ": "tod",
-   "spieler": "King313131",
-   "text": "was slain by Wemmbuuufaker using [Calamity]"
   }
  ],
  "server": {
@@ -4379,6 +4379,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 13.9,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-16 18:00 UTC"
+  "wann": "2026-12-16 18:30 UTC"
  }
 }
