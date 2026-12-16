@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-16 13:00 UTC",
+ "aktualisiert": "2026-12-16 13:30 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -538,26 +538,26 @@
   {
    "name": "King313131",
    "stats": {
-    "playtime_h": 78.0,
+    "playtime_h": 78.3,
     "deaths": 169,
-    "mob_kills": 13759,
-    "distance_km": 1211.3,
-    "mined": 39525,
-    "crafted": 22023,
+    "mob_kills": 13761,
+    "distance_km": 1220.7,
+    "mined": 39536,
+    "crafted": 22066,
     "distanz": {
-     "fuss": 210.9,
-     "elytra": 979.0,
+     "fuss": 211.8,
+     "elytra": 987.5,
      "schwimmen": 14.1,
      "boot": 3.1,
      "minecart": 2.8,
      "pferd": 1.3
     },
-    "jumps": 91065,
-    "damage_taken": 186546,
-    "damage_dealt": 585169,
+    "jumps": 91446,
+    "damage_taken": 186725,
+    "damage_dealt": 585529,
     "fish_caught": 1,
     "enchanted": 0,
-    "drops": 1870,
+    "drops": 1874,
     "trades": 0,
     "totems": 0,
     "player_kills": 57,
@@ -595,7 +595,7 @@
      ],
      [
       "stone",
-      3497
+      3498
      ],
      [
       "deepslate",
@@ -607,7 +607,7 @@
      ],
      [
       "dirt",
-      727
+      728
      ],
      [
       "basalt",
@@ -625,7 +625,7 @@
      ],
      [
       "emerald",
-      1175
+      1191
      ],
      [
       "oak planks",
@@ -1356,23 +1356,23 @@
   {
    "name": "Bommel723",
    "stats": {
-    "playtime_h": 23.9,
+    "playtime_h": 24.2,
     "deaths": 52,
-    "mob_kills": 2671,
-    "distance_km": 397.6,
-    "mined": 5842,
+    "mob_kills": 2740,
+    "distance_km": 400.6,
+    "mined": 6049,
     "crafted": 5594,
     "distanz": {
-     "fuss": 70.0,
-     "elytra": 321.5,
+     "fuss": 71.4,
+     "elytra": 323.1,
      "schwimmen": 6.1
     },
-    "jumps": 14887,
-    "damage_taken": 51584,
-    "damage_dealt": 76500,
+    "jumps": 15036,
+    "damage_taken": 51859,
+    "damage_dealt": 77005,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 2096,
+    "drops": 2097,
     "trades": 0,
     "totems": 0,
     "player_kills": 24,
@@ -1394,7 +1394,7 @@
      ],
      [
       "stone",
-      1092
+      1290
      ],
      [
       "netherrack",
@@ -4379,6 +4379,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 13.9,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-16 13:00 UTC"
+  "wann": "2026-12-16 13:30 UTC"
  }
 }
