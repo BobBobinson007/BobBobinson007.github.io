@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-17 17:00 UTC",
+ "aktualisiert": "2026-12-17 17:30 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -432,22 +432,22 @@
   {
    "name": "the_carlito_",
    "stats": {
-    "playtime_h": 99.7,
+    "playtime_h": 99.9,
     "deaths": 161,
-    "mob_kills": 377,
-    "distance_km": 276.2,
+    "mob_kills": 378,
+    "distance_km": 276.3,
     "mined": 19869,
     "crafted": 58713,
     "distanz": {
-     "fuss": 119.1,
+     "fuss": 119.3,
      "elytra": 137.1,
      "schwimmen": 11.9,
      "boot": 2.7,
      "minecart": 5.3
     },
-    "jumps": 20546,
-    "damage_taken": 78785,
-    "damage_dealt": 91507,
+    "jumps": 20554,
+    "damage_taken": 78840,
+    "damage_dealt": 91907,
     "fish_caught": 7,
     "enchanted": 0,
     "drops": 1505,
@@ -4379,6 +4379,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 14.4,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-17 17:00 UTC"
+  "wann": "2026-12-17 17:30 UTC"
  }
 }
