@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-17 16:00 UTC",
+ "aktualisiert": "2026-12-17 16:30 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -538,23 +538,23 @@
   {
    "name": "King313131",
    "stats": {
-    "playtime_h": 79.7,
+    "playtime_h": 80.0,
     "deaths": 169,
-    "mob_kills": 13946,
-    "distance_km": 1266.0,
-    "mined": 41510,
+    "mob_kills": 13997,
+    "distance_km": 1274.7,
+    "mined": 41957,
     "crafted": 22066,
     "distanz": {
-     "fuss": 215.9,
-     "elytra": 1028.7,
+     "fuss": 217.0,
+     "elytra": 1036.3,
      "schwimmen": 14.2,
      "boot": 3.1,
      "minecart": 2.8,
      "pferd": 1.3
     },
-    "jumps": 92547,
-    "damage_taken": 191681,
-    "damage_dealt": 616368,
+    "jumps": 92817,
+    "damage_taken": 193381,
+    "damage_dealt": 628034,
     "fish_caught": 1,
     "enchanted": 0,
     "drops": 1889,
@@ -591,7 +591,7 @@
     "top_mined": [
      [
       "netherrack",
-      23972
+      24342
      ],
      [
       "stone",
@@ -607,7 +607,7 @@
      ],
      [
       "blackstone",
-      978
+      1013
      ],
      [
       "dirt",
@@ -1167,18 +1167,18 @@
     "playtime_h": 33.2,
     "deaths": 7,
     "mob_kills": 6054,
-    "distance_km": 604.8,
+    "distance_km": 605.6,
     "mined": 36057,
     "crafted": 19807,
     "distanz": {
-     "fuss": 91.2,
-     "elytra": 509.7,
+     "fuss": 91.3,
+     "elytra": 510.5,
      "schwimmen": 3.8,
      "boot": 0.0,
      "minecart": 0.1,
      "pferd": 0.0
     },
-    "jumps": 32632,
+    "jumps": 32642,
     "damage_taken": 95888,
     "damage_dealt": 206777,
     "fish_caught": 3,
@@ -4377,8 +4377,8 @@
  "server": {
   "cpu": "Intel Core i5-8500T CPU @ 2.10GHz",
   "ram_gb": 6.8,
-  "welt_aktuell_gb": 14.2,
+  "welt_aktuell_gb": 14.3,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-17 16:00 UTC"
+  "wann": "2026-12-17 16:30 UTC"
  }
 }
