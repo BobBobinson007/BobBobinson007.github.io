@@ -1,30 +1,30 @@
 {
- "aktualisiert": "2026-12-18 18:30 UTC",
+ "aktualisiert": "2026-12-18 19:00 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
    "name": "BobBobinson007",
    "stats": {
-    "playtime_h": 413.3,
+    "playtime_h": 413.5,
     "deaths": 195,
-    "mob_kills": 64109,
-    "distance_km": 3388.4,
-    "mined": 203180,
+    "mob_kills": 64120,
+    "distance_km": 3390.2,
+    "mined": 203186,
     "crafted": 176301,
     "distanz": {
-     "fuss": 880.1,
+     "fuss": 880.3,
      "elytra": 2457.8,
      "schwimmen": 34.5,
-     "boot": 13.6,
+     "boot": 15.2,
      "minecart": 1.8,
      "pferd": 0.5
     },
-    "jumps": 264845,
-    "damage_taken": 432431,
-    "damage_dealt": 1376022,
+    "jumps": 265026,
+    "damage_taken": 432697,
+    "damage_dealt": 1377748,
     "fish_caught": 129,
     "enchanted": 0,
-    "drops": 9996,
+    "drops": 10002,
     "trades": 0,
     "totems": 0,
     "player_kills": 62,
@@ -538,26 +538,26 @@
   {
    "name": "King313131",
    "stats": {
-    "playtime_h": 85.4,
+    "playtime_h": 85.6,
     "deaths": 171,
     "mob_kills": 14806,
-    "distance_km": 1358.4,
-    "mined": 44751,
-    "crafted": 23030,
+    "distance_km": 1359.7,
+    "mined": 44752,
+    "crafted": 23275,
     "distanz": {
-     "fuss": 235.1,
+     "fuss": 236.3,
      "elytra": 1101.4,
      "schwimmen": 14.7,
      "boot": 3.1,
      "minecart": 2.8,
      "pferd": 1.3
     },
-    "jumps": 99077,
-    "damage_taken": 211919,
+    "jumps": 99272,
+    "damage_taken": 212017,
     "damage_dealt": 712585,
     "fish_caught": 1,
     "enchanted": 0,
-    "drops": 2041,
+    "drops": 2043,
     "trades": 0,
     "totems": 0,
     "player_kills": 58,
@@ -625,7 +625,7 @@
      ],
      [
       "emerald",
-      1330
+      1547
      ],
      [
       "oak planks",
@@ -4379,6 +4379,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 14.8,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-18 18:30 UTC"
+  "wann": "2026-12-18 19:00 UTC"
  }
 }
