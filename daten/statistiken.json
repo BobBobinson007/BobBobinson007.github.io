@@ -1,30 +1,30 @@
 {
- "aktualisiert": "2026-12-18 14:30 UTC",
+ "aktualisiert": "2026-12-18 15:00 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
    "name": "BobBobinson007",
    "stats": {
-    "playtime_h": 412.5,
+    "playtime_h": 413.0,
     "deaths": 193,
-    "mob_kills": 64045,
-    "distance_km": 3385.4,
-    "mined": 203038,
-    "crafted": 176212,
+    "mob_kills": 64072,
+    "distance_km": 3387.1,
+    "mined": 203102,
+    "crafted": 176297,
     "distanz": {
-     "fuss": 877.7,
+     "fuss": 879.0,
      "elytra": 2457.8,
-     "schwimmen": 34.4,
-     "boot": 13.2,
+     "schwimmen": 34.5,
+     "boot": 13.6,
      "minecart": 1.8,
      "pferd": 0.5
     },
-    "jumps": 262547,
-    "damage_taken": 429003,
-    "damage_dealt": 1363672,
+    "jumps": 263667,
+    "damage_taken": 430662,
+    "damage_dealt": 1369388,
     "fish_caught": 129,
     "enchanted": 0,
-    "drops": 9949,
+    "drops": 9982,
     "trades": 0,
     "totems": 0,
     "player_kills": 62,
@@ -538,29 +538,29 @@
   {
    "name": "King313131",
    "stats": {
-    "playtime_h": 82.5,
+    "playtime_h": 83.0,
     "deaths": 170,
-    "mob_kills": 14382,
-    "distance_km": 1324.4,
-    "mined": 44176,
-    "crafted": 22259,
+    "mob_kills": 14619,
+    "distance_km": 1328.6,
+    "mined": 44185,
+    "crafted": 22471,
     "distanz": {
-     "fuss": 226.6,
-     "elytra": 1076.3,
+     "fuss": 228.6,
+     "elytra": 1078.5,
      "schwimmen": 14.3,
      "boot": 3.1,
      "minecart": 2.8,
      "pferd": 1.3
     },
-    "jumps": 95591,
-    "damage_taken": 204732,
-    "damage_dealt": 689007,
+    "jumps": 96225,
+    "damage_taken": 206762,
+    "damage_dealt": 693829,
     "fish_caught": 1,
     "enchanted": 0,
-    "drops": 1970,
+    "drops": 1983,
     "trades": 0,
     "totems": 0,
-    "player_kills": 57,
+    "player_kills": 58,
     "killed_by_player": 113,
     "top_killed_by": [
      [
@@ -636,8 +636,8 @@
       888
      ],
      [
-      "stick",
-      656
+      "wind charge",
+      776
      ]
     ]
    }
@@ -752,33 +752,33 @@
   {
    "name": "Manumel12",
    "stats": {
-    "playtime_h": 46.9,
-    "deaths": 12,
-    "mob_kills": 21122,
-    "distance_km": 620.4,
-    "mined": 45311,
-    "crafted": 32424,
+    "playtime_h": 47.4,
+    "deaths": 13,
+    "mob_kills": 21262,
+    "distance_km": 626.2,
+    "mined": 45322,
+    "crafted": 32475,
     "distanz": {
-     "fuss": 150.0,
-     "elytra": 459.1,
-     "schwimmen": 11.1,
+     "fuss": 152.4,
+     "elytra": 462.4,
+     "schwimmen": 11.3,
      "boot": 0.1,
      "pferd": 0.0
     },
-    "jumps": 28655,
-    "damage_taken": 86237,
-    "damage_dealt": 328204,
+    "jumps": 29233,
+    "damage_taken": 89151,
+    "damage_dealt": 329527,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 7148,
+    "drops": 7173,
     "trades": 0,
     "totems": 0,
     "player_kills": 17,
-    "killed_by_player": 7,
+    "killed_by_player": 8,
     "top_killed_by": [
      [
       "Spieler",
-      7
+      8
      ],
      [
       "piglin brute",
@@ -2574,6 +2574,18 @@
  ],
  "ereignisse": [
   {
+   "t": "2026-12-18T14:43:58Z",
+   "typ": "tod",
+   "spieler": "Manumel12",
+   "text": "was smashed by King313131"
+  },
+  {
+   "t": "2026-12-18T14:43:58Z",
+   "typ": "kill",
+   "spieler": "King313131",
+   "text": "hat Manumel12 erledigt (was smashed by King313131)"
+  },
+  {
    "t": "2026-12-18T14:24:39Z",
    "typ": "tod",
    "spieler": "King313131",
@@ -4360,18 +4372,6 @@
    "typ": "advancement",
    "spieler": "Bommel723",
    "text": "adventure - who needs rockets"
-  },
-  {
-   "t": "2026-12-04T14:35:27Z",
-   "typ": "tod",
-   "spieler": "King313131",
-   "text": "was slain by Wemmbuuufaker using [Calamity]"
-  },
-  {
-   "t": "2026-12-04T14:35:27Z",
-   "typ": "kill",
-   "spieler": "Wemmbuuufaker",
-   "text": "hat King313131 erledigt (was slain by Wemmbuuufaker using [Calamity])"
   }
  ],
  "server": {
@@ -4379,6 +4379,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 14.7,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-18 14:30 UTC"
+  "wann": "2026-12-18 15:00 UTC"
  }
 }
