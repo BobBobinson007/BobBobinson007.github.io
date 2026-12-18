@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-18 13:30 UTC",
+ "aktualisiert": "2026-12-18 14:00 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -538,26 +538,26 @@
   {
    "name": "King313131",
    "stats": {
-    "playtime_h": 81.6,
+    "playtime_h": 82.0,
     "deaths": 169,
-    "mob_kills": 14314,
-    "distance_km": 1309.3,
-    "mined": 43836,
-    "crafted": 22066,
+    "mob_kills": 14364,
+    "distance_km": 1312.4,
+    "mined": 43894,
+    "crafted": 22255,
     "distanz": {
-     "fuss": 224.0,
-     "elytra": 1063.9,
+     "fuss": 224.9,
+     "elytra": 1066.1,
      "schwimmen": 14.2,
      "boot": 3.1,
      "minecart": 2.8,
      "pferd": 1.3
     },
-    "jumps": 94571,
-    "damage_taken": 200617,
-    "damage_dealt": 678960,
+    "jumps": 94918,
+    "damage_taken": 200989,
+    "damage_dealt": 681434,
     "fish_caught": 1,
     "enchanted": 0,
-    "drops": 1924,
+    "drops": 1943,
     "trades": 0,
     "totems": 0,
     "player_kills": 57,
@@ -591,11 +591,11 @@
     "top_mined": [
      [
       "netherrack",
-      25720
+      25734
      ],
      [
       "stone",
-      3515
+      3521
      ],
      [
       "deepslate",
@@ -611,7 +611,7 @@
      ],
      [
       "dirt",
-      732
+      740
      ]
     ],
     "top_crafted": [
@@ -750,6 +750,104 @@
    }
   },
   {
+   "name": "Manumel12",
+   "stats": {
+    "playtime_h": 46.4,
+    "deaths": 12,
+    "mob_kills": 21097,
+    "distance_km": 606.9,
+    "mined": 45228,
+    "crafted": 32416,
+    "distanz": {
+     "fuss": 148.4,
+     "elytra": 447.3,
+     "schwimmen": 11.1,
+     "boot": 0.1,
+     "pferd": 0.0
+    },
+    "jumps": 28258,
+    "damage_taken": 84451,
+    "damage_dealt": 322137,
+    "fish_caught": 0,
+    "enchanted": 0,
+    "drops": 7123,
+    "trades": 0,
+    "totems": 0,
+    "player_kills": 17,
+    "killed_by_player": 7,
+    "top_killed_by": [
+     [
+      "Spieler",
+      7
+     ],
+     [
+      "piglin brute",
+      1
+     ],
+     [
+      "warden",
+      1
+     ],
+     [
+      "zombie",
+      1
+     ]
+    ],
+    "top_mined": [
+     [
+      "netherrack",
+      26216
+     ],
+     [
+      "gravel",
+      3187
+     ],
+     [
+      "sand",
+      2865
+     ],
+     [
+      "stone",
+      2417
+     ],
+     [
+      "blue concrete",
+      1203
+     ],
+     [
+      "nether quartz ore",
+      1164
+     ]
+    ],
+    "top_crafted": [
+     [
+      "gold nugget",
+      10819
+     ],
+     [
+      "paper",
+      3042
+     ],
+     [
+      "blue concrete powder",
+      2896
+     ],
+     [
+      "golden carrot",
+      2590
+     ],
+     [
+      "gold ingot",
+      1994
+     ],
+     [
+      "bone meal",
+      1734
+     ]
+    ]
+   }
+  },
+  {
    "name": "LuisCrafter92",
    "stats": {
     "playtime_h": 46.3,
@@ -851,104 +949,6 @@
      [
       "firework rocket",
       2860
-     ]
-    ]
-   }
-  },
-  {
-   "name": "Manumel12",
-   "stats": {
-    "playtime_h": 45.9,
-    "deaths": 12,
-    "mob_kills": 19627,
-    "distance_km": 602.0,
-    "mined": 45201,
-    "crafted": 32394,
-    "distanz": {
-     "fuss": 147.3,
-     "elytra": 443.6,
-     "schwimmen": 11.0,
-     "boot": 0.1,
-     "pferd": 0.0
-    },
-    "jumps": 27999,
-    "damage_taken": 83973,
-    "damage_dealt": 316236,
-    "fish_caught": 0,
-    "enchanted": 0,
-    "drops": 7108,
-    "trades": 0,
-    "totems": 0,
-    "player_kills": 17,
-    "killed_by_player": 7,
-    "top_killed_by": [
-     [
-      "Spieler",
-      7
-     ],
-     [
-      "piglin brute",
-      1
-     ],
-     [
-      "warden",
-      1
-     ],
-     [
-      "zombie",
-      1
-     ]
-    ],
-    "top_mined": [
-     [
-      "netherrack",
-      26216
-     ],
-     [
-      "gravel",
-      3187
-     ],
-     [
-      "sand",
-      2865
-     ],
-     [
-      "stone",
-      2417
-     ],
-     [
-      "blue concrete",
-      1203
-     ],
-     [
-      "nether quartz ore",
-      1164
-     ]
-    ],
-    "top_crafted": [
-     [
-      "gold nugget",
-      10819
-     ],
-     [
-      "paper",
-      3042
-     ],
-     [
-      "blue concrete powder",
-      2896
-     ],
-     [
-      "golden carrot",
-      2590
-     ],
-     [
-      "gold ingot",
-      1994
-     ],
-     [
-      "bone meal",
-      1734
      ]
     ]
    }
@@ -2573,6 +2573,12 @@
   }
  ],
  "ereignisse": [
+  {
+   "t": "2026-12-18T13:53:01Z",
+   "typ": "advancement",
+   "spieler": "Manumel12",
+   "text": "adventure - spear many mobs"
+  },
   {
    "t": "2026-12-17T14:33:13Z",
    "typ": "advancement",
@@ -4366,12 +4372,6 @@
    "typ": "kill",
    "spieler": "Wemmbuuufaker",
    "text": "hat King313131 erledigt (was slain by Wemmbuuufaker using [Calamity])"
-  },
-  {
-   "t": "2026-12-04T14:32:34Z",
-   "typ": "tod",
-   "spieler": "King313131",
-   "text": "was slain by Wemmbuuufaker using [Calamity]"
   }
  ],
  "server": {
@@ -4379,6 +4379,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 14.7,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-18 13:30 UTC"
+  "wann": "2026-12-18 14:00 UTC"
  }
 }
