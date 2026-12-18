@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-18 16:00 UTC",
+ "aktualisiert": "2026-12-18 16:30 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -538,26 +538,26 @@
   {
    "name": "King313131",
    "stats": {
-    "playtime_h": 84.0,
-    "deaths": 170,
-    "mob_kills": 14724,
-    "distance_km": 1337.5,
-    "mined": 44235,
-    "crafted": 22915,
+    "playtime_h": 84.5,
+    "deaths": 171,
+    "mob_kills": 14784,
+    "distance_km": 1342.0,
+    "mined": 44270,
+    "crafted": 22951,
     "distanz": {
-     "fuss": 231.4,
-     "elytra": 1084.5,
-     "schwimmen": 14.3,
+     "fuss": 232.5,
+     "elytra": 1087.7,
+     "schwimmen": 14.6,
      "boot": 3.1,
      "minecart": 2.8,
      "pferd": 1.3
     },
-    "jumps": 97070,
-    "damage_taken": 207767,
-    "damage_dealt": 700146,
+    "jumps": 97714,
+    "damage_taken": 209788,
+    "damage_dealt": 707681,
     "fish_caught": 1,
     "enchanted": 0,
-    "drops": 2006,
+    "drops": 2027,
     "trades": 0,
     "totems": 0,
     "player_kills": 58,
@@ -599,7 +599,7 @@
      ],
      [
       "deepslate",
-      2659
+      2669
      ],
      [
       "basalt",
@@ -625,11 +625,11 @@
      ],
      [
       "emerald",
-      1317
+      1330
      ],
      [
       "oak planks",
-      892
+      904
      ],
      [
       "pale oak planks",
@@ -2574,6 +2574,12 @@
  ],
  "ereignisse": [
   {
+   "t": "2026-12-18T16:14:41Z",
+   "typ": "tod",
+   "spieler": "King313131",
+   "text": "fell from a high place"
+  },
+  {
    "t": "2026-12-18T15:04:33Z",
    "typ": "tod",
    "spieler": "BobBobinson007",
@@ -4366,12 +4372,6 @@
    "typ": "kill",
    "spieler": "Bommel723",
    "text": "hat King313131 erledigt (was slain by Bommel723)"
-  },
-  {
-   "t": "2026-12-04T14:35:59Z",
-   "typ": "tod",
-   "spieler": "Bommel723",
-   "text": "was slain by Wemmbuuufaker using [Calamity]"
   }
  ],
  "server": {
@@ -4379,6 +4379,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 14.7,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-18 16:00 UTC"
+  "wann": "2026-12-18 16:30 UTC"
  }
 }
