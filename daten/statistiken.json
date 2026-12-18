@@ -1,30 +1,30 @@
 {
- "aktualisiert": "2026-12-18 15:00 UTC",
+ "aktualisiert": "2026-12-18 15:30 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
    "name": "BobBobinson007",
    "stats": {
-    "playtime_h": 413.0,
-    "deaths": 193,
-    "mob_kills": 64072,
-    "distance_km": 3387.1,
-    "mined": 203102,
-    "crafted": 176297,
+    "playtime_h": 413.3,
+    "deaths": 195,
+    "mob_kills": 64109,
+    "distance_km": 3388.4,
+    "mined": 203180,
+    "crafted": 176301,
     "distanz": {
-     "fuss": 879.0,
+     "fuss": 880.1,
      "elytra": 2457.8,
      "schwimmen": 34.5,
      "boot": 13.6,
      "minecart": 1.8,
      "pferd": 0.5
     },
-    "jumps": 263667,
-    "damage_taken": 430662,
-    "damage_dealt": 1369388,
+    "jumps": 264845,
+    "damage_taken": 432431,
+    "damage_dealt": 1376022,
     "fish_caught": 129,
     "enchanted": 0,
-    "drops": 9982,
+    "drops": 9996,
     "trades": 0,
     "totems": 0,
     "player_kills": 62,
@@ -40,7 +40,7 @@
      ],
      [
       "skeleton",
-      7
+      8
      ],
      [
       "zombie",
@@ -48,7 +48,7 @@
      ],
      [
       "creeper",
-      3
+      4
      ],
      [
       "enderman",
@@ -58,7 +58,7 @@
     "top_mined": [
      [
       "stone",
-      47273
+      47282
      ],
      [
       "netherrack",
@@ -538,26 +538,26 @@
   {
    "name": "King313131",
    "stats": {
-    "playtime_h": 83.0,
+    "playtime_h": 83.5,
     "deaths": 170,
-    "mob_kills": 14619,
-    "distance_km": 1328.6,
-    "mined": 44185,
+    "mob_kills": 14672,
+    "distance_km": 1332.9,
+    "mined": 44222,
     "crafted": 22471,
     "distanz": {
-     "fuss": 228.6,
-     "elytra": 1078.5,
+     "fuss": 229.8,
+     "elytra": 1081.6,
      "schwimmen": 14.3,
      "boot": 3.1,
      "minecart": 2.8,
      "pferd": 1.3
     },
-    "jumps": 96225,
-    "damage_taken": 206762,
-    "damage_dealt": 693829,
+    "jumps": 96542,
+    "damage_taken": 207364,
+    "damage_dealt": 697270,
     "fish_caught": 1,
     "enchanted": 0,
-    "drops": 1983,
+    "drops": 1994,
     "trades": 0,
     "totems": 0,
     "player_kills": 58,
@@ -611,7 +611,7 @@
      ],
      [
       "dirt",
-      741
+      743
      ]
     ],
     "top_crafted": [
@@ -956,22 +956,22 @@
   {
    "name": "Hagen13juhhuh",
    "stats": {
-    "playtime_h": 39.2,
+    "playtime_h": 39.5,
     "deaths": 120,
-    "mob_kills": 1860,
-    "distance_km": 419.0,
-    "mined": 14628,
-    "crafted": 25293,
+    "mob_kills": 1867,
+    "distance_km": 424.1,
+    "mined": 14714,
+    "crafted": 25349,
     "distanz": {
-     "fuss": 116.9,
-     "elytra": 300.7,
+     "fuss": 117.8,
+     "elytra": 305.0,
      "schwimmen": 0.1,
      "boot": 0.7,
      "minecart": 0.5
     },
-    "jumps": 16634,
-    "damage_taken": 58470,
-    "damage_dealt": 58496,
+    "jumps": 16852,
+    "damage_taken": 58703,
+    "damage_dealt": 59600,
     "fish_caught": 0,
     "enchanted": 0,
     "drops": 280,
@@ -1008,11 +1008,11 @@
      ],
      [
       "netherrack",
-      3056
+      3120
      ],
      [
       "stone",
-      2265
+      2280
      ],
      [
       "grass block",
@@ -1046,7 +1046,7 @@
      ],
      [
       "emerald",
-      704
+      740
      ],
      [
       "iron ingot",
@@ -2573,6 +2573,18 @@
   }
  ],
  "ereignisse": [
+  {
+   "t": "2026-12-18T15:04:33Z",
+   "typ": "tod",
+   "spieler": "BobBobinson007",
+   "text": "was shot by Skeleton"
+  },
+  {
+   "t": "2026-12-18T15:03:49Z",
+   "typ": "tod",
+   "spieler": "BobBobinson007",
+   "text": "was blown up by Creeper"
+  },
   {
    "t": "2026-12-18T14:43:58Z",
    "typ": "tod",
@@ -4360,18 +4372,6 @@
    "typ": "tod",
    "spieler": "Bommel723",
    "text": "was slain by Wemmbuuufaker using [Calamity]"
-  },
-  {
-   "t": "2026-12-04T14:35:59Z",
-   "typ": "kill",
-   "spieler": "Wemmbuuufaker",
-   "text": "hat Bommel723 erledigt (was slain by Wemmbuuufaker using [Calamity])"
-  },
-  {
-   "t": "2026-12-04T14:35:50Z",
-   "typ": "advancement",
-   "spieler": "Bommel723",
-   "text": "adventure - who needs rockets"
   }
  ],
  "server": {
@@ -4379,6 +4379,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 14.7,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-18 15:00 UTC"
+  "wann": "2026-12-18 15:30 UTC"
  }
 }
