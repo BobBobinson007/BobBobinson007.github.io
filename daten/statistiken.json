@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-18 21:30 UTC",
+ "aktualisiert": "2026-12-18 22:00 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -112,29 +112,29 @@
   {
    "name": "ZickZackBoss",
    "stats": {
-    "playtime_h": 343.8,
+    "playtime_h": 344.0,
     "deaths": 55,
-    "mob_kills": 12365,
-    "distance_km": 2244.0,
-    "mined": 82990,
+    "mob_kills": 12369,
+    "distance_km": 2262.6,
+    "mined": 82997,
     "crafted": 51394,
     "distanz": {
-     "fuss": 470.4,
-     "elytra": 1710.8,
+     "fuss": 471.1,
+     "elytra": 1728.5,
      "schwimmen": 60.3,
      "boot": 0.4,
      "minecart": 2.1,
      "pferd": 0.0
     },
-    "jumps": 177023,
-    "damage_taken": 170141,
-    "damage_dealt": 756069,
+    "jumps": 177311,
+    "damage_taken": 170530,
+    "damage_dealt": 757018,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 5681,
+    "drops": 5688,
     "trades": 0,
     "totems": 0,
-    "player_kills": 127,
+    "player_kills": 128,
     "killed_by_player": 11,
     "top_killed_by": [
      [
@@ -173,7 +173,7 @@
      ],
      [
       "grass block",
-      8400
+      8403
      ],
      [
       "sand",
@@ -1251,36 +1251,36 @@
   {
    "name": "Qmatteo",
    "stats": {
-    "playtime_h": 28.3,
-    "deaths": 158,
-    "mob_kills": 192,
-    "distance_km": 297.6,
-    "mined": 6019,
+    "playtime_h": 28.6,
+    "deaths": 161,
+    "mob_kills": 193,
+    "distance_km": 299.7,
+    "mined": 6025,
     "crafted": 4661,
     "distanz": {
-     "fuss": 150.4,
-     "elytra": 135.3,
+     "fuss": 151.6,
+     "elytra": 136.0,
      "schwimmen": 2.9,
      "minecart": 9.1
     },
-    "jumps": 32423,
-    "damage_taken": 69461,
-    "damage_dealt": 36758,
+    "jumps": 32878,
+    "damage_taken": 70186,
+    "damage_dealt": 36868,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 1193,
+    "drops": 1208,
     "trades": 0,
     "totems": 0,
     "player_kills": 17,
-    "killed_by_player": 82,
+    "killed_by_player": 83,
     "top_killed_by": [
      [
       "Spieler",
-      82
+      83
      ],
      [
       "zombie",
-      9
+      10
      ],
      [
       "skeleton",
@@ -1306,7 +1306,7 @@
      ],
      [
       "short grass",
-      757
+      760
      ],
      [
       "sand",
@@ -2573,6 +2573,24 @@
   }
  ],
  "ereignisse": [
+  {
+   "t": "2026-12-18T21:53:13Z",
+   "typ": "tod",
+   "spieler": "Qmatteo",
+   "text": "fell from a high place"
+  },
+  {
+   "t": "2026-12-18T21:48:06Z",
+   "typ": "tod",
+   "spieler": "Qmatteo",
+   "text": "was slain by Zombie"
+  },
+  {
+   "t": "2026-12-18T21:46:40Z",
+   "typ": "tod",
+   "spieler": "Qmatteo",
+   "text": "was slain by [SC] ZickZackBoss"
+  },
   {
    "t": "2026-12-18T16:14:41Z",
    "typ": "tod",
@@ -4354,24 +4372,6 @@
    "typ": "tod",
    "spieler": "King313131",
    "text": "was slain by Wemmbuuufaker using [Calamity]"
-  },
-  {
-   "t": "2026-12-04T14:38:54Z",
-   "typ": "kill",
-   "spieler": "Wemmbuuufaker",
-   "text": "hat King313131 erledigt (was slain by Wemmbuuufaker using [Calamity])"
-  },
-  {
-   "t": "2026-12-04T14:37:18Z",
-   "typ": "tod",
-   "spieler": "King313131",
-   "text": "was slain by Bommel723"
-  },
-  {
-   "t": "2026-12-04T14:37:18Z",
-   "typ": "kill",
-   "spieler": "Bommel723",
-   "text": "hat King313131 erledigt (was slain by Bommel723)"
   }
  ],
  "server": {
@@ -4379,6 +4379,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 15.1,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-18 21:30 UTC"
+  "wann": "2026-12-18 22:00 UTC"
  }
 }
