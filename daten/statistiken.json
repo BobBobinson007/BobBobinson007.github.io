@@ -1,27 +1,27 @@
 {
- "aktualisiert": "2026-12-19 11:30 UTC",
+ "aktualisiert": "2026-12-19 12:00 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
    "name": "BobBobinson007",
    "stats": {
-    "playtime_h": 415.4,
+    "playtime_h": 415.5,
     "deaths": 195,
-    "mob_kills": 64220,
-    "distance_km": 3396.7,
-    "mined": 203384,
-    "crafted": 176595,
+    "mob_kills": 64229,
+    "distance_km": 3397.1,
+    "mined": 203527,
+    "crafted": 176608,
     "distanz": {
-     "fuss": 885.3,
+     "fuss": 885.7,
      "elytra": 2457.8,
      "schwimmen": 34.7,
      "boot": 16.6,
      "minecart": 1.8,
      "pferd": 0.5
     },
-    "jumps": 268019,
-    "damage_taken": 436960,
-    "damage_dealt": 1394514,
+    "jumps": 268216,
+    "damage_taken": 437583,
+    "damage_dealt": 1398081,
     "fish_caught": 129,
     "enchanted": 0,
     "drops": 10032,
@@ -62,7 +62,7 @@
      ],
      [
       "netherrack",
-      21129
+      21264
      ],
      [
       "sand",
@@ -219,26 +219,26 @@
   {
    "name": "TheRealDmseife",
    "stats": {
-    "playtime_h": 132.4,
+    "playtime_h": 132.5,
     "deaths": 64,
-    "mob_kills": 20968,
-    "distance_km": 1486.6,
-    "mined": 55782,
+    "mob_kills": 20974,
+    "distance_km": 1487.0,
+    "mined": 55818,
     "crafted": 137628,
     "distanz": {
-     "fuss": 349.6,
+     "fuss": 350.0,
      "elytra": 1123.4,
      "schwimmen": 8.8,
      "boot": 3.6,
      "minecart": 1.2,
      "pferd": 0.0
     },
-    "jumps": 88694,
-    "damage_taken": 180045,
-    "damage_dealt": 696628,
+    "jumps": 88886,
+    "damage_taken": 180382,
+    "damage_dealt": 698740,
     "fish_caught": 6,
     "enchanted": 0,
-    "drops": 3796,
+    "drops": 3797,
     "trades": 0,
     "totems": 0,
     "player_kills": 57,
@@ -272,7 +272,7 @@
     "top_mined": [
      [
       "netherrack",
-      24751
+      24779
      ],
      [
       "stone",
@@ -4476,6 +4476,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 15.3,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-19 11:30 UTC"
+  "wann": "2026-12-19 12:00 UTC"
  }
 }
