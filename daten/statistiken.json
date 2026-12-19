@@ -1,30 +1,30 @@
 {
- "aktualisiert": "2026-12-19 14:00 UTC",
+ "aktualisiert": "2026-12-19 14:30 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
    "name": "BobBobinson007",
    "stats": {
-    "playtime_h": 415.5,
-    "deaths": 195,
-    "mob_kills": 64229,
-    "distance_km": 3397.1,
-    "mined": 203527,
-    "crafted": 176608,
+    "playtime_h": 415.7,
+    "deaths": 196,
+    "mob_kills": 64233,
+    "distance_km": 3398.3,
+    "mined": 203568,
+    "crafted": 176647,
     "distanz": {
-     "fuss": 885.7,
+     "fuss": 886.4,
      "elytra": 2457.8,
      "schwimmen": 34.7,
-     "boot": 16.6,
+     "boot": 17.1,
      "minecart": 1.8,
      "pferd": 0.5
     },
-    "jumps": 268216,
-    "damage_taken": 437583,
-    "damage_dealt": 1398081,
+    "jumps": 268760,
+    "damage_taken": 438283,
+    "damage_dealt": 1399786,
     "fish_caught": 129,
     "enchanted": 0,
-    "drops": 10032,
+    "drops": 10046,
     "trades": 0,
     "totems": 0,
     "player_kills": 62,
@@ -62,7 +62,7 @@
      ],
      [
       "netherrack",
-      21264
+      21297
      ],
      [
       "sand",
@@ -2671,6 +2671,18 @@
  ],
  "ereignisse": [
   {
+   "t": "2026-12-19T14:21:01Z",
+   "typ": "advancement",
+   "spieler": "BobBobinson007",
+   "text": "nether - fast travel"
+  },
+  {
+   "t": "2026-12-19T14:15:52Z",
+   "typ": "tod",
+   "spieler": "BobBobinson007",
+   "text": "burned to death"
+  },
+  {
    "t": "2026-12-19T10:55:37Z",
    "typ": "tod",
    "spieler": "Snaker666",
@@ -4457,18 +4469,6 @@
    "typ": "advancement",
    "spieler": "BooklyTooCozy",
    "text": "chunk loader:recipes - chunk checker"
-  },
-  {
-   "t": "2026-12-05T17:57:34Z",
-   "typ": "advancement",
-   "spieler": "BooklyTooCozy",
-   "text": "chunk loader:recipes - chunk loader netherite"
-  },
-  {
-   "t": "2026-12-05T17:57:34Z",
-   "typ": "advancement",
-   "spieler": "BooklyTooCozy",
-   "text": "chunk loader:recipes - chunk loader gold"
   }
  ],
  "server": {
@@ -4476,6 +4476,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 15.3,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-19 14:00 UTC"
+  "wann": "2026-12-19 14:30 UTC"
  }
 }
