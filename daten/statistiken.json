@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-19 16:30 UTC",
+ "aktualisiert": "2026-12-19 17:00 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -219,26 +219,26 @@
   {
    "name": "TheRealDmseife",
    "stats": {
-    "playtime_h": 132.5,
+    "playtime_h": 132.6,
     "deaths": 64,
-    "mob_kills": 20974,
-    "distance_km": 1487.0,
-    "mined": 55818,
+    "mob_kills": 20982,
+    "distance_km": 1487.8,
+    "mined": 55822,
     "crafted": 137628,
     "distanz": {
-     "fuss": 350.0,
+     "fuss": 350.8,
      "elytra": 1123.4,
      "schwimmen": 8.8,
      "boot": 3.6,
      "minecart": 1.2,
      "pferd": 0.0
     },
-    "jumps": 88886,
-    "damage_taken": 180382,
-    "damage_dealt": 698740,
+    "jumps": 89137,
+    "damage_taken": 180623,
+    "damage_dealt": 701184,
     "fish_caught": 6,
     "enchanted": 0,
-    "drops": 3797,
+    "drops": 3798,
     "trades": 0,
     "totems": 0,
     "player_kills": 57,
@@ -1058,26 +1058,26 @@
   {
    "name": "Devolos2358",
    "stats": {
-    "playtime_h": 34.4,
+    "playtime_h": 34.5,
     "deaths": 7,
     "mob_kills": 6154,
-    "distance_km": 628.5,
-    "mined": 36125,
+    "distance_km": 630.4,
+    "mined": 36214,
     "crafted": 20008,
     "distanz": {
-     "fuss": 94.2,
-     "elytra": 530.2,
+     "fuss": 94.4,
+     "elytra": 531.9,
      "schwimmen": 4.0,
      "boot": 0.0,
      "minecart": 0.1,
      "pferd": 0.0
     },
-    "jumps": 33949,
-    "damage_taken": 99591,
-    "damage_dealt": 216590,
+    "jumps": 34048,
+    "damage_taken": 99792,
+    "damage_dealt": 216593,
     "fish_caught": 3,
     "enchanted": 0,
-    "drops": 1892,
+    "drops": 1895,
     "trades": 0,
     "totems": 0,
     "player_kills": 58,
@@ -1099,7 +1099,7 @@
      ],
      [
       "stone",
-      1500
+      1514
      ],
      [
       "blackstone",
@@ -1111,7 +1111,7 @@
      ],
      [
       "dirt",
-      482
+      554
      ]
     ],
     "top_crafted": [
@@ -1356,23 +1356,23 @@
   {
    "name": "Bommel723",
    "stats": {
-    "playtime_h": 24.6,
+    "playtime_h": 24.7,
     "deaths": 52,
     "mob_kills": 2743,
-    "distance_km": 405.1,
-    "mined": 6175,
+    "distance_km": 406.0,
+    "mined": 6283,
     "crafted": 5597,
     "distanz": {
-     "fuss": 72.3,
-     "elytra": 326.7,
-     "schwimmen": 6.1
+     "fuss": 72.6,
+     "elytra": 327.2,
+     "schwimmen": 6.2
     },
-    "jumps": 15121,
-    "damage_taken": 52243,
-    "damage_dealt": 77095,
-    "fish_caught": 0,
+    "jumps": 15155,
+    "damage_taken": 52445,
+    "damage_dealt": 77096,
+    "fish_caught": 3,
     "enchanted": 0,
-    "drops": 2097,
+    "drops": 2106,
     "trades": 0,
     "totems": 0,
     "player_kills": 24,
@@ -1394,19 +1394,19 @@
      ],
      [
       "stone",
-      1291
+      1310
      ],
      [
       "netherrack",
       744
      ],
      [
-      "deepslate",
-      342
+      "dirt",
+      417
      ],
      [
-      "dirt",
-      329
+      "deepslate",
+      342
      ],
      [
       "gravel",
@@ -2670,6 +2670,12 @@
   }
  ],
  "ereignisse": [
+  {
+   "t": "2026-12-19T16:48:18Z",
+   "typ": "advancement",
+   "spieler": "Bommel723",
+   "text": "husbandry - fishy business"
+  },
   {
    "t": "2026-12-19T14:21:01Z",
    "typ": "advancement",
@@ -4463,12 +4469,6 @@
    "typ": "advancement",
    "spieler": "BooklyTooCozy",
    "text": "chunk loader:recipes - upgrade diamond"
-  },
-  {
-   "t": "2026-12-05T17:57:34Z",
-   "typ": "advancement",
-   "spieler": "BooklyTooCozy",
-   "text": "chunk loader:recipes - chunk checker"
   }
  ],
  "server": {
@@ -4476,6 +4476,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 15.3,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-19 16:30 UTC"
+  "wann": "2026-12-19 17:00 UTC"
  }
 }
