@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-19 19:30 UTC",
+ "aktualisiert": "2026-12-19 20:00 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -538,29 +538,29 @@
   {
    "name": "King313131",
    "stats": {
-    "playtime_h": 89.6,
+    "playtime_h": 90.1,
     "deaths": 173,
-    "mob_kills": 15579,
-    "distance_km": 1441.2,
-    "mined": 48362,
-    "crafted": 23641,
+    "mob_kills": 15617,
+    "distance_km": 1450.8,
+    "mined": 48378,
+    "crafted": 23654,
     "distanz": {
-     "fuss": 248.5,
-     "elytra": 1170.7,
+     "fuss": 250.3,
+     "elytra": 1178.5,
      "schwimmen": 14.8,
      "boot": 3.1,
      "minecart": 2.8,
      "pferd": 1.3
     },
-    "jumps": 103036,
-    "damage_taken": 225962,
-    "damage_dealt": 771416,
+    "jumps": 103498,
+    "damage_taken": 227882,
+    "damage_dealt": 782930,
     "fish_caught": 1,
     "enchanted": 0,
-    "drops": 2177,
+    "drops": 2183,
     "trades": 0,
     "totems": 0,
-    "player_kills": 71,
+    "player_kills": 72,
     "killed_by_player": 115,
     "top_killed_by": [
      [
@@ -752,33 +752,33 @@
   {
    "name": "Manumel12",
    "stats": {
-    "playtime_h": 48.0,
-    "deaths": 13,
-    "mob_kills": 21345,
-    "distance_km": 638.1,
-    "mined": 45406,
-    "crafted": 32556,
+    "playtime_h": 48.5,
+    "deaths": 15,
+    "mob_kills": 21421,
+    "distance_km": 646.1,
+    "mined": 45449,
+    "crafted": 32560,
     "distanz": {
-     "fuss": 154.9,
-     "elytra": 471.8,
-     "schwimmen": 11.3,
+     "fuss": 156.6,
+     "elytra": 478.1,
+     "schwimmen": 11.4,
      "boot": 0.1,
      "pferd": 0.0
     },
-    "jumps": 29897,
-    "damage_taken": 90767,
-    "damage_dealt": 343687,
+    "jumps": 30272,
+    "damage_taken": 93556,
+    "damage_dealt": 352009,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 7192,
+    "drops": 7209,
     "trades": 0,
     "totems": 0,
     "player_kills": 17,
-    "killed_by_player": 8,
+    "killed_by_player": 9,
     "top_killed_by": [
      [
       "Spieler",
-      8
+      9
      ],
      [
       "piglin brute",
@@ -1534,26 +1534,26 @@
   {
    "name": "BooklyTooCozy",
    "stats": {
-    "playtime_h": 17.0,
-    "deaths": 32,
+    "playtime_h": 17.1,
+    "deaths": 33,
     "mob_kills": 256,
-    "distance_km": 71.3,
-    "mined": 3021,
+    "distance_km": 72.2,
+    "mined": 3058,
     "crafted": 7011,
     "distanz": {
-     "fuss": 36.7,
-     "elytra": 27.3,
+     "fuss": 36.9,
+     "elytra": 28.1,
      "schwimmen": 4.2,
      "boot": 2.9,
      "minecart": 0.2,
      "pferd": 0.0
     },
-    "jumps": 23637,
-    "damage_taken": 31517,
-    "damage_dealt": 46290,
+    "jumps": 23858,
+    "damage_taken": 32086,
+    "damage_dealt": 46395,
     "fish_caught": 10,
     "enchanted": 0,
-    "drops": 386,
+    "drops": 390,
     "trades": 0,
     "totems": 0,
     "player_kills": 0,
@@ -1599,11 +1599,11 @@
      ],
      [
       "dirt",
-      193
+      210
      ],
      [
       "grass block",
-      150
+      166
      ],
      [
       "dark oak log",
@@ -2670,6 +2670,30 @@
   }
  ],
  "ereignisse": [
+  {
+   "t": "2026-12-19T19:49:07Z",
+   "typ": "tod",
+   "spieler": "Manumel12",
+   "text": "fell from a high place"
+  },
+  {
+   "t": "2026-12-19T19:46:27Z",
+   "typ": "tod",
+   "spieler": "Manumel12",
+   "text": "was smashed by King313131"
+  },
+  {
+   "t": "2026-12-19T19:46:27Z",
+   "typ": "kill",
+   "spieler": "King313131",
+   "text": "hat Manumel12 erledigt (was smashed by King313131)"
+  },
+  {
+   "t": "2026-12-19T19:30:43Z",
+   "typ": "tod",
+   "spieler": "BooklyTooCozy",
+   "text": "fell from a high place"
+  },
   {
    "t": "2026-12-19T18:37:41Z",
    "typ": "tod",
@@ -4445,30 +4469,6 @@
    "typ": "tod",
    "spieler": "Qmatteo",
    "text": "drowned"
-  },
-  {
-   "t": "2026-12-05T21:14:50Z",
-   "typ": "tod",
-   "spieler": "Qmatteo",
-   "text": "fell from a high place"
-  },
-  {
-   "t": "2026-12-05T20:03:58Z",
-   "typ": "advancement",
-   "spieler": "Qmatteo",
-   "text": "chunk loader:recipes - chunk checker"
-  },
-  {
-   "t": "2026-12-05T19:55:37Z",
-   "typ": "advancement",
-   "spieler": "Qmatteo",
-   "text": "chunk loader:recipes - chunk loader iron"
-  },
-  {
-   "t": "2026-12-05T19:55:37Z",
-   "typ": "advancement",
-   "spieler": "Qmatteo",
-   "text": "chunk loader:recipes - upgrade iron"
   }
  ],
  "server": {
@@ -4476,6 +4476,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 15.5,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-19 19:30 UTC"
+  "wann": "2026-12-19 20:00 UTC"
  }
 }
