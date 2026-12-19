@@ -1,30 +1,30 @@
 {
- "aktualisiert": "2026-12-19 11:00 UTC",
+ "aktualisiert": "2026-12-19 11:30 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
    "name": "BobBobinson007",
    "stats": {
-    "playtime_h": 414.9,
+    "playtime_h": 415.4,
     "deaths": 195,
-    "mob_kills": 64197,
-    "distance_km": 3394.8,
-    "mined": 203337,
-    "crafted": 176499,
+    "mob_kills": 64220,
+    "distance_km": 3396.7,
+    "mined": 203384,
+    "crafted": 176595,
     "distanz": {
-     "fuss": 883.5,
+     "fuss": 885.3,
      "elytra": 2457.8,
-     "schwimmen": 34.6,
+     "schwimmen": 34.7,
      "boot": 16.6,
      "minecart": 1.8,
      "pferd": 0.5
     },
-    "jumps": 266669,
-    "damage_taken": 433884,
-    "damage_dealt": 1388338,
+    "jumps": 268019,
+    "damage_taken": 436960,
+    "damage_dealt": 1394514,
     "fish_caught": 129,
     "enchanted": 0,
-    "drops": 10020,
+    "drops": 10032,
     "trades": 0,
     "totems": 0,
     "player_kills": 62,
@@ -62,7 +62,7 @@
      ],
      [
       "netherrack",
-      21123
+      21129
      ],
      [
       "sand",
@@ -70,7 +70,7 @@
      ],
      [
       "dirt",
-      16270
+      16271
      ],
      [
       "sandstone",
@@ -219,26 +219,26 @@
   {
    "name": "TheRealDmseife",
    "stats": {
-    "playtime_h": 131.9,
+    "playtime_h": 132.4,
     "deaths": 64,
-    "mob_kills": 20932,
-    "distance_km": 1484.2,
-    "mined": 55746,
-    "crafted": 137574,
+    "mob_kills": 20968,
+    "distance_km": 1486.6,
+    "mined": 55782,
+    "crafted": 137628,
     "distanz": {
-     "fuss": 347.2,
+     "fuss": 349.6,
      "elytra": 1123.4,
      "schwimmen": 8.8,
      "boot": 3.6,
      "minecart": 1.2,
      "pferd": 0.0
     },
-    "jumps": 87461,
-    "damage_taken": 178310,
-    "damage_dealt": 689576,
+    "jumps": 88694,
+    "damage_taken": 180045,
+    "damage_dealt": 696628,
     "fish_caught": 6,
     "enchanted": 0,
-    "drops": 3785,
+    "drops": 3796,
     "trades": 0,
     "totems": 0,
     "player_kills": 57,
@@ -272,7 +272,7 @@
     "top_mined": [
      [
       "netherrack",
-      24750
+      24751
      ],
      [
       "stone",
@@ -298,7 +298,7 @@
     "top_crafted": [
      [
       "paper",
-      42381
+      42411
      ],
      [
       "gold nugget",
@@ -4476,6 +4476,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 15.3,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-19 11:00 UTC"
+  "wann": "2026-12-19 11:30 UTC"
  }
 }
