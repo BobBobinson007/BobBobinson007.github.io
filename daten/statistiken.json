@@ -1,30 +1,30 @@
 {
- "aktualisiert": "2026-12-19 18:00 UTC",
+ "aktualisiert": "2026-12-19 18:30 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
    "name": "BobBobinson007",
    "stats": {
-    "playtime_h": 417.0,
-    "deaths": 196,
-    "mob_kills": 64373,
-    "distance_km": 3403.3,
-    "mined": 204286,
-    "crafted": 176902,
+    "playtime_h": 417.5,
+    "deaths": 197,
+    "mob_kills": 64418,
+    "distance_km": 3404.9,
+    "mined": 204579,
+    "crafted": 176911,
     "distanz": {
-     "fuss": 890.5,
+     "fuss": 892.0,
      "elytra": 2457.8,
-     "schwimmen": 34.8,
+     "schwimmen": 34.9,
      "boot": 17.8,
      "minecart": 1.8,
      "pferd": 0.5
     },
-    "jumps": 271234,
-    "damage_taken": 442029,
-    "damage_dealt": 1416911,
+    "jumps": 272294,
+    "damage_taken": 443468,
+    "damage_dealt": 1421215,
     "fish_caught": 129,
     "enchanted": 0,
-    "drops": 10081,
+    "drops": 10104,
     "trades": 0,
     "totems": 0,
     "player_kills": 62,
@@ -40,7 +40,7 @@
      ],
      [
       "skeleton",
-      8
+      9
      ],
      [
       "zombie",
@@ -62,7 +62,7 @@
      ],
      [
       "netherrack",
-      21299
+      21314
      ],
      [
       "sand",
@@ -70,7 +70,7 @@
      ],
      [
       "dirt",
-      16287
+      16314
      ],
      [
       "sandstone",
@@ -219,26 +219,26 @@
   {
    "name": "TheRealDmseife",
    "stats": {
-    "playtime_h": 133.6,
+    "playtime_h": 134.1,
     "deaths": 64,
-    "mob_kills": 21057,
-    "distance_km": 1492.8,
-    "mined": 56003,
-    "crafted": 137742,
+    "mob_kills": 21136,
+    "distance_km": 1495.2,
+    "mined": 56035,
+    "crafted": 137820,
     "distanz": {
-     "fuss": 354.5,
+     "fuss": 356.8,
      "elytra": 1123.4,
      "schwimmen": 9.1,
      "boot": 4.7,
      "minecart": 1.2,
      "pferd": 0.0
     },
-    "jumps": 90977,
-    "damage_taken": 181796,
-    "damage_dealt": 711084,
+    "jumps": 91855,
+    "damage_taken": 183026,
+    "damage_dealt": 720050,
     "fish_caught": 6,
     "enchanted": 0,
-    "drops": 3850,
+    "drops": 3877,
     "trades": 0,
     "totems": 0,
     "player_kills": 57,
@@ -272,7 +272,7 @@
     "top_mined": [
      [
       "netherrack",
-      24779
+      24781
      ],
      [
       "stone",
@@ -1058,22 +1058,22 @@
   {
    "name": "Devolos2358",
    "stats": {
-    "playtime_h": 34.5,
+    "playtime_h": 34.6,
     "deaths": 7,
     "mob_kills": 6154,
-    "distance_km": 632.1,
+    "distance_km": 632.4,
     "mined": 36217,
     "crafted": 20008,
     "distanz": {
      "fuss": 94.5,
-     "elytra": 533.5,
+     "elytra": 533.7,
      "schwimmen": 4.0,
      "boot": 0.0,
      "minecart": 0.1,
      "pferd": 0.0
     },
-    "jumps": 34082,
-    "damage_taken": 100042,
+    "jumps": 34095,
+    "damage_taken": 100152,
     "damage_dealt": 216762,
     "fish_caught": 3,
     "enchanted": 0,
@@ -1356,23 +1356,23 @@
   {
    "name": "Bommel723",
    "stats": {
-    "playtime_h": 25.3,
+    "playtime_h": 25.8,
     "deaths": 52,
-    "mob_kills": 2743,
-    "distance_km": 413.6,
-    "mined": 6904,
+    "mob_kills": 2794,
+    "distance_km": 433.0,
+    "mined": 7113,
     "crafted": 5597,
     "distanz": {
-     "fuss": 74.3,
-     "elytra": 333.0,
-     "schwimmen": 6.3
+     "fuss": 75.5,
+     "elytra": 351.2,
+     "schwimmen": 6.4
     },
-    "jumps": 15472,
-    "damage_taken": 53348,
-    "damage_dealt": 77098,
+    "jumps": 15738,
+    "damage_taken": 54300,
+    "damage_dealt": 77801,
     "fish_caught": 3,
     "enchanted": 0,
-    "drops": 2110,
+    "drops": 2127,
     "trades": 0,
     "totems": 0,
     "player_kills": 24,
@@ -1394,19 +1394,19 @@
      ],
      [
       "stone",
-      1432
+      1471
      ],
      [
       "netherrack",
-      885
+      890
      ],
      [
       "dirt",
-      747
+      750
      ],
      [
       "deepslate",
-      342
+      350
      ],
      [
       "gravel",
@@ -2670,6 +2670,18 @@
   }
  ],
  "ereignisse": [
+  {
+   "t": "2026-12-19T18:15:49Z",
+   "typ": "tod",
+   "spieler": "BobBobinson007",
+   "text": "was shot by Skeleton"
+  },
+  {
+   "t": "2026-12-19T18:10:38Z",
+   "typ": "advancement",
+   "spieler": "Bommel723",
+   "text": "husbandry - axolotl in a bucket"
+  },
   {
    "t": "2026-12-19T16:48:18Z",
    "typ": "advancement",
@@ -4457,25 +4469,13 @@
    "typ": "advancement",
    "spieler": "BooklyTooCozy",
    "text": "chunk loader:recipes - upgrade netherite"
-  },
-  {
-   "t": "2026-12-05T17:57:34Z",
-   "typ": "advancement",
-   "spieler": "BooklyTooCozy",
-   "text": "chunk loader:recipes - chunk loader diamond"
-  },
-  {
-   "t": "2026-12-05T17:57:34Z",
-   "typ": "advancement",
-   "spieler": "BooklyTooCozy",
-   "text": "chunk loader:recipes - upgrade diamond"
   }
  ],
  "server": {
   "cpu": "Intel Core i5-8500T CPU @ 2.10GHz",
   "ram_gb": 6.8,
-  "welt_aktuell_gb": 15.3,
+  "welt_aktuell_gb": 15.4,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-19 18:00 UTC"
+  "wann": "2026-12-19 18:30 UTC"
  }
 }
