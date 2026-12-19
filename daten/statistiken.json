@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-19 10:00 UTC",
+ "aktualisiert": "2026-12-19 10:30 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -538,34 +538,34 @@
   {
    "name": "King313131",
    "stats": {
-    "playtime_h": 87.9,
-    "deaths": 171,
-    "mob_kills": 15187,
-    "distance_km": 1415.9,
-    "mined": 48309,
-    "crafted": 23568,
+    "playtime_h": 88.4,
+    "deaths": 173,
+    "mob_kills": 15339,
+    "distance_km": 1420.3,
+    "mined": 48324,
+    "crafted": 23583,
     "distanz": {
-     "fuss": 242.2,
-     "elytra": 1151.7,
-     "schwimmen": 14.7,
+     "fuss": 244.2,
+     "elytra": 1154.1,
+     "schwimmen": 14.8,
      "boot": 3.1,
      "minecart": 2.8,
      "pferd": 1.3
     },
-    "jumps": 101175,
-    "damage_taken": 219408,
-    "damage_dealt": 735160,
+    "jumps": 101832,
+    "damage_taken": 222641,
+    "damage_dealt": 738759,
     "fish_caught": 1,
     "enchanted": 0,
-    "drops": 2121,
+    "drops": 2140,
     "trades": 0,
     "totems": 0,
-    "player_kills": 60,
-    "killed_by_player": 113,
+    "player_kills": 61,
+    "killed_by_player": 115,
     "top_killed_by": [
      [
       "Spieler",
-      113
+      115
      ],
      [
       "bogged",
@@ -1056,6 +1056,93 @@
    }
   },
   {
+   "name": "Devolos2358",
+   "stats": {
+    "playtime_h": 34.1,
+    "deaths": 7,
+    "mob_kills": 6130,
+    "distance_km": 622.5,
+    "mined": 36123,
+    "crafted": 20008,
+    "distanz": {
+     "fuss": 93.5,
+     "elytra": 525.0,
+     "schwimmen": 3.9,
+     "boot": 0.0,
+     "minecart": 0.1,
+     "pferd": 0.0
+    },
+    "jumps": 33591,
+    "damage_taken": 98632,
+    "damage_dealt": 213297,
+    "fish_caught": 3,
+    "enchanted": 0,
+    "drops": 1881,
+    "trades": 0,
+    "totems": 0,
+    "player_kills": 44,
+    "killed_by_player": 6,
+    "top_killed_by": [
+     [
+      "Spieler",
+      6
+     ]
+    ],
+    "top_mined": [
+     [
+      "netherrack",
+      26696
+     ],
+     [
+      "basalt",
+      2122
+     ],
+     [
+      "stone",
+      1500
+     ],
+     [
+      "blackstone",
+      829
+     ],
+     [
+      "nether quartz ore",
+      596
+     ],
+     [
+      "dirt",
+      482
+     ]
+    ],
+    "top_crafted": [
+     [
+      "paper",
+      10672
+     ],
+     [
+      "gold nugget",
+      4678
+     ],
+     [
+      "emerald",
+      1085
+     ],
+     [
+      "gold ingot",
+      747
+     ],
+     [
+      "golden carrot",
+      564
+     ],
+     [
+      "firework rocket",
+      444
+     ]
+    ]
+   }
+  },
+  {
    "name": "WerferHades19",
    "stats": {
     "playtime_h": 33.7,
@@ -1157,93 +1244,6 @@
      [
       "iron ingot",
       248
-     ]
-    ]
-   }
-  },
-  {
-   "name": "Devolos2358",
-   "stats": {
-    "playtime_h": 33.6,
-    "deaths": 7,
-    "mob_kills": 6091,
-    "distance_km": 618.0,
-    "mined": 36106,
-    "crafted": 19822,
-    "distanz": {
-     "fuss": 91.8,
-     "elytra": 522.1,
-     "schwimmen": 3.9,
-     "boot": 0.0,
-     "minecart": 0.1,
-     "pferd": 0.0
-    },
-    "jumps": 32814,
-    "damage_taken": 96429,
-    "damage_dealt": 208394,
-    "fish_caught": 3,
-    "enchanted": 0,
-    "drops": 1854,
-    "trades": 0,
-    "totems": 0,
-    "player_kills": 40,
-    "killed_by_player": 6,
-    "top_killed_by": [
-     [
-      "Spieler",
-      6
-     ]
-    ],
-    "top_mined": [
-     [
-      "netherrack",
-      26696
-     ],
-     [
-      "basalt",
-      2122
-     ],
-     [
-      "stone",
-      1500
-     ],
-     [
-      "blackstone",
-      829
-     ],
-     [
-      "nether quartz ore",
-      596
-     ],
-     [
-      "dirt",
-      482
-     ]
-    ],
-    "top_crafted": [
-     [
-      "paper",
-      10672
-     ],
-     [
-      "gold nugget",
-      4552
-     ],
-     [
-      "emerald",
-      1085
-     ],
-     [
-      "gold ingot",
-      738
-     ],
-     [
-      "golden carrot",
-      549
-     ],
-     [
-      "firework rocket",
-      444
      ]
     ]
    }
@@ -2401,6 +2401,102 @@
    }
   },
   {
+   "name": "Snaker666",
+   "stats": {
+    "playtime_h": 0.8,
+    "deaths": 9,
+    "mob_kills": 3,
+    "distance_km": 2.9,
+    "mined": 63,
+    "crafted": 45,
+    "distanz": {
+     "fuss": 2.9,
+     "schwimmen": 0.0,
+     "boot": 0.0
+    },
+    "jumps": 862,
+    "damage_taken": 4104,
+    "damage_dealt": 1038,
+    "fish_caught": 0,
+    "enchanted": 0,
+    "drops": 8,
+    "trades": 0,
+    "totems": 0,
+    "player_kills": 0,
+    "killed_by_player": 5,
+    "top_killed_by": [
+     [
+      "Spieler",
+      5
+     ],
+     [
+      "skeleton",
+      1
+     ],
+     [
+      "creeper",
+      1
+     ],
+     [
+      "zombie",
+      1
+     ]
+    ],
+    "top_mined": [
+     [
+      "dirt",
+      18
+     ],
+     [
+      "stone",
+      18
+     ],
+     [
+      "grass block",
+      9
+     ],
+     [
+      "birch log",
+      7
+     ],
+     [
+      "oak log",
+      2
+     ],
+     [
+      "coal ore",
+      2
+     ]
+    ],
+    "top_crafted": [
+     [
+      "birch planks",
+      28
+     ],
+     [
+      "stick",
+      12
+     ],
+     [
+      "stone sword",
+      1
+     ],
+     [
+      "wooden pickaxe",
+      1
+     ],
+     [
+      "stone axe",
+      1
+     ],
+     [
+      "stone pickaxe",
+      1
+     ]
+    ]
+   }
+  },
+  {
    "name": "2_Much_Marloo",
    "stats": {
     "playtime_h": 0.8,
@@ -2570,96 +2666,99 @@
      ]
     ]
    }
-  },
-  {
-   "name": "Snaker666",
-   "stats": {
-    "playtime_h": 0.3,
-    "deaths": 3,
-    "mob_kills": 0,
-    "distance_km": 1.4,
-    "mined": 28,
-    "crafted": 45,
-    "distanz": {
-     "fuss": 1.4,
-     "schwimmen": 0.0
-    },
-    "jumps": 323,
-    "damage_taken": 1876,
-    "damage_dealt": 0,
-    "fish_caught": 0,
-    "enchanted": 0,
-    "drops": 3,
-    "trades": 0,
-    "totems": 0,
-    "player_kills": 0,
-    "killed_by_player": 2,
-    "top_killed_by": [
-     [
-      "Spieler",
-      2
-     ],
-     [
-      "creeper",
-      1
-     ]
-    ],
-    "top_mined": [
-     [
-      "stone",
-      16
-     ],
-     [
-      "birch log",
-      7
-     ],
-     [
-      "oak log",
-      2
-     ],
-     [
-      "oak leaves",
-      1
-     ],
-     [
-      "spruce planks",
-      1
-     ],
-     [
-      "crafting table",
-      1
-     ]
-    ],
-    "top_crafted": [
-     [
-      "birch planks",
-      28
-     ],
-     [
-      "stick",
-      12
-     ],
-     [
-      "stone sword",
-      1
-     ],
-     [
-      "wooden pickaxe",
-      1
-     ],
-     [
-      "stone axe",
-      1
-     ],
-     [
-      "stone pickaxe",
-      1
-     ]
-    ]
-   }
   }
  ],
  "ereignisse": [
+  {
+   "t": "2026-12-19T10:29:29Z",
+   "typ": "tod",
+   "spieler": "Snaker666",
+   "text": "was slain by Devolos2358"
+  },
+  {
+   "t": "2026-12-19T10:29:29Z",
+   "typ": "kill",
+   "spieler": "Devolos2358",
+   "text": "hat Snaker666 erledigt (was slain by Devolos2358)"
+  },
+  {
+   "t": "2026-12-19T10:28:38Z",
+   "typ": "tod",
+   "spieler": "Snaker666",
+   "text": "was slain by King313131"
+  },
+  {
+   "t": "2026-12-19T10:28:38Z",
+   "typ": "kill",
+   "spieler": "King313131",
+   "text": "hat Snaker666 erledigt (was slain by King313131)"
+  },
+  {
+   "t": "2026-12-19T10:26:08Z",
+   "typ": "tod",
+   "spieler": "Snaker666",
+   "text": "was slain by Devolos2358"
+  },
+  {
+   "t": "2026-12-19T10:26:08Z",
+   "typ": "kill",
+   "spieler": "Devolos2358",
+   "text": "hat Snaker666 erledigt (was slain by Devolos2358)"
+  },
+  {
+   "t": "2026-12-19T10:25:32Z",
+   "typ": "tod",
+   "spieler": "King313131",
+   "text": "was slain by Devolos2358"
+  },
+  {
+   "t": "2026-12-19T10:25:32Z",
+   "typ": "kill",
+   "spieler": "Devolos2358",
+   "text": "hat King313131 erledigt (was slain by Devolos2358)"
+  },
+  {
+   "t": "2026-12-19T10:23:19Z",
+   "typ": "tod",
+   "spieler": "Snaker666",
+   "text": "was shot by Skeleton"
+  },
+  {
+   "t": "2026-12-19T10:16:30Z",
+   "typ": "tod",
+   "spieler": "Snaker666",
+   "text": "hit the ground too hard"
+  },
+  {
+   "t": "2026-12-19T10:15:26Z",
+   "typ": "tod",
+   "spieler": "King313131",
+   "text": "was smashed by Devolos2358 with [Gambling]"
+  },
+  {
+   "t": "2026-12-19T10:15:26Z",
+   "typ": "kill",
+   "spieler": "Devolos2358",
+   "text": "hat King313131 erledigt (was smashed by Devolos2358 with [Gambling])"
+  },
+  {
+   "t": "2026-12-19T10:03:37Z",
+   "typ": "advancement",
+   "spieler": "Snaker666",
+   "text": "adventure - sleep in bed"
+  },
+  {
+   "t": "2026-12-19T10:03:30Z",
+   "typ": "tod",
+   "spieler": "Snaker666",
+   "text": "was slain by Zombie"
+  },
+  {
+   "t": "2026-12-19T10:01:42Z",
+   "typ": "advancement",
+   "spieler": "Snaker666",
+   "text": "adventure - kill a mob"
+  },
   {
    "t": "2026-12-19T09:59:15Z",
    "typ": "tod",
@@ -4369,96 +4468,6 @@
    "typ": "advancement",
    "spieler": "the_carlito_",
    "text": "chunk loader:recipes - chunk loader diamond"
-  },
-  {
-   "t": "2026-12-04T17:11:34Z",
-   "typ": "advancement",
-   "spieler": "the_carlito_",
-   "text": "chunk loader:recipes - upgrade diamond"
-  },
-  {
-   "t": "2026-12-04T17:11:34Z",
-   "typ": "advancement",
-   "spieler": "the_carlito_",
-   "text": "chunk loader:recipes - chunk checker"
-  },
-  {
-   "t": "2026-12-04T17:11:34Z",
-   "typ": "advancement",
-   "spieler": "the_carlito_",
-   "text": "chunk loader:recipes - chunk loader netherite"
-  },
-  {
-   "t": "2026-12-04T17:11:34Z",
-   "typ": "advancement",
-   "spieler": "the_carlito_",
-   "text": "chunk loader:recipes - chunk loader gold"
-  },
-  {
-   "t": "2026-12-04T17:11:34Z",
-   "typ": "advancement",
-   "spieler": "the_carlito_",
-   "text": "chunk loader:recipes - upgrade gold"
-  },
-  {
-   "t": "2026-12-04T17:11:34Z",
-   "typ": "advancement",
-   "spieler": "the_carlito_",
-   "text": "chunk loader:recipes - chunk loader copper"
-  },
-  {
-   "t": "2026-12-04T17:11:14Z",
-   "typ": "advancement",
-   "spieler": "the_carlito_",
-   "text": "chunk loader:recipes - chunk loader iron"
-  },
-  {
-   "t": "2026-12-04T17:11:14Z",
-   "typ": "advancement",
-   "spieler": "the_carlito_",
-   "text": "chunk loader:recipes - upgrade iron"
-  },
-  {
-   "t": "2026-12-04T17:02:25Z",
-   "typ": "advancement",
-   "spieler": "the_carlito_",
-   "text": "husbandry - fishy business"
-  },
-  {
-   "t": "2026-12-04T16:32:59Z",
-   "typ": "advancement",
-   "spieler": "F0x_XY",
-   "text": "chunk loader:recipes - chunk loader iron"
-  },
-  {
-   "t": "2026-12-04T16:32:59Z",
-   "typ": "advancement",
-   "spieler": "F0x_XY",
-   "text": "chunk loader:recipes - upgrade netherite"
-  },
-  {
-   "t": "2026-12-04T16:32:59Z",
-   "typ": "advancement",
-   "spieler": "F0x_XY",
-   "text": "chunk loader:recipes - chunk loader diamond"
-  },
-  {
-   "t": "2026-12-04T16:32:59Z",
-   "typ": "advancement",
-   "spieler": "F0x_XY",
-   "text": "chunk loader:recipes - upgrade diamond"
-  },
-  {
-   "t": "2026-12-04T16:32:59Z",
-   "typ": "advancement",
-   "spieler": "F0x_XY",
-   "text": "chunk loader:recipes - chunk checker"
-  },
-  {
-   "t": "2026-12-04T16:32:59Z",
-   "typ": "advancement",
-   "spieler": "F0x_XY",
-   "text": "chunk loader:recipes - chunk loader netherite"
   }
  ],
  "server": {
@@ -4466,6 +4475,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 15.3,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-19 10:00 UTC"
+  "wann": "2026-12-19 10:30 UTC"
  }
 }
