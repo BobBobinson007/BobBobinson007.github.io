@@ -1,30 +1,30 @@
 {
- "aktualisiert": "2026-12-19 17:00 UTC",
+ "aktualisiert": "2026-12-19 17:30 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
    "name": "BobBobinson007",
    "stats": {
-    "playtime_h": 416.2,
+    "playtime_h": 416.5,
     "deaths": 196,
-    "mob_kills": 64256,
-    "distance_km": 3401.1,
-    "mined": 203864,
-    "crafted": 176648,
+    "mob_kills": 64265,
+    "distance_km": 3401.5,
+    "mined": 204151,
+    "crafted": 176855,
     "distanz": {
-     "fuss": 888.3,
+     "fuss": 888.7,
      "elytra": 2457.8,
      "schwimmen": 34.8,
      "boot": 17.8,
      "minecart": 1.8,
      "pferd": 0.5
     },
-    "jumps": 269774,
-    "damage_taken": 439293,
-    "damage_dealt": 1404141,
+    "jumps": 270184,
+    "damage_taken": 439724,
+    "damage_dealt": 1406191,
     "fish_caught": 129,
     "enchanted": 0,
-    "drops": 10058,
+    "drops": 10066,
     "trades": 0,
     "totems": 0,
     "player_kills": 62,
@@ -58,11 +58,11 @@
     "top_mined": [
      [
       "stone",
-      47350
+      47515
      ],
      [
       "netherrack",
-      21297
+      21299
      ],
      [
       "sand",
@@ -70,7 +70,7 @@
      ],
      [
       "dirt",
-      16278
+      16287
      ],
      [
       "sandstone",
@@ -100,7 +100,7 @@
      ],
      [
       "oak planks",
-      5008
+      5184
      ],
      [
       "iron ingot",
@@ -219,26 +219,26 @@
   {
    "name": "TheRealDmseife",
    "stats": {
-    "playtime_h": 132.6,
+    "playtime_h": 133.1,
     "deaths": 64,
-    "mob_kills": 20982,
-    "distance_km": 1487.8,
-    "mined": 55822,
-    "crafted": 137628,
+    "mob_kills": 21023,
+    "distance_km": 1490.7,
+    "mined": 55899,
+    "crafted": 137664,
     "distanz": {
-     "fuss": 350.8,
+     "fuss": 352.5,
      "elytra": 1123.4,
-     "schwimmen": 8.8,
-     "boot": 3.6,
+     "schwimmen": 9.0,
+     "boot": 4.7,
      "minecart": 1.2,
      "pferd": 0.0
     },
-    "jumps": 89137,
-    "damage_taken": 180623,
-    "damage_dealt": 701184,
+    "jumps": 90100,
+    "damage_taken": 180870,
+    "damage_dealt": 704742,
     "fish_caught": 6,
     "enchanted": 0,
-    "drops": 3798,
+    "drops": 3822,
     "trades": 0,
     "totems": 0,
     "player_kills": 57,
@@ -1356,23 +1356,23 @@
   {
    "name": "Bommel723",
    "stats": {
-    "playtime_h": 24.7,
+    "playtime_h": 24.8,
     "deaths": 52,
     "mob_kills": 2743,
-    "distance_km": 406.0,
-    "mined": 6283,
+    "distance_km": 407.8,
+    "mined": 6285,
     "crafted": 5597,
     "distanz": {
-     "fuss": 72.6,
-     "elytra": 327.2,
+     "fuss": 72.7,
+     "elytra": 328.8,
      "schwimmen": 6.2
     },
-    "jumps": 15155,
-    "damage_taken": 52445,
+    "jumps": 15169,
+    "damage_taken": 52537,
     "damage_dealt": 77096,
     "fish_caught": 3,
     "enchanted": 0,
-    "drops": 2106,
+    "drops": 2108,
     "trades": 0,
     "totems": 0,
     "player_kills": 24,
@@ -1394,7 +1394,7 @@
      ],
      [
       "stone",
-      1310
+      1311
      ],
      [
       "netherrack",
@@ -4476,6 +4476,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 15.3,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-19 17:00 UTC"
+  "wann": "2026-12-19 17:30 UTC"
  }
 }
