@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-19 20:30 UTC",
+ "aktualisiert": "2026-12-19 21:00 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -538,26 +538,26 @@
   {
    "name": "King313131",
    "stats": {
-    "playtime_h": 90.6,
+    "playtime_h": 90.9,
     "deaths": 173,
-    "mob_kills": 15699,
-    "distance_km": 1455.2,
-    "mined": 48460,
-    "crafted": 23654,
+    "mob_kills": 15832,
+    "distance_km": 1457.7,
+    "mined": 48585,
+    "crafted": 23663,
     "distanz": {
-     "fuss": 252.6,
-     "elytra": 1180.3,
+     "fuss": 254.9,
+     "elytra": 1180.6,
      "schwimmen": 15.0,
      "boot": 3.1,
      "minecart": 2.8,
      "pferd": 1.3
     },
-    "jumps": 103993,
-    "damage_taken": 229438,
-    "damage_dealt": 796132,
+    "jumps": 104382,
+    "damage_taken": 230423,
+    "damage_dealt": 807292,
     "fish_caught": 1,
     "enchanted": 0,
-    "drops": 2194,
+    "drops": 2212,
     "trades": 0,
     "totems": 0,
     "player_kills": 72,
@@ -599,7 +599,7 @@
      ],
      [
       "deepslate",
-      2722
+      2800
      ],
      [
       "basalt",
@@ -645,25 +645,25 @@
   {
    "name": "Manumel12",
    "stats": {
-    "playtime_h": 49.0,
+    "playtime_h": 49.5,
     "deaths": 15,
-    "mob_kills": 21504,
-    "distance_km": 650.1,
-    "mined": 45494,
-    "crafted": 32560,
+    "mob_kills": 21627,
+    "distance_km": 655.1,
+    "mined": 45632,
+    "crafted": 32579,
     "distanz": {
-     "fuss": 158.9,
-     "elytra": 479.7,
-     "schwimmen": 11.5,
+     "fuss": 161.7,
+     "elytra": 481.7,
+     "schwimmen": 11.6,
      "boot": 0.1,
      "pferd": 0.0
     },
-    "jumps": 30607,
-    "damage_taken": 95200,
-    "damage_dealt": 363821,
+    "jumps": 30972,
+    "damage_taken": 96212,
+    "damage_dealt": 374667,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 7264,
+    "drops": 7337,
     "trades": 0,
     "totems": 0,
     "player_kills": 17,
@@ -4476,6 +4476,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 15.5,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-19 20:30 UTC"
+  "wann": "2026-12-19 21:00 UTC"
  }
 }
