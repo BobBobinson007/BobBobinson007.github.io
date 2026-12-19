@@ -1,30 +1,30 @@
 {
- "aktualisiert": "2026-12-19 14:30 UTC",
+ "aktualisiert": "2026-12-19 15:00 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
    "name": "BobBobinson007",
    "stats": {
-    "playtime_h": 415.7,
+    "playtime_h": 416.1,
     "deaths": 196,
-    "mob_kills": 64233,
-    "distance_km": 3398.3,
-    "mined": 203568,
-    "crafted": 176647,
+    "mob_kills": 64241,
+    "distance_km": 3400.7,
+    "mined": 203846,
+    "crafted": 176648,
     "distanz": {
-     "fuss": 886.4,
+     "fuss": 887.9,
      "elytra": 2457.8,
-     "schwimmen": 34.7,
-     "boot": 17.1,
+     "schwimmen": 34.8,
+     "boot": 17.8,
      "minecart": 1.8,
      "pferd": 0.5
     },
-    "jumps": 268760,
-    "damage_taken": 438283,
-    "damage_dealt": 1399786,
+    "jumps": 269337,
+    "damage_taken": 438839,
+    "damage_dealt": 1400788,
     "fish_caught": 129,
     "enchanted": 0,
-    "drops": 10046,
+    "drops": 10055,
     "trades": 0,
     "totems": 0,
     "player_kills": 62,
@@ -58,7 +58,7 @@
     "top_mined": [
      [
       "stone",
-      47282
+      47350
      ],
      [
       "netherrack",
@@ -66,15 +66,15 @@
      ],
      [
       "sand",
-      19642
+      19652
      ],
      [
       "dirt",
-      16271
+      16278
      ],
      [
       "sandstone",
-      11373
+      11380
      ],
      [
       "magma block",
@@ -4476,6 +4476,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 15.3,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-19 14:30 UTC"
+  "wann": "2026-12-19 15:00 UTC"
  }
 }
