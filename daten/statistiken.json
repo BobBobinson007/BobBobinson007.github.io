@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-19 23:00 UTC",
+ "aktualisiert": "2026-12-19 23:30 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -2242,24 +2242,24 @@
   {
    "name": "Snaker666",
    "stats": {
-    "playtime_h": 1.5,
+    "playtime_h": 1.8,
     "deaths": 36,
-    "mob_kills": 37,
-    "distance_km": 6.5,
-    "mined": 82,
+    "mob_kills": 42,
+    "distance_km": 9.7,
+    "mined": 217,
     "crafted": 57,
     "distanz": {
-     "fuss": 5.6,
+     "fuss": 8.8,
      "elytra": 0.8,
-     "schwimmen": 0.1,
+     "schwimmen": 0.2,
      "boot": 0.0
     },
-    "jumps": 1671,
-    "damage_taken": 14297,
-    "damage_dealt": 1470,
+    "jumps": 2161,
+    "damage_taken": 14377,
+    "damage_dealt": 2190,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 28,
+    "drops": 40,
     "trades": 0,
     "totems": 0,
     "player_kills": 0,
@@ -2284,6 +2284,18 @@
     ],
     "top_mined": [
      [
+      "cactus",
+      35
+     ],
+     [
+      "dead bush",
+      29
+     ],
+     [
+      "hay block",
+      23
+     ],
+     [
       "dirt",
       18
      ],
@@ -2294,18 +2306,6 @@
      [
       "iron ore",
       16
-     ],
-     [
-      "grass block",
-      9
-     ],
-     [
-      "birch log",
-      7
-     ],
-     [
-      "coal ore",
-      2
      ]
     ],
     "top_crafted": [
@@ -2670,6 +2670,12 @@
   }
  ],
  "ereignisse": [
+  {
+   "t": "2026-12-19T23:09:41Z",
+   "typ": "advancement",
+   "spieler": "Snaker666",
+   "text": "husbandry - plant seed"
+  },
   {
    "t": "2026-12-19T22:49:06Z",
    "typ": "advancement",
@@ -4463,12 +4469,6 @@
    "typ": "tod",
    "spieler": "BooklyTooCozy",
    "text": "fell from a high place"
-  },
-  {
-   "t": "2026-12-05T21:21:14Z",
-   "typ": "tod",
-   "spieler": "Qmatteo",
-   "text": "fell from a high place"
   }
  ],
  "server": {
@@ -4476,6 +4476,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 15.5,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-19 23:00 UTC"
+  "wann": "2026-12-19 23:30 UTC"
  }
 }
