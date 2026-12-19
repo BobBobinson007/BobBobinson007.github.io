@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-19 09:30 UTC",
+ "aktualisiert": "2026-12-19 10:00 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -538,29 +538,29 @@
   {
    "name": "King313131",
    "stats": {
-    "playtime_h": 87.6,
+    "playtime_h": 87.9,
     "deaths": 171,
-    "mob_kills": 15186,
-    "distance_km": 1413.8,
-    "mined": 47925,
-    "crafted": 23376,
+    "mob_kills": 15187,
+    "distance_km": 1415.9,
+    "mined": 48309,
+    "crafted": 23568,
     "distanz": {
-     "fuss": 241.6,
-     "elytra": 1150.2,
+     "fuss": 242.2,
+     "elytra": 1151.7,
      "schwimmen": 14.7,
      "boot": 3.1,
      "minecart": 2.8,
      "pferd": 1.3
     },
-    "jumps": 100924,
-    "damage_taken": 218115,
-    "damage_dealt": 734420,
+    "jumps": 101175,
+    "damage_taken": 219408,
+    "damage_dealt": 735160,
     "fish_caught": 1,
     "enchanted": 0,
-    "drops": 2114,
+    "drops": 2121,
     "trades": 0,
     "totems": 0,
-    "player_kills": 58,
+    "player_kills": 60,
     "killed_by_player": 113,
     "top_killed_by": [
      [
@@ -591,7 +591,7 @@
     "top_mined": [
      [
       "netherrack",
-      28859
+      29226
      ],
      [
       "stone",
@@ -628,16 +628,16 @@
       1591
      ],
      [
+      "wind charge",
+      1032
+     ],
+     [
       "oak planks",
       904
      ],
      [
       "pale oak planks",
       888
-     ],
-     [
-      "wind charge",
-      840
      ]
     ]
    }
@@ -1164,26 +1164,26 @@
   {
    "name": "Devolos2358",
    "stats": {
-    "playtime_h": 33.5,
+    "playtime_h": 33.6,
     "deaths": 7,
-    "mob_kills": 6067,
-    "distance_km": 616.7,
-    "mined": 36100,
+    "mob_kills": 6091,
+    "distance_km": 618.0,
+    "mined": 36106,
     "crafted": 19822,
     "distanz": {
-     "fuss": 91.7,
-     "elytra": 521.1,
-     "schwimmen": 3.8,
+     "fuss": 91.8,
+     "elytra": 522.1,
+     "schwimmen": 3.9,
      "boot": 0.0,
      "minecart": 0.1,
      "pferd": 0.0
     },
-    "jumps": 32787,
-    "damage_taken": 96369,
-    "damage_dealt": 207137,
+    "jumps": 32814,
+    "damage_taken": 96429,
+    "damage_dealt": 208394,
     "fish_caught": 3,
     "enchanted": 0,
-    "drops": 1852,
+    "drops": 1854,
     "trades": 0,
     "totems": 0,
     "player_kills": 40,
@@ -2570,9 +2570,168 @@
      ]
     ]
    }
+  },
+  {
+   "name": "Snaker666",
+   "stats": {
+    "playtime_h": 0.3,
+    "deaths": 3,
+    "mob_kills": 0,
+    "distance_km": 1.4,
+    "mined": 28,
+    "crafted": 45,
+    "distanz": {
+     "fuss": 1.4,
+     "schwimmen": 0.0
+    },
+    "jumps": 323,
+    "damage_taken": 1876,
+    "damage_dealt": 0,
+    "fish_caught": 0,
+    "enchanted": 0,
+    "drops": 3,
+    "trades": 0,
+    "totems": 0,
+    "player_kills": 0,
+    "killed_by_player": 2,
+    "top_killed_by": [
+     [
+      "Spieler",
+      2
+     ],
+     [
+      "creeper",
+      1
+     ]
+    ],
+    "top_mined": [
+     [
+      "stone",
+      16
+     ],
+     [
+      "birch log",
+      7
+     ],
+     [
+      "oak log",
+      2
+     ],
+     [
+      "oak leaves",
+      1
+     ],
+     [
+      "spruce planks",
+      1
+     ],
+     [
+      "crafting table",
+      1
+     ]
+    ],
+    "top_crafted": [
+     [
+      "birch planks",
+      28
+     ],
+     [
+      "stick",
+      12
+     ],
+     [
+      "stone sword",
+      1
+     ],
+     [
+      "wooden pickaxe",
+      1
+     ],
+     [
+      "stone axe",
+      1
+     ],
+     [
+      "stone pickaxe",
+      1
+     ]
+    ]
+   }
   }
  ],
  "ereignisse": [
+  {
+   "t": "2026-12-19T09:59:15Z",
+   "typ": "tod",
+   "spieler": "Snaker666",
+   "text": "was slain by Devolos2358"
+  },
+  {
+   "t": "2026-12-19T09:59:15Z",
+   "typ": "kill",
+   "spieler": "Devolos2358",
+   "text": "hat Snaker666 erledigt (was slain by Devolos2358)"
+  },
+  {
+   "t": "2026-12-19T09:50:53Z",
+   "typ": "advancement",
+   "spieler": "Snaker666",
+   "text": "husbandry - root"
+  },
+  {
+   "t": "2026-12-19T09:49:23Z",
+   "typ": "tod",
+   "spieler": "Snaker666",
+   "text": "was smashed by King313131"
+  },
+  {
+   "t": "2026-12-19T09:49:23Z",
+   "typ": "kill",
+   "spieler": "King313131",
+   "text": "hat Snaker666 erledigt (was smashed by King313131)"
+  },
+  {
+   "t": "2026-12-19T09:48:46Z",
+   "typ": "tod",
+   "spieler": "Snaker666",
+   "text": "was smashed by King313131"
+  },
+  {
+   "t": "2026-12-19T09:48:46Z",
+   "typ": "kill",
+   "spieler": "King313131",
+   "text": "hat Snaker666 erledigt (was smashed by King313131)"
+  },
+  {
+   "t": "2026-12-19T09:46:12Z",
+   "typ": "tod",
+   "spieler": "Snaker666",
+   "text": "was blown up by Creeper"
+  },
+  {
+   "t": "2026-12-19T09:46:12Z",
+   "typ": "advancement",
+   "spieler": "Snaker666",
+   "text": "adventure - root"
+  },
+  {
+   "t": "2026-12-19T09:40:27Z",
+   "typ": "advancement",
+   "spieler": "Snaker666",
+   "text": "story - upgrade tools"
+  },
+  {
+   "t": "2026-12-19T09:40:18Z",
+   "typ": "advancement",
+   "spieler": "Snaker666",
+   "text": "story - mine stone"
+  },
+  {
+   "t": "2026-12-19T09:39:52Z",
+   "typ": "advancement",
+   "spieler": "Snaker666",
+   "text": "story - root"
+  },
   {
    "t": "2026-12-19T09:21:15Z",
    "typ": "advancement",
@@ -4300,78 +4459,6 @@
    "typ": "advancement",
    "spieler": "F0x_XY",
    "text": "chunk loader:recipes - chunk loader netherite"
-  },
-  {
-   "t": "2026-12-04T16:32:59Z",
-   "typ": "advancement",
-   "spieler": "F0x_XY",
-   "text": "chunk loader:recipes - chunk loader gold"
-  },
-  {
-   "t": "2026-12-04T16:32:59Z",
-   "typ": "advancement",
-   "spieler": "F0x_XY",
-   "text": "chunk loader:recipes - upgrade gold"
-  },
-  {
-   "t": "2026-12-04T16:32:59Z",
-   "typ": "advancement",
-   "spieler": "F0x_XY",
-   "text": "chunk loader:recipes - chunk loader copper"
-  },
-  {
-   "t": "2026-12-04T16:32:59Z",
-   "typ": "advancement",
-   "spieler": "F0x_XY",
-   "text": "chunk loader:recipes - upgrade iron"
-  },
-  {
-   "t": "2026-12-04T16:23:12Z",
-   "typ": "advancement",
-   "spieler": "F0x_XY",
-   "text": "adventure - honey block slide"
-  },
-  {
-   "t": "2026-12-04T16:20:08Z",
-   "typ": "advancement",
-   "spieler": "F0x_XY",
-   "text": "husbandry - tame an animal"
-  },
-  {
-   "t": "2026-12-04T15:58:51Z",
-   "typ": "advancement",
-   "spieler": "BobBobinson007",
-   "text": "chunk loader:recipes - chunk loader gold"
-  },
-  {
-   "t": "2026-12-04T15:58:51Z",
-   "typ": "advancement",
-   "spieler": "BobBobinson007",
-   "text": "chunk loader:recipes - upgrade gold"
-  },
-  {
-   "t": "2026-12-04T14:44:21Z",
-   "typ": "tod",
-   "spieler": "Bommel723",
-   "text": "was smashed by Wemmbuuufaker with [Calamity]"
-  },
-  {
-   "t": "2026-12-04T14:44:21Z",
-   "typ": "kill",
-   "spieler": "Wemmbuuufaker",
-   "text": "hat Bommel723 erledigt (was smashed by Wemmbuuufaker with [Calamity])"
-  },
-  {
-   "t": "2026-12-04T14:39:41Z",
-   "typ": "tod",
-   "spieler": "King313131",
-   "text": "was slain by Bommel723"
-  },
-  {
-   "t": "2026-12-04T14:39:41Z",
-   "typ": "kill",
-   "spieler": "Bommel723",
-   "text": "hat King313131 erledigt (was slain by Bommel723)"
   }
  ],
  "server": {
@@ -4379,6 +4466,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 15.3,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-19 09:30 UTC"
+  "wann": "2026-12-19 10:00 UTC"
  }
 }
