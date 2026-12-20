@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-20 12:00 UTC",
+ "aktualisiert": "2026-12-20 12:30 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -538,26 +538,26 @@
   {
    "name": "King313131",
    "stats": {
-    "playtime_h": 93.2,
+    "playtime_h": 93.7,
     "deaths": 173,
-    "mob_kills": 16113,
-    "distance_km": 1481.4,
-    "mined": 49206,
-    "crafted": 24080,
+    "mob_kills": 16245,
+    "distance_km": 1487.8,
+    "mined": 49291,
+    "crafted": 24106,
     "distanz": {
-     "fuss": 262.4,
-     "elytra": 1194.4,
-     "schwimmen": 16.6,
+     "fuss": 264.6,
+     "elytra": 1198.5,
+     "schwimmen": 16.7,
      "boot": 3.1,
      "minecart": 2.8,
      "pferd": 2.0
     },
-    "jumps": 106934,
-    "damage_taken": 235831,
-    "damage_dealt": 823770,
+    "jumps": 107389,
+    "damage_taken": 236680,
+    "damage_dealt": 829077,
     "fish_caught": 1,
     "enchanted": 0,
-    "drops": 2278,
+    "drops": 2307,
     "trades": 0,
     "totems": 0,
     "player_kills": 89,
@@ -591,15 +591,15 @@
     "top_mined": [
      [
       "netherrack",
-      29620
+      29623
      ],
      [
       "stone",
-      3579
+      3592
      ],
      [
       "deepslate",
-      2820
+      2843
      ],
      [
       "basalt",
@@ -625,11 +625,11 @@
      ],
      [
       "emerald",
-      1788
+      1797
      ],
      [
       "wind charge",
-      1036
+      1052
      ],
      [
       "oak planks",
@@ -1058,26 +1058,26 @@
   {
    "name": "Devolos2358",
    "stats": {
-    "playtime_h": 35.3,
+    "playtime_h": 35.8,
     "deaths": 7,
-    "mob_kills": 6165,
-    "distance_km": 666.9,
-    "mined": 36289,
+    "mob_kills": 6284,
+    "distance_km": 672.4,
+    "mined": 36304,
     "crafted": 20008,
     "distanz": {
-     "fuss": 95.5,
-     "elytra": 566.0,
-     "schwimmen": 4.0,
+     "fuss": 97.2,
+     "elytra": 569.6,
+     "schwimmen": 4.1,
      "boot": 1.2,
      "minecart": 0.1,
      "pferd": 0.1
     },
-    "jumps": 34763,
-    "damage_taken": 101387,
-    "damage_dealt": 218191,
+    "jumps": 35410,
+    "damage_taken": 104555,
+    "damage_dealt": 236693,
     "fish_caught": 3,
     "enchanted": 0,
-    "drops": 1913,
+    "drops": 1961,
     "trades": 0,
     "totems": 0,
     "player_kills": 58,
@@ -1249,6 +1249,94 @@
    }
   },
   {
+   "name": "Bommel723",
+   "stats": {
+    "playtime_h": 28.6,
+    "deaths": 72,
+    "mob_kills": 2901,
+    "distance_km": 488.5,
+    "mined": 7900,
+    "crafted": 5896,
+    "distanz": {
+     "fuss": 85.1,
+     "elytra": 396.5,
+     "schwimmen": 6.8
+    },
+    "jumps": 17746,
+    "damage_taken": 67855,
+    "damage_dealt": 86590,
+    "fish_caught": 3,
+    "enchanted": 0,
+    "drops": 2294,
+    "trades": 0,
+    "totems": 0,
+    "player_kills": 24,
+    "killed_by_player": 66,
+    "top_killed_by": [
+     [
+      "Spieler",
+      66
+     ],
+     [
+      "zombie",
+      1
+     ]
+    ],
+    "top_mined": [
+     [
+      "gray concrete",
+      1524
+     ],
+     [
+      "stone",
+      1498
+     ],
+     [
+      "netherrack",
+      1031
+     ],
+     [
+      "dirt",
+      780
+     ],
+     [
+      "deepslate",
+      350
+     ],
+     [
+      "grass block",
+      287
+     ]
+    ],
+    "top_crafted": [
+     [
+      "oak planks",
+      932
+     ],
+     [
+      "sea lantern",
+      842
+     ],
+     [
+      "glass",
+      665
+     ],
+     [
+      "oak slab",
+      648
+     ],
+     [
+      "spruce planks",
+      520
+     ],
+     [
+      "spruce slab",
+      510
+     ]
+    ]
+   }
+  },
+  {
    "name": "Qmatteo",
    "stats": {
     "playtime_h": 28.6,
@@ -1349,94 +1437,6 @@
      [
       "ladder",
       129
-     ]
-    ]
-   }
-  },
-  {
-   "name": "Bommel723",
-   "stats": {
-    "playtime_h": 28.1,
-    "deaths": 72,
-    "mob_kills": 2862,
-    "distance_km": 482.7,
-    "mined": 7873,
-    "crafted": 5896,
-    "distanz": {
-     "fuss": 82.4,
-     "elytra": 393.6,
-     "schwimmen": 6.7
-    },
-    "jumps": 17430,
-    "damage_taken": 66098,
-    "damage_dealt": 80538,
-    "fish_caught": 3,
-    "enchanted": 0,
-    "drops": 2192,
-    "trades": 0,
-    "totems": 0,
-    "player_kills": 24,
-    "killed_by_player": 66,
-    "top_killed_by": [
-     [
-      "Spieler",
-      66
-     ],
-     [
-      "zombie",
-      1
-     ]
-    ],
-    "top_mined": [
-     [
-      "gray concrete",
-      1524
-     ],
-     [
-      "stone",
-      1498
-     ],
-     [
-      "netherrack",
-      1031
-     ],
-     [
-      "dirt",
-      780
-     ],
-     [
-      "deepslate",
-      350
-     ],
-     [
-      "grass block",
-      287
-     ]
-    ],
-    "top_crafted": [
-     [
-      "oak planks",
-      932
-     ],
-     [
-      "sea lantern",
-      842
-     ],
-     [
-      "glass",
-      665
-     ],
-     [
-      "oak slab",
-      648
-     ],
-     [
-      "spruce planks",
-      520
-     ],
-     [
-      "spruce slab",
-      510
      ]
     ]
    }
@@ -2247,7 +2247,7 @@
     "mob_kills": 42,
     "distance_km": 9.8,
     "mined": 243,
-    "crafted": 57,
+    "crafted": 61,
     "distanz": {
      "fuss": 8.8,
      "elytra": 0.8,
@@ -2322,15 +2322,15 @@
       9
      ],
      [
+      "torch",
+      4
+     ],
+     [
       "stone sword",
       1
      ],
      [
       "wooden pickaxe",
-      1
-     ],
-     [
-      "stone axe",
       1
      ]
     ]
@@ -2670,6 +2670,30 @@
   }
  ],
  "ereignisse": [
+  {
+   "t": "2026-12-20T12:15:39Z",
+   "typ": "advancement",
+   "spieler": "Bommel723",
+   "text": "adventure - blowback"
+  },
+  {
+   "t": "2026-12-20T12:14:06Z",
+   "typ": "advancement",
+   "spieler": "Bommel723",
+   "text": "adventure - under lock and key"
+  },
+  {
+   "t": "2026-12-20T12:09:50Z",
+   "typ": "advancement",
+   "spieler": "Bommel723",
+   "text": "adventure - revaulting"
+  },
+  {
+   "t": "2026-12-20T12:00:31Z",
+   "typ": "advancement",
+   "spieler": "Bommel723",
+   "text": "adventure - minecraft trials edition"
+  },
   {
    "t": "2026-12-20T11:08:40Z",
    "typ": "tod",
@@ -4445,30 +4469,6 @@
    "typ": "tod",
    "spieler": "King313131",
    "text": "was slain by Warden"
-  },
-  {
-   "t": "2026-12-06T12:41:00Z",
-   "typ": "tod",
-   "spieler": "King313131",
-   "text": "was obliterated by a sonically-charged shriek"
-  },
-  {
-   "t": "2026-12-06T12:38:57Z",
-   "typ": "tod",
-   "spieler": "King313131",
-   "text": "was slain by Warden"
-  },
-  {
-   "t": "2026-12-06T12:37:05Z",
-   "typ": "tod",
-   "spieler": "King313131",
-   "text": "was slain by Warden"
-  },
-  {
-   "t": "2026-12-06T12:35:45Z",
-   "typ": "tod",
-   "spieler": "King313131",
-   "text": "was obliterated by a sonically-charged shriek"
   }
  ],
  "server": {
@@ -4476,6 +4476,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 15.7,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-20 12:00 UTC"
+  "wann": "2026-12-20 12:30 UTC"
  }
 }
