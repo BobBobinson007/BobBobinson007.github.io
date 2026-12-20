@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-20 10:30 UTC",
+ "aktualisiert": "2026-12-20 11:00 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -538,29 +538,29 @@
   {
    "name": "King313131",
    "stats": {
-    "playtime_h": 92.0,
+    "playtime_h": 92.5,
     "deaths": 173,
-    "mob_kills": 16089,
-    "distance_km": 1469.3,
-    "mined": 48712,
-    "crafted": 23963,
+    "mob_kills": 16095,
+    "distance_km": 1478.3,
+    "mined": 49130,
+    "crafted": 24013,
     "distanz": {
-     "fuss": 258.9,
-     "elytra": 1186.0,
-     "schwimmen": 16.5,
+     "fuss": 260.4,
+     "elytra": 1193.3,
+     "schwimmen": 16.6,
      "boot": 3.1,
      "minecart": 2.8,
      "pferd": 2.0
     },
-    "jumps": 105546,
-    "damage_taken": 231622,
-    "damage_dealt": 815386,
+    "jumps": 106211,
+    "damage_taken": 233944,
+    "damage_dealt": 818983,
     "fish_caught": 1,
     "enchanted": 0,
-    "drops": 2263,
+    "drops": 2268,
     "trades": 0,
     "totems": 0,
-    "player_kills": 72,
+    "player_kills": 82,
     "killed_by_player": 115,
     "top_killed_by": [
      [
@@ -591,7 +591,7 @@
     "top_mined": [
      [
       "netherrack",
-      29226
+      29617
      ],
      [
       "stone",
@@ -611,7 +611,7 @@
      ],
      [
       "dirt",
-      812
+      813
      ]
     ],
     "top_crafted": [
@@ -1356,31 +1356,31 @@
   {
    "name": "Bommel723",
    "stats": {
-    "playtime_h": 26.6,
-    "deaths": 53,
+    "playtime_h": 27.1,
+    "deaths": 64,
     "mob_kills": 2798,
-    "distance_km": 452.5,
-    "mined": 7589,
-    "crafted": 5755,
+    "distance_km": 460.2,
+    "mined": 7634,
+    "crafted": 5764,
     "distanz": {
-     "fuss": 78.3,
-     "elytra": 367.7,
-     "schwimmen": 6.5
+     "fuss": 79.5,
+     "elytra": 374.1,
+     "schwimmen": 6.6
     },
-    "jumps": 16314,
-    "damage_taken": 56178,
-    "damage_dealt": 78398,
+    "jumps": 16772,
+    "damage_taken": 60447,
+    "damage_dealt": 79398,
     "fish_caught": 3,
     "enchanted": 0,
-    "drops": 2143,
+    "drops": 2157,
     "trades": 0,
     "totems": 0,
     "player_kills": 24,
-    "killed_by_player": 47,
+    "killed_by_player": 58,
     "top_killed_by": [
      [
       "Spieler",
-      47
+      58
      ],
      [
       "zombie",
@@ -2670,6 +2670,36 @@
   }
  ],
  "ereignisse": [
+  {
+   "t": "2026-12-20T10:48:05Z",
+   "typ": "tod",
+   "spieler": "Bommel723",
+   "text": "was slain by King313131"
+  },
+  {
+   "t": "2026-12-20T10:48:05Z",
+   "typ": "kill",
+   "spieler": "King313131",
+   "text": "hat Bommel723 erledigt (was slain by King313131)"
+  },
+  {
+   "t": "2026-12-20T10:47:58Z",
+   "typ": "tod",
+   "spieler": "Bommel723",
+   "text": "was burned to a crisp while fighting King313131"
+  },
+  {
+   "t": "2026-12-20T10:39:47Z",
+   "typ": "tod",
+   "spieler": "Bommel723",
+   "text": "was slain by King313131"
+  },
+  {
+   "t": "2026-12-20T10:39:47Z",
+   "typ": "kill",
+   "spieler": "King313131",
+   "text": "hat Bommel723 erledigt (was slain by King313131)"
+  },
   {
    "t": "2026-12-20T09:42:48Z",
    "typ": "advancement",
@@ -4439,36 +4469,6 @@
    "typ": "advancement",
    "spieler": "BooklyTooCozy",
    "text": "end - root"
-  },
-  {
-   "t": "2026-12-06T04:00:11Z",
-   "typ": "advancement",
-   "spieler": "BooklyTooCozy",
-   "text": "story - enter the end"
-  },
-  {
-   "t": "2026-12-06T03:58:40Z",
-   "typ": "advancement",
-   "spieler": "BooklyTooCozy",
-   "text": "story - follow ender eye"
-  },
-  {
-   "t": "2026-12-06T03:34:53Z",
-   "typ": "tod",
-   "spieler": "BooklyTooCozy",
-   "text": "was poked to death by a sweet berry bush"
-  },
-  {
-   "t": "2026-12-06T03:22:26Z",
-   "typ": "tod",
-   "spieler": "BooklyTooCozy",
-   "text": "was shot by Skeleton"
-  },
-  {
-   "t": "2026-12-06T03:20:29Z",
-   "typ": "tod",
-   "spieler": "BooklyTooCozy",
-   "text": "was slain by Spider"
   }
  ],
  "server": {
@@ -4476,6 +4476,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 15.5,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-20 10:30 UTC"
+  "wann": "2026-12-20 11:00 UTC"
  }
 }
