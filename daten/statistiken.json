@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-20 15:30 UTC",
+ "aktualisiert": "2026-12-20 16:00 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -645,25 +645,25 @@
   {
    "name": "Manumel12",
    "stats": {
-    "playtime_h": 50.4,
+    "playtime_h": 50.9,
     "deaths": 15,
-    "mob_kills": 21726,
-    "distance_km": 666.5,
-    "mined": 46197,
+    "mob_kills": 21790,
+    "distance_km": 668.6,
+    "mined": 46263,
     "crafted": 32917,
     "distanz": {
-     "fuss": 164.9,
-     "elytra": 489.7,
+     "fuss": 166.7,
+     "elytra": 490.0,
      "schwimmen": 11.8,
      "boot": 0.1,
      "pferd": 0.1
     },
-    "jumps": 31626,
-    "damage_taken": 97282,
-    "damage_dealt": 386604,
+    "jumps": 31831,
+    "damage_taken": 97936,
+    "damage_dealt": 397307,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 7451,
+    "drops": 7496,
     "trades": 0,
     "totems": 0,
     "player_kills": 17,
@@ -4476,6 +4476,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 15.7,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-20 15:30 UTC"
+  "wann": "2026-12-20 16:00 UTC"
  }
 }
