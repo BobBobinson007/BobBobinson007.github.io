@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-20 10:00 UTC",
+ "aktualisiert": "2026-12-20 10:30 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -538,26 +538,26 @@
   {
    "name": "King313131",
    "stats": {
-    "playtime_h": 91.8,
+    "playtime_h": 92.0,
     "deaths": 173,
-    "mob_kills": 16086,
-    "distance_km": 1465.0,
-    "mined": 48706,
-    "crafted": 23958,
+    "mob_kills": 16089,
+    "distance_km": 1469.3,
+    "mined": 48712,
+    "crafted": 23963,
     "distanz": {
-     "fuss": 258.4,
-     "elytra": 1183.2,
-     "schwimmen": 15.9,
+     "fuss": 258.9,
+     "elytra": 1186.0,
+     "schwimmen": 16.5,
      "boot": 3.1,
      "minecart": 2.8,
-     "pferd": 1.5
+     "pferd": 2.0
     },
-    "jumps": 105408,
-    "damage_taken": 231390,
-    "damage_dealt": 814856,
+    "jumps": 105546,
+    "damage_taken": 231622,
+    "damage_dealt": 815386,
     "fish_caught": 1,
     "enchanted": 0,
-    "drops": 2255,
+    "drops": 2263,
     "trades": 0,
     "totems": 0,
     "player_kills": 72,
@@ -629,7 +629,7 @@
      ],
      [
       "wind charge",
-      1032
+      1036
      ],
      [
       "oak planks",
@@ -1356,23 +1356,23 @@
   {
    "name": "Bommel723",
    "stats": {
-    "playtime_h": 26.1,
+    "playtime_h": 26.6,
     "deaths": 53,
-    "mob_kills": 2796,
-    "distance_km": 440.4,
-    "mined": 7261,
-    "crafted": 5602,
+    "mob_kills": 2798,
+    "distance_km": 452.5,
+    "mined": 7589,
+    "crafted": 5755,
     "distanz": {
-     "fuss": 76.4,
-     "elytra": 357.5,
-     "schwimmen": 6.4
+     "fuss": 78.3,
+     "elytra": 367.7,
+     "schwimmen": 6.5
     },
-    "jumps": 16001,
-    "damage_taken": 55489,
-    "damage_dealt": 78150,
+    "jumps": 16314,
+    "damage_taken": 56178,
+    "damage_dealt": 78398,
     "fish_caught": 3,
     "enchanted": 0,
-    "drops": 2132,
+    "drops": 2143,
     "trades": 0,
     "totems": 0,
     "player_kills": 24,
@@ -1402,15 +1402,15 @@
      ],
      [
       "dirt",
-      756
+      775
      ],
      [
       "deepslate",
       350
      ],
      [
-      "gravel",
-      219
+      "grass block",
+      286
      ]
     ],
     "top_crafted": [
@@ -4476,6 +4476,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 15.5,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-20 10:00 UTC"
+  "wann": "2026-12-20 10:30 UTC"
  }
 }
