@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-20 11:00 UTC",
+ "aktualisiert": "2026-12-20 11:30 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -538,29 +538,29 @@
   {
    "name": "King313131",
    "stats": {
-    "playtime_h": 92.5,
+    "playtime_h": 92.9,
     "deaths": 173,
-    "mob_kills": 16095,
-    "distance_km": 1478.3,
-    "mined": 49130,
-    "crafted": 24013,
+    "mob_kills": 16106,
+    "distance_km": 1480.4,
+    "mined": 49173,
+    "crafted": 24031,
     "distanz": {
-     "fuss": 260.4,
-     "elytra": 1193.3,
+     "fuss": 261.8,
+     "elytra": 1194.0,
      "schwimmen": 16.6,
      "boot": 3.1,
      "minecart": 2.8,
      "pferd": 2.0
     },
-    "jumps": 106211,
-    "damage_taken": 233944,
-    "damage_dealt": 818983,
+    "jumps": 106691,
+    "damage_taken": 235264,
+    "damage_dealt": 822593,
     "fish_caught": 1,
     "enchanted": 0,
-    "drops": 2268,
+    "drops": 2273,
     "trades": 0,
     "totems": 0,
-    "player_kills": 82,
+    "player_kills": 89,
     "killed_by_player": 115,
     "top_killed_by": [
      [
@@ -591,7 +591,7 @@
     "top_mined": [
      [
       "netherrack",
-      29617
+      29620
      ],
      [
       "stone",
@@ -607,11 +607,11 @@
      ],
      [
       "blackstone",
-      1122
+      1123
      ],
      [
       "dirt",
-      813
+      832
      ]
     ],
     "top_crafted": [
@@ -637,7 +637,7 @@
      ],
      [
       "pale oak planks",
-      888
+      900
      ]
     ]
    }
@@ -1356,31 +1356,31 @@
   {
    "name": "Bommel723",
    "stats": {
-    "playtime_h": 27.1,
-    "deaths": 64,
-    "mob_kills": 2798,
-    "distance_km": 460.2,
-    "mined": 7634,
+    "playtime_h": 27.6,
+    "deaths": 72,
+    "mob_kills": 2860,
+    "distance_km": 469.9,
+    "mined": 7713,
     "crafted": 5764,
     "distanz": {
-     "fuss": 79.5,
-     "elytra": 374.1,
-     "schwimmen": 6.6
+     "fuss": 81.0,
+     "elytra": 382.3,
+     "schwimmen": 6.7
     },
-    "jumps": 16772,
-    "damage_taken": 60447,
-    "damage_dealt": 79398,
+    "jumps": 17192,
+    "damage_taken": 65315,
+    "damage_dealt": 80388,
     "fish_caught": 3,
     "enchanted": 0,
-    "drops": 2157,
+    "drops": 2181,
     "trades": 0,
     "totems": 0,
     "player_kills": 24,
-    "killed_by_player": 58,
+    "killed_by_player": 66,
     "top_killed_by": [
      [
       "Spieler",
-      58
+      66
      ],
      [
       "zombie",
@@ -1394,7 +1394,7 @@
      ],
      [
       "stone",
-      1471
+      1498
      ],
      [
       "netherrack",
@@ -1402,7 +1402,7 @@
      ],
      [
       "dirt",
-      775
+      776
      ],
      [
       "deepslate",
@@ -2670,6 +2670,60 @@
   }
  ],
  "ereignisse": [
+  {
+   "t": "2026-12-20T11:08:40Z",
+   "typ": "tod",
+   "spieler": "Bommel723",
+   "text": "was slain by King313131"
+  },
+  {
+   "t": "2026-12-20T11:08:40Z",
+   "typ": "kill",
+   "spieler": "King313131",
+   "text": "hat Bommel723 erledigt (was slain by King313131)"
+  },
+  {
+   "t": "2026-12-20T11:08:36Z",
+   "typ": "tod",
+   "spieler": "Bommel723",
+   "text": "was burned to a crisp while fighting King313131"
+  },
+  {
+   "t": "2026-12-20T11:07:06Z",
+   "typ": "tod",
+   "spieler": "Bommel723",
+   "text": "was smashed by King313131"
+  },
+  {
+   "t": "2026-12-20T11:07:06Z",
+   "typ": "kill",
+   "spieler": "King313131",
+   "text": "hat Bommel723 erledigt (was smashed by King313131)"
+  },
+  {
+   "t": "2026-12-20T11:06:27Z",
+   "typ": "tod",
+   "spieler": "Bommel723",
+   "text": "was smashed by King313131"
+  },
+  {
+   "t": "2026-12-20T11:06:27Z",
+   "typ": "kill",
+   "spieler": "King313131",
+   "text": "hat Bommel723 erledigt (was smashed by King313131)"
+  },
+  {
+   "t": "2026-12-20T11:05:05Z",
+   "typ": "tod",
+   "spieler": "Bommel723",
+   "text": "was smashed by King313131"
+  },
+  {
+   "t": "2026-12-20T11:05:05Z",
+   "typ": "kill",
+   "spieler": "King313131",
+   "text": "hat Bommel723 erledigt (was smashed by King313131)"
+  },
   {
    "t": "2026-12-20T10:48:05Z",
    "typ": "tod",
@@ -4415,60 +4469,6 @@
    "typ": "tod",
    "spieler": "King313131",
    "text": "was obliterated by a sonically-charged shriek"
-  },
-  {
-   "t": "2026-12-06T12:04:06Z",
-   "typ": "tod",
-   "spieler": "King313131",
-   "text": "was obliterated by a sonically-charged shriek"
-  },
-  {
-   "t": "2026-12-06T11:53:16Z",
-   "typ": "advancement",
-   "spieler": "King313131",
-   "text": "nether - fast travel"
-  },
-  {
-   "t": "2026-12-06T11:07:26Z",
-   "typ": "advancement",
-   "spieler": "Devolos2358",
-   "text": "nether - brew potion"
-  },
-  {
-   "t": "2026-12-06T10:49:48Z",
-   "typ": "advancement",
-   "spieler": "Devolos2358",
-   "text": "nether - create beacon"
-  },
-  {
-   "t": "2026-12-06T10:49:48Z",
-   "typ": "advancement",
-   "spieler": "Devolos2358",
-   "text": "nether - create full beacon"
-  },
-  {
-   "t": "2026-12-06T04:08:32Z",
-   "typ": "advancement",
-   "spieler": "BooklyTooCozy",
-   "text": "adventure - ol betsy"
-  },
-  {
-   "t": "2026-12-06T04:01:37Z",
-   "typ": "tod",
-   "spieler": "BooklyTooCozy",
-   "text": "was slain by Zombified Piglin"
-  },
-  {
-   "t": "2026-12-06T04:01:01Z",
-   "typ": "tod",
-   "spieler": "BooklyTooCozy",
-   "text": "was slain by Enderman"
-  },
-  {
-   "t": "2026-12-06T04:00:11Z",
-   "typ": "advancement",
-   "spieler": "BooklyTooCozy",
-   "text": "end - root"
   }
  ],
  "server": {
@@ -4476,6 +4476,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 15.5,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-20 11:00 UTC"
+  "wann": "2026-12-20 11:30 UTC"
  }
 }
