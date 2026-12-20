@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-20 15:00 UTC",
+ "aktualisiert": "2026-12-20 15:30 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -115,19 +115,19 @@
     "playtime_h": 344.0,
     "deaths": 55,
     "mob_kills": 12369,
-    "distance_km": 2262.6,
+    "distance_km": 2271.4,
     "mined": 82997,
     "crafted": 51394,
     "distanz": {
-     "fuss": 471.1,
-     "elytra": 1728.5,
+     "fuss": 471.2,
+     "elytra": 1737.3,
      "schwimmen": 60.3,
      "boot": 0.4,
      "minecart": 2.1,
      "pferd": 0.0
     },
-    "jumps": 177311,
-    "damage_taken": 170530,
+    "jumps": 177351,
+    "damage_taken": 170555,
     "damage_dealt": 757018,
     "fish_caught": 0,
     "enchanted": 0,
@@ -645,25 +645,25 @@
   {
    "name": "Manumel12",
    "stats": {
-    "playtime_h": 50.3,
+    "playtime_h": 50.4,
     "deaths": 15,
-    "mob_kills": 21705,
-    "distance_km": 665.4,
-    "mined": 46108,
-    "crafted": 32867,
+    "mob_kills": 21726,
+    "distance_km": 666.5,
+    "mined": 46197,
+    "crafted": 32917,
     "distanz": {
-     "fuss": 164.2,
-     "elytra": 489.3,
-     "schwimmen": 11.7,
+     "fuss": 164.9,
+     "elytra": 489.7,
+     "schwimmen": 11.8,
      "boot": 0.1,
      "pferd": 0.1
     },
-    "jumps": 31589,
-    "damage_taken": 97067,
-    "damage_dealt": 382963,
+    "jumps": 31626,
+    "damage_taken": 97282,
+    "damage_dealt": 386604,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 7444,
+    "drops": 7451,
     "trades": 0,
     "totems": 0,
     "player_kills": 17,
@@ -689,7 +689,7 @@
     "top_mined": [
      [
       "netherrack",
-      26235
+      26236
      ],
      [
       "gravel",
@@ -701,7 +701,7 @@
      ],
      [
       "stone",
-      2605
+      2678
      ],
      [
       "blue concrete",
@@ -4476,6 +4476,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 15.7,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-20 15:00 UTC"
+  "wann": "2026-12-20 15:30 UTC"
  }
 }
