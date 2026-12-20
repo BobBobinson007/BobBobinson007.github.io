@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-20 09:30 UTC",
+ "aktualisiert": "2026-12-20 10:00 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -432,21 +432,21 @@
   {
    "name": "the_carlito_",
    "stats": {
-    "playtime_h": 100.1,
+    "playtime_h": 100.3,
     "deaths": 161,
     "mob_kills": 379,
-    "distance_km": 276.8,
-    "mined": 19872,
+    "distance_km": 279.3,
+    "mined": 19882,
     "crafted": 58715,
     "distanz": {
-     "fuss": 119.8,
+     "fuss": 122.2,
      "elytra": 137.1,
-     "schwimmen": 11.9,
+     "schwimmen": 12.0,
      "boot": 2.7,
      "minecart": 5.3
     },
-    "jumps": 20590,
-    "damage_taken": 78848,
+    "jumps": 20646,
+    "damage_taken": 78864,
     "damage_dealt": 92097,
     "fish_caught": 7,
     "enchanted": 0,
@@ -1359,16 +1359,16 @@
     "playtime_h": 26.1,
     "deaths": 53,
     "mob_kills": 2796,
-    "distance_km": 438.3,
-    "mined": 7254,
-    "crafted": 5597,
+    "distance_km": 440.4,
+    "mined": 7261,
+    "crafted": 5602,
     "distanz": {
-     "fuss": 76.2,
-     "elytra": 355.6,
+     "fuss": 76.4,
+     "elytra": 357.5,
      "schwimmen": 6.4
     },
-    "jumps": 15964,
-    "damage_taken": 55413,
+    "jumps": 16001,
+    "damage_taken": 55489,
     "damage_dealt": 78150,
     "fish_caught": 3,
     "enchanted": 0,
@@ -2245,8 +2245,8 @@
     "playtime_h": 1.8,
     "deaths": 36,
     "mob_kills": 42,
-    "distance_km": 9.7,
-    "mined": 217,
+    "distance_km": 9.8,
+    "mined": 243,
     "crafted": 57,
     "distanz": {
      "fuss": 8.8,
@@ -2288,20 +2288,20 @@
       35
      ],
      [
+      "stone",
+      30
+     ],
+     [
       "dead bush",
       29
      ],
      [
+      "dirt",
+      27
+     ],
+     [
       "hay block",
       23
-     ],
-     [
-      "dirt",
-      18
-     ],
-     [
-      "stone",
-      18
      ],
      [
       "iron ore",
@@ -2670,6 +2670,12 @@
   }
  ],
  "ereignisse": [
+  {
+   "t": "2026-12-20T09:42:48Z",
+   "typ": "advancement",
+   "spieler": "the_carlito_",
+   "text": "adventure - honey block slide"
+  },
   {
    "t": "2026-12-20T08:08:10Z",
    "typ": "advancement",
@@ -4463,12 +4469,6 @@
    "typ": "tod",
    "spieler": "BooklyTooCozy",
    "text": "was slain by Spider"
-  },
-  {
-   "t": "2026-12-06T03:17:27Z",
-   "typ": "tod",
-   "spieler": "BooklyTooCozy",
-   "text": "was slain by Zombie"
   }
  ],
  "server": {
@@ -4476,6 +4476,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 15.5,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-20 09:30 UTC"
+  "wann": "2026-12-20 10:00 UTC"
  }
 }
