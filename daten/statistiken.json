@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-20 18:00 UTC",
+ "aktualisiert": "2026-12-20 18:30 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -538,26 +538,26 @@
   {
    "name": "King313131",
    "stats": {
-    "playtime_h": 95.0,
+    "playtime_h": 95.5,
     "deaths": 173,
-    "mob_kills": 16266,
-    "distance_km": 1509.7,
-    "mined": 49604,
-    "crafted": 24150,
+    "mob_kills": 16521,
+    "distance_km": 1514.0,
+    "mined": 49651,
+    "crafted": 24300,
     "distanz": {
-     "fuss": 267.7,
-     "elytra": 1217.2,
+     "fuss": 268.7,
+     "elytra": 1220.4,
      "schwimmen": 16.9,
      "boot": 3.1,
      "minecart": 2.8,
      "pferd": 2.0
     },
-    "jumps": 108563,
-    "damage_taken": 238113,
-    "damage_dealt": 834749,
+    "jumps": 108978,
+    "damage_taken": 238706,
+    "damage_dealt": 837949,
     "fish_caught": 1,
     "enchanted": 0,
-    "drops": 2325,
+    "drops": 2358,
     "trades": 0,
     "totems": 0,
     "player_kills": 92,
@@ -591,7 +591,7 @@
     "top_mined": [
      [
       "netherrack",
-      29630
+      29636
      ],
      [
       "stone",
@@ -611,7 +611,7 @@
      ],
      [
       "dirt",
-      983
+      1006
      ]
     ],
     "top_crafted": [
@@ -1058,23 +1058,23 @@
   {
    "name": "Devolos2358",
    "stats": {
-    "playtime_h": 37.0,
+    "playtime_h": 37.1,
     "deaths": 7,
-    "mob_kills": 6579,
-    "distance_km": 711.4,
-    "mined": 36373,
+    "mob_kills": 6581,
+    "distance_km": 715.2,
+    "mined": 36375,
     "crafted": 20136,
     "distanz": {
-     "fuss": 99.5,
-     "elytra": 605.6,
+     "fuss": 99.7,
+     "elytra": 609.2,
      "schwimmen": 4.5,
      "boot": 1.6,
      "minecart": 0.1,
      "pferd": 0.1
     },
-    "jumps": 36547,
-    "damage_taken": 108737,
-    "damage_dealt": 244658,
+    "jumps": 36615,
+    "damage_taken": 108967,
+    "damage_dealt": 245082,
     "fish_caught": 3,
     "enchanted": 0,
     "drops": 1998,
@@ -4476,6 +4476,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 15.8,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-20 18:00 UTC"
+  "wann": "2026-12-20 18:30 UTC"
  }
 }
