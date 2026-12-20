@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-20 12:30 UTC",
+ "aktualisiert": "2026-12-20 13:00 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -538,26 +538,26 @@
   {
    "name": "King313131",
    "stats": {
-    "playtime_h": 93.7,
+    "playtime_h": 94.2,
     "deaths": 173,
-    "mob_kills": 16245,
-    "distance_km": 1487.8,
-    "mined": 49291,
-    "crafted": 24106,
+    "mob_kills": 16252,
+    "distance_km": 1492.8,
+    "mined": 49490,
+    "crafted": 24110,
     "distanz": {
-     "fuss": 264.6,
-     "elytra": 1198.5,
+     "fuss": 265.8,
+     "elytra": 1202.4,
      "schwimmen": 16.7,
      "boot": 3.1,
      "minecart": 2.8,
      "pferd": 2.0
     },
-    "jumps": 107389,
-    "damage_taken": 236680,
-    "damage_dealt": 829077,
+    "jumps": 107834,
+    "damage_taken": 236887,
+    "damage_dealt": 830745,
     "fish_caught": 1,
     "enchanted": 0,
-    "drops": 2307,
+    "drops": 2310,
     "trades": 0,
     "totems": 0,
     "player_kills": 89,
@@ -591,7 +591,7 @@
     "top_mined": [
      [
       "netherrack",
-      29623
+      29625
      ],
      [
       "stone",
@@ -611,7 +611,7 @@
      ],
      [
       "dirt",
-      837
+      942
      ]
     ],
     "top_crafted": [
@@ -1058,29 +1058,29 @@
   {
    "name": "Devolos2358",
    "stats": {
-    "playtime_h": 35.8,
+    "playtime_h": 36.2,
     "deaths": 7,
     "mob_kills": 6284,
-    "distance_km": 672.4,
-    "mined": 36304,
-    "crafted": 20008,
+    "distance_km": 685.7,
+    "mined": 36324,
+    "crafted": 20046,
     "distanz": {
-     "fuss": 97.2,
-     "elytra": 569.6,
-     "schwimmen": 4.1,
+     "fuss": 98.0,
+     "elytra": 582.1,
+     "schwimmen": 4.3,
      "boot": 1.2,
      "minecart": 0.1,
      "pferd": 0.1
     },
-    "jumps": 35410,
-    "damage_taken": 104555,
-    "damage_dealt": 236693,
+    "jumps": 35815,
+    "damage_taken": 105481,
+    "damage_dealt": 238205,
     "fish_caught": 3,
     "enchanted": 0,
-    "drops": 1961,
+    "drops": 1964,
     "trades": 0,
     "totems": 0,
-    "player_kills": 58,
+    "player_kills": 65,
     "killed_by_player": 6,
     "top_killed_by": [
      [
@@ -1251,23 +1251,23 @@
   {
    "name": "Bommel723",
    "stats": {
-    "playtime_h": 28.6,
+    "playtime_h": 29.1,
     "deaths": 72,
-    "mob_kills": 2901,
-    "distance_km": 488.5,
-    "mined": 7900,
+    "mob_kills": 2904,
+    "distance_km": 501.2,
+    "mined": 7978,
     "crafted": 5896,
     "distanz": {
-     "fuss": 85.1,
-     "elytra": 396.5,
-     "schwimmen": 6.8
+     "fuss": 86.5,
+     "elytra": 407.8,
+     "schwimmen": 6.9
     },
-    "jumps": 17746,
-    "damage_taken": 67855,
-    "damage_dealt": 86590,
+    "jumps": 18186,
+    "damage_taken": 68248,
+    "damage_dealt": 87074,
     "fish_caught": 3,
     "enchanted": 0,
-    "drops": 2294,
+    "drops": 2329,
     "trades": 0,
     "totems": 0,
     "player_kills": 24,
@@ -1289,7 +1289,7 @@
      ],
      [
       "stone",
-      1498
+      1502
      ],
      [
       "netherrack",
@@ -1297,15 +1297,15 @@
      ],
      [
       "dirt",
-      780
+      801
      ],
      [
       "deepslate",
-      350
+      360
      ],
      [
       "grass block",
-      287
+      305
      ]
     ],
     "top_crafted": [
@@ -1978,6 +1978,103 @@
    }
   },
   {
+   "name": "Snaker666",
+   "stats": {
+    "playtime_h": 2.3,
+    "deaths": 43,
+    "mob_kills": 42,
+    "distance_km": 13.9,
+    "mined": 493,
+    "crafted": 77,
+    "distanz": {
+     "fuss": 9.4,
+     "elytra": 4.3,
+     "schwimmen": 0.2,
+     "boot": 0.0
+    },
+    "jumps": 2482,
+    "damage_taken": 16461,
+    "damage_dealt": 2597,
+    "fish_caught": 0,
+    "enchanted": 0,
+    "drops": 44,
+    "trades": 0,
+    "totems": 0,
+    "player_kills": 0,
+    "killed_by_player": 39,
+    "top_killed_by": [
+     [
+      "Spieler",
+      39
+     ],
+     [
+      "skeleton",
+      1
+     ],
+     [
+      "creeper",
+      1
+     ],
+     [
+      "zombie",
+      1
+     ]
+    ],
+    "top_mined": [
+     [
+      "stone",
+      157
+     ],
+     [
+      "dirt",
+      50
+     ],
+     [
+      "cactus",
+      35
+     ],
+     [
+      "deepslate",
+      33
+     ],
+     [
+      "dead bush",
+      29
+     ],
+     [
+      "hay block",
+      23
+     ]
+    ],
+    "top_crafted": [
+     [
+      "birch planks",
+      28
+     ],
+     [
+      "torch",
+      20
+     ],
+     [
+      "stick",
+      12
+     ],
+     [
+      "iron ingot",
+      9
+     ],
+     [
+      "stone sword",
+      1
+     ],
+     [
+      "wooden pickaxe",
+      1
+     ]
+    ]
+   }
+  },
+  {
    "name": "Reep811",
    "stats": {
     "playtime_h": 2.2,
@@ -2235,103 +2332,6 @@
      [
       "cooked mutton",
       8
-     ]
-    ]
-   }
-  },
-  {
-   "name": "Snaker666",
-   "stats": {
-    "playtime_h": 1.8,
-    "deaths": 36,
-    "mob_kills": 42,
-    "distance_km": 9.8,
-    "mined": 243,
-    "crafted": 61,
-    "distanz": {
-     "fuss": 8.8,
-     "elytra": 0.8,
-     "schwimmen": 0.2,
-     "boot": 0.0
-    },
-    "jumps": 2161,
-    "damage_taken": 14377,
-    "damage_dealt": 2190,
-    "fish_caught": 0,
-    "enchanted": 0,
-    "drops": 40,
-    "trades": 0,
-    "totems": 0,
-    "player_kills": 0,
-    "killed_by_player": 32,
-    "top_killed_by": [
-     [
-      "Spieler",
-      32
-     ],
-     [
-      "skeleton",
-      1
-     ],
-     [
-      "creeper",
-      1
-     ],
-     [
-      "zombie",
-      1
-     ]
-    ],
-    "top_mined": [
-     [
-      "cactus",
-      35
-     ],
-     [
-      "stone",
-      30
-     ],
-     [
-      "dead bush",
-      29
-     ],
-     [
-      "dirt",
-      27
-     ],
-     [
-      "hay block",
-      23
-     ],
-     [
-      "iron ore",
-      16
-     ]
-    ],
-    "top_crafted": [
-     [
-      "birch planks",
-      28
-     ],
-     [
-      "stick",
-      12
-     ],
-     [
-      "iron ingot",
-      9
-     ],
-     [
-      "torch",
-      4
-     ],
-     [
-      "stone sword",
-      1
-     ],
-     [
-      "wooden pickaxe",
-      1
      ]
     ]
    }
@@ -2670,6 +2670,66 @@
   }
  ],
  "ereignisse": [
+  {
+   "t": "2026-12-20T12:58:14Z",
+   "typ": "tod",
+   "spieler": "Snaker666",
+   "text": "was slain by Devolos2358"
+  },
+  {
+   "t": "2026-12-20T12:58:14Z",
+   "typ": "kill",
+   "spieler": "Devolos2358",
+   "text": "hat Snaker666 erledigt (was slain by Devolos2358)"
+  },
+  {
+   "t": "2026-12-20T12:57:29Z",
+   "typ": "tod",
+   "spieler": "Snaker666",
+   "text": "was slain by Devolos2358"
+  },
+  {
+   "t": "2026-12-20T12:57:29Z",
+   "typ": "kill",
+   "spieler": "Devolos2358",
+   "text": "hat Snaker666 erledigt (was slain by Devolos2358)"
+  },
+  {
+   "t": "2026-12-20T12:56:14Z",
+   "typ": "tod",
+   "spieler": "Snaker666",
+   "text": "was smashed by Devolos2358 with [Gambling]"
+  },
+  {
+   "t": "2026-12-20T12:56:14Z",
+   "typ": "kill",
+   "spieler": "Devolos2358",
+   "text": "hat Snaker666 erledigt (was smashed by Devolos2358 with [Gambling])"
+  },
+  {
+   "t": "2026-12-20T12:55:34Z",
+   "typ": "tod",
+   "spieler": "Snaker666",
+   "text": "was slain by Devolos2358"
+  },
+  {
+   "t": "2026-12-20T12:55:34Z",
+   "typ": "kill",
+   "spieler": "Devolos2358",
+   "text": "hat Snaker666 erledigt (was slain by Devolos2358)"
+  },
+  {
+   "t": "2026-12-20T12:54:32Z",
+   "typ": "tod",
+   "spieler": "Snaker666",
+   "text": "was slain by Devolos2358"
+  },
+  {
+   "t": "2026-12-20T12:54:32Z",
+   "typ": "kill",
+   "spieler": "Devolos2358",
+   "text": "hat Snaker666 erledigt (was slain by Devolos2358)"
+  },
   {
    "t": "2026-12-20T12:15:39Z",
    "typ": "advancement",
@@ -4409,66 +4469,6 @@
    "typ": "tod",
    "spieler": "Qmatteo",
    "text": "was doomed to fall"
-  },
-  {
-   "t": "2026-12-07T15:50:33Z",
-   "typ": "tod",
-   "spieler": "Qmatteo",
-   "text": "fell from a high place"
-  },
-  {
-   "t": "2026-12-07T15:26:32Z",
-   "typ": "advancement",
-   "spieler": "Bommel723",
-   "text": "nether - brew potion"
-  },
-  {
-   "t": "2026-12-07T00:39:04Z",
-   "typ": "advancement",
-   "spieler": "BooklyTooCozy",
-   "text": "husbandry - fishy business"
-  },
-  {
-   "t": "2026-12-07T00:06:08Z",
-   "typ": "advancement",
-   "spieler": "BooklyTooCozy",
-   "text": "nether - create beacon"
-  },
-  {
-   "t": "2026-12-07T00:06:08Z",
-   "typ": "advancement",
-   "spieler": "BooklyTooCozy",
-   "text": "nether - create full beacon"
-  },
-  {
-   "t": "2026-12-06T14:33:00Z",
-   "typ": "advancement",
-   "spieler": "BobBobinson007",
-   "text": "chunk loader:recipes - chunk loader netherite"
-  },
-  {
-   "t": "2026-12-06T14:33:00Z",
-   "typ": "advancement",
-   "spieler": "BobBobinson007",
-   "text": "chunk loader:recipes - chunk loader copper"
-  },
-  {
-   "t": "2026-12-06T14:24:21Z",
-   "typ": "advancement",
-   "spieler": "King313131",
-   "text": "adventure - spear many mobs"
-  },
-  {
-   "t": "2026-12-06T14:07:32Z",
-   "typ": "advancement",
-   "spieler": "Devolos2358",
-   "text": "husbandry - fishy business"
-  },
-  {
-   "t": "2026-12-06T12:41:27Z",
-   "typ": "tod",
-   "spieler": "King313131",
-   "text": "was slain by Warden"
   }
  ],
  "server": {
@@ -4476,6 +4476,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 15.7,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-20 12:30 UTC"
+  "wann": "2026-12-20 13:00 UTC"
  }
 }
