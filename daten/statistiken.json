@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-20 20:30 UTC",
+ "aktualisiert": "2026-12-20 21:00 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -1980,24 +1980,24 @@
   {
    "name": "Snaker666",
    "stats": {
-    "playtime_h": 2.8,
-    "deaths": 55,
+    "playtime_h": 3.3,
+    "deaths": 56,
     "mob_kills": 42,
-    "distance_km": 20.5,
-    "mined": 508,
-    "crafted": 77,
+    "distance_km": 21.4,
+    "mined": 536,
+    "crafted": 270,
     "distanz": {
-     "fuss": 10.4,
+     "fuss": 11.3,
      "elytra": 9.4,
      "schwimmen": 0.6,
      "boot": 0.0
     },
-    "jumps": 2677,
-    "damage_taken": 22783,
+    "jumps": 2743,
+    "damage_taken": 22903,
     "damage_dealt": 2719,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 58,
+    "drops": 91,
     "trades": 0,
     "totems": 0,
     "player_kills": 0,
@@ -2008,26 +2008,26 @@
       50
      ],
      [
+      "zombie",
+      2
+     ],
+     [
       "skeleton",
       1
      ],
      [
       "creeper",
       1
-     ],
-     [
-      "zombie",
-      1
      ]
     ],
     "top_mined": [
      [
       "stone",
-      157
+      161
      ],
      [
       "dirt",
-      53
+      54
      ],
      [
       "cactus",
@@ -2048,6 +2048,10 @@
     ],
     "top_crafted": [
      [
+      "emerald",
+      192
+     ],
+     [
       "birch planks",
       28
      ],
@@ -2064,12 +2068,8 @@
       9
      ],
      [
-      "stone sword",
-      1
-     ],
-     [
-      "wooden pickaxe",
-      1
+      "stone pickaxe",
+      2
      ]
     ]
    }
@@ -2670,6 +2670,12 @@
   }
  ],
  "ereignisse": [
+  {
+   "t": "2026-12-20T20:44:41Z",
+   "typ": "advancement",
+   "spieler": "Snaker666",
+   "text": "adventure - trade"
+  },
   {
    "t": "2026-12-20T20:29:24Z",
    "typ": "tod",
@@ -4463,12 +4469,6 @@
    "typ": "advancement",
    "spieler": "Jaki_03",
    "text": "chunk loader:recipes - chunk loader iron"
-  },
-  {
-   "t": "2026-12-07T20:08:37Z",
-   "typ": "advancement",
-   "spieler": "Jaki_03",
-   "text": "chunk loader:recipes - upgrade netherite"
   }
  ],
  "server": {
@@ -4476,6 +4476,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 15.8,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-20 20:30 UTC"
+  "wann": "2026-12-20 21:00 UTC"
  }
 }
