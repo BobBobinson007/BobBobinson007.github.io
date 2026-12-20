@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-20 20:00 UTC",
+ "aktualisiert": "2026-12-20 20:30 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -538,26 +538,26 @@
   {
    "name": "King313131",
    "stats": {
-    "playtime_h": 96.3,
+    "playtime_h": 96.4,
     "deaths": 173,
-    "mob_kills": 17011,
-    "distance_km": 1522.9,
-    "mined": 49695,
+    "mob_kills": 17175,
+    "distance_km": 1525.9,
+    "mined": 49696,
     "crafted": 24372,
     "distanz": {
-     "fuss": 270.4,
-     "elytra": 1227.6,
+     "fuss": 270.6,
+     "elytra": 1230.4,
      "schwimmen": 16.9,
      "boot": 3.1,
      "minecart": 2.8,
      "pferd": 2.0
     },
-    "jumps": 109298,
-    "damage_taken": 239625,
-    "damage_dealt": 845247,
+    "jumps": 109353,
+    "damage_taken": 240003,
+    "damage_dealt": 847302,
     "fish_caught": 1,
     "enchanted": 0,
-    "drops": 2497,
+    "drops": 2504,
     "trades": 0,
     "totems": 0,
     "player_kills": 92,
@@ -2671,6 +2671,12 @@
  ],
  "ereignisse": [
   {
+   "t": "2026-12-20T20:29:24Z",
+   "typ": "tod",
+   "spieler": "Snaker666",
+   "text": "was slain by Zombie"
+  },
+  {
    "t": "2026-12-20T13:26:55Z",
    "typ": "advancement",
    "spieler": "Snaker666",
@@ -4463,12 +4469,6 @@
    "typ": "advancement",
    "spieler": "Jaki_03",
    "text": "chunk loader:recipes - upgrade netherite"
-  },
-  {
-   "t": "2026-12-07T20:08:37Z",
-   "typ": "advancement",
-   "spieler": "Jaki_03",
-   "text": "chunk loader:recipes - chunk loader diamond"
   }
  ],
  "server": {
@@ -4476,6 +4476,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 15.8,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-20 20:00 UTC"
+  "wann": "2026-12-20 20:30 UTC"
  }
 }
