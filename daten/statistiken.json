@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-20 13:00 UTC",
+ "aktualisiert": "2026-12-20 13:30 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -538,29 +538,29 @@
   {
    "name": "King313131",
    "stats": {
-    "playtime_h": 94.2,
+    "playtime_h": 94.6,
     "deaths": 173,
-    "mob_kills": 16252,
-    "distance_km": 1492.8,
-    "mined": 49490,
-    "crafted": 24110,
+    "mob_kills": 16253,
+    "distance_km": 1507.9,
+    "mined": 49509,
+    "crafted": 24117,
     "distanz": {
-     "fuss": 265.8,
-     "elytra": 1202.4,
-     "schwimmen": 16.7,
+     "fuss": 266.6,
+     "elytra": 1216.5,
+     "schwimmen": 16.9,
      "boot": 3.1,
      "minecart": 2.8,
      "pferd": 2.0
     },
-    "jumps": 107834,
-    "damage_taken": 236887,
-    "damage_dealt": 830745,
+    "jumps": 108041,
+    "damage_taken": 237727,
+    "damage_dealt": 832489,
     "fish_caught": 1,
     "enchanted": 0,
-    "drops": 2310,
+    "drops": 2317,
     "trades": 0,
     "totems": 0,
-    "player_kills": 89,
+    "player_kills": 92,
     "killed_by_player": 115,
     "top_killed_by": [
      [
@@ -611,7 +611,7 @@
      ],
      [
       "dirt",
-      942
+      950
      ]
     ],
     "top_crafted": [
@@ -1058,29 +1058,29 @@
   {
    "name": "Devolos2358",
    "stats": {
-    "playtime_h": 36.2,
+    "playtime_h": 36.6,
     "deaths": 7,
-    "mob_kills": 6284,
-    "distance_km": 685.7,
-    "mined": 36324,
+    "mob_kills": 6541,
+    "distance_km": 692.7,
+    "mined": 36351,
     "crafted": 20046,
     "distanz": {
-     "fuss": 98.0,
-     "elytra": 582.1,
-     "schwimmen": 4.3,
+     "fuss": 98.8,
+     "elytra": 588.0,
+     "schwimmen": 4.5,
      "boot": 1.2,
      "minecart": 0.1,
      "pferd": 0.1
     },
-    "jumps": 35815,
-    "damage_taken": 105481,
-    "damage_dealt": 238205,
+    "jumps": 36156,
+    "damage_taken": 106953,
+    "damage_dealt": 242458,
     "fish_caught": 3,
     "enchanted": 0,
-    "drops": 1964,
+    "drops": 1990,
     "trades": 0,
     "totems": 0,
-    "player_kills": 65,
+    "player_kills": 71,
     "killed_by_player": 6,
     "top_killed_by": [
      [
@@ -1111,7 +1111,7 @@
      ],
      [
       "dirt",
-      555
+      568
      ]
     ],
     "top_crafted": [
@@ -1251,26 +1251,26 @@
   {
    "name": "Bommel723",
    "stats": {
-    "playtime_h": 29.1,
+    "playtime_h": 29.6,
     "deaths": 72,
-    "mob_kills": 2904,
-    "distance_km": 501.2,
-    "mined": 7978,
+    "mob_kills": 3005,
+    "distance_km": 508.3,
+    "mined": 8055,
     "crafted": 5896,
     "distanz": {
-     "fuss": 86.5,
-     "elytra": 407.8,
-     "schwimmen": 6.9
+     "fuss": 87.9,
+     "elytra": 413.4,
+     "schwimmen": 7.0
     },
-    "jumps": 18186,
-    "damage_taken": 68248,
-    "damage_dealt": 87074,
+    "jumps": 18352,
+    "damage_taken": 69538,
+    "damage_dealt": 88359,
     "fish_caught": 3,
     "enchanted": 0,
-    "drops": 2329,
+    "drops": 2343,
     "trades": 0,
     "totems": 0,
-    "player_kills": 24,
+    "player_kills": 26,
     "killed_by_player": 66,
     "top_killed_by": [
      [
@@ -1293,11 +1293,11 @@
      ],
      [
       "netherrack",
-      1031
+      1054
      ],
      [
       "dirt",
-      801
+      815
      ],
      [
       "deepslate",
@@ -1980,32 +1980,32 @@
   {
    "name": "Snaker666",
    "stats": {
-    "playtime_h": 2.3,
-    "deaths": 43,
+    "playtime_h": 2.8,
+    "deaths": 55,
     "mob_kills": 42,
-    "distance_km": 13.9,
-    "mined": 493,
+    "distance_km": 20.5,
+    "mined": 508,
     "crafted": 77,
     "distanz": {
-     "fuss": 9.4,
-     "elytra": 4.3,
-     "schwimmen": 0.2,
+     "fuss": 10.4,
+     "elytra": 9.4,
+     "schwimmen": 0.6,
      "boot": 0.0
     },
-    "jumps": 2482,
-    "damage_taken": 16461,
-    "damage_dealt": 2597,
+    "jumps": 2677,
+    "damage_taken": 22783,
+    "damage_dealt": 2719,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 44,
+    "drops": 58,
     "trades": 0,
     "totems": 0,
     "player_kills": 0,
-    "killed_by_player": 39,
+    "killed_by_player": 50,
     "top_killed_by": [
      [
       "Spieler",
-      39
+      50
      ],
      [
       "skeleton",
@@ -2027,7 +2027,7 @@
      ],
      [
       "dirt",
-      50
+      53
      ],
      [
       "cactus",
@@ -2670,6 +2670,132 @@
   }
  ],
  "ereignisse": [
+  {
+   "t": "2026-12-20T13:26:55Z",
+   "typ": "advancement",
+   "spieler": "Snaker666",
+   "text": "nether - obtain ancient debris"
+  },
+  {
+   "t": "2026-12-20T13:25:07Z",
+   "typ": "tod",
+   "spieler": "Snaker666",
+   "text": "was smashed by King313131"
+  },
+  {
+   "t": "2026-12-20T13:25:07Z",
+   "typ": "kill",
+   "spieler": "King313131",
+   "text": "hat Snaker666 erledigt (was smashed by King313131)"
+  },
+  {
+   "t": "2026-12-20T13:17:37Z",
+   "typ": "tod",
+   "spieler": "Snaker666",
+   "text": "was smashed by Bommel723"
+  },
+  {
+   "t": "2026-12-20T13:17:37Z",
+   "typ": "kill",
+   "spieler": "Bommel723",
+   "text": "hat Snaker666 erledigt (was smashed by Bommel723)"
+  },
+  {
+   "t": "2026-12-20T13:17:06Z",
+   "typ": "tod",
+   "spieler": "Snaker666",
+   "text": "was smashed by King313131"
+  },
+  {
+   "t": "2026-12-20T13:17:06Z",
+   "typ": "kill",
+   "spieler": "King313131",
+   "text": "hat Snaker666 erledigt (was smashed by King313131)"
+  },
+  {
+   "t": "2026-12-20T13:16:55Z",
+   "typ": "tod",
+   "spieler": "Snaker666",
+   "text": "was smashed by Bommel723"
+  },
+  {
+   "t": "2026-12-20T13:16:55Z",
+   "typ": "kill",
+   "spieler": "Bommel723",
+   "text": "hat Snaker666 erledigt (was smashed by Bommel723)"
+  },
+  {
+   "t": "2026-12-20T13:13:53Z",
+   "typ": "advancement",
+   "spieler": "Snaker666",
+   "text": "adventure - who needs rockets"
+  },
+  {
+   "t": "2026-12-20T13:11:01Z",
+   "typ": "tod",
+   "spieler": "Snaker666",
+   "text": "was slain by Devolos2358"
+  },
+  {
+   "t": "2026-12-20T13:11:01Z",
+   "typ": "kill",
+   "spieler": "Devolos2358",
+   "text": "hat Snaker666 erledigt (was slain by Devolos2358)"
+  },
+  {
+   "t": "2026-12-20T13:10:22Z",
+   "typ": "tod",
+   "spieler": "Snaker666",
+   "text": "was slain by Devolos2358"
+  },
+  {
+   "t": "2026-12-20T13:10:22Z",
+   "typ": "kill",
+   "spieler": "Devolos2358",
+   "text": "hat Snaker666 erledigt (was slain by Devolos2358)"
+  },
+  {
+   "t": "2026-12-20T13:09:26Z",
+   "typ": "tod",
+   "spieler": "Snaker666",
+   "text": "was smashed by Devolos2358 with [Gambling]"
+  },
+  {
+   "t": "2026-12-20T13:09:26Z",
+   "typ": "kill",
+   "spieler": "Devolos2358",
+   "text": "hat Snaker666 erledigt (was smashed by Devolos2358 with [Gambling])"
+  },
+  {
+   "t": "2026-12-20T13:09:06Z",
+   "typ": "tod",
+   "spieler": "Snaker666",
+   "text": "was slain by Devolos2358"
+  },
+  {
+   "t": "2026-12-20T13:09:06Z",
+   "typ": "kill",
+   "spieler": "Devolos2358",
+   "text": "hat Snaker666 erledigt (was slain by Devolos2358)"
+  },
+  {
+   "t": "2026-12-20T13:03:50Z",
+   "typ": "tod",
+   "spieler": "Snaker666",
+   "text": "drowned"
+  },
+  {
+   "t": "2026-12-20T13:00:04Z",
+   "typ": "tod",
+   "spieler": "Snaker666",
+   "text": "was slain by Devolos2358"
+  },
+  {
+   "t": "2026-12-20T13:00:04Z",
+   "typ": "kill",
+   "spieler": "Devolos2358",
+   "text": "hat Snaker666 erledigt (was slain by Devolos2358)"
+  },
   {
    "t": "2026-12-20T12:58:14Z",
    "typ": "tod",
@@ -4343,132 +4469,6 @@
    "typ": "advancement",
    "spieler": "Jaki_03",
    "text": "chunk loader:recipes - chunk loader diamond"
-  },
-  {
-   "t": "2026-12-07T20:08:37Z",
-   "typ": "advancement",
-   "spieler": "Jaki_03",
-   "text": "chunk loader:recipes - upgrade diamond"
-  },
-  {
-   "t": "2026-12-07T20:08:37Z",
-   "typ": "advancement",
-   "spieler": "Jaki_03",
-   "text": "chunk loader:recipes - chunk checker"
-  },
-  {
-   "t": "2026-12-07T20:08:37Z",
-   "typ": "advancement",
-   "spieler": "Jaki_03",
-   "text": "chunk loader:recipes - chunk loader netherite"
-  },
-  {
-   "t": "2026-12-07T20:08:37Z",
-   "typ": "advancement",
-   "spieler": "Jaki_03",
-   "text": "chunk loader:recipes - chunk loader gold"
-  },
-  {
-   "t": "2026-12-07T20:08:37Z",
-   "typ": "advancement",
-   "spieler": "Jaki_03",
-   "text": "chunk loader:recipes - upgrade gold"
-  },
-  {
-   "t": "2026-12-07T20:08:37Z",
-   "typ": "advancement",
-   "spieler": "Jaki_03",
-   "text": "chunk loader:recipes - chunk loader copper"
-  },
-  {
-   "t": "2026-12-07T20:08:37Z",
-   "typ": "advancement",
-   "spieler": "Jaki_03",
-   "text": "chunk loader:recipes - upgrade iron"
-  },
-  {
-   "t": "2026-12-07T19:47:12Z",
-   "typ": "tod",
-   "spieler": "Qmatteo",
-   "text": "was blown up by Creeper"
-  },
-  {
-   "t": "2026-12-07T16:16:17Z",
-   "typ": "tod",
-   "spieler": "Qmatteo",
-   "text": "was slain by Hagen13juhhuh"
-  },
-  {
-   "t": "2026-12-07T16:16:17Z",
-   "typ": "kill",
-   "spieler": "Hagen13juhhuh",
-   "text": "hat Qmatteo erledigt (was slain by Hagen13juhhuh)"
-  },
-  {
-   "t": "2026-12-07T16:12:58Z",
-   "typ": "tod",
-   "spieler": "Qmatteo",
-   "text": "experienced kinetic energy while trying to escape Hagen13juhhuh"
-  },
-  {
-   "t": "2026-12-07T16:08:46Z",
-   "typ": "tod",
-   "spieler": "Hagen13juhhuh",
-   "text": "was shot by Skeleton"
-  },
-  {
-   "t": "2026-12-07T16:07:42Z",
-   "typ": "tod",
-   "spieler": "Qmatteo",
-   "text": "was burned to a crisp while fighting Bommel723"
-  },
-  {
-   "t": "2026-12-07T16:03:16Z",
-   "typ": "tod",
-   "spieler": "Hagen13juhhuh",
-   "text": "fell from a high place"
-  },
-  {
-   "t": "2026-12-07T16:01:59Z",
-   "typ": "tod",
-   "spieler": "Qmatteo",
-   "text": "was burned to a crisp while fighting Hagen13juhhuh"
-  },
-  {
-   "t": "2026-12-07T15:57:23Z",
-   "typ": "tod",
-   "spieler": "Bommel723",
-   "text": "was slain by [SC] BobBobinson007"
-  },
-  {
-   "t": "2026-12-07T15:56:03Z",
-   "typ": "tod",
-   "spieler": "Qmatteo",
-   "text": "was shot by Bommel723"
-  },
-  {
-   "t": "2026-12-07T15:56:03Z",
-   "typ": "kill",
-   "spieler": "Bommel723",
-   "text": "hat Qmatteo erledigt (was shot by Bommel723)"
-  },
-  {
-   "t": "2026-12-07T15:55:29Z",
-   "typ": "tod",
-   "spieler": "Qmatteo",
-   "text": "experienced kinetic energy"
-  },
-  {
-   "t": "2026-12-07T15:53:59Z",
-   "typ": "tod",
-   "spieler": "Hagen13juhhuh",
-   "text": "was blown up by Creeper"
-  },
-  {
-   "t": "2026-12-07T15:52:00Z",
-   "typ": "tod",
-   "spieler": "Qmatteo",
-   "text": "was doomed to fall"
   }
  ],
  "server": {
@@ -4476,6 +4476,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 15.7,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-20 13:00 UTC"
+  "wann": "2026-12-20 13:30 UTC"
  }
 }
