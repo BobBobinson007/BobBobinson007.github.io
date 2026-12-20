@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-20 08:00 UTC",
+ "aktualisiert": "2026-12-20 08:30 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -538,26 +538,26 @@
   {
    "name": "King313131",
    "stats": {
-    "playtime_h": 91.1,
+    "playtime_h": 91.4,
     "deaths": 173,
-    "mob_kills": 15855,
-    "distance_km": 1458.7,
-    "mined": 48587,
-    "crafted": 23663,
+    "mob_kills": 15872,
+    "distance_km": 1460.1,
+    "mined": 48696,
+    "crafted": 23781,
     "distanz": {
-     "fuss": 255.6,
-     "elytra": 1180.8,
+     "fuss": 257.0,
+     "elytra": 1180.9,
      "schwimmen": 15.0,
      "boot": 3.1,
      "minecart": 2.8,
      "pferd": 1.3
     },
-    "jumps": 104507,
-    "damage_taken": 230919,
-    "damage_dealt": 810135,
+    "jumps": 105059,
+    "damage_taken": 231000,
+    "damage_dealt": 811801,
     "fish_caught": 1,
     "enchanted": 0,
-    "drops": 2234,
+    "drops": 2245,
     "trades": 0,
     "totems": 0,
     "player_kills": 72,
@@ -595,11 +595,11 @@
      ],
      [
       "stone",
-      3524
+      3564
      ],
      [
       "deepslate",
-      2800
+      2820
      ],
      [
       "basalt",
@@ -611,7 +611,7 @@
      ],
      [
       "dirt",
-      809
+      812
      ]
     ],
     "top_crafted": [
@@ -621,11 +621,11 @@
      ],
      [
       "paper",
-      5250
+      5313
      ],
      [
       "emerald",
-      1591
+      1638
      ],
      [
       "wind charge",
@@ -2671,6 +2671,12 @@
  ],
  "ereignisse": [
   {
+   "t": "2026-12-20T08:08:10Z",
+   "typ": "advancement",
+   "spieler": "King313131",
+   "text": "husbandry - breed an animal"
+  },
+  {
    "t": "2026-12-19T23:09:41Z",
    "typ": "advancement",
    "spieler": "Snaker666",
@@ -4463,12 +4469,6 @@
    "typ": "tod",
    "spieler": "BooklyTooCozy",
    "text": "was slain by Zombie"
-  },
-  {
-   "t": "2026-12-06T03:16:54Z",
-   "typ": "tod",
-   "spieler": "BooklyTooCozy",
-   "text": "fell from a high place"
   }
  ],
  "server": {
@@ -4476,6 +4476,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 15.5,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-20 08:00 UTC"
+  "wann": "2026-12-20 08:30 UTC"
  }
 }
