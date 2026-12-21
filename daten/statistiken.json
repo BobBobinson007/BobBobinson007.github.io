@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-21 16:30 UTC",
+ "aktualisiert": "2026-12-21 17:00 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -538,26 +538,26 @@
   {
    "name": "King313131",
    "stats": {
-    "playtime_h": 97.6,
+    "playtime_h": 97.7,
     "deaths": 174,
-    "mob_kills": 17197,
-    "distance_km": 1539.1,
-    "mined": 49793,
-    "crafted": 24953,
+    "mob_kills": 17255,
+    "distance_km": 1542.7,
+    "mined": 49804,
+    "crafted": 25023,
     "distanz": {
-     "fuss": 273.7,
-     "elytra": 1240.5,
+     "fuss": 274.0,
+     "elytra": 1243.9,
      "schwimmen": 16.9,
      "boot": 3.1,
      "minecart": 2.8,
      "pferd": 2.0
     },
-    "jumps": 110554,
-    "damage_taken": 242716,
-    "damage_dealt": 852420,
+    "jumps": 110650,
+    "damage_taken": 242881,
+    "damage_dealt": 852820,
     "fish_caught": 1,
     "enchanted": 0,
-    "drops": 2626,
+    "drops": 2637,
     "trades": 0,
     "totems": 0,
     "player_kills": 93,
@@ -611,7 +611,7 @@
      ],
      [
       "dirt",
-      1021
+      1028
      ]
     ],
     "top_crafted": [
@@ -1058,26 +1058,26 @@
   {
    "name": "Devolos2358",
    "stats": {
-    "playtime_h": 37.9,
+    "playtime_h": 38.1,
     "deaths": 7,
-    "mob_kills": 6742,
-    "distance_km": 731.1,
-    "mined": 36594,
-    "crafted": 20163,
+    "mob_kills": 6831,
+    "distance_km": 733.2,
+    "mined": 36603,
+    "crafted": 20193,
     "distanz": {
-     "fuss": 101.6,
-     "elytra": 623.1,
+     "fuss": 101.9,
+     "elytra": 624.8,
      "schwimmen": 4.6,
      "boot": 1.6,
      "minecart": 0.1,
      "pferd": 0.1
     },
-    "jumps": 37234,
-    "damage_taken": 112538,
-    "damage_dealt": 249862,
+    "jumps": 37330,
+    "damage_taken": 112947,
+    "damage_dealt": 254178,
     "fish_caught": 3,
     "enchanted": 0,
-    "drops": 2059,
+    "drops": 2063,
     "trades": 0,
     "totems": 0,
     "player_kills": 72,
@@ -4476,6 +4476,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 15.8,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-21 16:30 UTC"
+  "wann": "2026-12-21 17:00 UTC"
  }
 }
