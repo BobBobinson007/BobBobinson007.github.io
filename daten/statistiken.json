@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-21 19:30 UTC",
+ "aktualisiert": "2026-12-21 20:00 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -219,26 +219,26 @@
   {
    "name": "TheRealDmseife",
    "stats": {
-    "playtime_h": 134.9,
+    "playtime_h": 135.4,
     "deaths": 64,
-    "mob_kills": 21195,
-    "distance_km": 1502.1,
-    "mined": 56185,
-    "crafted": 138357,
+    "mob_kills": 21213,
+    "distance_km": 1505.4,
+    "mined": 56599,
+    "crafted": 138442,
     "distanz": {
-     "fuss": 358.7,
+     "fuss": 360.0,
      "elytra": 1123.4,
      "schwimmen": 9.3,
      "boot": 7.5,
      "minecart": 1.2,
-     "pferd": 2.0
+     "pferd": 3.9
     },
-    "jumps": 93052,
-    "damage_taken": 183601,
-    "damage_dealt": 727276,
+    "jumps": 93578,
+    "damage_taken": 184273,
+    "damage_dealt": 730663,
     "fish_caught": 6,
     "enchanted": 0,
-    "drops": 3902,
+    "drops": 3928,
     "trades": 0,
     "totems": 0,
     "player_kills": 57,
@@ -280,7 +280,7 @@
      ],
      [
       "oak leaves",
-      3769
+      3774
      ],
      [
       "dirt",
@@ -432,25 +432,25 @@
   {
    "name": "the_carlito_",
    "stats": {
-    "playtime_h": 100.3,
+    "playtime_h": 100.8,
     "deaths": 161,
-    "mob_kills": 379,
-    "distance_km": 279.6,
-    "mined": 19914,
-    "crafted": 58715,
+    "mob_kills": 389,
+    "distance_km": 281.5,
+    "mined": 19989,
+    "crafted": 59131,
     "distanz": {
-     "fuss": 122.5,
+     "fuss": 123.7,
      "elytra": 137.1,
-     "schwimmen": 12.0,
-     "boot": 2.7,
+     "schwimmen": 12.6,
+     "boot": 2.8,
      "minecart": 5.3
     },
-    "jumps": 20708,
-    "damage_taken": 78934,
-    "damage_dealt": 92097,
+    "jumps": 20914,
+    "damage_taken": 79194,
+    "damage_dealt": 93025,
     "fish_caught": 7,
     "enchanted": 0,
-    "drops": 1507,
+    "drops": 1509,
     "trades": 0,
     "totems": 0,
     "player_kills": 4,
@@ -484,11 +484,11 @@
     "top_mined": [
      [
       "deepslate",
-      6420
+      6431
      ],
      [
       "stone",
-      1303
+      1309
      ],
      [
       "tuff",
@@ -538,29 +538,29 @@
   {
    "name": "King313131",
    "stats": {
-    "playtime_h": 100.2,
+    "playtime_h": 100.7,
     "deaths": 174,
-    "mob_kills": 17528,
-    "distance_km": 1594.0,
-    "mined": 52522,
+    "mob_kills": 17903,
+    "distance_km": 1604.0,
+    "mined": 52552,
     "crafted": 25378,
     "distanz": {
-     "fuss": 280.1,
-     "elytra": 1288.8,
+     "fuss": 282.1,
+     "elytra": 1296.8,
      "schwimmen": 17.2,
      "boot": 3.1,
      "minecart": 2.8,
      "pferd": 2.0
     },
-    "jumps": 112428,
-    "damage_taken": 248652,
-    "damage_dealt": 875400,
+    "jumps": 112830,
+    "damage_taken": 249765,
+    "damage_dealt": 881752,
     "fish_caught": 1,
     "enchanted": 0,
-    "drops": 2761,
+    "drops": 2780,
     "trades": 0,
     "totems": 0,
-    "player_kills": 96,
+    "player_kills": 106,
     "killed_by_player": 116,
     "top_killed_by": [
      [
@@ -645,28 +645,28 @@
   {
    "name": "Manumel12",
    "stats": {
-    "playtime_h": 52.5,
+    "playtime_h": 52.8,
     "deaths": 15,
-    "mob_kills": 21902,
-    "distance_km": 691.0,
-    "mined": 46544,
-    "crafted": 33104,
+    "mob_kills": 21935,
+    "distance_km": 710.3,
+    "mined": 46592,
+    "crafted": 33154,
     "distanz": {
-     "fuss": 170.7,
-     "elytra": 506.9,
+     "fuss": 171.5,
+     "elytra": 525.4,
      "schwimmen": 12.8,
      "boot": 0.5,
      "pferd": 0.1
     },
-    "jumps": 32563,
-    "damage_taken": 100226,
-    "damage_dealt": 406560,
+    "jumps": 32757,
+    "damage_taken": 101024,
+    "damage_dealt": 409031,
     "fish_caught": 25,
     "enchanted": 0,
-    "drops": 7622,
+    "drops": 7628,
     "trades": 0,
     "totems": 0,
-    "player_kills": 21,
+    "player_kills": 31,
     "killed_by_player": 9,
     "top_killed_by": [
      [
@@ -693,11 +693,11 @@
      ],
      [
       "gravel",
-      3191
+      3204
      ],
      [
       "sand",
-      2865
+      2867
      ],
      [
       "stone",
@@ -731,7 +731,7 @@
      ],
      [
       "gold ingot",
-      2120
+      2156
      ],
      [
       "bone meal",
@@ -743,26 +743,26 @@
   {
    "name": "Jaki_03",
    "stats": {
-    "playtime_h": 48.9,
-    "deaths": 38,
-    "mob_kills": 520,
-    "distance_km": 554.6,
-    "mined": 11639,
+    "playtime_h": 49.4,
+    "deaths": 40,
+    "mob_kills": 529,
+    "distance_km": 562.4,
+    "mined": 11736,
     "crafted": 16897,
     "distanz": {
-     "fuss": 213.1,
-     "elytra": 330.8,
-     "schwimmen": 0.8,
+     "fuss": 215.2,
+     "elytra": 336.3,
+     "schwimmen": 0.9,
      "boot": 3.1,
      "minecart": 6.6,
      "pferd": 0.3
     },
-    "jumps": 25077,
-    "damage_taken": 36995,
-    "damage_dealt": 91317,
+    "jumps": 25495,
+    "damage_taken": 37926,
+    "damage_dealt": 92957,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 707,
+    "drops": 709,
     "trades": 0,
     "totems": 0,
     "player_kills": 0,
@@ -774,7 +774,7 @@
      ],
      [
       "skeleton",
-      5
+      6
      ],
      [
       "creeper",
@@ -800,7 +800,7 @@
      ],
      [
       "stone",
-      1449
+      1515
      ],
      [
       "acacia log",
@@ -1885,6 +1885,103 @@
    }
   },
   {
+   "name": "Snaker666",
+   "stats": {
+    "playtime_h": 4.9,
+    "deaths": 85,
+    "mob_kills": 73,
+    "distance_km": 28.2,
+    "mined": 621,
+    "crafted": 693,
+    "distanz": {
+     "fuss": 17.3,
+     "elytra": 10.1,
+     "schwimmen": 0.7,
+     "boot": 0.2
+    },
+    "jumps": 3507,
+    "damage_taken": 32785,
+    "damage_dealt": 3267,
+    "fish_caught": 0,
+    "enchanted": 0,
+    "drops": 235,
+    "trades": 0,
+    "totems": 0,
+    "player_kills": 0,
+    "killed_by_player": 78,
+    "top_killed_by": [
+     [
+      "Spieler",
+      78
+     ],
+     [
+      "zombie",
+      2
+     ],
+     [
+      "skeleton",
+      1
+     ],
+     [
+      "creeper",
+      1
+     ]
+    ],
+    "top_mined": [
+     [
+      "stone",
+      225
+     ],
+     [
+      "dirt",
+      54
+     ],
+     [
+      "cactus",
+      35
+     ],
+     [
+      "deepslate",
+      33
+     ],
+     [
+      "dead bush",
+      29
+     ],
+     [
+      "hay block",
+      23
+     ]
+    ],
+    "top_crafted": [
+     [
+      "emerald",
+      548
+     ],
+     [
+      "emerald block",
+      42
+     ],
+     [
+      "birch planks",
+      28
+     ],
+     [
+      "torch",
+      20
+     ],
+     [
+      "iron ingot",
+      18
+     ],
+     [
+      "stick",
+      12
+     ]
+    ]
+   }
+  },
+  {
    "name": "tillomix",
    "stats": {
     "playtime_h": 4.6,
@@ -1973,103 +2070,6 @@
      [
       "deepslate",
       44
-     ]
-    ]
-   }
-  },
-  {
-   "name": "Snaker666",
-   "stats": {
-    "playtime_h": 4.4,
-    "deaths": 64,
-    "mob_kills": 73,
-    "distance_km": 26.1,
-    "mined": 615,
-    "crafted": 517,
-    "distanz": {
-     "fuss": 15.1,
-     "elytra": 10.1,
-     "schwimmen": 0.7,
-     "boot": 0.2
-    },
-    "jumps": 3263,
-    "damage_taken": 26002,
-    "damage_dealt": 2986,
-    "fish_caught": 0,
-    "enchanted": 0,
-    "drops": 230,
-    "trades": 0,
-    "totems": 0,
-    "player_kills": 0,
-    "killed_by_player": 58,
-    "top_killed_by": [
-     [
-      "Spieler",
-      58
-     ],
-     [
-      "zombie",
-      2
-     ],
-     [
-      "skeleton",
-      1
-     ],
-     [
-      "creeper",
-      1
-     ]
-    ],
-    "top_mined": [
-     [
-      "stone",
-      225
-     ],
-     [
-      "dirt",
-      54
-     ],
-     [
-      "cactus",
-      35
-     ],
-     [
-      "deepslate",
-      33
-     ],
-     [
-      "dead bush",
-      29
-     ],
-     [
-      "hay block",
-      23
-     ]
-    ],
-    "top_crafted": [
-     [
-      "emerald",
-      381
-     ],
-     [
-      "emerald block",
-      42
-     ],
-     [
-      "birch planks",
-      28
-     ],
-     [
-      "torch",
-      20
-     ],
-     [
-      "iron ingot",
-      18
-     ],
-     [
-      "stick",
-      12
      ]
     ]
    }
@@ -2670,6 +2670,174 @@
   }
  ],
  "ereignisse": [
+  {
+   "t": "2026-12-21T19:57:14Z",
+   "typ": "tod",
+   "spieler": "Jaki_03",
+   "text": "fell from a high place"
+  },
+  {
+   "t": "2026-12-21T19:55:35Z",
+   "typ": "tod",
+   "spieler": "Jaki_03",
+   "text": "was shot by Skeleton"
+  },
+  {
+   "t": "2026-12-21T19:52:55Z",
+   "typ": "tod",
+   "spieler": "Snaker666",
+   "text": "was slain by King313131"
+  },
+  {
+   "t": "2026-12-21T19:52:55Z",
+   "typ": "kill",
+   "spieler": "King313131",
+   "text": "hat Snaker666 erledigt (was slain by King313131)"
+  },
+  {
+   "t": "2026-12-21T19:48:00Z",
+   "typ": "tod",
+   "spieler": "Snaker666",
+   "text": "was slain by [SC] Manumel12 using [Manu´s Käsespieß]"
+  },
+  {
+   "t": "2026-12-21T19:47:53Z",
+   "typ": "tod",
+   "spieler": "Snaker666",
+   "text": "was slain by [SC] Manumel12 using [Manu´s Käsespieß]"
+  },
+  {
+   "t": "2026-12-21T19:47:14Z",
+   "typ": "tod",
+   "spieler": "Snaker666",
+   "text": "hit the ground too hard"
+  },
+  {
+   "t": "2026-12-21T19:45:27Z",
+   "typ": "tod",
+   "spieler": "Snaker666",
+   "text": "was slain by [SC] Manumel12 using [Manu´s Käsespieß]"
+  },
+  {
+   "t": "2026-12-21T19:44:15Z",
+   "typ": "tod",
+   "spieler": "Snaker666",
+   "text": "was smashed by King313131 with [Pfannenwänder]"
+  },
+  {
+   "t": "2026-12-21T19:44:15Z",
+   "typ": "kill",
+   "spieler": "King313131",
+   "text": "hat Snaker666 erledigt (was smashed by King313131 with [Pfannenwänder])"
+  },
+  {
+   "t": "2026-12-21T19:43:59Z",
+   "typ": "advancement",
+   "spieler": "Manumel12",
+   "text": "nether - fast travel"
+  },
+  {
+   "t": "2026-12-21T19:43:08Z",
+   "typ": "tod",
+   "spieler": "Snaker666",
+   "text": "was slain by King313131"
+  },
+  {
+   "t": "2026-12-21T19:43:08Z",
+   "typ": "kill",
+   "spieler": "King313131",
+   "text": "hat Snaker666 erledigt (was slain by King313131)"
+  },
+  {
+   "t": "2026-12-21T19:41:15Z",
+   "typ": "tod",
+   "spieler": "Snaker666",
+   "text": "was smashed by King313131 with [Pfannenwänder]"
+  },
+  {
+   "t": "2026-12-21T19:41:15Z",
+   "typ": "kill",
+   "spieler": "King313131",
+   "text": "hat Snaker666 erledigt (was smashed by King313131 with [Pfannenwänder])"
+  },
+  {
+   "t": "2026-12-21T19:41:00Z",
+   "typ": "tod",
+   "spieler": "Snaker666",
+   "text": "was slain by King313131"
+  },
+  {
+   "t": "2026-12-21T19:41:00Z",
+   "typ": "kill",
+   "spieler": "King313131",
+   "text": "hat Snaker666 erledigt (was slain by King313131)"
+  },
+  {
+   "t": "2026-12-21T19:40:26Z",
+   "typ": "tod",
+   "spieler": "Snaker666",
+   "text": "was smashed by King313131 with [Pfannenwänder]"
+  },
+  {
+   "t": "2026-12-21T19:40:26Z",
+   "typ": "kill",
+   "spieler": "King313131",
+   "text": "hat Snaker666 erledigt (was smashed by King313131 with [Pfannenwänder])"
+  },
+  {
+   "t": "2026-12-21T19:40:11Z",
+   "typ": "tod",
+   "spieler": "Snaker666",
+   "text": "was slain by King313131"
+  },
+  {
+   "t": "2026-12-21T19:40:11Z",
+   "typ": "kill",
+   "spieler": "King313131",
+   "text": "hat Snaker666 erledigt (was slain by King313131)"
+  },
+  {
+   "t": "2026-12-21T19:39:47Z",
+   "typ": "tod",
+   "spieler": "Snaker666",
+   "text": "was smashed by King313131 with [Pfannenwänder]"
+  },
+  {
+   "t": "2026-12-21T19:39:47Z",
+   "typ": "kill",
+   "spieler": "King313131",
+   "text": "hat Snaker666 erledigt (was smashed by King313131 with [Pfannenwänder])"
+  },
+  {
+   "t": "2026-12-21T19:38:29Z",
+   "typ": "tod",
+   "spieler": "Snaker666",
+   "text": "was smashed by King313131 with [Pfannenwänder]"
+  },
+  {
+   "t": "2026-12-21T19:38:29Z",
+   "typ": "kill",
+   "spieler": "King313131",
+   "text": "hat Snaker666 erledigt (was smashed by King313131 with [Pfannenwänder])"
+  },
+  {
+   "t": "2026-12-21T19:34:42Z",
+   "typ": "tod",
+   "spieler": "Snaker666",
+   "text": "was slain by King313131"
+  },
+  {
+   "t": "2026-12-21T19:34:42Z",
+   "typ": "kill",
+   "spieler": "King313131",
+   "text": "hat Snaker666 erledigt (was slain by King313131)"
+  },
+  {
+   "t": "2026-12-21T19:33:51Z",
+   "typ": "advancement",
+   "spieler": "Snaker666",
+   "text": "adventure - lightning rod with villager no fire"
+  },
   {
    "t": "2026-12-21T19:25:12Z",
    "typ": "tod",
@@ -4301,181 +4469,13 @@
    "typ": "tod",
    "spieler": "King313131",
    "text": "was smashed by [SC] Manumel12"
-  },
-  {
-   "t": "2026-12-10T13:52:52Z",
-   "typ": "tod",
-   "spieler": "King313131",
-   "text": "was smashed by Devolos2358 with [Gambling]"
-  },
-  {
-   "t": "2026-12-10T13:52:52Z",
-   "typ": "kill",
-   "spieler": "Devolos2358",
-   "text": "hat King313131 erledigt (was smashed by Devolos2358 with [Gambling])"
-  },
-  {
-   "t": "2026-12-10T13:47:48Z",
-   "typ": "tod",
-   "spieler": "King313131",
-   "text": "was shot by Skeleton"
-  },
-  {
-   "t": "2026-12-10T13:45:02Z",
-   "typ": "tod",
-   "spieler": "King313131",
-   "text": "was slain by [SC] Manumel12"
-  },
-  {
-   "t": "2026-12-10T13:44:14Z",
-   "typ": "tod",
-   "spieler": "King313131",
-   "text": "was slain by [SC] Manumel12"
-  },
-  {
-   "t": "2026-12-10T13:44:06Z",
-   "typ": "tod",
-   "spieler": "King313131",
-   "text": "was slain by Devolos2358"
-  },
-  {
-   "t": "2026-12-10T13:44:06Z",
-   "typ": "kill",
-   "spieler": "Devolos2358",
-   "text": "hat King313131 erledigt (was slain by Devolos2358)"
-  },
-  {
-   "t": "2026-12-10T13:26:10Z",
-   "typ": "tod",
-   "spieler": "Devolos2358",
-   "text": "went up in flames"
-  },
-  {
-   "t": "2026-12-10T13:25:52Z",
-   "typ": "tod",
-   "spieler": "Devolos2358",
-   "text": "was slain by King313131"
-  },
-  {
-   "t": "2026-12-10T13:25:52Z",
-   "typ": "kill",
-   "spieler": "King313131",
-   "text": "hat Devolos2358 erledigt (was slain by King313131)"
-  },
-  {
-   "t": "2026-12-09T22:48:08Z",
-   "typ": "tod",
-   "spieler": "BooklyTooCozy",
-   "text": "was slain by Enderman"
-  },
-  {
-   "t": "2026-12-09T22:15:55Z",
-   "typ": "tod",
-   "spieler": "BooklyTooCozy",
-   "text": "was killed by Witch using magic"
-  },
-  {
-   "t": "2026-12-09T15:22:40Z",
-   "typ": "advancement",
-   "spieler": "King313131",
-   "text": "adventure - overoverkill"
-  },
-  {
-   "t": "2026-12-09T15:21:49Z",
-   "typ": "tod",
-   "spieler": "King313131",
-   "text": "fell from a high place"
-  },
-  {
-   "t": "2026-12-09T15:21:16Z",
-   "typ": "tod",
-   "spieler": "King313131",
-   "text": "was smashed by [SC] Manumel12"
-  },
-  {
-   "t": "2026-12-09T15:08:14Z",
-   "typ": "advancement",
-   "spieler": "Manumel12",
-   "text": "chunk loader:recipes - chunk loader diamond"
-  },
-  {
-   "t": "2026-12-09T15:08:14Z",
-   "typ": "advancement",
-   "spieler": "Manumel12",
-   "text": "chunk loader:recipes - chunk checker"
-  },
-  {
-   "t": "2026-12-09T15:08:14Z",
-   "typ": "advancement",
-   "spieler": "Manumel12",
-   "text": "chunk loader:recipes - chunk loader netherite"
-  },
-  {
-   "t": "2026-12-09T15:08:14Z",
-   "typ": "advancement",
-   "spieler": "Manumel12",
-   "text": "chunk loader:recipes - chunk loader copper"
-  },
-  {
-   "t": "2026-12-09T14:49:12Z",
-   "typ": "advancement",
-   "spieler": "King313131",
-   "text": "adventure - revaulting"
-  },
-  {
-   "t": "2026-12-09T14:36:51Z",
-   "typ": "advancement",
-   "spieler": "Jaki_03",
-   "text": "adventure - lightning rod with villager no fire"
-  },
-  {
-   "t": "2026-12-09T14:36:26Z",
-   "typ": "tod",
-   "spieler": "King313131",
-   "text": "was slain by Warden"
-  },
-  {
-   "t": "2026-12-09T14:35:11Z",
-   "typ": "tod",
-   "spieler": "King313131",
-   "text": "was impaled by [SC] Manumel12"
-  },
-  {
-   "t": "2026-12-09T14:35:08Z",
-   "typ": "advancement",
-   "spieler": "Manumel12",
-   "text": "adventure - lightning rod with villager no fire"
-  },
-  {
-   "t": "2026-12-09T14:35:08Z",
-   "typ": "advancement",
-   "spieler": "King313131",
-   "text": "adventure - lightning rod with villager no fire"
-  },
-  {
-   "t": "2026-12-09T14:35:07Z",
-   "typ": "advancement",
-   "spieler": "Manumel12",
-   "text": "adventure - throw trident"
-  },
-  {
-   "t": "2026-12-09T14:33:22Z",
-   "typ": "advancement",
-   "spieler": "King313131",
-   "text": "adventure - who needs rockets"
-  },
-  {
-   "t": "2026-12-09T14:33:06Z",
-   "typ": "advancement",
-   "spieler": "King313131",
-   "text": "end - dragon egg"
   }
  ],
  "server": {
   "cpu": "Intel Core i5-8500T CPU @ 2.10GHz",
   "ram_gb": 6.8,
-  "welt_aktuell_gb": 16.2,
+  "welt_aktuell_gb": 16.3,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-21 19:30 UTC"
+  "wann": "2026-12-21 20:00 UTC"
  }
 }
