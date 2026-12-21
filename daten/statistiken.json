@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-21 15:00 UTC",
+ "aktualisiert": "2026-12-21 15:30 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -538,29 +538,29 @@
   {
    "name": "King313131",
    "stats": {
-    "playtime_h": 96.4,
+    "playtime_h": 96.7,
     "deaths": 173,
-    "mob_kills": 17175,
-    "distance_km": 1525.9,
-    "mined": 49696,
-    "crafted": 24372,
+    "mob_kills": 17185,
+    "distance_km": 1528.8,
+    "mined": 49750,
+    "crafted": 24423,
     "distanz": {
-     "fuss": 270.6,
-     "elytra": 1230.4,
+     "fuss": 271.6,
+     "elytra": 1232.3,
      "schwimmen": 16.9,
      "boot": 3.1,
      "minecart": 2.8,
      "pferd": 2.0
     },
-    "jumps": 109353,
-    "damage_taken": 240003,
-    "damage_dealt": 847302,
+    "jumps": 109807,
+    "damage_taken": 240754,
+    "damage_dealt": 849620,
     "fish_caught": 1,
     "enchanted": 0,
     "drops": 2504,
     "trades": 0,
     "totems": 0,
-    "player_kills": 92,
+    "player_kills": 93,
     "killed_by_player": 115,
     "top_killed_by": [
      [
@@ -625,7 +625,7 @@
      ],
      [
       "emerald",
-      1827
+      1875
      ],
      [
       "wind charge",
@@ -1534,34 +1534,34 @@
   {
    "name": "BooklyTooCozy",
    "stats": {
-    "playtime_h": 17.1,
-    "deaths": 33,
+    "playtime_h": 17.4,
+    "deaths": 35,
     "mob_kills": 256,
-    "distance_km": 72.2,
-    "mined": 3058,
-    "crafted": 7011,
+    "distance_km": 73.3,
+    "mined": 3063,
+    "crafted": 7012,
     "distanz": {
-     "fuss": 36.9,
-     "elytra": 28.1,
+     "fuss": 37.4,
+     "elytra": 28.7,
      "schwimmen": 4.2,
      "boot": 2.9,
      "minecart": 0.2,
      "pferd": 0.0
     },
-    "jumps": 23858,
-    "damage_taken": 32086,
+    "jumps": 24146,
+    "damage_taken": 33580,
     "damage_dealt": 46395,
     "fish_caught": 10,
     "enchanted": 0,
-    "drops": 390,
+    "drops": 391,
     "trades": 0,
     "totems": 0,
     "player_kills": 0,
-    "killed_by_player": 6,
+    "killed_by_player": 7,
     "top_killed_by": [
      [
       "Spieler",
-      6
+      7
      ],
      [
       "enderman",
@@ -1573,7 +1573,7 @@
      ],
      [
       "skeleton",
-      2
+      3
      ],
      [
       "witch",
@@ -1599,11 +1599,11 @@
      ],
      [
       "dirt",
-      210
+      211
      ],
      [
       "grass block",
-      166
+      169
      ],
      [
       "dark oak log",
@@ -2670,6 +2670,24 @@
   }
  ],
  "ereignisse": [
+  {
+   "t": "2026-12-21T15:23:25Z",
+   "typ": "tod",
+   "spieler": "BooklyTooCozy",
+   "text": "was smashed by King313131"
+  },
+  {
+   "t": "2026-12-21T15:23:25Z",
+   "typ": "kill",
+   "spieler": "King313131",
+   "text": "hat BooklyTooCozy erledigt (was smashed by King313131)"
+  },
+  {
+   "t": "2026-12-21T15:04:51Z",
+   "typ": "tod",
+   "spieler": "BooklyTooCozy",
+   "text": "was shot by Skeleton"
+  },
   {
    "t": "2026-12-20T20:44:41Z",
    "typ": "advancement",
@@ -4451,24 +4469,6 @@
    "typ": "tod",
    "spieler": "BooklyTooCozy",
    "text": "was slain by Zombie"
-  },
-  {
-   "t": "2026-12-07T23:31:18Z",
-   "typ": "tod",
-   "spieler": "BooklyTooCozy",
-   "text": "drowned"
-  },
-  {
-   "t": "2026-12-07T20:15:33Z",
-   "typ": "tod",
-   "spieler": "Jaki_03",
-   "text": "fell from a high place"
-  },
-  {
-   "t": "2026-12-07T20:08:37Z",
-   "typ": "advancement",
-   "spieler": "Jaki_03",
-   "text": "chunk loader:recipes - chunk loader iron"
   }
  ],
  "server": {
@@ -4476,6 +4476,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 15.8,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-21 15:00 UTC"
+  "wann": "2026-12-21 15:30 UTC"
  }
 }
