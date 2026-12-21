@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-21 18:00 UTC",
+ "aktualisiert": "2026-12-21 18:30 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -538,26 +538,26 @@
   {
    "name": "King313131",
    "stats": {
-    "playtime_h": 98.7,
+    "playtime_h": 99.2,
     "deaths": 174,
-    "mob_kills": 17274,
-    "distance_km": 1568.6,
-    "mined": 51383,
+    "mob_kills": 17315,
+    "distance_km": 1583.4,
+    "mined": 52409,
     "crafted": 25336,
     "distanz": {
-     "fuss": 275.9,
-     "elytra": 1267.8,
+     "fuss": 277.0,
+     "elytra": 1281.5,
      "schwimmen": 16.9,
      "boot": 3.1,
      "minecart": 2.8,
      "pferd": 2.0
     },
-    "jumps": 111198,
-    "damage_taken": 244924,
-    "damage_dealt": 856257,
+    "jumps": 111569,
+    "damage_taken": 247107,
+    "damage_dealt": 864530,
     "fish_caught": 1,
     "enchanted": 0,
-    "drops": 2718,
+    "drops": 2721,
     "trades": 0,
     "totems": 0,
     "player_kills": 93,
@@ -591,7 +591,7 @@
     "top_mined": [
      [
       "netherrack",
-      31048
+      31915
      ],
      [
       "stone",
@@ -603,15 +603,15 @@
      ],
      [
       "basalt",
-      1355
+      1442
      ],
      [
       "blackstone",
-      1136
+      1142
      ],
      [
       "dirt",
-      1039
+      1041
      ]
     ],
     "top_crafted": [
@@ -645,25 +645,25 @@
   {
    "name": "Manumel12",
    "stats": {
-    "playtime_h": 51.0,
+    "playtime_h": 51.5,
     "deaths": 15,
-    "mob_kills": 21791,
-    "distance_km": 669.5,
-    "mined": 46293,
-    "crafted": 32925,
+    "mob_kills": 21802,
+    "distance_km": 672.5,
+    "mined": 46350,
+    "crafted": 33018,
     "distanz": {
-     "fuss": 166.8,
-     "elytra": 490.6,
-     "schwimmen": 11.9,
+     "fuss": 167.5,
+     "elytra": 492.7,
+     "schwimmen": 12.1,
      "boot": 0.1,
      "pferd": 0.1
     },
-    "jumps": 31879,
-    "damage_taken": 97946,
-    "damage_dealt": 397507,
-    "fish_caught": 0,
+    "jumps": 32086,
+    "damage_taken": 98452,
+    "damage_dealt": 398247,
+    "fish_caught": 25,
     "enchanted": 0,
-    "drops": 7506,
+    "drops": 7523,
     "trades": 0,
     "totems": 0,
     "player_kills": 17,
@@ -701,7 +701,7 @@
      ],
      [
       "stone",
-      2686
+      2689
      ],
      [
       "blue concrete",
@@ -1251,18 +1251,18 @@
   {
    "name": "Bommel723",
    "stats": {
-    "playtime_h": 29.7,
+    "playtime_h": 29.8,
     "deaths": 72,
     "mob_kills": 3005,
-    "distance_km": 510.2,
+    "distance_km": 510.5,
     "mined": 8095,
     "crafted": 5896,
     "distanz": {
-     "fuss": 88.2,
-     "elytra": 415.0,
+     "fuss": 88.3,
+     "elytra": 415.2,
      "schwimmen": 7.0
     },
-    "jumps": 18411,
+    "jumps": 18412,
     "damage_taken": 69951,
     "damage_dealt": 88359,
     "fish_caught": 3,
@@ -2670,6 +2670,18 @@
   }
  ],
  "ereignisse": [
+  {
+   "t": "2026-12-21T18:02:32Z",
+   "typ": "advancement",
+   "spieler": "Manumel12",
+   "text": "husbandry - fishy business"
+  },
+  {
+   "t": "2026-12-21T18:00:46Z",
+   "typ": "advancement",
+   "spieler": "Manumel12",
+   "text": "husbandry - tactical fishing"
+  },
   {
    "t": "2026-12-21T16:15:29Z",
    "typ": "tod",
@@ -4457,25 +4469,13 @@
    "typ": "tod",
    "spieler": "Jaki_03",
    "text": "experienced kinetic energy"
-  },
-  {
-   "t": "2026-12-08T15:33:56Z",
-   "typ": "tod",
-   "spieler": "Jaki_03",
-   "text": "fell from a high place"
-  },
-  {
-   "t": "2026-12-08T15:19:17Z",
-   "typ": "tod",
-   "spieler": "Jaki_03",
-   "text": "fell from a high place"
   }
  ],
  "server": {
   "cpu": "Intel Core i5-8500T CPU @ 2.10GHz",
   "ram_gb": 6.8,
-  "welt_aktuell_gb": 16.0,
+  "welt_aktuell_gb": 16.2,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-21 18:00 UTC"
+  "wann": "2026-12-21 18:30 UTC"
  }
 }
