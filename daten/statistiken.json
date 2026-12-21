@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-21 20:00 UTC",
+ "aktualisiert": "2026-12-21 20:30 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -219,26 +219,26 @@
   {
    "name": "TheRealDmseife",
    "stats": {
-    "playtime_h": 135.4,
+    "playtime_h": 135.9,
     "deaths": 64,
-    "mob_kills": 21213,
-    "distance_km": 1505.4,
-    "mined": 56599,
-    "crafted": 138442,
+    "mob_kills": 21219,
+    "distance_km": 1506.8,
+    "mined": 56672,
+    "crafted": 142797,
     "distanz": {
-     "fuss": 360.0,
+     "fuss": 361.5,
      "elytra": 1123.4,
      "schwimmen": 9.3,
      "boot": 7.5,
      "minecart": 1.2,
      "pferd": 3.9
     },
-    "jumps": 93578,
-    "damage_taken": 184273,
-    "damage_dealt": 730663,
+    "jumps": 94128,
+    "damage_taken": 184384,
+    "damage_dealt": 731837,
     "fish_caught": 6,
     "enchanted": 0,
-    "drops": 3928,
+    "drops": 3940,
     "trades": 0,
     "totems": 0,
     "player_kills": 57,
@@ -288,7 +288,7 @@
      ],
      [
       "gravel",
-      1447
+      1473
      ],
      [
       "dark oak log",
@@ -432,33 +432,33 @@
   {
    "name": "the_carlito_",
    "stats": {
-    "playtime_h": 100.8,
-    "deaths": 161,
-    "mob_kills": 389,
-    "distance_km": 281.5,
-    "mined": 19989,
+    "playtime_h": 101.3,
+    "deaths": 162,
+    "mob_kills": 807,
+    "distance_km": 282.8,
+    "mined": 20097,
     "crafted": 59131,
     "distanz": {
-     "fuss": 123.7,
+     "fuss": 125.0,
      "elytra": 137.1,
      "schwimmen": 12.6,
      "boot": 2.8,
      "minecart": 5.3
     },
-    "jumps": 20914,
-    "damage_taken": 79194,
-    "damage_dealt": 93025,
+    "jumps": 21137,
+    "damage_taken": 80233,
+    "damage_dealt": 96969,
     "fish_caught": 7,
     "enchanted": 0,
-    "drops": 1509,
+    "drops": 1514,
     "trades": 0,
     "totems": 0,
-    "player_kills": 4,
-    "killed_by_player": 26,
+    "player_kills": 5,
+    "killed_by_player": 27,
     "top_killed_by": [
      [
       "Spieler",
-      26
+      27
      ],
      [
       "zombie",
@@ -496,15 +496,15 @@
      ],
      [
       "cobbled deepslate",
-      934
+      936
+     ],
+     [
+      "end stone",
+      717
      ],
      [
       "oak leaves",
       683
-     ],
-     [
-      "amethyst cluster",
-      646
      ]
     ],
     "top_crafted": [
@@ -538,29 +538,29 @@
   {
    "name": "King313131",
    "stats": {
-    "playtime_h": 100.7,
+    "playtime_h": 101.2,
     "deaths": 174,
-    "mob_kills": 17903,
-    "distance_km": 1604.0,
-    "mined": 52552,
-    "crafted": 25378,
+    "mob_kills": 17973,
+    "distance_km": 1610.7,
+    "mined": 52563,
+    "crafted": 25381,
     "distanz": {
-     "fuss": 282.1,
-     "elytra": 1296.8,
+     "fuss": 283.7,
+     "elytra": 1301.8,
      "schwimmen": 17.2,
      "boot": 3.1,
      "minecart": 2.8,
      "pferd": 2.0
     },
-    "jumps": 112830,
-    "damage_taken": 249765,
-    "damage_dealt": 881752,
+    "jumps": 113226,
+    "damage_taken": 251598,
+    "damage_dealt": 885329,
     "fish_caught": 1,
     "enchanted": 0,
-    "drops": 2780,
+    "drops": 2794,
     "trades": 0,
     "totems": 0,
-    "player_kills": 106,
+    "player_kills": 112,
     "killed_by_player": 116,
     "top_killed_by": [
      [
@@ -595,7 +595,7 @@
      ],
      [
       "stone",
-      3619
+      3627
      ],
      [
       "deepslate",
@@ -743,34 +743,34 @@
   {
    "name": "Jaki_03",
    "stats": {
-    "playtime_h": 49.4,
-    "deaths": 40,
-    "mob_kills": 529,
-    "distance_km": 562.4,
-    "mined": 11736,
+    "playtime_h": 49.9,
+    "deaths": 47,
+    "mob_kills": 531,
+    "distance_km": 568.1,
+    "mined": 11768,
     "crafted": 16897,
     "distanz": {
-     "fuss": 215.2,
-     "elytra": 336.3,
+     "fuss": 217.4,
+     "elytra": 339.8,
      "schwimmen": 0.9,
      "boot": 3.1,
      "minecart": 6.6,
-     "pferd": 0.3
+     "pferd": 0.4
     },
-    "jumps": 25495,
-    "damage_taken": 37926,
-    "damage_dealt": 92957,
+    "jumps": 25935,
+    "damage_taken": 41906,
+    "damage_dealt": 93943,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 709,
+    "drops": 714,
     "trades": 0,
     "totems": 0,
     "player_kills": 0,
-    "killed_by_player": 13,
+    "killed_by_player": 18,
     "top_killed_by": [
      [
       "Spieler",
-      13
+      18
      ],
      [
       "skeleton",
@@ -778,7 +778,7 @@
      ],
      [
       "creeper",
-      4
+      5
      ],
      [
       "drowned",
@@ -800,7 +800,7 @@
      ],
      [
       "stone",
-      1515
+      1531
      ],
      [
       "acacia log",
@@ -1887,32 +1887,32 @@
   {
    "name": "Snaker666",
    "stats": {
-    "playtime_h": 4.9,
-    "deaths": 85,
-    "mob_kills": 73,
-    "distance_km": 28.2,
-    "mined": 621,
-    "crafted": 693,
+    "playtime_h": 5.3,
+    "deaths": 88,
+    "mob_kills": 168,
+    "distance_km": 30.8,
+    "mined": 697,
+    "crafted": 699,
     "distanz": {
-     "fuss": 17.3,
+     "fuss": 19.7,
      "elytra": 10.1,
-     "schwimmen": 0.7,
+     "schwimmen": 0.8,
      "boot": 0.2
     },
-    "jumps": 3507,
-    "damage_taken": 32785,
-    "damage_dealt": 3267,
+    "jumps": 3787,
+    "damage_taken": 33774,
+    "damage_dealt": 4286,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 235,
+    "drops": 238,
     "trades": 0,
     "totems": 0,
     "player_kills": 0,
-    "killed_by_player": 78,
+    "killed_by_player": 80,
     "top_killed_by": [
      [
       "Spieler",
-      78
+      80
      ],
      [
       "zombie",
@@ -1933,8 +1933,12 @@
       225
      ],
      [
+      "nether wart",
+      65
+     ],
+     [
       "dirt",
-      54
+      56
      ],
      [
       "cactus",
@@ -1947,10 +1951,6 @@
      [
       "dead bush",
       29
-     ],
-     [
-      "hay block",
-      23
      ]
     ],
     "top_crafted": [
@@ -1984,17 +1984,17 @@
   {
    "name": "tillomix",
    "stats": {
-    "playtime_h": 4.6,
+    "playtime_h": 4.7,
     "deaths": 134,
     "mob_kills": 294,
-    "distance_km": 23.5,
+    "distance_km": 23.6,
     "mined": 634,
     "crafted": 535,
     "distanz": {
      "fuss": 13.6,
      "elytra": 8.3,
      "schwimmen": 1.3,
-     "boot": 0.3
+     "boot": 0.4
     },
     "jumps": 6453,
     "damage_taken": 35486,
@@ -2670,6 +2670,108 @@
   }
  ],
  "ereignisse": [
+  {
+   "t": "2026-12-21T20:26:37Z",
+   "typ": "tod",
+   "spieler": "the_carlito_",
+   "text": "was slain by King313131"
+  },
+  {
+   "t": "2026-12-21T20:26:37Z",
+   "typ": "kill",
+   "spieler": "King313131",
+   "text": "hat the_carlito_ erledigt (was slain by King313131)"
+  },
+  {
+   "t": "2026-12-21T20:24:48Z",
+   "typ": "tod",
+   "spieler": "Jaki_03",
+   "text": "was slain by King313131"
+  },
+  {
+   "t": "2026-12-21T20:24:48Z",
+   "typ": "kill",
+   "spieler": "King313131",
+   "text": "hat Jaki_03 erledigt (was slain by King313131)"
+  },
+  {
+   "t": "2026-12-21T20:23:30Z",
+   "typ": "tod",
+   "spieler": "Snaker666",
+   "text": "didn't want to live in the same world as the_carlito_"
+  },
+  {
+   "t": "2026-12-21T20:20:44Z",
+   "typ": "tod",
+   "spieler": "Snaker666",
+   "text": "was slain by the_carlito_"
+  },
+  {
+   "t": "2026-12-21T20:20:44Z",
+   "typ": "kill",
+   "spieler": "the_carlito_",
+   "text": "hat Snaker666 erledigt (was slain by the_carlito_)"
+  },
+  {
+   "t": "2026-12-21T20:19:25Z",
+   "typ": "tod",
+   "spieler": "Jaki_03",
+   "text": "was slain by King313131"
+  },
+  {
+   "t": "2026-12-21T20:19:25Z",
+   "typ": "kill",
+   "spieler": "King313131",
+   "text": "hat Jaki_03 erledigt (was slain by King313131)"
+  },
+  {
+   "t": "2026-12-21T20:17:15Z",
+   "typ": "tod",
+   "spieler": "Snaker666",
+   "text": "fell out of the world"
+  },
+  {
+   "t": "2026-12-21T20:15:47Z",
+   "typ": "tod",
+   "spieler": "Jaki_03",
+   "text": "was smashed by King313131 with [Pfannenwänder]"
+  },
+  {
+   "t": "2026-12-21T20:15:47Z",
+   "typ": "kill",
+   "spieler": "King313131",
+   "text": "hat Jaki_03 erledigt (was smashed by King313131 with [Pfannenwänder])"
+  },
+  {
+   "t": "2026-12-21T20:14:54Z",
+   "typ": "tod",
+   "spieler": "Jaki_03",
+   "text": "was smashed by King313131 with [Pfannenwänder]"
+  },
+  {
+   "t": "2026-12-21T20:14:54Z",
+   "typ": "kill",
+   "spieler": "King313131",
+   "text": "hat Jaki_03 erledigt (was smashed by King313131 with [Pfannenwänder])"
+  },
+  {
+   "t": "2026-12-21T20:12:08Z",
+   "typ": "tod",
+   "spieler": "Jaki_03",
+   "text": "was smashed by King313131 with [Pfannenwänder]"
+  },
+  {
+   "t": "2026-12-21T20:12:08Z",
+   "typ": "kill",
+   "spieler": "King313131",
+   "text": "hat Jaki_03 erledigt (was smashed by King313131 with [Pfannenwänder])"
+  },
+  {
+   "t": "2026-12-21T20:03:27Z",
+   "typ": "tod",
+   "spieler": "Jaki_03",
+   "text": "was blown up by Creeper"
+  },
   {
    "t": "2026-12-21T19:57:14Z",
    "typ": "tod",
@@ -4367,108 +4469,6 @@
    "typ": "kill",
    "spieler": "King313131",
    "text": "hat TheRealDmseife erledigt (was smashed by King313131)"
-  },
-  {
-   "t": "2026-12-12T14:40:53Z",
-   "typ": "tod",
-   "spieler": "TheRealDmseife",
-   "text": "hit the ground too hard"
-  },
-  {
-   "t": "2026-12-12T14:40:29Z",
-   "typ": "tod",
-   "spieler": "King313131",
-   "text": "was smashed by [SC] TheRealDmseife  +"
-  },
-  {
-   "t": "2026-12-12T14:38:58Z",
-   "typ": "tod",
-   "spieler": "TheRealDmseife",
-   "text": "was smashed by King313131"
-  },
-  {
-   "t": "2026-12-12T14:38:58Z",
-   "typ": "kill",
-   "spieler": "King313131",
-   "text": "hat TheRealDmseife erledigt (was smashed by King313131)"
-  },
-  {
-   "t": "2026-12-12T14:26:23Z",
-   "typ": "tod",
-   "spieler": "King313131",
-   "text": "was smashed by Devolos2358 with [Gambling]"
-  },
-  {
-   "t": "2026-12-12T14:26:23Z",
-   "typ": "kill",
-   "spieler": "Devolos2358",
-   "text": "hat King313131 erledigt (was smashed by Devolos2358 with [Gambling])"
-  },
-  {
-   "t": "2026-12-12T14:07:03Z",
-   "typ": "advancement",
-   "spieler": "TheRealDmseife",
-   "text": "chunk loader:recipes - chunk loader iron"
-  },
-  {
-   "t": "2026-12-12T14:07:03Z",
-   "typ": "advancement",
-   "spieler": "TheRealDmseife",
-   "text": "chunk loader:recipes - chunk loader diamond"
-  },
-  {
-   "t": "2026-12-12T14:07:03Z",
-   "typ": "advancement",
-   "spieler": "TheRealDmseife",
-   "text": "chunk loader:recipes - chunk loader netherite"
-  },
-  {
-   "t": "2026-12-12T14:07:03Z",
-   "typ": "advancement",
-   "spieler": "TheRealDmseife",
-   "text": "chunk loader:recipes - chunk loader gold"
-  },
-  {
-   "t": "2026-12-12T14:07:03Z",
-   "typ": "advancement",
-   "spieler": "TheRealDmseife",
-   "text": "chunk loader:recipes - upgrade gold"
-  },
-  {
-   "t": "2026-12-12T14:07:03Z",
-   "typ": "advancement",
-   "spieler": "TheRealDmseife",
-   "text": "chunk loader:recipes - chunk loader copper"
-  },
-  {
-   "t": "2026-12-12T09:59:07Z",
-   "typ": "advancement",
-   "spieler": "Hagen13juhhuh",
-   "text": "nether - netherite armor"
-  },
-  {
-   "t": "2026-12-10T17:24:56Z",
-   "typ": "tod",
-   "spieler": "the_carlito_",
-   "text": "fell from a high place"
-  },
-  {
-   "t": "2026-12-10T16:42:22Z",
-   "typ": "tod",
-   "spieler": "Hagen13juhhuh",
-   "text": "fell from a high place"
-  },
-  {
-   "t": "2026-12-10T15:08:07Z",
-   "typ": "advancement",
-   "spieler": "King313131",
-   "text": "husbandry - place dried ghast in water"
-  },
-  {
-   "t": "2026-12-10T14:01:07Z",
-   "typ": "tod",
-   "spieler": "King313131",
-   "text": "was smashed by [SC] Manumel12"
   }
  ],
  "server": {
@@ -4476,6 +4476,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 16.3,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-21 20:00 UTC"
+  "wann": "2026-12-21 20:30 UTC"
  }
 }
