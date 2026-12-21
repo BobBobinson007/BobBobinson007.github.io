@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-21 21:00 UTC",
+ "aktualisiert": "2026-12-21 21:30 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -432,26 +432,26 @@
   {
    "name": "King313131",
    "stats": {
-    "playtime_h": 101.7,
+    "playtime_h": 102.0,
     "deaths": 177,
-    "mob_kills": 17998,
-    "distance_km": 1616.4,
-    "mined": 52583,
-    "crafted": 25381,
+    "mob_kills": 18285,
+    "distance_km": 1623.0,
+    "mined": 52696,
+    "crafted": 25391,
     "distanz": {
-     "fuss": 284.9,
-     "elytra": 1306.0,
+     "fuss": 286.0,
+     "elytra": 1311.6,
      "schwimmen": 17.5,
      "boot": 3.1,
      "minecart": 2.8,
      "pferd": 2.0
     },
-    "jumps": 113857,
-    "damage_taken": 253668,
-    "damage_dealt": 888876,
+    "jumps": 114106,
+    "damage_taken": 254135,
+    "damage_dealt": 893686,
     "fish_caught": 1,
     "enchanted": 0,
-    "drops": 2807,
+    "drops": 2828,
     "trades": 0,
     "totems": 0,
     "player_kills": 113,
@@ -485,7 +485,7 @@
     "top_mined": [
      [
       "netherrack",
-      31917
+      31919
      ],
      [
       "stone",
@@ -519,7 +519,7 @@
      ],
      [
       "emerald",
-      1884
+      1890
      ],
      [
       "wind charge",
@@ -746,18 +746,18 @@
     "playtime_h": 49.9,
     "deaths": 47,
     "mob_kills": 531,
-    "distance_km": 568.1,
+    "distance_km": 568.6,
     "mined": 11768,
     "crafted": 16897,
     "distanz": {
      "fuss": 217.4,
-     "elytra": 339.8,
+     "elytra": 340.3,
      "schwimmen": 0.9,
      "boot": 3.1,
      "minecart": 6.6,
      "pferd": 0.4
     },
-    "jumps": 25935,
+    "jumps": 25940,
     "damage_taken": 41906,
     "damage_dealt": 93943,
     "fish_caught": 0,
@@ -1887,24 +1887,24 @@
   {
    "name": "Snaker666",
    "stats": {
-    "playtime_h": 5.8,
+    "playtime_h": 6.1,
     "deaths": 95,
-    "mob_kills": 168,
-    "distance_km": 32.7,
-    "mined": 697,
-    "crafted": 748,
+    "mob_kills": 418,
+    "distance_km": 33.4,
+    "mined": 701,
+    "crafted": 749,
     "distanz": {
-     "fuss": 21.5,
+     "fuss": 22.3,
      "elytra": 10.1,
      "schwimmen": 0.9,
      "boot": 0.2
     },
-    "jumps": 4008,
-    "damage_taken": 35565,
-    "damage_dealt": 4286,
+    "jumps": 4095,
+    "damage_taken": 35801,
+    "damage_dealt": 6089,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 255,
+    "drops": 259,
     "trades": 0,
     "totems": 0,
     "player_kills": 0,
@@ -4480,6 +4480,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 16.3,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-21 21:00 UTC"
+  "wann": "2026-12-21 21:30 UTC"
  }
 }
