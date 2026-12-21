@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-21 18:30 UTC",
+ "aktualisiert": "2026-12-21 19:00 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -538,26 +538,26 @@
   {
    "name": "King313131",
    "stats": {
-    "playtime_h": 99.2,
+    "playtime_h": 99.7,
     "deaths": 174,
-    "mob_kills": 17315,
-    "distance_km": 1583.4,
-    "mined": 52409,
-    "crafted": 25336,
+    "mob_kills": 17470,
+    "distance_km": 1589.9,
+    "mined": 52510,
+    "crafted": 25345,
     "distanz": {
-     "fuss": 277.0,
-     "elytra": 1281.5,
-     "schwimmen": 16.9,
+     "fuss": 278.6,
+     "elytra": 1286.2,
+     "schwimmen": 17.1,
      "boot": 3.1,
      "minecart": 2.8,
      "pferd": 2.0
     },
-    "jumps": 111569,
-    "damage_taken": 247107,
-    "damage_dealt": 864530,
+    "jumps": 111992,
+    "damage_taken": 247796,
+    "damage_dealt": 872823,
     "fish_caught": 1,
     "enchanted": 0,
-    "drops": 2721,
+    "drops": 2750,
     "trades": 0,
     "totems": 0,
     "player_kills": 93,
@@ -595,11 +595,11 @@
      ],
      [
       "stone",
-      3592
+      3619
      ],
      [
       "deepslate",
-      2843
+      2857
      ],
      [
       "basalt",
@@ -625,7 +625,7 @@
      ],
      [
       "emerald",
-      1875
+      1884
      ],
      [
       "wind charge",
@@ -645,25 +645,25 @@
   {
    "name": "Manumel12",
    "stats": {
-    "playtime_h": 51.5,
+    "playtime_h": 52.0,
     "deaths": 15,
-    "mob_kills": 21802,
-    "distance_km": 672.5,
-    "mined": 46350,
+    "mob_kills": 21878,
+    "distance_km": 681.4,
+    "mined": 46533,
     "crafted": 33018,
     "distanz": {
-     "fuss": 167.5,
-     "elytra": 492.7,
-     "schwimmen": 12.1,
+     "fuss": 169.2,
+     "elytra": 499.7,
+     "schwimmen": 12.3,
      "boot": 0.1,
      "pferd": 0.1
     },
-    "jumps": 32086,
-    "damage_taken": 98452,
-    "damage_dealt": 398247,
+    "jumps": 32278,
+    "damage_taken": 99254,
+    "damage_dealt": 403986,
     "fish_caught": 25,
     "enchanted": 0,
-    "drops": 7523,
+    "drops": 7605,
     "trades": 0,
     "totems": 0,
     "player_kills": 17,
@@ -689,7 +689,7 @@
     "top_mined": [
      [
       "netherrack",
-      26236
+      26248
      ],
      [
       "gravel",
@@ -701,7 +701,7 @@
      ],
      [
       "stone",
-      2689
+      2724
      ],
      [
       "blue concrete",
@@ -1980,24 +1980,24 @@
   {
    "name": "Snaker666",
    "stats": {
-    "playtime_h": 3.6,
+    "playtime_h": 3.9,
     "deaths": 56,
     "mob_kills": 42,
-    "distance_km": 22.0,
-    "mined": 547,
-    "crafted": 306,
+    "distance_km": 23.2,
+    "mined": 614,
+    "crafted": 495,
     "distanz": {
-     "fuss": 11.9,
+     "fuss": 13.1,
      "elytra": 9.4,
      "schwimmen": 0.6,
      "boot": 0.0
     },
-    "jumps": 2769,
-    "damage_taken": 22903,
+    "jumps": 2949,
+    "damage_taken": 22963,
     "damage_dealt": 2719,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 165,
+    "drops": 216,
     "trades": 0,
     "totems": 0,
     "player_kills": 0,
@@ -2023,7 +2023,7 @@
     "top_mined": [
      [
       "stone",
-      161
+      225
      ],
      [
       "dirt",
@@ -2049,7 +2049,7 @@
     "top_crafted": [
      [
       "emerald",
-      192
+      381
      ],
      [
       "birch planks",
@@ -2670,6 +2670,18 @@
   }
  ],
  "ereignisse": [
+  {
+   "t": "2026-12-21T18:59:20Z",
+   "typ": "tod",
+   "spieler": "Snaker666",
+   "text": "was slain by [SC] Manumel12 using [Manu´s Käsespieß]"
+  },
+  {
+   "t": "2026-12-21T18:43:44Z",
+   "typ": "advancement",
+   "spieler": "King313131",
+   "text": "adventure - salvage sherd"
+  },
   {
    "t": "2026-12-21T18:02:32Z",
    "typ": "advancement",
@@ -4457,18 +4469,6 @@
    "typ": "tod",
    "spieler": "Jaki_03",
    "text": "was shot by Skeleton"
-  },
-  {
-   "t": "2026-12-08T16:35:00Z",
-   "typ": "tod",
-   "spieler": "Jaki_03",
-   "text": "was slain by Enderman"
-  },
-  {
-   "t": "2026-12-08T16:12:12Z",
-   "typ": "tod",
-   "spieler": "Jaki_03",
-   "text": "experienced kinetic energy"
   }
  ],
  "server": {
@@ -4476,6 +4476,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 16.2,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-21 18:30 UTC"
+  "wann": "2026-12-21 19:00 UTC"
  }
 }
