@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-21 20:30 UTC",
+ "aktualisiert": "2026-12-21 21:00 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -430,6 +430,113 @@
    }
   },
   {
+   "name": "King313131",
+   "stats": {
+    "playtime_h": 101.7,
+    "deaths": 177,
+    "mob_kills": 17998,
+    "distance_km": 1616.4,
+    "mined": 52583,
+    "crafted": 25381,
+    "distanz": {
+     "fuss": 284.9,
+     "elytra": 1306.0,
+     "schwimmen": 17.5,
+     "boot": 3.1,
+     "minecart": 2.8,
+     "pferd": 2.0
+    },
+    "jumps": 113857,
+    "damage_taken": 253668,
+    "damage_dealt": 888876,
+    "fish_caught": 1,
+    "enchanted": 0,
+    "drops": 2807,
+    "trades": 0,
+    "totems": 0,
+    "player_kills": 113,
+    "killed_by_player": 116,
+    "top_killed_by": [
+     [
+      "Spieler",
+      116
+     ],
+     [
+      "bogged",
+      10
+     ],
+     [
+      "warden",
+      7
+     ],
+     [
+      "zombie",
+      4
+     ],
+     [
+      "skeleton",
+      3
+     ],
+     [
+      "creeper",
+      2
+     ]
+    ],
+    "top_mined": [
+     [
+      "netherrack",
+      31917
+     ],
+     [
+      "stone",
+      3627
+     ],
+     [
+      "deepslate",
+      2857
+     ],
+     [
+      "basalt",
+      1442
+     ],
+     [
+      "blackstone",
+      1142
+     ],
+     [
+      "dirt",
+      1041
+     ]
+    ],
+    "top_crafted": [
+     [
+      "firework rocket",
+      6638
+     ],
+     [
+      "paper",
+      5313
+     ],
+     [
+      "emerald",
+      1884
+     ],
+     [
+      "wind charge",
+      1180
+     ],
+     [
+      "iron ingot",
+      1005
+     ],
+     [
+      "oak planks",
+      956
+     ]
+    ]
+   }
+  },
+  {
    "name": "the_carlito_",
    "stats": {
     "playtime_h": 101.3,
@@ -531,113 +638,6 @@
      [
       "tinted glass",
       1200
-     ]
-    ]
-   }
-  },
-  {
-   "name": "King313131",
-   "stats": {
-    "playtime_h": 101.2,
-    "deaths": 174,
-    "mob_kills": 17973,
-    "distance_km": 1610.7,
-    "mined": 52563,
-    "crafted": 25381,
-    "distanz": {
-     "fuss": 283.7,
-     "elytra": 1301.8,
-     "schwimmen": 17.2,
-     "boot": 3.1,
-     "minecart": 2.8,
-     "pferd": 2.0
-    },
-    "jumps": 113226,
-    "damage_taken": 251598,
-    "damage_dealt": 885329,
-    "fish_caught": 1,
-    "enchanted": 0,
-    "drops": 2794,
-    "trades": 0,
-    "totems": 0,
-    "player_kills": 112,
-    "killed_by_player": 116,
-    "top_killed_by": [
-     [
-      "Spieler",
-      116
-     ],
-     [
-      "bogged",
-      10
-     ],
-     [
-      "warden",
-      7
-     ],
-     [
-      "zombie",
-      4
-     ],
-     [
-      "skeleton",
-      3
-     ],
-     [
-      "creeper",
-      2
-     ]
-    ],
-    "top_mined": [
-     [
-      "netherrack",
-      31915
-     ],
-     [
-      "stone",
-      3627
-     ],
-     [
-      "deepslate",
-      2857
-     ],
-     [
-      "basalt",
-      1442
-     ],
-     [
-      "blackstone",
-      1142
-     ],
-     [
-      "dirt",
-      1041
-     ]
-    ],
-    "top_crafted": [
-     [
-      "firework rocket",
-      6638
-     ],
-     [
-      "paper",
-      5313
-     ],
-     [
-      "emerald",
-      1884
-     ],
-     [
-      "wind charge",
-      1180
-     ],
-     [
-      "iron ingot",
-      1005
-     ],
-     [
-      "oak planks",
-      956
      ]
     ]
    }
@@ -1887,32 +1887,36 @@
   {
    "name": "Snaker666",
    "stats": {
-    "playtime_h": 5.3,
-    "deaths": 88,
+    "playtime_h": 5.8,
+    "deaths": 95,
     "mob_kills": 168,
-    "distance_km": 30.8,
+    "distance_km": 32.7,
     "mined": 697,
-    "crafted": 699,
+    "crafted": 748,
     "distanz": {
-     "fuss": 19.7,
+     "fuss": 21.5,
      "elytra": 10.1,
-     "schwimmen": 0.8,
+     "schwimmen": 0.9,
      "boot": 0.2
     },
-    "jumps": 3787,
-    "damage_taken": 33774,
+    "jumps": 4008,
+    "damage_taken": 35565,
     "damage_dealt": 4286,
     "fish_caught": 0,
     "enchanted": 0,
-    "drops": 238,
+    "drops": 255,
     "trades": 0,
     "totems": 0,
     "player_kills": 0,
-    "killed_by_player": 80,
+    "killed_by_player": 82,
     "top_killed_by": [
      [
       "Spieler",
-      80
+      82
+     ],
+     [
+      "enderman",
+      2
      ],
      [
       "zombie",
@@ -1959,6 +1963,10 @@
       548
      ],
      [
+      "oak planks",
+      48
+     ],
+     [
       "emerald block",
       42
      ],
@@ -1973,10 +1981,6 @@
      [
       "iron ingot",
       18
-     ],
-     [
-      "stick",
-      12
      ]
     ]
    }
@@ -2670,6 +2674,72 @@
   }
  ],
  "ereignisse": [
+  {
+   "t": "2026-12-21T20:58:03Z",
+   "typ": "tod",
+   "spieler": "Snaker666",
+   "text": "fell out of the world"
+  },
+  {
+   "t": "2026-12-21T20:56:06Z",
+   "typ": "tod",
+   "spieler": "Snaker666",
+   "text": "was smashed by King313131 with [Pfannenwänder]"
+  },
+  {
+   "t": "2026-12-21T20:56:06Z",
+   "typ": "kill",
+   "spieler": "King313131",
+   "text": "hat Snaker666 erledigt (was smashed by King313131 with [Pfannenwänder])"
+  },
+  {
+   "t": "2026-12-21T20:54:40Z",
+   "typ": "tod",
+   "spieler": "Snaker666",
+   "text": "was slain by Enderman"
+  },
+  {
+   "t": "2026-12-21T20:48:00Z",
+   "typ": "tod",
+   "spieler": "King313131",
+   "text": "fell out of the world"
+  },
+  {
+   "t": "2026-12-21T20:47:59Z",
+   "typ": "tod",
+   "spieler": "Snaker666",
+   "text": "didn't want to live in the same world as Enderman"
+  },
+  {
+   "t": "2026-12-21T20:46:22Z",
+   "typ": "tod",
+   "spieler": "Snaker666",
+   "text": "fell out of the world"
+  },
+  {
+   "t": "2026-12-21T20:45:40Z",
+   "typ": "tod",
+   "spieler": "Snaker666",
+   "text": "didn't want to live in the same world as King313131"
+  },
+  {
+   "t": "2026-12-21T20:43:48Z",
+   "typ": "tod",
+   "spieler": "Snaker666",
+   "text": "fell out of the world"
+  },
+  {
+   "t": "2026-12-21T20:37:49Z",
+   "typ": "tod",
+   "spieler": "King313131",
+   "text": "was slain by Enderman"
+  },
+  {
+   "t": "2026-12-21T20:34:26Z",
+   "typ": "tod",
+   "spieler": "King313131",
+   "text": "fell out of the world"
+  },
   {
    "t": "2026-12-21T20:26:37Z",
    "typ": "tod",
@@ -4403,72 +4473,6 @@
    "typ": "advancement",
    "spieler": "Devolos2358",
    "text": "end - respawn dragon"
-  },
-  {
-   "t": "2026-12-12T15:29:25Z",
-   "typ": "advancement",
-   "spieler": "King313131",
-   "text": "end - respawn dragon"
-  },
-  {
-   "t": "2026-12-12T14:54:13Z",
-   "typ": "tod",
-   "spieler": "TheRealDmseife",
-   "text": "was burned to a crisp while fighting King313131"
-  },
-  {
-   "t": "2026-12-12T14:52:05Z",
-   "typ": "tod",
-   "spieler": "King313131",
-   "text": "was smashed by [SC] TheRealDmseife  +"
-  },
-  {
-   "t": "2026-12-12T14:50:27Z",
-   "typ": "tod",
-   "spieler": "TheRealDmseife",
-   "text": "was smashed by King313131"
-  },
-  {
-   "t": "2026-12-12T14:50:27Z",
-   "typ": "kill",
-   "spieler": "King313131",
-   "text": "hat TheRealDmseife erledigt (was smashed by King313131)"
-  },
-  {
-   "t": "2026-12-12T14:44:52Z",
-   "typ": "tod",
-   "spieler": "TheRealDmseife",
-   "text": "was smashed by King313131"
-  },
-  {
-   "t": "2026-12-12T14:44:52Z",
-   "typ": "kill",
-   "spieler": "King313131",
-   "text": "hat TheRealDmseife erledigt (was smashed by King313131)"
-  },
-  {
-   "t": "2026-12-12T14:43:40Z",
-   "typ": "tod",
-   "spieler": "TheRealDmseife",
-   "text": "was slain by King313131"
-  },
-  {
-   "t": "2026-12-12T14:43:40Z",
-   "typ": "kill",
-   "spieler": "King313131",
-   "text": "hat TheRealDmseife erledigt (was slain by King313131)"
-  },
-  {
-   "t": "2026-12-12T14:42:05Z",
-   "typ": "tod",
-   "spieler": "TheRealDmseife",
-   "text": "was smashed by King313131"
-  },
-  {
-   "t": "2026-12-12T14:42:05Z",
-   "typ": "kill",
-   "spieler": "King313131",
-   "text": "hat TheRealDmseife erledigt (was smashed by King313131)"
   }
  ],
  "server": {
@@ -4476,6 +4480,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 16.3,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-21 20:30 UTC"
+  "wann": "2026-12-21 21:00 UTC"
  }
 }
