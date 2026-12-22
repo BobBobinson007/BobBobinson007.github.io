@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-22 21:30 UTC",
+ "aktualisiert": "2026-12-22 22:00 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -1639,6 +1639,107 @@
    }
   },
   {
+   "name": "Snaker666",
+   "stats": {
+    "playtime_h": 14.8,
+    "deaths": 97,
+    "mob_kills": 4689,
+    "distance_km": 141.1,
+    "mined": 1459,
+    "crafted": 1642,
+    "distanz": {
+     "fuss": 41.3,
+     "elytra": 97.0,
+     "schwimmen": 2.6,
+     "boot": 0.2
+    },
+    "jumps": 7774,
+    "damage_taken": 44224,
+    "damage_dealt": 52271,
+    "fish_caught": 3,
+    "enchanted": 0,
+    "drops": 799,
+    "trades": 0,
+    "totems": 0,
+    "player_kills": 0,
+    "killed_by_player": 82,
+    "top_killed_by": [
+     [
+      "Spieler",
+      82
+     ],
+     [
+      "enderman",
+      2
+     ],
+     [
+      "zombie",
+      2
+     ],
+     [
+      "skeleton",
+      1
+     ],
+     [
+      "creeper",
+      1
+     ]
+    ],
+    "top_mined": [
+     [
+      "stone",
+      415
+     ],
+     [
+      "sand",
+      173
+     ],
+     [
+      "end stone",
+      81
+     ],
+     [
+      "nether wart",
+      65
+     ],
+     [
+      "dirt",
+      64
+     ],
+     [
+      "deepslate",
+      62
+     ]
+    ],
+    "top_crafted": [
+     [
+      "emerald",
+      1021
+     ],
+     [
+      "wheat",
+      126
+     ],
+     [
+      "torch",
+      94
+     ],
+     [
+      "emerald block",
+      89
+     ],
+     [
+      "oak planks",
+      88
+     ],
+     [
+      "bread",
+      42
+     ]
+    ]
+   }
+  },
+  {
    "name": "TimotheToaster",
    "stats": {
     "playtime_h": 14.6,
@@ -1723,107 +1824,6 @@
      [
       "firework rocket",
       87
-     ]
-    ]
-   }
-  },
-  {
-   "name": "Snaker666",
-   "stats": {
-    "playtime_h": 14.3,
-    "deaths": 97,
-    "mob_kills": 4345,
-    "distance_km": 138.0,
-    "mined": 1349,
-    "crafted": 1642,
-    "distanz": {
-     "fuss": 40.6,
-     "elytra": 94.7,
-     "schwimmen": 2.6,
-     "boot": 0.2
-    },
-    "jumps": 7679,
-    "damage_taken": 44043,
-    "damage_dealt": 50891,
-    "fish_caught": 3,
-    "enchanted": 0,
-    "drops": 793,
-    "trades": 0,
-    "totems": 0,
-    "player_kills": 0,
-    "killed_by_player": 82,
-    "top_killed_by": [
-     [
-      "Spieler",
-      82
-     ],
-     [
-      "enderman",
-      2
-     ],
-     [
-      "zombie",
-      2
-     ],
-     [
-      "skeleton",
-      1
-     ],
-     [
-      "creeper",
-      1
-     ]
-    ],
-    "top_mined": [
-     [
-      "stone",
-      415
-     ],
-     [
-      "sand",
-      110
-     ],
-     [
-      "end stone",
-      81
-     ],
-     [
-      "nether wart",
-      65
-     ],
-     [
-      "dirt",
-      64
-     ],
-     [
-      "deepslate",
-      62
-     ]
-    ],
-    "top_crafted": [
-     [
-      "emerald",
-      1021
-     ],
-     [
-      "wheat",
-      126
-     ],
-     [
-      "torch",
-      94
-     ],
-     [
-      "emerald block",
-      89
-     ],
-     [
-      "oak planks",
-      88
-     ],
-     [
-      "bread",
-      42
      ]
     ]
    }
@@ -4480,6 +4480,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 17.1,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-22 21:30 UTC"
+  "wann": "2026-12-22 22:00 UTC"
  }
 }
