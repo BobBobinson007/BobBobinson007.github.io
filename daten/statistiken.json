@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-22 06:00 UTC",
+ "aktualisiert": "2026-12-22 06:30 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -1887,21 +1887,21 @@
   {
    "name": "Snaker666",
    "stats": {
-    "playtime_h": 6.5,
+    "playtime_h": 6.6,
     "deaths": 95,
-    "mob_kills": 713,
-    "distance_km": 34.2,
+    "mob_kills": 747,
+    "distance_km": 35.0,
     "mined": 708,
-    "crafted": 811,
+    "crafted": 813,
     "distanz": {
-     "fuss": 23.0,
+     "fuss": 23.8,
      "elytra": 10.1,
      "schwimmen": 0.9,
      "boot": 0.2
     },
-    "jumps": 4188,
-    "damage_taken": 35909,
-    "damage_dealt": 8268,
+    "jumps": 4270,
+    "damage_taken": 35997,
+    "damage_dealt": 8570,
     "fish_caught": 3,
     "enchanted": 0,
     "drops": 271,
@@ -1972,7 +1972,7 @@
      ],
      [
       "emerald block",
-      42
+      44
      ],
      [
       "birch planks",
@@ -4480,6 +4480,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 16.3,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-22 06:00 UTC"
+  "wann": "2026-12-22 06:30 UTC"
  }
 }
