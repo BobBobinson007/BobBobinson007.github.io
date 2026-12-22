@@ -1,30 +1,30 @@
 {
- "aktualisiert": "2026-12-22 13:00 UTC",
+ "aktualisiert": "2026-12-22 13:30 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
    "name": "BobBobinson007",
    "stats": {
-    "playtime_h": 420.1,
+    "playtime_h": 420.5,
     "deaths": 210,
-    "mob_kills": 64477,
-    "distance_km": 3414.9,
-    "mined": 206049,
-    "crafted": 177312,
+    "mob_kills": 64479,
+    "distance_km": 3421.5,
+    "mined": 206069,
+    "crafted": 177546,
     "distanz": {
-     "fuss": 899.6,
+     "fuss": 900.5,
      "elytra": 2457.8,
      "schwimmen": 35.4,
-     "boot": 17.8,
+     "boot": 23.5,
      "minecart": 1.8,
      "pferd": 2.4
     },
-    "jumps": 276465,
-    "damage_taken": 450503,
-    "damage_dealt": 1433027,
+    "jumps": 276843,
+    "damage_taken": 450814,
+    "damage_dealt": 1433647,
     "fish_caught": 129,
     "enchanted": 0,
-    "drops": 10212,
+    "drops": 10217,
     "trades": 0,
     "totems": 0,
     "player_kills": 69,
@@ -100,7 +100,7 @@
      ],
      [
       "oak planks",
-      5444
+      5596
      ],
      [
       "iron ingot",
@@ -645,25 +645,25 @@
   {
    "name": "Manumel12",
    "stats": {
-    "playtime_h": 53.1,
+    "playtime_h": 53.6,
     "deaths": 15,
-    "mob_kills": 21952,
-    "distance_km": 714.5,
-    "mined": 46599,
+    "mob_kills": 22018,
+    "distance_km": 720.0,
+    "mined": 46738,
     "crafted": 33197,
     "distanz": {
-     "fuss": 172.8,
-     "elytra": 528.1,
+     "fuss": 174.9,
+     "elytra": 531.3,
      "schwimmen": 13.1,
      "boot": 0.5,
      "pferd": 0.1
     },
-    "jumps": 32893,
-    "damage_taken": 102028,
-    "damage_dealt": 411506,
+    "jumps": 33173,
+    "damage_taken": 102909,
+    "damage_dealt": 421699,
     "fish_caught": 25,
     "enchanted": 0,
-    "drops": 7638,
+    "drops": 7697,
     "trades": 0,
     "totems": 0,
     "player_kills": 31,
@@ -693,7 +693,7 @@
      ],
      [
       "gravel",
-      3204
+      3209
      ],
      [
       "sand",
@@ -701,7 +701,7 @@
      ],
      [
       "stone",
-      2724
+      2780
      ],
      [
       "blue concrete",
@@ -1251,23 +1251,23 @@
   {
    "name": "Bommel723",
    "stats": {
-    "playtime_h": 32.2,
+    "playtime_h": 32.7,
     "deaths": 74,
-    "mob_kills": 3202,
-    "distance_km": 549.6,
-    "mined": 9114,
+    "mob_kills": 3253,
+    "distance_km": 555.3,
+    "mined": 9237,
     "crafted": 6165,
     "distanz": {
-     "fuss": 95.2,
-     "elytra": 447.2,
-     "schwimmen": 7.2
+     "fuss": 97.5,
+     "elytra": 450.6,
+     "schwimmen": 7.3
     },
-    "jumps": 19720,
-    "damage_taken": 78928,
-    "damage_dealt": 98406,
+    "jumps": 20165,
+    "damage_taken": 79740,
+    "damage_dealt": 109573,
     "fish_caught": 3,
     "enchanted": 0,
-    "drops": 2411,
+    "drops": 2498,
     "trades": 0,
     "totems": 0,
     "player_kills": 26,
@@ -1285,7 +1285,7 @@
     "top_mined": [
      [
       "stone",
-      2021
+      2072
      ],
      [
       "gray concrete",
@@ -1301,11 +1301,11 @@
      ],
      [
       "deepslate",
-      360
+      361
      ],
      [
       "grass block",
-      310
+      311
      ]
     ],
     "top_crafted": [
@@ -1809,24 +1809,24 @@
   {
    "name": "Snaker666",
    "stats": {
-    "playtime_h": 9.4,
+    "playtime_h": 9.9,
     "deaths": 97,
-    "mob_kills": 1838,
-    "distance_km": 43.2,
-    "mined": 727,
+    "mob_kills": 1909,
+    "distance_km": 48.0,
+    "mined": 764,
     "crafted": 1490,
     "distanz": {
-     "fuss": 30.6,
-     "elytra": 10.1,
-     "schwimmen": 2.3,
+     "fuss": 32.3,
+     "elytra": 13.1,
+     "schwimmen": 2.4,
      "boot": 0.2
     },
-    "jumps": 5494,
-    "damage_taken": 38096,
-    "damage_dealt": 21942,
+    "jumps": 5814,
+    "damage_taken": 38795,
+    "damage_dealt": 30287,
     "fish_caught": 3,
     "enchanted": 0,
-    "drops": 502,
+    "drops": 546,
     "trades": 0,
     "totems": 0,
     "player_kills": 0,
@@ -1856,7 +1856,7 @@
     "top_mined": [
      [
       "stone",
-      228
+      237
      ],
      [
       "nether wart",
@@ -2674,6 +2674,12 @@
   }
  ],
  "ereignisse": [
+  {
+   "t": "2026-12-22T13:00:09Z",
+   "typ": "advancement",
+   "spieler": "Snaker666",
+   "text": "adventure - revaulting"
+  },
   {
    "t": "2026-12-22T12:56:16Z",
    "typ": "advancement",
@@ -4467,12 +4473,6 @@
    "typ": "tod",
    "spieler": "Bommel723",
    "text": "was smashed by King313131"
-  },
-  {
-   "t": "2026-12-13T17:22:50Z",
-   "typ": "kill",
-   "spieler": "King313131",
-   "text": "hat Bommel723 erledigt (was smashed by King313131)"
   }
  ],
  "server": {
@@ -4480,6 +4480,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 16.3,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-22 13:00 UTC"
+  "wann": "2026-12-22 13:30 UTC"
  }
 }
