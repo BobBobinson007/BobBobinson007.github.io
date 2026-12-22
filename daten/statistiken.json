@@ -1,38 +1,38 @@
 {
- "aktualisiert": "2026-12-22 11:30 UTC",
+ "aktualisiert": "2026-12-22 12:00 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
    "name": "BobBobinson007",
    "stats": {
-    "playtime_h": 418.7,
-    "deaths": 199,
-    "mob_kills": 64459,
-    "distance_km": 3408.7,
-    "mined": 205408,
-    "crafted": 177048,
+    "playtime_h": 419.1,
+    "deaths": 210,
+    "mob_kills": 64460,
+    "distance_km": 3409.9,
+    "mined": 205470,
+    "crafted": 177087,
     "distanz": {
-     "fuss": 895.4,
+     "fuss": 896.7,
      "elytra": 2457.8,
      "schwimmen": 35.3,
      "boot": 17.8,
      "minecart": 1.8,
      "pferd": 0.5
     },
-    "jumps": 274066,
-    "damage_taken": 445962,
-    "damage_dealt": 1425938,
+    "jumps": 275079,
+    "damage_taken": 449242,
+    "damage_dealt": 1428677,
     "fish_caught": 129,
     "enchanted": 0,
-    "drops": 10161,
+    "drops": 10183,
     "trades": 0,
     "totems": 0,
-    "player_kills": 62,
-    "killed_by_player": 87,
+    "player_kills": 69,
+    "killed_by_player": 97,
     "top_killed_by": [
      [
       "Spieler",
-      87
+      97
      ],
      [
       "warden",
@@ -70,7 +70,7 @@
      ],
      [
       "dirt",
-      16357
+      16370
      ],
      [
       "sandstone",
@@ -219,34 +219,34 @@
   {
    "name": "TheRealDmseife",
    "stats": {
-    "playtime_h": 137.1,
-    "deaths": 64,
-    "mob_kills": 21336,
-    "distance_km": 1511.5,
-    "mined": 57499,
-    "crafted": 148312,
+    "playtime_h": 137.6,
+    "deaths": 74,
+    "mob_kills": 21340,
+    "distance_km": 1514.1,
+    "mined": 57791,
+    "crafted": 148478,
     "distanz": {
-     "fuss": 365.9,
+     "fuss": 367.5,
      "elytra": 1123.4,
-     "schwimmen": 9.6,
+     "schwimmen": 9.7,
      "boot": 7.5,
      "minecart": 1.2,
-     "pferd": 3.9
+     "pferd": 4.7
     },
-    "jumps": 95289,
-    "damage_taken": 186521,
-    "damage_dealt": 747426,
+    "jumps": 96055,
+    "damage_taken": 189955,
+    "damage_dealt": 749516,
     "fish_caught": 6,
     "enchanted": 0,
-    "drops": 3997,
+    "drops": 4017,
     "trades": 0,
     "totems": 0,
-    "player_kills": 57,
-    "killed_by_player": 48,
+    "player_kills": 67,
+    "killed_by_player": 56,
     "top_killed_by": [
      [
       "Spieler",
-      48
+      56
      ],
      [
       "warden",
@@ -1058,23 +1058,23 @@
   {
    "name": "Devolos2358",
    "stats": {
-    "playtime_h": 39.2,
+    "playtime_h": 39.4,
     "deaths": 7,
-    "mob_kills": 7082,
-    "distance_km": 758.6,
-    "mined": 36699,
+    "mob_kills": 7117,
+    "distance_km": 762.6,
+    "mined": 36705,
     "crafted": 20610,
     "distanz": {
-     "fuss": 104.4,
-     "elytra": 646.7,
+     "fuss": 105.1,
+     "elytra": 649.9,
      "schwimmen": 5.7,
      "boot": 1.6,
      "minecart": 0.1,
      "pferd": 0.1
     },
-    "jumps": 38007,
-    "damage_taken": 115049,
-    "damage_dealt": 257706,
+    "jumps": 38184,
+    "damage_taken": 115796,
+    "damage_dealt": 260313,
     "fish_caught": 3,
     "enchanted": 0,
     "drops": 2109,
@@ -1091,7 +1091,7 @@
     "top_mined": [
      [
       "netherrack",
-      26765
+      26767
      ],
      [
       "basalt",
@@ -1251,20 +1251,20 @@
   {
    "name": "Bommel723",
    "stats": {
-    "playtime_h": 31.0,
+    "playtime_h": 31.2,
     "deaths": 72,
-    "mob_kills": 3018,
-    "distance_km": 527.6,
-    "mined": 8843,
+    "mob_kills": 3031,
+    "distance_km": 531.3,
+    "mined": 8850,
     "crafted": 6108,
     "distanz": {
-     "fuss": 91.3,
-     "elytra": 429.2,
-     "schwimmen": 7.0
+     "fuss": 92.0,
+     "elytra": 432.3,
+     "schwimmen": 7.1
     },
-    "jumps": 18808,
-    "damage_taken": 70718,
-    "damage_dealt": 88793,
+    "jumps": 18911,
+    "damage_taken": 71586,
+    "damage_dealt": 89231,
     "fish_caught": 3,
     "enchanted": 0,
     "drops": 2381,
@@ -1809,24 +1809,24 @@
   {
    "name": "Snaker666",
    "stats": {
-    "playtime_h": 8.0,
-    "deaths": 95,
-    "mob_kills": 1085,
-    "distance_km": 38.8,
+    "playtime_h": 8.4,
+    "deaths": 96,
+    "mob_kills": 1546,
+    "distance_km": 39.7,
     "mined": 714,
-    "crafted": 1259,
+    "crafted": 1261,
     "distanz": {
-     "fuss": 26.8,
+     "fuss": 27.7,
      "elytra": 10.1,
      "schwimmen": 1.8,
      "boot": 0.2
     },
-    "jumps": 4921,
-    "damage_taken": 36549,
-    "damage_dealt": 12361,
+    "jumps": 5033,
+    "damage_taken": 37055,
+    "damage_dealt": 16198,
     "fish_caught": 3,
     "enchanted": 0,
-    "drops": 371,
+    "drops": 440,
     "trades": 0,
     "totems": 0,
     "player_kills": 0,
@@ -2674,6 +2674,96 @@
   }
  ],
  "ereignisse": [
+  {
+   "t": "2026-12-22T11:58:10Z",
+   "typ": "tod",
+   "spieler": "Snaker666",
+   "text": "fell out of the world"
+  },
+  {
+   "t": "2026-12-22T11:55:23Z",
+   "typ": "advancement",
+   "spieler": "Snaker666",
+   "text": "story - mine diamond"
+  },
+  {
+   "t": "2026-12-22T11:53:38Z",
+   "typ": "tod",
+   "spieler": "TheRealDmseife",
+   "text": "was slain by [SC] BobBo..."
+  },
+  {
+   "t": "2026-12-22T11:46:37Z",
+   "typ": "tod",
+   "spieler": "BobBobinson007",
+   "text": "was slain by [SC] TheRealD..."
+  },
+  {
+   "t": "2026-12-22T11:45:16Z",
+   "typ": "tod",
+   "spieler": "BobBobinson007",
+   "text": "was slain by [SC] TheRealD..."
+  },
+  {
+   "t": "2026-12-22T11:43:38Z",
+   "typ": "tod",
+   "spieler": "BobBobinson007",
+   "text": "fell from a high place"
+  },
+  {
+   "t": "2026-12-22T11:43:26Z",
+   "typ": "tod",
+   "spieler": "TheRealDmseife",
+   "text": "was doomed to fall by [SC] BobBo..."
+  },
+  {
+   "t": "2026-12-22T11:43:20Z",
+   "typ": "tod",
+   "spieler": "TheRealDmseife",
+   "text": "fell from a high place"
+  },
+  {
+   "t": "2026-12-22T11:42:04Z",
+   "typ": "tod",
+   "spieler": "TheRealDmseife",
+   "text": "was slain by [SC] BobBo..."
+  },
+  {
+   "t": "2026-12-22T11:41:05Z",
+   "typ": "tod",
+   "spieler": "TheRealDmseife",
+   "text": "was slain by [SC] BobBo..."
+  },
+  {
+   "t": "2026-12-22T11:40:15Z",
+   "typ": "tod",
+   "spieler": "TheRealDmseife",
+   "text": "was killed"
+  },
+  {
+   "t": "2026-12-22T11:40:09Z",
+   "typ": "tod",
+   "spieler": "BobBobinson007",
+   "text": "was shot by [SC] TheRealD..."
+  },
+  {
+   "t": "2026-12-22T11:38:58Z",
+   "typ": "tod",
+   "spieler": "BobBobinson007",
+   "text": "was slain by [SC] TheRealD..."
+  },
+  {
+   "t": "2026-12-22T11:38:21Z",
+   "typ": "tod",
+   "spieler": "BobBobinson007",
+   "text": "was shot by [SC] TheRealD..."
+  },
+  {
+   "t": "2026-12-22T11:36:21Z",
+   "typ": "tod",
+   "spieler": "BobBobinson007",
+   "text": "was shot by [SC] TheRealD..."
+  },
   {
    "t": "2026-12-22T11:10:21Z",
    "typ": "advancement",
@@ -4383,96 +4473,6 @@
    "typ": "tod",
    "spieler": "Bommel723",
    "text": "was smashed by King313131"
-  },
-  {
-   "t": "2026-12-13T17:17:23Z",
-   "typ": "kill",
-   "spieler": "King313131",
-   "text": "hat Bommel723 erledigt (was smashed by King313131)"
-  },
-  {
-   "t": "2026-12-13T17:16:44Z",
-   "typ": "tod",
-   "spieler": "Bommel723",
-   "text": "was smashed by King313131"
-  },
-  {
-   "t": "2026-12-13T17:16:44Z",
-   "typ": "kill",
-   "spieler": "King313131",
-   "text": "hat Bommel723 erledigt (was smashed by King313131)"
-  },
-  {
-   "t": "2026-12-13T17:15:08Z",
-   "typ": "tod",
-   "spieler": "Bommel723",
-   "text": "was smashed by King313131"
-  },
-  {
-   "t": "2026-12-13T17:15:08Z",
-   "typ": "kill",
-   "spieler": "King313131",
-   "text": "hat Bommel723 erledigt (was smashed by King313131)"
-  },
-  {
-   "t": "2026-12-13T17:14:49Z",
-   "typ": "tod",
-   "spieler": "Bommel723",
-   "text": "was slain by King313131"
-  },
-  {
-   "t": "2026-12-13T17:14:49Z",
-   "typ": "kill",
-   "spieler": "King313131",
-   "text": "hat Bommel723 erledigt (was slain by King313131)"
-  },
-  {
-   "t": "2026-12-13T17:14:11Z",
-   "typ": "tod",
-   "spieler": "Bommel723",
-   "text": "fell from a high place"
-  },
-  {
-   "t": "2026-12-13T11:38:16Z",
-   "typ": "tod",
-   "spieler": "Bommel723",
-   "text": "was slain by Devolos2358"
-  },
-  {
-   "t": "2026-12-13T11:38:16Z",
-   "typ": "kill",
-   "spieler": "Devolos2358",
-   "text": "hat Bommel723 erledigt (was slain by Devolos2358)"
-  },
-  {
-   "t": "2026-12-13T11:25:53Z",
-   "typ": "advancement",
-   "spieler": "Devolos2358",
-   "text": "nether - summon wither"
-  },
-  {
-   "t": "2026-12-13T11:25:53Z",
-   "typ": "advancement",
-   "spieler": "Manumel12",
-   "text": "nether - summon wither"
-  },
-  {
-   "t": "2026-12-13T11:25:53Z",
-   "typ": "advancement",
-   "spieler": "Bommel723",
-   "text": "nether - summon wither"
-  },
-  {
-   "t": "2026-12-13T11:20:05Z",
-   "typ": "advancement",
-   "spieler": "Manumel12",
-   "text": "nether - return to sender"
-  },
-  {
-   "t": "2026-12-13T11:03:10Z",
-   "typ": "advancement",
-   "spieler": "Manumel12",
-   "text": "nether - get wither skull"
   }
  ],
  "server": {
@@ -4480,6 +4480,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 16.3,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-22 11:30 UTC"
+  "wann": "2026-12-22 12:00 UTC"
  }
 }
