@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-22 05:30 UTC",
+ "aktualisiert": "2026-12-22 06:00 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -1887,24 +1887,24 @@
   {
    "name": "Snaker666",
    "stats": {
-    "playtime_h": 6.1,
+    "playtime_h": 6.5,
     "deaths": 95,
-    "mob_kills": 418,
-    "distance_km": 33.4,
-    "mined": 701,
-    "crafted": 749,
+    "mob_kills": 713,
+    "distance_km": 34.2,
+    "mined": 708,
+    "crafted": 811,
     "distanz": {
-     "fuss": 22.3,
+     "fuss": 23.0,
      "elytra": 10.1,
      "schwimmen": 0.9,
      "boot": 0.2
     },
-    "jumps": 4095,
-    "damage_taken": 35801,
-    "damage_dealt": 6089,
-    "fish_caught": 0,
+    "jumps": 4188,
+    "damage_taken": 35909,
+    "damage_dealt": 8268,
+    "fish_caught": 3,
     "enchanted": 0,
-    "drops": 259,
+    "drops": 271,
     "trades": 0,
     "totems": 0,
     "player_kills": 0,
@@ -1967,6 +1967,10 @@
       48
      ],
      [
+      "wheat",
+      45
+     ],
+     [
       "emerald block",
       42
      ],
@@ -1977,10 +1981,6 @@
      [
       "torch",
       20
-     ],
-     [
-      "iron ingot",
-      18
      ]
     ]
    }
@@ -2674,6 +2674,12 @@
   }
  ],
  "ereignisse": [
+  {
+   "t": "2026-12-22T05:43:07Z",
+   "typ": "advancement",
+   "spieler": "Snaker666",
+   "text": "husbandry - fishy business"
+  },
   {
    "t": "2026-12-21T20:58:03Z",
    "typ": "tod",
@@ -4467,12 +4473,6 @@
    "typ": "advancement",
    "spieler": "Devolos2358",
    "text": "end - kill dragon"
-  },
-  {
-   "t": "2026-12-12T15:29:25Z",
-   "typ": "advancement",
-   "spieler": "Devolos2358",
-   "text": "end - respawn dragon"
   }
  ],
  "server": {
@@ -4480,6 +4480,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 16.3,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-22 05:30 UTC"
+  "wann": "2026-12-22 06:00 UTC"
  }
 }
