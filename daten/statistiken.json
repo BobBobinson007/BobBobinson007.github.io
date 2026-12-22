@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-22 15:00 UTC",
+ "aktualisiert": "2026-12-22 15:30 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -645,25 +645,25 @@
   {
    "name": "Manumel12",
    "stats": {
-    "playtime_h": 55.1,
+    "playtime_h": 55.6,
     "deaths": 15,
-    "mob_kills": 22541,
-    "distance_km": 748.7,
-    "mined": 47276,
-    "crafted": 33283,
+    "mob_kills": 22611,
+    "distance_km": 773.8,
+    "mined": 47359,
+    "crafted": 33319,
     "distanz": {
-     "fuss": 178.6,
-     "elytra": 556.1,
+     "fuss": 179.4,
+     "elytra": 580.3,
      "schwimmen": 13.4,
      "boot": 0.5,
      "pferd": 0.1
     },
-    "jumps": 34174,
-    "damage_taken": 106537,
-    "damage_dealt": 442921,
+    "jumps": 34277,
+    "damage_taken": 107228,
+    "damage_dealt": 448241,
     "fish_caught": 25,
     "enchanted": 0,
-    "drops": 7817,
+    "drops": 7858,
     "trades": 0,
     "totems": 0,
     "player_kills": 31,
@@ -1809,24 +1809,24 @@
   {
    "name": "Snaker666",
    "stats": {
-    "playtime_h": 11.3,
+    "playtime_h": 11.8,
     "deaths": 97,
-    "mob_kills": 3152,
-    "distance_km": 67.8,
-    "mined": 818,
-    "crafted": 1586,
+    "mob_kills": 3271,
+    "distance_km": 82.1,
+    "mined": 894,
+    "crafted": 1622,
     "distanz": {
-     "fuss": 35.4,
-     "elytra": 29.8,
+     "fuss": 36.5,
+     "elytra": 43.0,
      "schwimmen": 2.5,
      "boot": 0.2
     },
-    "jumps": 6465,
-    "damage_taken": 41454,
-    "damage_dealt": 40352,
+    "jumps": 6574,
+    "damage_taken": 41966,
+    "damage_dealt": 46139,
     "fish_caught": 3,
     "enchanted": 0,
-    "drops": 633,
+    "drops": 658,
     "trades": 0,
     "totems": 0,
     "player_kills": 0,
@@ -1859,6 +1859,10 @@
       237
      ],
      [
+      "end stone",
+      81
+     ],
+     [
       "nether wart",
       65
      ],
@@ -1873,10 +1877,6 @@
      [
       "deepslate",
       35
-     ],
-     [
-      "oak planks",
-      31
      ]
     ],
     "top_crafted": [
@@ -1898,7 +1898,7 @@
      ],
      [
       "oak planks",
-      56
+      84
      ],
      [
       "bread",
@@ -4478,8 +4478,8 @@
  "server": {
   "cpu": "Intel Core i5-8500T CPU @ 2.10GHz",
   "ram_gb": 6.8,
-  "welt_aktuell_gb": 16.3,
+  "welt_aktuell_gb": 16.5,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-22 15:00 UTC"
+  "wann": "2026-12-22 15:30 UTC"
  }
 }
