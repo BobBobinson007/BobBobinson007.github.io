@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-22 16:00 UTC",
+ "aktualisiert": "2026-12-22 16:30 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -432,26 +432,26 @@
   {
    "name": "King313131",
    "stats": {
-    "playtime_h": 103.4,
+    "playtime_h": 103.9,
     "deaths": 177,
-    "mob_kills": 18609,
-    "distance_km": 1647.9,
-    "mined": 53182,
+    "mob_kills": 18616,
+    "distance_km": 1662.8,
+    "mined": 53686,
     "crafted": 25509,
     "distanz": {
-     "fuss": 289.9,
-     "elytra": 1331.2,
-     "schwimmen": 18.8,
+     "fuss": 291.3,
+     "elytra": 1344.7,
+     "schwimmen": 18.9,
      "boot": 3.1,
      "minecart": 2.8,
      "pferd": 2.0
     },
-    "jumps": 115175,
-    "damage_taken": 255806,
-    "damage_dealt": 907957,
+    "jumps": 115706,
+    "damage_taken": 256301,
+    "damage_dealt": 909249,
     "fish_caught": 1,
     "enchanted": 0,
-    "drops": 2852,
+    "drops": 2861,
     "trades": 0,
     "totems": 0,
     "player_kills": 113,
@@ -489,11 +489,11 @@
      ],
      [
       "stone",
-      3648
+      3840
      ],
      [
       "deepslate",
-      2857
+      3023
      ],
      [
       "basalt",
@@ -1728,6 +1728,107 @@
    }
   },
   {
+   "name": "Snaker666",
+   "stats": {
+    "playtime_h": 12.8,
+    "deaths": 97,
+    "mob_kills": 3812,
+    "distance_km": 101.9,
+    "mined": 1148,
+    "crafted": 1638,
+    "distanz": {
+     "fuss": 38.2,
+     "elytra": 61.0,
+     "schwimmen": 2.5,
+     "boot": 0.2
+    },
+    "jumps": 6969,
+    "damage_taken": 42548,
+    "damage_dealt": 48417,
+    "fish_caught": 3,
+    "enchanted": 0,
+    "drops": 733,
+    "trades": 0,
+    "totems": 0,
+    "player_kills": 0,
+    "killed_by_player": 82,
+    "top_killed_by": [
+     [
+      "Spieler",
+      82
+     ],
+     [
+      "enderman",
+      2
+     ],
+     [
+      "zombie",
+      2
+     ],
+     [
+      "skeleton",
+      1
+     ],
+     [
+      "creeper",
+      1
+     ]
+    ],
+    "top_mined": [
+     [
+      "stone",
+      386
+     ],
+     [
+      "end stone",
+      81
+     ],
+     [
+      "nether wart",
+      65
+     ],
+     [
+      "deepslate",
+      62
+     ],
+     [
+      "dirt",
+      60
+     ],
+     [
+      "cactus",
+      35
+     ]
+    ],
+    "top_crafted": [
+     [
+      "emerald",
+      1021
+     ],
+     [
+      "wheat",
+      126
+     ],
+     [
+      "torch",
+      94
+     ],
+     [
+      "emerald block",
+      89
+     ],
+     [
+      "oak planks",
+      88
+     ],
+     [
+      "bread",
+      42
+     ]
+    ]
+   }
+  },
+  {
    "name": "maxderbeste1234",
    "stats": {
     "playtime_h": 12.6,
@@ -1802,107 +1903,6 @@
      [
       "spruce planks",
       248
-     ]
-    ]
-   }
-  },
-  {
-   "name": "Snaker666",
-   "stats": {
-    "playtime_h": 12.3,
-    "deaths": 97,
-    "mob_kills": 3809,
-    "distance_km": 91.0,
-    "mined": 932,
-    "crafted": 1638,
-    "distanz": {
-     "fuss": 37.0,
-     "elytra": 51.3,
-     "schwimmen": 2.5,
-     "boot": 0.2
-    },
-    "jumps": 6723,
-    "damage_taken": 42275,
-    "damage_dealt": 47819,
-    "fish_caught": 3,
-    "enchanted": 0,
-    "drops": 727,
-    "trades": 0,
-    "totems": 0,
-    "player_kills": 0,
-    "killed_by_player": 82,
-    "top_killed_by": [
-     [
-      "Spieler",
-      82
-     ],
-     [
-      "enderman",
-      2
-     ],
-     [
-      "zombie",
-      2
-     ],
-     [
-      "skeleton",
-      1
-     ],
-     [
-      "creeper",
-      1
-     ]
-    ],
-    "top_mined": [
-     [
-      "stone",
-      237
-     ],
-     [
-      "end stone",
-      81
-     ],
-     [
-      "nether wart",
-      65
-     ],
-     [
-      "dirt",
-      58
-     ],
-     [
-      "cactus",
-      35
-     ],
-     [
-      "deepslate",
-      35
-     ]
-    ],
-    "top_crafted": [
-     [
-      "emerald",
-      1021
-     ],
-     [
-      "wheat",
-      126
-     ],
-     [
-      "torch",
-      94
-     ],
-     [
-      "emerald block",
-      89
-     ],
-     [
-      "oak planks",
-      88
-     ],
-     [
-      "bread",
-      42
      ]
     ]
    }
@@ -2674,6 +2674,18 @@
   }
  ],
  "ereignisse": [
+  {
+   "t": "2026-12-22T16:18:37Z",
+   "typ": "advancement",
+   "spieler": "Snaker666",
+   "text": "adventure - avoid vibration"
+  },
+  {
+   "t": "2026-12-22T16:00:33Z",
+   "typ": "advancement",
+   "spieler": "Snaker666",
+   "text": "nether - fast travel"
+  },
   {
    "t": "2026-12-22T15:55:45Z",
    "typ": "advancement",
@@ -4461,25 +4473,13 @@
    "typ": "kill",
    "spieler": "King313131",
    "text": "hat BooklyTooCozy erledigt (was slain by King313131)"
-  },
-  {
-   "t": "2026-12-13T17:37:22Z",
-   "typ": "tod",
-   "spieler": "King313131",
-   "text": "was smashed by Bommel723"
-  },
-  {
-   "t": "2026-12-13T17:37:22Z",
-   "typ": "kill",
-   "spieler": "Bommel723",
-   "text": "hat King313131 erledigt (was smashed by Bommel723)"
   }
  ],
  "server": {
   "cpu": "Intel Core i5-8500T CPU @ 2.10GHz",
   "ram_gb": 6.8,
-  "welt_aktuell_gb": 16.5,
+  "welt_aktuell_gb": 16.7,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-22 16:00 UTC"
+  "wann": "2026-12-22 16:30 UTC"
  }
 }
