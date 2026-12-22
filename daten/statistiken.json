@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-22 21:00 UTC",
+ "aktualisiert": "2026-12-22 21:30 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -432,26 +432,26 @@
   {
    "name": "King313131",
    "stats": {
-    "playtime_h": 106.1,
+    "playtime_h": 106.5,
     "deaths": 177,
-    "mob_kills": 18901,
-    "distance_km": 1707.2,
-    "mined": 55235,
-    "crafted": 25618,
+    "mob_kills": 18904,
+    "distance_km": 1711.6,
+    "mined": 55299,
+    "crafted": 27439,
     "distanz": {
-     "fuss": 299.2,
-     "elytra": 1380.4,
-     "schwimmen": 19.7,
+     "fuss": 300.3,
+     "elytra": 1383.5,
+     "schwimmen": 19.8,
      "boot": 3.1,
      "minecart": 2.8,
      "pferd": 2.0
     },
-    "jumps": 117800,
-    "damage_taken": 262561,
-    "damage_dealt": 945299,
+    "jumps": 118046,
+    "damage_taken": 263007,
+    "damage_dealt": 945582,
     "fish_caught": 1,
     "enchanted": 0,
-    "drops": 2919,
+    "drops": 2938,
     "trades": 0,
     "totems": 0,
     "player_kills": 113,
@@ -485,7 +485,7 @@
     "top_mined": [
      [
       "netherrack",
-      31939
+      31940
      ],
      [
       "stone",
@@ -511,7 +511,7 @@
     "top_crafted": [
      [
       "firework rocket",
-      6638
+      6710
      ],
      [
       "paper",
@@ -522,16 +522,16 @@
       1926
      ],
      [
+      "blue concrete powder",
+      1224
+     ],
+     [
       "wind charge",
       1180
      ],
      [
       "iron ingot",
       1005
-     ],
-     [
-      "oak planks",
-      956
      ]
     ]
    }
@@ -956,26 +956,26 @@
   {
    "name": "Devolos2358",
    "stats": {
-    "playtime_h": 41.2,
+    "playtime_h": 41.4,
     "deaths": 7,
     "mob_kills": 7454,
-    "distance_km": 794.0,
-    "mined": 36888,
+    "distance_km": 796.1,
+    "mined": 36928,
     "crafted": 20611,
     "distanz": {
-     "fuss": 109.8,
-     "elytra": 676.6,
-     "schwimmen": 5.8,
+     "fuss": 110.2,
+     "elytra": 678.1,
+     "schwimmen": 6.0,
      "boot": 1.6,
      "minecart": 0.1,
      "pferd": 0.1
     },
-    "jumps": 39944,
-    "damage_taken": 122656,
+    "jumps": 40096,
+    "damage_taken": 122954,
     "damage_dealt": 270566,
     "fish_caught": 3,
     "enchanted": 0,
-    "drops": 2179,
+    "drops": 2182,
     "trades": 0,
     "totems": 0,
     "player_kills": 73,
@@ -1730,24 +1730,24 @@
   {
    "name": "Snaker666",
    "stats": {
-    "playtime_h": 13.8,
+    "playtime_h": 14.3,
     "deaths": 97,
-    "mob_kills": 4294,
-    "distance_km": 131.4,
-    "mined": 1252,
+    "mob_kills": 4345,
+    "distance_km": 138.0,
+    "mined": 1349,
     "crafted": 1642,
     "distanz": {
-     "fuss": 39.9,
-     "elytra": 88.8,
-     "schwimmen": 2.5,
+     "fuss": 40.6,
+     "elytra": 94.7,
+     "schwimmen": 2.6,
      "boot": 0.2
     },
-    "jumps": 7555,
-    "damage_taken": 43854,
-    "damage_dealt": 50415,
+    "jumps": 7679,
+    "damage_taken": 44043,
+    "damage_dealt": 50891,
     "fish_caught": 3,
     "enchanted": 0,
-    "drops": 767,
+    "drops": 793,
     "trades": 0,
     "totems": 0,
     "player_kills": 0,
@@ -1780,6 +1780,10 @@
       415
      ],
      [
+      "sand",
+      110
+     ],
+     [
       "end stone",
       81
      ],
@@ -1794,10 +1798,6 @@
      [
       "deepslate",
       62
-     ],
-     [
-      "cactus",
-      35
      ]
     ],
     "top_crafted": [
@@ -4480,6 +4480,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 17.1,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-22 21:00 UTC"
+  "wann": "2026-12-22 21:30 UTC"
  }
 }
