@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-22 14:30 UTC",
+ "aktualisiert": "2026-12-22 15:00 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -645,25 +645,25 @@
   {
    "name": "Manumel12",
    "stats": {
-    "playtime_h": 54.6,
+    "playtime_h": 55.1,
     "deaths": 15,
-    "mob_kills": 22501,
-    "distance_km": 734.9,
-    "mined": 47196,
+    "mob_kills": 22541,
+    "distance_km": 748.7,
+    "mined": 47276,
     "crafted": 33283,
     "distanz": {
-     "fuss": 177.6,
-     "elytra": 543.2,
+     "fuss": 178.6,
+     "elytra": 556.1,
      "schwimmen": 13.4,
      "boot": 0.5,
      "pferd": 0.1
     },
-    "jumps": 33990,
-    "damage_taken": 105359,
-    "damage_dealt": 430934,
+    "jumps": 34174,
+    "damage_taken": 106537,
+    "damage_dealt": 442921,
     "fish_caught": 25,
     "enchanted": 0,
-    "drops": 7773,
+    "drops": 7817,
     "trades": 0,
     "totems": 0,
     "player_kills": 31,
@@ -1809,24 +1809,24 @@
   {
    "name": "Snaker666",
    "stats": {
-    "playtime_h": 10.8,
+    "playtime_h": 11.3,
     "deaths": 97,
-    "mob_kills": 3139,
-    "distance_km": 59.0,
-    "mined": 805,
-    "crafted": 1579,
+    "mob_kills": 3152,
+    "distance_km": 67.8,
+    "mined": 818,
+    "crafted": 1586,
     "distanz": {
-     "fuss": 34.1,
-     "elytra": 22.3,
+     "fuss": 35.4,
+     "elytra": 29.8,
      "schwimmen": 2.5,
      "boot": 0.2
     },
-    "jumps": 6307,
-    "damage_taken": 40437,
-    "damage_dealt": 36411,
+    "jumps": 6465,
+    "damage_taken": 41454,
+    "damage_dealt": 40352,
     "fish_caught": 3,
     "enchanted": 0,
-    "drops": 625,
+    "drops": 633,
     "trades": 0,
     "totems": 0,
     "player_kills": 0,
@@ -1898,7 +1898,7 @@
      ],
      [
       "oak planks",
-      52
+      56
      ],
      [
       "bread",
@@ -2674,6 +2674,24 @@
   }
  ],
  "ereignisse": [
+  {
+   "t": "2026-12-22T14:37:12Z",
+   "typ": "advancement",
+   "spieler": "Snaker666",
+   "text": "adventure - overoverkill"
+  },
+  {
+   "t": "2026-12-22T14:32:58Z",
+   "typ": "advancement",
+   "spieler": "Snaker666",
+   "text": "end - find end city"
+  },
+  {
+   "t": "2026-12-22T14:31:02Z",
+   "typ": "advancement",
+   "spieler": "Snaker666",
+   "text": "end - enter end gateway"
+  },
   {
    "t": "2026-12-22T14:04:37Z",
    "typ": "tod",
@@ -4455,24 +4473,6 @@
    "typ": "tod",
    "spieler": "BooklyTooCozy",
    "text": "fell from a high place"
-  },
-  {
-   "t": "2026-12-13T17:31:45Z",
-   "typ": "tod",
-   "spieler": "BooklyTooCozy",
-   "text": "was slain by Bommel723"
-  },
-  {
-   "t": "2026-12-13T17:31:45Z",
-   "typ": "kill",
-   "spieler": "Bommel723",
-   "text": "hat BooklyTooCozy erledigt (was slain by Bommel723)"
-  },
-  {
-   "t": "2026-12-13T17:31:31Z",
-   "typ": "tod",
-   "spieler": "BooklyTooCozy",
-   "text": "was smashed by King313131"
   }
  ],
  "server": {
@@ -4480,6 +4480,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 16.3,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-22 14:30 UTC"
+  "wann": "2026-12-22 15:00 UTC"
  }
 }
