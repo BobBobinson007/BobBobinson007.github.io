@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-22 16:30 UTC",
+ "aktualisiert": "2026-12-22 17:00 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -432,26 +432,26 @@
   {
    "name": "King313131",
    "stats": {
-    "playtime_h": 103.9,
+    "playtime_h": 104.4,
     "deaths": 177,
-    "mob_kills": 18616,
-    "distance_km": 1662.8,
-    "mined": 53686,
-    "crafted": 25509,
+    "mob_kills": 18724,
+    "distance_km": 1666.6,
+    "mined": 53746,
+    "crafted": 25527,
     "distanz": {
-     "fuss": 291.3,
-     "elytra": 1344.7,
+     "fuss": 294.4,
+     "elytra": 1345.3,
      "schwimmen": 18.9,
      "boot": 3.1,
      "minecart": 2.8,
      "pferd": 2.0
     },
-    "jumps": 115706,
-    "damage_taken": 256301,
-    "damage_dealt": 909249,
+    "jumps": 116072,
+    "damage_taken": 257910,
+    "damage_dealt": 927468,
     "fish_caught": 1,
     "enchanted": 0,
-    "drops": 2861,
+    "drops": 2883,
     "trades": 0,
     "totems": 0,
     "player_kills": 113,
@@ -493,7 +493,7 @@
      ],
      [
       "deepslate",
-      3023
+      3030
      ],
      [
       "basalt",
@@ -1730,21 +1730,21 @@
   {
    "name": "Snaker666",
    "stats": {
-    "playtime_h": 12.8,
+    "playtime_h": 12.9,
     "deaths": 97,
-    "mob_kills": 3812,
-    "distance_km": 101.9,
-    "mined": 1148,
+    "mob_kills": 3814,
+    "distance_km": 102.5,
+    "mined": 1184,
     "crafted": 1638,
     "distanz": {
-     "fuss": 38.2,
-     "elytra": 61.0,
+     "fuss": 38.3,
+     "elytra": 61.5,
      "schwimmen": 2.5,
      "boot": 0.2
     },
-    "jumps": 6969,
-    "damage_taken": 42548,
-    "damage_dealt": 48417,
+    "jumps": 7084,
+    "damage_taken": 42596,
+    "damage_dealt": 48647,
     "fish_caught": 3,
     "enchanted": 0,
     "drops": 733,
@@ -1777,7 +1777,7 @@
     "top_mined": [
      [
       "stone",
-      386
+      415
      ],
      [
       "end stone",
@@ -1788,12 +1788,12 @@
       65
      ],
      [
-      "deepslate",
+      "dirt",
       62
      ],
      [
-      "dirt",
-      60
+      "deepslate",
+      62
      ],
      [
       "cactus",
@@ -2674,6 +2674,12 @@
   }
  ],
  "ereignisse": [
+  {
+   "t": "2026-12-22T16:40:02Z",
+   "typ": "advancement",
+   "spieler": "King313131",
+   "text": "adventure - kill mob near sculk catalyst"
+  },
   {
    "t": "2026-12-22T16:18:37Z",
    "typ": "advancement",
@@ -4467,12 +4473,6 @@
    "typ": "tod",
    "spieler": "BooklyTooCozy",
    "text": "was slain by King313131"
-  },
-  {
-   "t": "2026-12-13T17:44:22Z",
-   "typ": "kill",
-   "spieler": "King313131",
-   "text": "hat BooklyTooCozy erledigt (was slain by King313131)"
   }
  ],
  "server": {
@@ -4480,6 +4480,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 16.7,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-22 16:30 UTC"
+  "wann": "2026-12-22 17:00 UTC"
  }
 }
