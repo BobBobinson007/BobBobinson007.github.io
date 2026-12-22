@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-22 20:00 UTC",
+ "aktualisiert": "2026-12-22 20:30 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -432,26 +432,26 @@
   {
    "name": "King313131",
    "stats": {
-    "playtime_h": 105.1,
+    "playtime_h": 105.6,
     "deaths": 177,
-    "mob_kills": 18725,
-    "distance_km": 1688.3,
-    "mined": 54398,
+    "mob_kills": 18886,
+    "distance_km": 1691.9,
+    "mined": 54763,
     "crafted": 25527,
     "distanz": {
-     "fuss": 295.3,
-     "elytra": 1365.4,
+     "fuss": 298.1,
+     "elytra": 1366.2,
      "schwimmen": 19.7,
      "boot": 3.1,
      "minecart": 2.8,
      "pferd": 2.0
     },
-    "jumps": 116867,
-    "damage_taken": 260394,
-    "damage_dealt": 927658,
+    "jumps": 117313,
+    "damage_taken": 262016,
+    "damage_dealt": 943285,
     "fish_caught": 1,
     "enchanted": 0,
-    "drops": 2886,
+    "drops": 2914,
     "trades": 0,
     "totems": 0,
     "player_kills": 113,
@@ -489,11 +489,11 @@
      ],
      [
       "stone",
-      4127
+      4204
      ],
      [
       "deepslate",
-      3085
+      3166
      ],
      [
       "basalt",
@@ -539,21 +539,21 @@
   {
    "name": "the_carlito_",
    "stats": {
-    "playtime_h": 101.3,
+    "playtime_h": 101.4,
     "deaths": 162,
     "mob_kills": 807,
-    "distance_km": 282.8,
+    "distance_km": 283.0,
     "mined": 20097,
     "crafted": 59131,
     "distanz": {
-     "fuss": 125.0,
+     "fuss": 125.1,
      "elytra": 137.1,
-     "schwimmen": 12.6,
+     "schwimmen": 12.7,
      "boot": 2.8,
      "minecart": 5.3
     },
-    "jumps": 21137,
-    "damage_taken": 80233,
+    "jumps": 21143,
+    "damage_taken": 80353,
     "damage_dealt": 96969,
     "fish_caught": 7,
     "enchanted": 0,
@@ -956,26 +956,26 @@
   {
    "name": "Devolos2358",
    "stats": {
-    "playtime_h": 40.3,
+    "playtime_h": 40.7,
     "deaths": 7,
-    "mob_kills": 7359,
-    "distance_km": 778.9,
-    "mined": 36750,
-    "crafted": 20610,
+    "mob_kills": 7365,
+    "distance_km": 786.3,
+    "mined": 36813,
+    "crafted": 20611,
     "distanz": {
-     "fuss": 107.5,
-     "elytra": 663.8,
+     "fuss": 108.4,
+     "elytra": 670.3,
      "schwimmen": 5.8,
      "boot": 1.6,
      "minecart": 0.1,
      "pferd": 0.1
     },
-    "jumps": 38997,
-    "damage_taken": 120579,
-    "damage_dealt": 268050,
+    "jumps": 39280,
+    "damage_taken": 121513,
+    "damage_dealt": 269350,
     "fish_caught": 3,
     "enchanted": 0,
-    "drops": 2149,
+    "drops": 2159,
     "trades": 0,
     "totems": 0,
     "player_kills": 73,
@@ -997,7 +997,7 @@
      ],
      [
       "stone",
-      1637
+      1649
      ],
      [
       "blackstone",
@@ -1730,24 +1730,24 @@
   {
    "name": "Snaker666",
    "stats": {
-    "playtime_h": 12.9,
+    "playtime_h": 13.3,
     "deaths": 97,
-    "mob_kills": 3814,
-    "distance_km": 102.5,
-    "mined": 1184,
-    "crafted": 1638,
+    "mob_kills": 3815,
+    "distance_km": 120.5,
+    "mined": 1203,
+    "crafted": 1642,
     "distanz": {
-     "fuss": 38.3,
-     "elytra": 61.5,
+     "fuss": 39.0,
+     "elytra": 78.8,
      "schwimmen": 2.5,
      "boot": 0.2
     },
-    "jumps": 7084,
-    "damage_taken": 42596,
-    "damage_dealt": 48647,
+    "jumps": 7303,
+    "damage_taken": 43220,
+    "damage_dealt": 48850,
     "fish_caught": 3,
     "enchanted": 0,
-    "drops": 733,
+    "drops": 740,
     "trades": 0,
     "totems": 0,
     "player_kills": 0,
@@ -2674,6 +2674,18 @@
   }
  ],
  "ereignisse": [
+  {
+   "t": "2026-12-22T20:27:29Z",
+   "typ": "advancement",
+   "spieler": "King313131",
+   "text": "adventure - blowback"
+  },
+  {
+   "t": "2026-12-22T19:59:53Z",
+   "typ": "advancement",
+   "spieler": "Devolos2358",
+   "text": "nether - obtain crying obsidian"
+  },
   {
    "t": "2026-12-22T16:40:02Z",
    "typ": "advancement",
@@ -4461,25 +4473,13 @@
    "typ": "tod",
    "spieler": "Bommel723",
    "text": "fell from a high place"
-  },
-  {
-   "t": "2026-12-13T17:45:09Z",
-   "typ": "tod",
-   "spieler": "BooklyTooCozy",
-   "text": "was slain by Enderman"
-  },
-  {
-   "t": "2026-12-13T17:44:22Z",
-   "typ": "tod",
-   "spieler": "BooklyTooCozy",
-   "text": "was slain by King313131"
   }
  ],
  "server": {
   "cpu": "Intel Core i5-8500T CPU @ 2.10GHz",
   "ram_gb": 6.8,
-  "welt_aktuell_gb": 16.9,
+  "welt_aktuell_gb": 17.0,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-22 20:00 UTC"
+  "wann": "2026-12-22 20:30 UTC"
  }
 }
