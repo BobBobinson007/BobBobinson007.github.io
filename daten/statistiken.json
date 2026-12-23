@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-23 19:30 UTC",
+ "aktualisiert": "2026-12-23 20:00 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -219,23 +219,23 @@
   {
    "name": "TheRealDmseife",
    "stats": {
-    "playtime_h": 141.0,
+    "playtime_h": 141.5,
     "deaths": 75,
-    "mob_kills": 21465,
-    "distance_km": 1532.8,
-    "mined": 59805,
-    "crafted": 150377,
+    "mob_kills": 21472,
+    "distance_km": 1535.3,
+    "mined": 60013,
+    "crafted": 150391,
     "distanz": {
-     "fuss": 378.6,
+     "fuss": 381.0,
      "elytra": 1125.2,
      "schwimmen": 9.9,
      "boot": 8.1,
      "minecart": 1.2,
      "pferd": 9.9
     },
-    "jumps": 100511,
-    "damage_taken": 194110,
-    "damage_dealt": 766480,
+    "jumps": 100861,
+    "damage_taken": 194147,
+    "damage_dealt": 767189,
     "fish_caught": 6,
     "enchanted": 0,
     "drops": 4154,
@@ -284,7 +284,7 @@
      ],
      [
       "dirt",
-      1718
+      1727
      ],
      [
       "gravel",
@@ -432,26 +432,26 @@
   {
    "name": "King313131",
    "stats": {
-    "playtime_h": 113.7,
+    "playtime_h": 114.1,
     "deaths": 177,
-    "mob_kills": 19743,
-    "distance_km": 1838.7,
-    "mined": 57870,
+    "mob_kills": 19786,
+    "distance_km": 1848.6,
+    "mined": 57979,
     "crafted": 29522,
     "distanz": {
-     "fuss": 316.2,
-     "elytra": 1490.4,
-     "schwimmen": 24.1,
+     "fuss": 318.1,
+     "elytra": 1498.2,
+     "schwimmen": 24.3,
      "boot": 3.1,
      "minecart": 2.8,
      "pferd": 2.0
     },
-    "jumps": 123182,
-    "damage_taken": 271795,
-    "damage_dealt": 971235,
+    "jumps": 123916,
+    "damage_taken": 274059,
+    "damage_dealt": 979324,
     "fish_caught": 1,
     "enchanted": 0,
-    "drops": 3148,
+    "drops": 3159,
     "trades": 0,
     "totems": 0,
     "player_kills": 113,
@@ -489,11 +489,11 @@
      ],
      [
       "stone",
-      4981
+      4983
      ],
      [
       "deepslate",
-      3518
+      3550
      ],
      [
       "basalt",
@@ -1534,21 +1534,21 @@
   {
    "name": "Snaker666",
    "stats": {
-    "playtime_h": 18.6,
+    "playtime_h": 18.9,
     "deaths": 98,
-    "mob_kills": 6395,
-    "distance_km": 200.6,
-    "mined": 2134,
+    "mob_kills": 6397,
+    "distance_km": 219.5,
+    "mined": 2138,
     "crafted": 2036,
     "distanz": {
-     "fuss": 48.5,
-     "elytra": 148.1,
-     "schwimmen": 3.8,
+     "fuss": 48.7,
+     "elytra": 166.7,
+     "schwimmen": 3.9,
      "boot": 0.2
     },
-    "jumps": 8782,
-    "damage_taken": 46548,
-    "damage_dealt": 63287,
+    "jumps": 8818,
+    "damage_taken": 46587,
+    "damage_dealt": 63686,
     "fish_caught": 3,
     "enchanted": 0,
     "drops": 1315,
@@ -1585,7 +1585,7 @@
      ],
      [
       "sand",
-      323
+      325
      ],
      [
       "clay",
@@ -2674,6 +2674,12 @@
   }
  ],
  "ereignisse": [
+  {
+   "t": "2026-12-23T19:33:40Z",
+   "typ": "advancement",
+   "spieler": "Snaker666",
+   "text": "adventure - salvage sherd"
+  },
   {
    "t": "2026-12-23T18:34:00Z",
    "typ": "advancement",
@@ -4467,19 +4473,13 @@
    "typ": "tod",
    "spieler": "Hagen13juhhuh",
    "text": "was slain by [SC] BobBobinson007 using [Bob's Frea..."
-  },
-  {
-   "t": "2026-12-14T18:09:22Z",
-   "typ": "tod",
-   "spieler": "BobBobinson007",
-   "text": "fell from a high place"
   }
  ],
  "server": {
   "cpu": "Intel Core i5-8500T CPU @ 2.10GHz",
   "ram_gb": 6.8,
-  "welt_aktuell_gb": 17.9,
+  "welt_aktuell_gb": 18.2,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-23 19:30 UTC"
+  "wann": "2026-12-23 20:00 UTC"
  }
 }
