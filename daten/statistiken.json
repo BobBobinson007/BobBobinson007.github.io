@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-23 14:00 UTC",
+ "aktualisiert": "2026-12-23 14:30 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -432,26 +432,26 @@
   {
    "name": "King313131",
    "stats": {
-    "playtime_h": 111.6,
+    "playtime_h": 111.8,
     "deaths": 177,
     "mob_kills": 19603,
-    "distance_km": 1804.9,
-    "mined": 56801,
-    "crafted": 28244,
+    "distance_km": 1808.0,
+    "mined": 56818,
+    "crafted": 28245,
     "distanz": {
-     "fuss": 311.4,
-     "elytra": 1461.5,
+     "fuss": 311.5,
+     "elytra": 1464.5,
      "schwimmen": 24.1,
      "boot": 3.1,
      "minecart": 2.8,
      "pferd": 2.0
     },
-    "jumps": 121478,
-    "damage_taken": 270022,
+    "jumps": 121586,
+    "damage_taken": 270103,
     "damage_dealt": 968127,
     "fish_caught": 1,
     "enchanted": 0,
-    "drops": 3116,
+    "drops": 3118,
     "trades": 0,
     "totems": 0,
     "player_kills": 113,
@@ -2675,6 +2675,12 @@
  ],
  "ereignisse": [
   {
+   "t": "2026-12-23T14:05:59Z",
+   "typ": "advancement",
+   "spieler": "King313131",
+   "text": "husbandry - obtain netherite hoe"
+  },
+  {
    "t": "2026-12-23T12:26:51Z",
    "typ": "tod",
    "spieler": "Snaker666",
@@ -4467,12 +4473,6 @@
    "typ": "tod",
    "spieler": "TheRealDmseife",
    "text": "was burned to a crisp while fighting [SC] BobBo..."
-  },
-  {
-   "t": "2026-12-14T17:22:44Z",
-   "typ": "advancement",
-   "spieler": "TheRealDmseife",
-   "text": "husbandry - fishy business"
   }
  ],
  "server": {
@@ -4480,6 +4480,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 17.4,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-23 14:00 UTC"
+  "wann": "2026-12-23 14:30 UTC"
  }
 }
