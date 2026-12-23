@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-23 21:00 UTC",
+ "aktualisiert": "2026-12-23 21:30 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -219,23 +219,23 @@
   {
    "name": "TheRealDmseife",
    "stats": {
-    "playtime_h": 142.5,
+    "playtime_h": 143.0,
     "deaths": 75,
     "mob_kills": 21477,
-    "distance_km": 1536.3,
-    "mined": 60136,
-    "crafted": 150723,
+    "distance_km": 1536.4,
+    "mined": 60137,
+    "crafted": 150725,
     "distanz": {
-     "fuss": 382.0,
+     "fuss": 382.1,
      "elytra": 1125.2,
      "schwimmen": 9.9,
      "boot": 8.1,
      "minecart": 1.2,
      "pferd": 9.9
     },
-    "jumps": 100925,
+    "jumps": 100934,
     "damage_taken": 194240,
-    "damage_dealt": 768059,
+    "damage_dealt": 768069,
     "fish_caught": 6,
     "enchanted": 0,
     "drops": 4155,
@@ -432,26 +432,26 @@
   {
    "name": "King313131",
    "stats": {
-    "playtime_h": 114.6,
+    "playtime_h": 115.1,
     "deaths": 177,
-    "mob_kills": 19811,
-    "distance_km": 1867.1,
-    "mined": 58142,
-    "crafted": 29522,
+    "mob_kills": 19814,
+    "distance_km": 1890.0,
+    "mined": 58247,
+    "crafted": 29546,
     "distanz": {
-     "fuss": 319.4,
-     "elytra": 1515.2,
-     "schwimmen": 24.5,
+     "fuss": 320.3,
+     "elytra": 1537.1,
+     "schwimmen": 24.6,
      "boot": 3.1,
      "minecart": 2.8,
      "pferd": 2.0
     },
-    "jumps": 124293,
-    "damage_taken": 274501,
-    "damage_dealt": 982118,
+    "jumps": 124897,
+    "damage_taken": 275056,
+    "damage_dealt": 983033,
     "fish_caught": 1,
     "enchanted": 0,
-    "drops": 3173,
+    "drops": 3178,
     "trades": 0,
     "totems": 0,
     "player_kills": 113,
@@ -489,11 +489,11 @@
      ],
      [
       "stone",
-      4983
+      5036
      ],
      [
       "deepslate",
-      3550
+      3560
      ],
      [
       "basalt",
@@ -531,7 +531,7 @@
      ],
      [
       "pale oak planks",
-      1012
+      1036
      ]
     ]
    }
@@ -1534,24 +1534,24 @@
   {
    "name": "Snaker666",
    "stats": {
-    "playtime_h": 19.9,
+    "playtime_h": 20.4,
     "deaths": 98,
-    "mob_kills": 6492,
-    "distance_km": 239.3,
-    "mined": 2263,
+    "mob_kills": 6507,
+    "distance_km": 250.8,
+    "mined": 3099,
     "crafted": 2085,
     "distanz": {
-     "fuss": 54.7,
-     "elytra": 180.4,
+     "fuss": 57.2,
+     "elytra": 189.3,
      "schwimmen": 4.1,
      "boot": 0.2
     },
-    "jumps": 9488,
-    "damage_taken": 47023,
-    "damage_dealt": 80009,
+    "jumps": 9742,
+    "damage_taken": 47102,
+    "damage_dealt": 82419,
     "fish_caught": 3,
     "enchanted": 0,
-    "drops": 1346,
+    "drops": 1360,
     "trades": 0,
     "totems": 0,
     "player_kills": 0,
@@ -1580,12 +1580,20 @@
     ],
     "top_mined": [
      [
+      "cornflower",
+      698
+     ],
+     [
       "stone",
-      477
+      492
      ],
      [
       "sand",
       325
+     ],
+     [
+      "short grass",
+      123
      ],
      [
       "clay",
@@ -1594,14 +1602,6 @@
      [
       "granite",
       100
-     ],
-     [
-      "end stone",
-      81
-     ],
-     [
-      "torch",
-      71
      ]
     ],
     "top_crafted": [
@@ -4478,8 +4478,8 @@
  "server": {
   "cpu": "Intel Core i5-8500T CPU @ 2.10GHz",
   "ram_gb": 6.8,
-  "welt_aktuell_gb": 18.9,
+  "welt_aktuell_gb": 19.3,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-23 21:00 UTC"
+  "wann": "2026-12-23 21:30 UTC"
  }
 }
