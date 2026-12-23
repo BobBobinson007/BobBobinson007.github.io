@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-23 18:30 UTC",
+ "aktualisiert": "2026-12-23 19:00 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -432,26 +432,26 @@
   {
    "name": "King313131",
    "stats": {
-    "playtime_h": 112.8,
+    "playtime_h": 113.3,
     "deaths": 177,
-    "mob_kills": 19606,
-    "distance_km": 1812.6,
-    "mined": 56882,
-    "crafted": 29330,
+    "mob_kills": 19743,
+    "distance_km": 1829.7,
+    "mined": 57510,
+    "crafted": 29522,
     "distanz": {
-     "fuss": 314.0,
-     "elytra": 1466.6,
+     "fuss": 315.3,
+     "elytra": 1482.4,
      "schwimmen": 24.1,
      "boot": 3.1,
      "minecart": 2.8,
      "pferd": 2.0
     },
-    "jumps": 121984,
-    "damage_taken": 270245,
-    "damage_dealt": 968217,
+    "jumps": 122616,
+    "damage_taken": 270743,
+    "damage_dealt": 971039,
     "fish_caught": 1,
     "enchanted": 0,
-    "drops": 3135,
+    "drops": 3146,
     "trades": 0,
     "totems": 0,
     "player_kills": 113,
@@ -489,11 +489,11 @@
      ],
      [
       "stone",
-      4660
+      4774
      ],
      [
       "deepslate",
-      3327
+      3453
      ],
      [
       "basalt",
@@ -511,7 +511,7 @@
     "top_crafted": [
      [
       "firework rocket",
-      6779
+      6971
      ],
      [
       "paper",
@@ -956,26 +956,26 @@
   {
    "name": "Devolos2358",
    "stats": {
-    "playtime_h": 42.9,
+    "playtime_h": 43.4,
     "deaths": 7,
-    "mob_kills": 7509,
-    "distance_km": 823.9,
-    "mined": 37848,
-    "crafted": 20879,
+    "mob_kills": 7611,
+    "distance_km": 840.2,
+    "mined": 37916,
+    "crafted": 20937,
     "distanz": {
-     "fuss": 114.1,
-     "elytra": 701.9,
-     "schwimmen": 6.2,
+     "fuss": 114.8,
+     "elytra": 716.7,
+     "schwimmen": 6.9,
      "boot": 1.6,
      "minecart": 0.1,
      "pferd": 0.1
     },
-    "jumps": 41444,
-    "damage_taken": 126725,
-    "damage_dealt": 276374,
+    "jumps": 41814,
+    "damage_taken": 127729,
+    "damage_dealt": 282988,
     "fish_caught": 3,
     "enchanted": 0,
-    "drops": 2261,
+    "drops": 2274,
     "trades": 0,
     "totems": 0,
     "player_kills": 73,
@@ -989,7 +989,7 @@
     "top_mined": [
      [
       "netherrack",
-      27004
+      27012
      ],
      [
       "basalt",
@@ -997,7 +997,7 @@
      ],
      [
       "stone",
-      1666
+      1671
      ],
      [
       "nether quartz ore",
@@ -1027,7 +1027,7 @@
      ],
      [
       "gold ingot",
-      747
+      756
      ],
      [
       "wind charge",
@@ -2674,6 +2674,12 @@
   }
  ],
  "ereignisse": [
+  {
+   "t": "2026-12-23T18:34:00Z",
+   "typ": "advancement",
+   "spieler": "Devolos2358",
+   "text": "husbandry - tactical fishing"
+  },
   {
    "t": "2026-12-23T16:22:59Z",
    "typ": "advancement",
@@ -4467,19 +4473,13 @@
    "typ": "tod",
    "spieler": "BobBobinson007",
    "text": "fell from a high place"
-  },
-  {
-   "t": "2026-12-14T18:06:37Z",
-   "typ": "tod",
-   "spieler": "BobBobinson007",
-   "text": "experienced kinetic energy"
   }
  ],
  "server": {
   "cpu": "Intel Core i5-8500T CPU @ 2.10GHz",
   "ram_gb": 6.8,
-  "welt_aktuell_gb": 17.4,
+  "welt_aktuell_gb": 17.8,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-23 18:30 UTC"
+  "wann": "2026-12-23 19:00 UTC"
  }
 }
