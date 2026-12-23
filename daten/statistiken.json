@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-23 09:30 UTC",
+ "aktualisiert": "2026-12-23 10:00 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -219,26 +219,26 @@
   {
    "name": "TheRealDmseife",
    "stats": {
-    "playtime_h": 138.2,
+    "playtime_h": 138.7,
     "deaths": 74,
-    "mob_kills": 21355,
-    "distance_km": 1519.3,
-    "mined": 58400,
-    "crafted": 148622,
+    "mob_kills": 21392,
+    "distance_km": 1521.1,
+    "mined": 58689,
+    "crafted": 148754,
     "distanz": {
-     "fuss": 368.8,
+     "fuss": 370.7,
      "elytra": 1123.4,
      "schwimmen": 9.7,
      "boot": 7.5,
      "minecart": 1.2,
      "pferd": 8.6
     },
-    "jumps": 96642,
-    "damage_taken": 190620,
-    "damage_dealt": 751850,
+    "jumps": 97453,
+    "damage_taken": 191918,
+    "damage_dealt": 755984,
     "fish_caught": 6,
     "enchanted": 0,
-    "drops": 4022,
+    "drops": 4050,
     "trades": 0,
     "totems": 0,
     "player_kills": 67,
@@ -272,7 +272,7 @@
     "top_mined": [
      [
       "netherrack",
-      24975
+      25106
      ],
      [
       "stone",
@@ -314,7 +314,7 @@
      ],
      [
       "gold ingot",
-      8158
+      8270
      ],
      [
       "firework rocket",
@@ -432,26 +432,26 @@
   {
    "name": "King313131",
    "stats": {
-    "playtime_h": 107.4,
+    "playtime_h": 107.9,
     "deaths": 177,
-    "mob_kills": 19086,
-    "distance_km": 1724.1,
-    "mined": 55846,
+    "mob_kills": 19096,
+    "distance_km": 1728.7,
+    "mined": 55925,
     "crafted": 27451,
     "distanz": {
-     "fuss": 302.4,
-     "elytra": 1393.4,
-     "schwimmen": 20.4,
+     "fuss": 303.0,
+     "elytra": 1396.6,
+     "schwimmen": 21.2,
      "boot": 3.1,
      "minecart": 2.8,
      "pferd": 2.0
     },
-    "jumps": 118913,
-    "damage_taken": 264253,
-    "damage_dealt": 946562,
+    "jumps": 119138,
+    "damage_taken": 264964,
+    "damage_dealt": 949095,
     "fish_caught": 1,
     "enchanted": 0,
-    "drops": 2950,
+    "drops": 2960,
     "trades": 0,
     "totems": 0,
     "player_kills": 113,
@@ -489,7 +489,7 @@
      ],
      [
       "stone",
-      4378
+      4380
      ],
      [
       "deepslate",
@@ -505,7 +505,7 @@
      ],
      [
       "sand",
-      1096
+      1097
      ]
     ],
     "top_crafted": [
@@ -1145,23 +1145,23 @@
   {
    "name": "Bommel723",
    "stats": {
-    "playtime_h": 33.8,
+    "playtime_h": 34.3,
     "deaths": 75,
-    "mob_kills": 3349,
-    "distance_km": 577.0,
-    "mined": 9767,
-    "crafted": 6342,
+    "mob_kills": 3413,
+    "distance_km": 585.4,
+    "mined": 10045,
+    "crafted": 6501,
     "distanz": {
-     "fuss": 100.8,
-     "elytra": 468.8,
-     "schwimmen": 7.4
+     "fuss": 102.0,
+     "elytra": 475.4,
+     "schwimmen": 7.9
     },
-    "jumps": 20869,
-    "damage_taken": 82270,
-    "damage_dealt": 119051,
+    "jumps": 21048,
+    "damage_taken": 82653,
+    "damage_dealt": 121408,
     "fish_caught": 3,
     "enchanted": 0,
-    "drops": 2659,
+    "drops": 2667,
     "trades": 0,
     "totems": 0,
     "player_kills": 26,
@@ -1179,7 +1179,7 @@
     "top_mined": [
      [
       "stone",
-      2150
+      2354
      ],
      [
       "gray concrete",
@@ -1641,24 +1641,24 @@
   {
    "name": "Snaker666",
    "stats": {
-    "playtime_h": 15.4,
+    "playtime_h": 15.5,
     "deaths": 97,
-    "mob_kills": 5296,
-    "distance_km": 155.6,
+    "mob_kills": 5431,
+    "distance_km": 159.5,
     "mined": 1501,
     "crafted": 1652,
     "distanz": {
-     "fuss": 42.5,
-     "elytra": 110.4,
+     "fuss": 42.7,
+     "elytra": 114.0,
      "schwimmen": 2.6,
      "boot": 0.2
     },
-    "jumps": 7970,
-    "damage_taken": 44512,
-    "damage_dealt": 54994,
+    "jumps": 8004,
+    "damage_taken": 44773,
+    "damage_dealt": 55596,
     "fish_caught": 3,
     "enchanted": 0,
-    "drops": 1202,
+    "drops": 1213,
     "trades": 0,
     "totems": 0,
     "player_kills": 0,
@@ -2674,6 +2674,12 @@
   }
  ],
  "ereignisse": [
+  {
+   "t": "2026-12-23T09:43:25Z",
+   "typ": "advancement",
+   "spieler": "TheRealDmseife",
+   "text": "nether - distract piglin"
+  },
   {
    "t": "2026-12-23T08:50:34Z",
    "typ": "advancement",
@@ -4467,12 +4473,6 @@
    "typ": "tod",
    "spieler": "Bommel723",
    "text": "was slain by King313131"
-  },
-  {
-   "t": "2026-12-13T17:47:19Z",
-   "typ": "kill",
-   "spieler": "King313131",
-   "text": "hat Bommel723 erledigt (was slain by King313131)"
   }
  ],
  "server": {
@@ -4480,6 +4480,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 17.1,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-23 09:30 UTC"
+  "wann": "2026-12-23 10:00 UTC"
  }
 }
