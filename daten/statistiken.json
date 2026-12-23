@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-23 15:30 UTC",
+ "aktualisiert": "2026-12-23 16:00 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -219,26 +219,26 @@
   {
    "name": "TheRealDmseife",
    "stats": {
-    "playtime_h": 139.8,
+    "playtime_h": 140.1,
     "deaths": 74,
-    "mob_kills": 21435,
-    "distance_km": 1525.3,
-    "mined": 59076,
+    "mob_kills": 21442,
+    "distance_km": 1526.8,
+    "mined": 59618,
     "crafted": 149976,
     "distanz": {
-     "fuss": 374.6,
+     "fuss": 375.6,
      "elytra": 1123.4,
      "schwimmen": 9.9,
-     "boot": 7.6,
+     "boot": 8.1,
      "minecart": 1.2,
      "pferd": 8.6
     },
-    "jumps": 99126,
-    "damage_taken": 192924,
-    "damage_dealt": 761077,
+    "jumps": 99450,
+    "damage_taken": 193403,
+    "damage_dealt": 762018,
     "fish_caught": 6,
     "enchanted": 0,
-    "drops": 4109,
+    "drops": 4131,
     "trades": 0,
     "totems": 0,
     "player_kills": 67,
@@ -276,7 +276,7 @@
      ],
      [
       "stone",
-      5482
+      5698
      ],
      [
       "oak leaves",
@@ -284,7 +284,7 @@
      ],
      [
       "dirt",
-      1671
+      1692
      ],
      [
       "gravel",
@@ -1534,24 +1534,24 @@
   {
    "name": "Snaker666",
    "stats": {
-    "playtime_h": 18.0,
+    "playtime_h": 18.2,
     "deaths": 98,
-    "mob_kills": 5890,
-    "distance_km": 190.5,
-    "mined": 1992,
-    "crafted": 1917,
+    "mob_kills": 6046,
+    "distance_km": 195.3,
+    "mined": 2132,
+    "crafted": 2030,
     "distanz": {
-     "fuss": 47.7,
-     "elytra": 139.1,
+     "fuss": 48.0,
+     "elytra": 143.6,
      "schwimmen": 3.5,
      "boot": 0.2
     },
-    "jumps": 8624,
-    "damage_taken": 46229,
-    "damage_dealt": 59401,
+    "jumps": 8700,
+    "damage_taken": 46285,
+    "damage_dealt": 60462,
     "fish_caught": 3,
     "enchanted": 0,
-    "drops": 1278,
+    "drops": 1293,
     "trades": 0,
     "totems": 0,
     "player_kills": 0,
@@ -1588,6 +1588,10 @@
       323
      ],
      [
+      "clay",
+      104
+     ],
+     [
       "granite",
       100
      ],
@@ -1597,10 +1601,6 @@
      ],
      [
       "torch",
-      71
-     ],
-     [
-      "wet sponge",
       71
      ]
     ],
@@ -1614,20 +1614,20 @@
       126
      ],
      [
+      "clay",
+      102
+     ],
+     [
+      "oak planks",
+      96
+     ],
+     [
       "torch",
       94
      ],
      [
-      "oak planks",
-      92
-     ],
-     [
       "emerald block",
       89
-     ],
-     [
-      "bread",
-      42
      ]
     ]
    }
@@ -2674,6 +2674,12 @@
   }
  ],
  "ereignisse": [
+  {
+   "t": "2026-12-23T15:56:31Z",
+   "typ": "tod",
+   "spieler": "TheRealDmseife",
+   "text": "fell from a high place"
+  },
   {
    "t": "2026-12-23T14:05:59Z",
    "typ": "advancement",
@@ -4467,12 +4473,6 @@
    "typ": "tod",
    "spieler": "TheRealDmseife",
    "text": "was burned to a crisp while fighting [SC] BobBo..."
-  },
-  {
-   "t": "2026-12-14T17:27:37Z",
-   "typ": "tod",
-   "spieler": "TheRealDmseife",
-   "text": "was burned to a crisp while fighting [SC] BobBo..."
   }
  ],
  "server": {
@@ -4480,6 +4480,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 17.4,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-23 15:30 UTC"
+  "wann": "2026-12-23 16:00 UTC"
  }
 }
