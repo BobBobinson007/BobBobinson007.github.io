@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-23 08:30 UTC",
+ "aktualisiert": "2026-12-23 09:00 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -432,22 +432,22 @@
   {
    "name": "King313131",
    "stats": {
-    "playtime_h": 107.0,
+    "playtime_h": 107.1,
     "deaths": 177,
     "mob_kills": 19085,
-    "distance_km": 1720.0,
-    "mined": 55443,
+    "distance_km": 1720.7,
+    "mined": 55585,
     "crafted": 27451,
     "distanz": {
-     "fuss": 301.0,
-     "elytra": 1390.9,
-     "schwimmen": 20.1,
+     "fuss": 301.2,
+     "elytra": 1391.3,
+     "schwimmen": 20.3,
      "boot": 3.1,
      "minecart": 2.8,
      "pferd": 2.0
     },
-    "jumps": 118688,
-    "damage_taken": 263334,
+    "jumps": 118709,
+    "damage_taken": 263476,
     "damage_dealt": 946372,
     "fish_caught": 1,
     "enchanted": 0,
@@ -1641,24 +1641,24 @@
   {
    "name": "Snaker666",
    "stats": {
-    "playtime_h": 14.8,
+    "playtime_h": 15.1,
     "deaths": 97,
-    "mob_kills": 4689,
-    "distance_km": 141.1,
-    "mined": 1459,
+    "mob_kills": 5295,
+    "distance_km": 146.6,
+    "mined": 1474,
     "crafted": 1642,
     "distanz": {
-     "fuss": 41.3,
-     "elytra": 97.0,
+     "fuss": 41.9,
+     "elytra": 102.0,
      "schwimmen": 2.6,
      "boot": 0.2
     },
-    "jumps": 7774,
-    "damage_taken": 44224,
-    "damage_dealt": 52271,
+    "jumps": 7864,
+    "damage_taken": 44417,
+    "damage_dealt": 54984,
     "fish_caught": 3,
     "enchanted": 0,
-    "drops": 799,
+    "drops": 1199,
     "trades": 0,
     "totems": 0,
     "player_kills": 0,
@@ -2674,6 +2674,12 @@
   }
  ],
  "ereignisse": [
+  {
+   "t": "2026-12-23T08:50:34Z",
+   "typ": "advancement",
+   "spieler": "Snaker666",
+   "text": "story - form obsidian"
+  },
   {
    "t": "2026-12-22T20:27:29Z",
    "typ": "advancement",
@@ -4467,12 +4473,6 @@
    "typ": "kill",
    "spieler": "King313131",
    "text": "hat Bommel723 erledigt (was slain by King313131)"
-  },
-  {
-   "t": "2026-12-13T17:47:07Z",
-   "typ": "tod",
-   "spieler": "Bommel723",
-   "text": "fell from a high place"
   }
  ],
  "server": {
@@ -4480,6 +4480,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 17.1,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-23 08:30 UTC"
+  "wann": "2026-12-23 09:00 UTC"
  }
 }
