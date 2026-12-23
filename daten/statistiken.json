@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-23 12:30 UTC",
+ "aktualisiert": "2026-12-23 13:00 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -432,26 +432,26 @@
   {
    "name": "King313131",
    "stats": {
-    "playtime_h": 110.1,
+    "playtime_h": 110.6,
     "deaths": 177,
-    "mob_kills": 19554,
-    "distance_km": 1760.0,
-    "mined": 56388,
-    "crafted": 27709,
+    "mob_kills": 19557,
+    "distance_km": 1764.9,
+    "mined": 56751,
+    "crafted": 28037,
     "distanz": {
-     "fuss": 307.8,
-     "elytra": 1420.8,
-     "schwimmen": 23.4,
+     "fuss": 309.2,
+     "elytra": 1423.7,
+     "schwimmen": 24.0,
      "boot": 3.1,
      "minecart": 2.8,
      "pferd": 2.0
     },
-    "jumps": 120566,
-    "damage_taken": 267908,
-    "damage_dealt": 959641,
+    "jumps": 121014,
+    "damage_taken": 268406,
+    "damage_dealt": 961021,
     "fish_caught": 1,
     "enchanted": 0,
-    "drops": 3027,
+    "drops": 3110,
     "trades": 0,
     "totems": 0,
     "player_kills": 113,
@@ -489,11 +489,11 @@
      ],
      [
       "stone",
-      4435
+      4643
      ],
      [
       "deepslate",
-      3238
+      3327
      ],
      [
       "basalt",
@@ -645,25 +645,25 @@
   {
    "name": "Manumel12",
    "stats": {
-    "playtime_h": 58.0,
+    "playtime_h": 58.5,
     "deaths": 15,
-    "mob_kills": 23846,
-    "distance_km": 797.2,
-    "mined": 49395,
-    "crafted": 34214,
+    "mob_kills": 23847,
+    "distance_km": 802.9,
+    "mined": 49529,
+    "crafted": 35280,
     "distanz": {
-     "fuss": 184.5,
-     "elytra": 598.0,
-     "schwimmen": 14.1,
+     "fuss": 186.9,
+     "elytra": 601.2,
+     "schwimmen": 14.2,
      "boot": 0.5,
      "pferd": 0.1
     },
-    "jumps": 35152,
-    "damage_taken": 110754,
-    "damage_dealt": 458305,
+    "jumps": 35321,
+    "damage_taken": 111164,
+    "damage_dealt": 458506,
     "fish_caught": 25,
     "enchanted": 0,
-    "drops": 8022,
+    "drops": 8031,
     "trades": 0,
     "totems": 0,
     "player_kills": 31,
@@ -705,7 +705,7 @@
      ],
      [
       "blue concrete",
-      1203
+      1207
      ],
      [
       "nether quartz ore",
@@ -956,26 +956,26 @@
   {
    "name": "Devolos2358",
    "stats": {
-    "playtime_h": 41.6,
+    "playtime_h": 42.1,
     "deaths": 7,
-    "mob_kills": 7454,
-    "distance_km": 802.2,
-    "mined": 36931,
-    "crafted": 20611,
+    "mob_kills": 7490,
+    "distance_km": 810.7,
+    "mined": 37029,
+    "crafted": 20612,
     "distanz": {
-     "fuss": 110.5,
-     "elytra": 683.9,
-     "schwimmen": 6.0,
+     "fuss": 111.9,
+     "elytra": 690.8,
+     "schwimmen": 6.2,
      "boot": 1.6,
      "minecart": 0.1,
      "pferd": 0.1
     },
-    "jumps": 40185,
-    "damage_taken": 123474,
-    "damage_dealt": 270886,
+    "jumps": 40564,
+    "damage_taken": 124751,
+    "damage_dealt": 272574,
     "fish_caught": 3,
     "enchanted": 0,
-    "drops": 2205,
+    "drops": 2229,
     "trades": 0,
     "totems": 0,
     "player_kills": 73,
@@ -1145,23 +1145,23 @@
   {
    "name": "Bommel723",
    "stats": {
-    "playtime_h": 36.8,
+    "playtime_h": 37.2,
     "deaths": 75,
-    "mob_kills": 3527,
-    "distance_km": 641.8,
-    "mined": 11050,
+    "mob_kills": 3531,
+    "distance_km": 651.5,
+    "mined": 11087,
     "crafted": 6649,
     "distanz": {
-     "fuss": 106.5,
-     "elytra": 525.1,
+     "fuss": 108.8,
+     "elytra": 532.4,
      "schwimmen": 10.2
     },
-    "jumps": 21759,
-    "damage_taken": 87616,
-    "damage_dealt": 131072,
+    "jumps": 22032,
+    "damage_taken": 88420,
+    "damage_dealt": 131879,
     "fish_caught": 3,
     "enchanted": 0,
-    "drops": 2771,
+    "drops": 2775,
     "trades": 0,
     "totems": 0,
     "player_kills": 26,
@@ -1179,7 +1179,7 @@
     "top_mined": [
      [
       "stone",
-      2389
+      2391
      ],
      [
       "gray concrete",
@@ -1532,6 +1532,107 @@
    }
   },
   {
+   "name": "Snaker666",
+   "stats": {
+    "playtime_h": 17.9,
+    "deaths": 98,
+    "mob_kills": 5890,
+    "distance_km": 189.5,
+    "mined": 1990,
+    "crafted": 1917,
+    "distanz": {
+     "fuss": 47.5,
+     "elytra": 138.4,
+     "schwimmen": 3.5,
+     "boot": 0.2
+    },
+    "jumps": 8604,
+    "damage_taken": 46193,
+    "damage_dealt": 59401,
+    "fish_caught": 3,
+    "enchanted": 0,
+    "drops": 1278,
+    "trades": 0,
+    "totems": 0,
+    "player_kills": 0,
+    "killed_by_player": 82,
+    "top_killed_by": [
+     [
+      "Spieler",
+      82
+     ],
+     [
+      "enderman",
+      2
+     ],
+     [
+      "zombie",
+      2
+     ],
+     [
+      "skeleton",
+      1
+     ],
+     [
+      "creeper",
+      1
+     ]
+    ],
+    "top_mined": [
+     [
+      "stone",
+      471
+     ],
+     [
+      "sand",
+      323
+     ],
+     [
+      "granite",
+      100
+     ],
+     [
+      "end stone",
+      81
+     ],
+     [
+      "torch",
+      71
+     ],
+     [
+      "wet sponge",
+      71
+     ]
+    ],
+    "top_crafted": [
+     [
+      "emerald",
+      1221
+     ],
+     [
+      "wheat",
+      126
+     ],
+     [
+      "torch",
+      94
+     ],
+     [
+      "oak planks",
+      92
+     ],
+     [
+      "emerald block",
+      89
+     ],
+     [
+      "bread",
+      42
+     ]
+    ]
+   }
+  },
+  {
    "name": "BooklyTooCozy",
    "stats": {
     "playtime_h": 17.4,
@@ -1634,107 +1735,6 @@
      [
       "stick",
       261
-     ]
-    ]
-   }
-  },
-  {
-   "name": "Snaker666",
-   "stats": {
-    "playtime_h": 17.4,
-    "deaths": 98,
-    "mob_kills": 5890,
-    "distance_km": 185.3,
-    "mined": 1980,
-    "crafted": 1917,
-    "distanz": {
-     "fuss": 46.1,
-     "elytra": 136.1,
-     "schwimmen": 2.9,
-     "boot": 0.2
-    },
-    "jumps": 8481,
-    "damage_taken": 45875,
-    "damage_dealt": 59376,
-    "fish_caught": 3,
-    "enchanted": 0,
-    "drops": 1264,
-    "trades": 0,
-    "totems": 0,
-    "player_kills": 0,
-    "killed_by_player": 82,
-    "top_killed_by": [
-     [
-      "Spieler",
-      82
-     ],
-     [
-      "enderman",
-      2
-     ],
-     [
-      "zombie",
-      2
-     ],
-     [
-      "skeleton",
-      1
-     ],
-     [
-      "creeper",
-      1
-     ]
-    ],
-    "top_mined": [
-     [
-      "stone",
-      471
-     ],
-     [
-      "sand",
-      323
-     ],
-     [
-      "granite",
-      100
-     ],
-     [
-      "end stone",
-      81
-     ],
-     [
-      "wet sponge",
-      71
-     ],
-     [
-      "torch",
-      70
-     ]
-    ],
-    "top_crafted": [
-     [
-      "emerald",
-      1221
-     ],
-     [
-      "wheat",
-      126
-     ],
-     [
-      "torch",
-      94
-     ],
-     [
-      "oak planks",
-      92
-     ],
-     [
-      "emerald block",
-      89
-     ],
-     [
-      "bread",
-      42
      ]
     ]
    }
@@ -4480,6 +4480,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 17.1,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-23 12:30 UTC"
+  "wann": "2026-12-23 13:00 UTC"
  }
 }
