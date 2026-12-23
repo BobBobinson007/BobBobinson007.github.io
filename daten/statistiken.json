@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-23 22:00 UTC",
+ "aktualisiert": "2026-12-23 22:30 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -219,26 +219,26 @@
   {
    "name": "TheRealDmseife",
    "stats": {
-    "playtime_h": 143.5,
-    "deaths": 75,
-    "mob_kills": 21492,
-    "distance_km": 1539.1,
-    "mined": 60747,
-    "crafted": 150816,
+    "playtime_h": 144.0,
+    "deaths": 77,
+    "mob_kills": 21511,
+    "distance_km": 1541.2,
+    "mined": 61359,
+    "crafted": 151024,
     "distanz": {
-     "fuss": 384.9,
+     "fuss": 386.9,
      "elytra": 1125.2,
      "schwimmen": 9.9,
      "boot": 8.1,
      "minecart": 1.2,
      "pferd": 9.9
     },
-    "jumps": 101321,
-    "damage_taken": 194623,
-    "damage_dealt": 769881,
+    "jumps": 102023,
+    "damage_taken": 195954,
+    "damage_dealt": 770906,
     "fish_caught": 6,
     "enchanted": 0,
-    "drops": 4164,
+    "drops": 4170,
     "trades": 0,
     "totems": 0,
     "player_kills": 67,
@@ -261,18 +261,18 @@
       1
      ],
      [
-      "ravager",
+      "piglin brute",
       1
      ],
      [
-      "creeper",
+      "ravager",
       1
      ]
     ],
     "top_mined": [
      [
       "netherrack",
-      25123
+      25499
      ],
      [
       "stone",
@@ -284,7 +284,7 @@
      ],
      [
       "dirt",
-      1727
+      1732
      ],
      [
       "gravel",
@@ -314,7 +314,7 @@
      ],
      [
       "gold ingot",
-      8326
+      8348
      ],
      [
       "stick",
@@ -1534,20 +1534,20 @@
   {
    "name": "Snaker666",
    "stats": {
-    "playtime_h": 20.5,
+    "playtime_h": 20.7,
     "deaths": 98,
     "mob_kills": 6507,
-    "distance_km": 255.3,
-    "mined": 3102,
-    "crafted": 2085,
+    "distance_km": 264.0,
+    "mined": 3335,
+    "crafted": 2119,
     "distanz": {
-     "fuss": 57.2,
-     "elytra": 193.8,
+     "fuss": 57.6,
+     "elytra": 202.2,
      "schwimmen": 4.1,
      "boot": 0.2
     },
-    "jumps": 9749,
-    "damage_taken": 47134,
+    "jumps": 9835,
+    "damage_taken": 47148,
     "damage_dealt": 82419,
     "fish_caught": 3,
     "enchanted": 0,
@@ -1585,11 +1585,15 @@
      ],
      [
       "stone",
-      492
+      498
      ],
      [
       "sand",
       325
+     ],
+     [
+      "coal ore",
+      223
      ],
      [
       "short grass",
@@ -1598,10 +1602,6 @@
      [
       "clay",
       104
-     ],
-     [
-      "granite",
-      100
      ]
     ],
     "top_crafted": [
@@ -2674,6 +2674,12 @@
   }
  ],
  "ereignisse": [
+  {
+   "t": "2026-12-23T22:17:58Z",
+   "typ": "tod",
+   "spieler": "TheRealDmseife",
+   "text": "was slain by Piglin Brute"
+  },
   {
    "t": "2026-12-23T20:29:37Z",
    "typ": "advancement",
@@ -4467,19 +4473,13 @@
    "typ": "tod",
    "spieler": "BobBobinson007",
    "text": "was slain by [SC] TheRealD..."
-  },
-  {
-   "t": "2026-12-16T09:25:43Z",
-   "typ": "tod",
-   "spieler": "TheRealDmseife",
-   "text": "was slain by [SC] BobBo..."
   }
  ],
  "server": {
   "cpu": "Intel Core i5-8500T CPU @ 2.10GHz",
   "ram_gb": 6.8,
-  "welt_aktuell_gb": 19.4,
+  "welt_aktuell_gb": 19.5,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-23 22:00 UTC"
+  "wann": "2026-12-23 22:30 UTC"
  }
 }
