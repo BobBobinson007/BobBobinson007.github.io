@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-23 16:00 UTC",
+ "aktualisiert": "2026-12-23 16:30 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -219,26 +219,26 @@
   {
    "name": "TheRealDmseife",
    "stats": {
-    "playtime_h": 140.1,
-    "deaths": 74,
-    "mob_kills": 21442,
-    "distance_km": 1526.8,
-    "mined": 59618,
-    "crafted": 149976,
+    "playtime_h": 140.6,
+    "deaths": 75,
+    "mob_kills": 21465,
+    "distance_km": 1529.9,
+    "mined": 59734,
+    "crafted": 150302,
     "distanz": {
-     "fuss": 375.6,
-     "elytra": 1123.4,
+     "fuss": 377.0,
+     "elytra": 1125.2,
      "schwimmen": 9.9,
      "boot": 8.1,
      "minecart": 1.2,
      "pferd": 8.6
     },
-    "jumps": 99450,
-    "damage_taken": 193403,
-    "damage_dealt": 762018,
+    "jumps": 100161,
+    "damage_taken": 193869,
+    "damage_dealt": 765995,
     "fish_caught": 6,
     "enchanted": 0,
-    "drops": 4131,
+    "drops": 4154,
     "trades": 0,
     "totems": 0,
     "player_kills": 67,
@@ -276,7 +276,7 @@
      ],
      [
       "stone",
-      5698
+      5703
      ],
      [
       "oak leaves",
@@ -284,7 +284,7 @@
      ],
      [
       "dirt",
-      1692
+      1704
      ],
      [
       "gravel",
@@ -318,7 +318,7 @@
      ],
      [
       "stick",
-      8136
+      8140
      ]
     ]
    }
@@ -1534,24 +1534,24 @@
   {
    "name": "Snaker666",
    "stats": {
-    "playtime_h": 18.2,
+    "playtime_h": 18.6,
     "deaths": 98,
-    "mob_kills": 6046,
-    "distance_km": 195.3,
-    "mined": 2132,
-    "crafted": 2030,
+    "mob_kills": 6395,
+    "distance_km": 200.6,
+    "mined": 2134,
+    "crafted": 2036,
     "distanz": {
-     "fuss": 48.0,
-     "elytra": 143.6,
-     "schwimmen": 3.5,
+     "fuss": 48.5,
+     "elytra": 148.1,
+     "schwimmen": 3.8,
      "boot": 0.2
     },
-    "jumps": 8700,
-    "damage_taken": 46285,
-    "damage_dealt": 60462,
+    "jumps": 8782,
+    "damage_taken": 46548,
+    "damage_dealt": 63287,
     "fish_caught": 3,
     "enchanted": 0,
-    "drops": 1293,
+    "drops": 1315,
     "trades": 0,
     "totems": 0,
     "player_kills": 0,
@@ -2674,6 +2674,24 @@
   }
  ],
  "ereignisse": [
+  {
+   "t": "2026-12-23T16:22:59Z",
+   "typ": "advancement",
+   "spieler": "TheRealDmseife",
+   "text": "adventure - lightning rod with villager no fire"
+  },
+  {
+   "t": "2026-12-23T16:02:07Z",
+   "typ": "advancement",
+   "spieler": "Snaker666",
+   "text": "husbandry - tactical fishing"
+  },
+  {
+   "t": "2026-12-23T16:01:42Z",
+   "typ": "advancement",
+   "spieler": "TheRealDmseife",
+   "text": "nether - fast travel"
+  },
   {
    "t": "2026-12-23T15:56:31Z",
    "typ": "tod",
@@ -4455,24 +4473,6 @@
    "typ": "tod",
    "spieler": "BobBobinson007",
    "text": "experienced kinetic energy"
-  },
-  {
-   "t": "2026-12-14T18:04:24Z",
-   "typ": "tod",
-   "spieler": "TheRealDmseife",
-   "text": "was smashed by [SC] BobBo..."
-  },
-  {
-   "t": "2026-12-14T18:03:27Z",
-   "typ": "tod",
-   "spieler": "BobBobinson007",
-   "text": "was smashed by [SC] TheRealD..."
-  },
-  {
-   "t": "2026-12-14T17:49:00Z",
-   "typ": "tod",
-   "spieler": "TheRealDmseife",
-   "text": "was burned to a crisp while fighting [SC] BobBo..."
   }
  ],
  "server": {
@@ -4480,6 +4480,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 17.4,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-23 16:00 UTC"
+  "wann": "2026-12-23 16:30 UTC"
  }
 }
