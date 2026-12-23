@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-23 16:30 UTC",
+ "aktualisiert": "2026-12-23 17:00 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -219,23 +219,23 @@
   {
    "name": "TheRealDmseife",
    "stats": {
-    "playtime_h": 140.6,
+    "playtime_h": 141.0,
     "deaths": 75,
     "mob_kills": 21465,
-    "distance_km": 1529.9,
-    "mined": 59734,
-    "crafted": 150302,
+    "distance_km": 1532.4,
+    "mined": 59790,
+    "crafted": 150329,
     "distanz": {
-     "fuss": 377.0,
+     "fuss": 378.2,
      "elytra": 1125.2,
      "schwimmen": 9.9,
      "boot": 8.1,
      "minecart": 1.2,
-     "pferd": 8.6
+     "pferd": 9.9
     },
-    "jumps": 100161,
-    "damage_taken": 193869,
-    "damage_dealt": 765995,
+    "jumps": 100402,
+    "damage_taken": 194104,
+    "damage_dealt": 766480,
     "fish_caught": 6,
     "enchanted": 0,
     "drops": 4154,
@@ -284,7 +284,7 @@
      ],
      [
       "dirt",
-      1704
+      1718
      ],
      [
       "gravel",
@@ -435,18 +435,18 @@
     "playtime_h": 111.8,
     "deaths": 177,
     "mob_kills": 19603,
-    "distance_km": 1808.0,
-    "mined": 56818,
+    "distance_km": 1808.1,
+    "mined": 56819,
     "crafted": 28245,
     "distanz": {
-     "fuss": 311.5,
+     "fuss": 311.6,
      "elytra": 1464.5,
      "schwimmen": 24.1,
      "boot": 3.1,
      "minecart": 2.8,
      "pferd": 2.0
     },
-    "jumps": 121586,
+    "jumps": 121625,
     "damage_taken": 270103,
     "damage_dealt": 968127,
     "fish_caught": 1,
@@ -4480,6 +4480,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 17.4,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-23 16:30 UTC"
+  "wann": "2026-12-23 17:00 UTC"
  }
 }
