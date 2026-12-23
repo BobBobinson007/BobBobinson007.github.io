@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-23 13:30 UTC",
+ "aktualisiert": "2026-12-23 14:00 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -432,26 +432,26 @@
   {
    "name": "King313131",
    "stats": {
-    "playtime_h": 111.1,
+    "playtime_h": 111.6,
     "deaths": 177,
-    "mob_kills": 19583,
-    "distance_km": 1779.6,
-    "mined": 56776,
+    "mob_kills": 19603,
+    "distance_km": 1804.9,
+    "mined": 56801,
     "crafted": 28244,
     "distanz": {
-     "fuss": 310.7,
-     "elytra": 1436.8,
+     "fuss": 311.4,
+     "elytra": 1461.5,
      "schwimmen": 24.1,
      "boot": 3.1,
      "minecart": 2.8,
      "pferd": 2.0
     },
-    "jumps": 121313,
-    "damage_taken": 269114,
-    "damage_dealt": 962451,
+    "jumps": 121478,
+    "damage_taken": 270022,
+    "damage_dealt": 968127,
     "fish_caught": 1,
     "enchanted": 0,
-    "drops": 3113,
+    "drops": 3116,
     "trades": 0,
     "totems": 0,
     "player_kills": 113,
@@ -956,26 +956,26 @@
   {
    "name": "Devolos2358",
    "stats": {
-    "playtime_h": 42.4,
+    "playtime_h": 42.5,
     "deaths": 7,
     "mob_kills": 7497,
-    "distance_km": 815.4,
+    "distance_km": 817.5,
     "mined": 37124,
     "crafted": 20676,
     "distanz": {
-     "fuss": 112.9,
-     "elytra": 694.5,
+     "fuss": 113.0,
+     "elytra": 696.5,
      "schwimmen": 6.2,
      "boot": 1.6,
      "minecart": 0.1,
      "pferd": 0.1
     },
-    "jumps": 40965,
-    "damage_taken": 125152,
+    "jumps": 41097,
+    "damage_taken": 125338,
     "damage_dealt": 274193,
     "fish_caught": 3,
     "enchanted": 0,
-    "drops": 2243,
+    "drops": 2244,
     "trades": 0,
     "totems": 0,
     "player_kills": 73,
@@ -4478,8 +4478,8 @@
  "server": {
   "cpu": "Intel Core i5-8500T CPU @ 2.10GHz",
   "ram_gb": 6.8,
-  "welt_aktuell_gb": 17.1,
+  "welt_aktuell_gb": 17.4,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-23 13:30 UTC"
+  "wann": "2026-12-23 14:00 UTC"
  }
 }
