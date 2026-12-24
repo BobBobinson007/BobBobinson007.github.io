@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-24 09:00 UTC",
+ "aktualisiert": "2026-12-24 09:30 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -432,26 +432,26 @@
   {
    "name": "King313131",
    "stats": {
-    "playtime_h": 115.1,
+    "playtime_h": 115.2,
     "deaths": 177,
     "mob_kills": 19814,
-    "distance_km": 1894.1,
-    "mined": 58247,
+    "distance_km": 1894.9,
+    "mined": 58329,
     "crafted": 29546,
     "distanz": {
      "fuss": 320.3,
-     "elytra": 1541.3,
+     "elytra": 1542.0,
      "schwimmen": 24.6,
      "boot": 3.1,
      "minecart": 2.8,
      "pferd": 2.0
     },
-    "jumps": 124901,
-    "damage_taken": 275058,
+    "jumps": 124986,
+    "damage_taken": 275081,
     "damage_dealt": 983033,
     "fish_caught": 1,
     "enchanted": 0,
-    "drops": 3178,
+    "drops": 3179,
     "trades": 0,
     "totems": 0,
     "player_kills": 113,
@@ -489,7 +489,7 @@
      ],
      [
       "stone",
-      5036
+      5100
      ],
      [
       "deepslate",
@@ -540,24 +540,24 @@
    "name": "the_carlito_",
    "stats": {
     "playtime_h": 101.4,
-    "deaths": 162,
+    "deaths": 163,
     "mob_kills": 807,
-    "distance_km": 283.0,
+    "distance_km": 283.3,
     "mined": 20097,
     "crafted": 59131,
     "distanz": {
      "fuss": 125.1,
      "elytra": 137.1,
-     "schwimmen": 12.7,
+     "schwimmen": 12.9,
      "boot": 2.8,
      "minecart": 5.3
     },
-    "jumps": 21143,
-    "damage_taken": 80353,
+    "jumps": 21148,
+    "damage_taken": 80533,
     "damage_dealt": 96969,
-    "fish_caught": 7,
+    "fish_caught": 10,
     "enchanted": 0,
-    "drops": 1514,
+    "drops": 1516,
     "trades": 0,
     "totems": 0,
     "player_kills": 5,
@@ -2675,6 +2675,12 @@
  ],
  "ereignisse": [
   {
+   "t": "2026-12-24T09:25:07Z",
+   "typ": "tod",
+   "spieler": "the_carlito_",
+   "text": "drowned"
+  },
+  {
    "t": "2026-12-23T22:17:58Z",
    "typ": "tod",
    "spieler": "TheRealDmseife",
@@ -4467,12 +4473,6 @@
    "typ": "tod",
    "spieler": "TheRealDmseife",
    "text": "was blown up by Creeper"
-  },
-  {
-   "t": "2026-12-16T09:26:09Z",
-   "typ": "tod",
-   "spieler": "BobBobinson007",
-   "text": "was slain by [SC] TheRealD..."
   }
  ],
  "server": {
@@ -4480,6 +4480,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 19.5,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-24 09:00 UTC"
+  "wann": "2026-12-24 09:30 UTC"
  }
 }
