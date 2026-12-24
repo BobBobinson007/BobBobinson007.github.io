@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-24 08:00 UTC",
+ "aktualisiert": "2026-12-24 08:30 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -1534,24 +1534,24 @@
   {
    "name": "Snaker666",
    "stats": {
-    "playtime_h": 20.7,
+    "playtime_h": 21.0,
     "deaths": 98,
     "mob_kills": 6507,
-    "distance_km": 264.0,
-    "mined": 3335,
-    "crafted": 2119,
+    "distance_km": 265.1,
+    "mined": 3396,
+    "crafted": 2149,
     "distanz": {
-     "fuss": 57.6,
-     "elytra": 202.2,
+     "fuss": 58.3,
+     "elytra": 202.6,
      "schwimmen": 4.1,
      "boot": 0.2
     },
-    "jumps": 9835,
-    "damage_taken": 47148,
+    "jumps": 9927,
+    "damage_taken": 47345,
     "damage_dealt": 82419,
     "fish_caught": 3,
     "enchanted": 0,
-    "drops": 1360,
+    "drops": 1381,
     "trades": 0,
     "totems": 0,
     "player_kills": 0,
@@ -4480,6 +4480,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 19.5,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-24 08:00 UTC"
+  "wann": "2026-12-24 08:30 UTC"
  }
 }
