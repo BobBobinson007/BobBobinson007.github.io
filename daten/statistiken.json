@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-23 23:30 UTC",
+ "aktualisiert": "2026-12-24 00:00 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -219,23 +219,23 @@
   {
    "name": "TheRealDmseife",
    "stats": {
-    "playtime_h": 144.7,
+    "playtime_h": 145.2,
     "deaths": 77,
-    "mob_kills": 21521,
-    "distance_km": 1544.2,
-    "mined": 65583,
-    "crafted": 151382,
+    "mob_kills": 21528,
+    "distance_km": 1546.9,
+    "mined": 65728,
+    "crafted": 153141,
     "distanz": {
-     "fuss": 389.9,
+     "fuss": 392.4,
      "elytra": 1125.2,
-     "schwimmen": 9.9,
+     "schwimmen": 10.2,
      "boot": 8.1,
      "minecart": 1.2,
      "pferd": 9.9
     },
-    "jumps": 102514,
-    "damage_taken": 197054,
-    "damage_dealt": 772996,
+    "jumps": 103078,
+    "damage_taken": 197210,
+    "damage_dealt": 773657,
     "fish_caught": 6,
     "enchanted": 0,
     "drops": 4195,
@@ -302,7 +302,7 @@
      ],
      [
       "gold nugget",
-      19857
+      21239
      ],
      [
       "cherry planks",
@@ -314,7 +314,7 @@
      ],
      [
       "gold ingot",
-      8473
+      8599
      ],
      [
       "stick",
@@ -4480,6 +4480,6 @@
   "ram_gb": 6.8,
   "welt_aktuell_gb": 19.5,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-23 23:30 UTC"
+  "wann": "2026-12-24 00:00 UTC"
  }
 }
