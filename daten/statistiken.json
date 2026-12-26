@@ -1,30 +1,30 @@
 {
- "aktualisiert": "2026-12-26 14:30 UTC",
+ "aktualisiert": "2026-12-26 15:00 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
    "name": "BobBobinson007",
    "stats": {
-    "playtime_h": 422.0,
+    "playtime_h": 422.5,
     "deaths": 211,
-    "mob_kills": 64549,
-    "distance_km": 3427.5,
-    "mined": 213743,
-    "crafted": 177704,
+    "mob_kills": 64550,
+    "distance_km": 3429.5,
+    "mined": 217632,
+    "crafted": 177786,
     "distanz": {
-     "fuss": 906.3,
+     "fuss": 908.3,
      "elytra": 2457.8,
      "schwimmen": 35.7,
      "boot": 23.5,
      "minecart": 1.8,
      "pferd": 2.4
     },
-    "jumps": 279426,
-    "damage_taken": 455058,
-    "damage_dealt": 1446951,
+    "jumps": 280093,
+    "damage_taken": 455729,
+    "damage_dealt": 1447151,
     "fish_caught": 129,
     "enchanted": 0,
-    "drops": 10249,
+    "drops": 10254,
     "trades": 0,
     "totems": 0,
     "player_kills": 69,
@@ -62,7 +62,7 @@
      ],
      [
       "netherrack",
-      28364
+      32067
      ],
      [
       "sand",
@@ -112,26 +112,26 @@
   {
    "name": "TheRealDmseife",
    "stats": {
-    "playtime_h": 147.1,
+    "playtime_h": 147.6,
     "deaths": 78,
-    "mob_kills": 21584,
-    "distance_km": 1551.4,
-    "mined": 66510,
-    "crafted": 153221,
+    "mob_kills": 21638,
+    "distance_km": 1553.7,
+    "mined": 67127,
+    "crafted": 153225,
     "distanz": {
-     "fuss": 396.9,
+     "fuss": 399.2,
      "elytra": 1125.2,
      "schwimmen": 10.2,
      "boot": 8.1,
      "minecart": 1.2,
      "pferd": 9.9
     },
-    "jumps": 104765,
-    "damage_taken": 199936,
-    "damage_dealt": 782198,
+    "jumps": 105172,
+    "damage_taken": 200505,
+    "damage_dealt": 783933,
     "fish_caught": 6,
     "enchanted": 0,
-    "drops": 4231,
+    "drops": 4254,
     "trades": 0,
     "totems": 0,
     "player_kills": 67,
@@ -165,7 +165,7 @@
     "top_mined": [
      [
       "netherrack",
-      29623
+      29640
      ],
      [
       "stone",
@@ -2024,6 +2024,6 @@
   "ram_gb": 11.7,
   "welt_aktuell_gb": 19.7,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-26 14:30 UTC"
+  "wann": "2026-12-26 15:00 UTC"
  }
 }
