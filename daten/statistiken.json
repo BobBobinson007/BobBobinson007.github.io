@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-26 20:00 UTC",
+ "aktualisiert": "2026-12-26 20:30 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -112,26 +112,26 @@
   {
    "name": "TheRealDmseife",
    "stats": {
-    "playtime_h": 150.0,
+    "playtime_h": 150.5,
     "deaths": 78,
-    "mob_kills": 21733,
-    "distance_km": 1566.5,
-    "mined": 68437,
-    "crafted": 155447,
+    "mob_kills": 21751,
+    "distance_km": 1568.3,
+    "mined": 69209,
+    "crafted": 155471,
     "distanz": {
-     "fuss": 406.5,
+     "fuss": 408.3,
      "elytra": 1125.2,
      "schwimmen": 10.7,
      "boot": 13.1,
      "minecart": 1.2,
      "pferd": 9.9
     },
-    "jumps": 107370,
-    "damage_taken": 201928,
-    "damage_dealt": 797440,
+    "jumps": 108249,
+    "damage_taken": 202508,
+    "damage_dealt": 799246,
     "fish_caught": 6,
     "enchanted": 0,
-    "drops": 4282,
+    "drops": 4284,
     "trades": 0,
     "totems": 0,
     "player_kills": 67,
@@ -165,7 +165,7 @@
     "top_mined": [
      [
       "netherrack",
-      29705
+      29929
      ],
      [
       "stone",
@@ -180,12 +180,12 @@
       1741
      ],
      [
-      "gravel",
-      1524
+      "nether quartz ore",
+      1675
      ],
      [
-      "nether quartz ore",
-      1312
+      "gravel",
+      1524
      ]
     ],
     "top_crafted": [
@@ -207,7 +207,7 @@
      ],
      [
       "gold ingot",
-      8661
+      8679
      ],
      [
       "stick",
@@ -325,20 +325,20 @@
   {
    "name": "Snaker666",
    "stats": {
-    "playtime_h": 0.9,
+    "playtime_h": 1.1,
     "deaths": 0,
-    "mob_kills": 1,
-    "distance_km": 24.8,
-    "mined": 750,
-    "crafted": 352,
+    "mob_kills": 2,
+    "distance_km": 26.0,
+    "mined": 760,
+    "crafted": 373,
     "distanz": {
-     "fuss": 1.0,
+     "fuss": 1.5,
      "elytra": 23.6,
-     "schwimmen": 0.2
+     "schwimmen": 0.9
     },
-    "jumps": 299,
-    "damage_taken": 55,
-    "damage_dealt": 9,
+    "jumps": 405,
+    "damage_taken": 64,
+    "damage_dealt": 341,
     "fish_caught": 0,
     "enchanted": 0,
     "drops": 33,
@@ -379,6 +379,10 @@
       343
      ],
      [
+      "emerald",
+      21
+     ],
+     [
       "firework rocket",
       6
      ],
@@ -391,6 +395,12 @@
   }
  ],
  "ereignisse": [
+  {
+   "t": "2026-12-26T20:14:43Z",
+   "typ": "advancement",
+   "spieler": "Snaker666",
+   "text": "adventure - trade"
+  },
   {
    "t": "2026-12-26T19:57:04Z",
    "typ": "advancement",
@@ -2184,12 +2194,6 @@
    "typ": "advancement",
    "spieler": "TheRealDmseife",
    "text": "story - upgrade tools"
-  },
-  {
-   "t": "2026-11-20T19:12:07Z",
-   "typ": "tod",
-   "spieler": "the_carlito_",
-   "text": "was slain by [SC] ZickZackBoss  +"
   }
  ],
  "server": {
@@ -2197,6 +2201,6 @@
   "ram_gb": 11.7,
   "welt_aktuell_gb": 19.8,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-26 20:00 UTC"
+  "wann": "2026-12-26 20:30 UTC"
  }
 }
