@@ -1,13 +1,13 @@
 {
- "aktualisiert": "2026-12-26 12:00 UTC",
+ "aktualisiert": "2026-12-26 12:30 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [],
  "ereignisse": [],
  "server": {
   "cpu": "Intel Core i5-8500T CPU @ 2.10GHz",
-  "ram_gb": 6.8,
+  "ram_gb": 11.7,
   "welt_aktuell_gb": 19.7,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-26 12:00 UTC"
+  "wann": "2026-12-26 12:30 UTC"
  }
 }
