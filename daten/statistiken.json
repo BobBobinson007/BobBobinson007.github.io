@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-26 19:00 UTC",
+ "aktualisiert": "2026-12-26 19:30 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -215,9 +215,152 @@
      ]
     ]
    }
+  },
+  {
+   "name": "Snaker666",
+   "stats": {
+    "playtime_h": 0.3,
+    "deaths": 0,
+    "mob_kills": 0,
+    "distance_km": 2.8,
+    "mined": 626,
+    "crafted": 343,
+    "distanz": {
+     "fuss": 0.5,
+     "elytra": 2.2,
+     "schwimmen": 0.0
+    },
+    "jumps": 206,
+    "damage_taken": 12,
+    "damage_dealt": 0,
+    "fish_caught": 0,
+    "enchanted": 0,
+    "drops": 16,
+    "trades": 0,
+    "totems": 0,
+    "player_kills": 0,
+    "killed_by_player": 0,
+    "top_killed_by": [],
+    "top_mined": [
+     [
+      "clay",
+      411
+     ],
+     [
+      "moss block",
+      111
+     ],
+     [
+      "short grass",
+      22
+     ],
+     [
+      "dirt",
+      18
+     ],
+     [
+      "flowering azalea",
+      18
+     ],
+     [
+      "cave vines",
+      11
+     ]
+    ],
+    "top_crafted": [
+     [
+      "clay",
+      343
+     ]
+    ]
+   }
   }
  ],
  "ereignisse": [
+  {
+   "t": "2026-12-26T19:05:13Z",
+   "typ": "advancement",
+   "spieler": "Snaker666",
+   "text": "husbandry - root"
+  },
+  {
+   "t": "2026-12-26T19:05:05Z",
+   "typ": "advancement",
+   "spieler": "Snaker666",
+   "text": "chunk loader:recipes - chunk loader iron"
+  },
+  {
+   "t": "2026-12-26T19:05:05Z",
+   "typ": "advancement",
+   "spieler": "Snaker666",
+   "text": "chunk loader:recipes - upgrade netherite"
+  },
+  {
+   "t": "2026-12-26T19:05:05Z",
+   "typ": "advancement",
+   "spieler": "Snaker666",
+   "text": "chunk loader:recipes - chunk loader diamond"
+  },
+  {
+   "t": "2026-12-26T19:05:05Z",
+   "typ": "advancement",
+   "spieler": "Snaker666",
+   "text": "chunk loader:recipes - upgrade diamond"
+  },
+  {
+   "t": "2026-12-26T19:05:05Z",
+   "typ": "advancement",
+   "spieler": "Snaker666",
+   "text": "chunk loader:recipes - chunk checker"
+  },
+  {
+   "t": "2026-12-26T19:05:05Z",
+   "typ": "advancement",
+   "spieler": "Snaker666",
+   "text": "chunk loader:recipes - chunk loader netherite"
+  },
+  {
+   "t": "2026-12-26T19:05:05Z",
+   "typ": "advancement",
+   "spieler": "Snaker666",
+   "text": "chunk loader:recipes - chunk loader gold"
+  },
+  {
+   "t": "2026-12-26T19:05:05Z",
+   "typ": "advancement",
+   "spieler": "Snaker666",
+   "text": "nether - netherite armor"
+  },
+  {
+   "t": "2026-12-26T19:05:05Z",
+   "typ": "advancement",
+   "spieler": "Snaker666",
+   "text": "chunk loader:recipes - upgrade gold"
+  },
+  {
+   "t": "2026-12-26T19:05:05Z",
+   "typ": "advancement",
+   "spieler": "Snaker666",
+   "text": "end - elytra"
+  },
+  {
+   "t": "2026-12-26T19:05:05Z",
+   "typ": "advancement",
+   "spieler": "Snaker666",
+   "text": "chunk loader:recipes - chunk loader copper"
+  },
+  {
+   "t": "2026-12-26T19:05:05Z",
+   "typ": "advancement",
+   "spieler": "Snaker666",
+   "text": "chunk loader:recipes - upgrade iron"
+  },
+  {
+   "t": "2026-12-26T19:05:05Z",
+   "typ": "advancement",
+   "spieler": "Snaker666",
+   "text": "story - root"
+  },
   {
    "t": "2026-12-26T13:41:28Z",
    "typ": "advancement",
@@ -249,6 +392,12 @@
    "text": "fell from a high place"
   },
   {
+   "t": "2026-12-23T12:26:51Z",
+   "typ": "tod",
+   "spieler": "Snaker666",
+   "text": "fell from a high place"
+  },
+  {
    "t": "2026-12-23T10:26:23Z",
    "typ": "advancement",
    "spieler": "TheRealDmseife",
@@ -259,6 +408,18 @@
    "typ": "advancement",
    "spieler": "TheRealDmseife",
    "text": "nether - distract piglin"
+  },
+  {
+   "t": "2026-12-22T12:01:43Z",
+   "typ": "tod",
+   "spieler": "Snaker666",
+   "text": "fell out of the world"
+  },
+  {
+   "t": "2026-12-22T11:58:10Z",
+   "typ": "tod",
+   "spieler": "Snaker666",
+   "text": "fell out of the world"
   },
   {
    "t": "2026-12-22T11:53:38Z",
@@ -351,6 +512,288 @@
    "text": "drowned while trying to escape Drowned"
   },
   {
+   "t": "2026-12-21T20:58:03Z",
+   "typ": "tod",
+   "spieler": "Snaker666",
+   "text": "fell out of the world"
+  },
+  {
+   "t": "2026-12-21T20:56:06Z",
+   "typ": "tod",
+   "spieler": "Snaker666",
+   "text": "was smashed by King313131 with [Pfannenwänder]"
+  },
+  {
+   "t": "2026-12-21T20:54:40Z",
+   "typ": "tod",
+   "spieler": "Snaker666",
+   "text": "was slain by Enderman"
+  },
+  {
+   "t": "2026-12-21T20:47:59Z",
+   "typ": "tod",
+   "spieler": "Snaker666",
+   "text": "didn't want to live in the same world as Enderman"
+  },
+  {
+   "t": "2026-12-21T20:46:22Z",
+   "typ": "tod",
+   "spieler": "Snaker666",
+   "text": "fell out of the world"
+  },
+  {
+   "t": "2026-12-21T20:45:40Z",
+   "typ": "tod",
+   "spieler": "Snaker666",
+   "text": "didn't want to live in the same world as King313131"
+  },
+  {
+   "t": "2026-12-21T20:43:48Z",
+   "typ": "tod",
+   "spieler": "Snaker666",
+   "text": "fell out of the world"
+  },
+  {
+   "t": "2026-12-21T20:23:30Z",
+   "typ": "tod",
+   "spieler": "Snaker666",
+   "text": "didn't want to live in the same world as the_carlito_"
+  },
+  {
+   "t": "2026-12-21T20:20:44Z",
+   "typ": "tod",
+   "spieler": "Snaker666",
+   "text": "was slain by the_carlito_"
+  },
+  {
+   "t": "2026-12-21T20:17:15Z",
+   "typ": "tod",
+   "spieler": "Snaker666",
+   "text": "fell out of the world"
+  },
+  {
+   "t": "2026-12-21T19:52:55Z",
+   "typ": "tod",
+   "spieler": "Snaker666",
+   "text": "was slain by King313131"
+  },
+  {
+   "t": "2026-12-21T19:48:00Z",
+   "typ": "tod",
+   "spieler": "Snaker666",
+   "text": "was slain by [SC] Manumel12 using [Manu´s Käsespieß]"
+  },
+  {
+   "t": "2026-12-21T19:47:53Z",
+   "typ": "tod",
+   "spieler": "Snaker666",
+   "text": "was slain by [SC] Manumel12 using [Manu´s Käsespieß]"
+  },
+  {
+   "t": "2026-12-21T19:47:14Z",
+   "typ": "tod",
+   "spieler": "Snaker666",
+   "text": "hit the ground too hard"
+  },
+  {
+   "t": "2026-12-21T19:45:27Z",
+   "typ": "tod",
+   "spieler": "Snaker666",
+   "text": "was slain by [SC] Manumel12 using [Manu´s Käsespieß]"
+  },
+  {
+   "t": "2026-12-21T19:44:15Z",
+   "typ": "tod",
+   "spieler": "Snaker666",
+   "text": "was smashed by King313131 with [Pfannenwänder]"
+  },
+  {
+   "t": "2026-12-21T19:43:08Z",
+   "typ": "tod",
+   "spieler": "Snaker666",
+   "text": "was slain by King313131"
+  },
+  {
+   "t": "2026-12-21T19:41:15Z",
+   "typ": "tod",
+   "spieler": "Snaker666",
+   "text": "was smashed by King313131 with [Pfannenwänder]"
+  },
+  {
+   "t": "2026-12-21T19:41:00Z",
+   "typ": "tod",
+   "spieler": "Snaker666",
+   "text": "was slain by King313131"
+  },
+  {
+   "t": "2026-12-21T19:40:26Z",
+   "typ": "tod",
+   "spieler": "Snaker666",
+   "text": "was smashed by King313131 with [Pfannenwänder]"
+  },
+  {
+   "t": "2026-12-21T19:40:11Z",
+   "typ": "tod",
+   "spieler": "Snaker666",
+   "text": "was slain by King313131"
+  },
+  {
+   "t": "2026-12-21T19:39:47Z",
+   "typ": "tod",
+   "spieler": "Snaker666",
+   "text": "was smashed by King313131 with [Pfannenwänder]"
+  },
+  {
+   "t": "2026-12-21T19:38:29Z",
+   "typ": "tod",
+   "spieler": "Snaker666",
+   "text": "was smashed by King313131 with [Pfannenwänder]"
+  },
+  {
+   "t": "2026-12-21T19:34:42Z",
+   "typ": "tod",
+   "spieler": "Snaker666",
+   "text": "was slain by King313131"
+  },
+  {
+   "t": "2026-12-21T19:25:12Z",
+   "typ": "tod",
+   "spieler": "Snaker666",
+   "text": "was smashed by King313131 with [Pfannenwänder]"
+  },
+  {
+   "t": "2026-12-21T19:13:57Z",
+   "typ": "tod",
+   "spieler": "Snaker666",
+   "text": "was slain by [SC] Manumel12 using [Manu´s Käsespieß]"
+  },
+  {
+   "t": "2026-12-21T19:12:50Z",
+   "typ": "tod",
+   "spieler": "Snaker666",
+   "text": "was shot by King313131"
+  },
+  {
+   "t": "2026-12-21T19:08:45Z",
+   "typ": "tod",
+   "spieler": "Snaker666",
+   "text": "was smashed by [SC] Manumel12"
+  },
+  {
+   "t": "2026-12-21T19:07:44Z",
+   "typ": "tod",
+   "spieler": "Snaker666",
+   "text": "was smashed by King313131 with [Pfannenwänder]"
+  },
+  {
+   "t": "2026-12-21T19:03:21Z",
+   "typ": "tod",
+   "spieler": "Snaker666",
+   "text": "was burned to a crisp while fighting King313131"
+  },
+  {
+   "t": "2026-12-21T18:59:20Z",
+   "typ": "tod",
+   "spieler": "Snaker666",
+   "text": "was slain by [SC] Manumel12 using [Manu´s Käsespieß]"
+  },
+  {
+   "t": "2026-12-20T20:29:24Z",
+   "typ": "tod",
+   "spieler": "Snaker666",
+   "text": "was slain by Zombie"
+  },
+  {
+   "t": "2026-12-20T13:25:07Z",
+   "typ": "tod",
+   "spieler": "Snaker666",
+   "text": "was smashed by King313131"
+  },
+  {
+   "t": "2026-12-20T13:17:37Z",
+   "typ": "tod",
+   "spieler": "Snaker666",
+   "text": "was smashed by Bommel723"
+  },
+  {
+   "t": "2026-12-20T13:17:06Z",
+   "typ": "tod",
+   "spieler": "Snaker666",
+   "text": "was smashed by King313131"
+  },
+  {
+   "t": "2026-12-20T13:16:55Z",
+   "typ": "tod",
+   "spieler": "Snaker666",
+   "text": "was smashed by Bommel723"
+  },
+  {
+   "t": "2026-12-20T13:11:01Z",
+   "typ": "tod",
+   "spieler": "Snaker666",
+   "text": "was slain by Devolos2358"
+  },
+  {
+   "t": "2026-12-20T13:10:22Z",
+   "typ": "tod",
+   "spieler": "Snaker666",
+   "text": "was slain by Devolos2358"
+  },
+  {
+   "t": "2026-12-20T13:09:26Z",
+   "typ": "tod",
+   "spieler": "Snaker666",
+   "text": "was smashed by Devolos2358 with [Gambling]"
+  },
+  {
+   "t": "2026-12-20T13:09:06Z",
+   "typ": "tod",
+   "spieler": "Snaker666",
+   "text": "was slain by Devolos2358"
+  },
+  {
+   "t": "2026-12-20T13:03:50Z",
+   "typ": "tod",
+   "spieler": "Snaker666",
+   "text": "drowned"
+  },
+  {
+   "t": "2026-12-20T13:00:04Z",
+   "typ": "tod",
+   "spieler": "Snaker666",
+   "text": "was slain by Devolos2358"
+  },
+  {
+   "t": "2026-12-20T12:58:14Z",
+   "typ": "tod",
+   "spieler": "Snaker666",
+   "text": "was slain by Devolos2358"
+  },
+  {
+   "t": "2026-12-20T12:57:29Z",
+   "typ": "tod",
+   "spieler": "Snaker666",
+   "text": "was slain by Devolos2358"
+  },
+  {
+   "t": "2026-12-20T12:56:14Z",
+   "typ": "tod",
+   "spieler": "Snaker666",
+   "text": "was smashed by Devolos2358 with [Gambling]"
+  },
+  {
+   "t": "2026-12-20T12:55:34Z",
+   "typ": "tod",
+   "spieler": "Snaker666",
+   "text": "was slain by Devolos2358"
+  },
+  {
+   "t": "2026-12-20T12:54:32Z",
+   "typ": "tod",
+   "spieler": "Snaker666",
+   "text": "was slain by Devolos2358"
+  },
+  {
    "t": "2026-12-19T18:37:41Z",
    "typ": "tod",
    "spieler": "BobBobinson007",
@@ -373,6 +816,180 @@
    "typ": "tod",
    "spieler": "BobBobinson007",
    "text": "burned to death"
+  },
+  {
+   "t": "2026-12-19T10:55:37Z",
+   "typ": "tod",
+   "spieler": "Snaker666",
+   "text": "was slain by King313131"
+  },
+  {
+   "t": "2026-12-19T10:54:29Z",
+   "typ": "tod",
+   "spieler": "Snaker666",
+   "text": "was slain by King313131"
+  },
+  {
+   "t": "2026-12-19T10:54:18Z",
+   "typ": "tod",
+   "spieler": "Snaker666",
+   "text": "was burned to a crisp while fighting King313131"
+  },
+  {
+   "t": "2026-12-19T10:53:44Z",
+   "typ": "tod",
+   "spieler": "Snaker666",
+   "text": "was smashed by King313131"
+  },
+  {
+   "t": "2026-12-19T10:53:23Z",
+   "typ": "tod",
+   "spieler": "Snaker666",
+   "text": "was burned to a crisp while fighting King313131"
+  },
+  {
+   "t": "2026-12-19T10:52:57Z",
+   "typ": "tod",
+   "spieler": "Snaker666",
+   "text": "hit the ground too hard while trying to escape King313131"
+  },
+  {
+   "t": "2026-12-19T10:44:21Z",
+   "typ": "tod",
+   "spieler": "Snaker666",
+   "text": "was smashed by King313131"
+  },
+  {
+   "t": "2026-12-19T10:42:25Z",
+   "typ": "tod",
+   "spieler": "Snaker666",
+   "text": "was shot by King313131"
+  },
+  {
+   "t": "2026-12-19T10:41:58Z",
+   "typ": "tod",
+   "spieler": "Snaker666",
+   "text": "was shot by King313131"
+  },
+  {
+   "t": "2026-12-19T10:41:06Z",
+   "typ": "tod",
+   "spieler": "Snaker666",
+   "text": "was smashed by Devolos2358 with [Gambling]"
+  },
+  {
+   "t": "2026-12-19T10:41:01Z",
+   "typ": "tod",
+   "spieler": "Snaker666",
+   "text": "was slain by Devolos2358"
+  },
+  {
+   "t": "2026-12-19T10:40:50Z",
+   "typ": "tod",
+   "spieler": "Snaker666",
+   "text": "was smashed by Devolos2358 with [Gambling]"
+  },
+  {
+   "t": "2026-12-19T10:40:17Z",
+   "typ": "tod",
+   "spieler": "Snaker666",
+   "text": "was slain by Devolos2358"
+  },
+  {
+   "t": "2026-12-19T10:34:51Z",
+   "typ": "tod",
+   "spieler": "Snaker666",
+   "text": "was smashed by Devolos2358 with [Gambling]"
+  },
+  {
+   "t": "2026-12-19T10:34:18Z",
+   "typ": "tod",
+   "spieler": "Snaker666",
+   "text": "was slain by Devolos2358"
+  },
+  {
+   "t": "2026-12-19T10:33:27Z",
+   "typ": "tod",
+   "spieler": "Snaker666",
+   "text": "was slain by Devolos2358"
+  },
+  {
+   "t": "2026-12-19T10:32:38Z",
+   "typ": "tod",
+   "spieler": "Snaker666",
+   "text": "was smashed by Devolos2358 with [Gambling]"
+  },
+  {
+   "t": "2026-12-19T10:31:04Z",
+   "typ": "tod",
+   "spieler": "Snaker666",
+   "text": "was slain by Devolos2358"
+  },
+  {
+   "t": "2026-12-19T10:30:22Z",
+   "typ": "tod",
+   "spieler": "Snaker666",
+   "text": "was smashed by King313131"
+  },
+  {
+   "t": "2026-12-19T10:29:29Z",
+   "typ": "tod",
+   "spieler": "Snaker666",
+   "text": "was slain by Devolos2358"
+  },
+  {
+   "t": "2026-12-19T10:28:38Z",
+   "typ": "tod",
+   "spieler": "Snaker666",
+   "text": "was slain by King313131"
+  },
+  {
+   "t": "2026-12-19T10:26:08Z",
+   "typ": "tod",
+   "spieler": "Snaker666",
+   "text": "was slain by Devolos2358"
+  },
+  {
+   "t": "2026-12-19T10:23:19Z",
+   "typ": "tod",
+   "spieler": "Snaker666",
+   "text": "was shot by Skeleton"
+  },
+  {
+   "t": "2026-12-19T10:16:30Z",
+   "typ": "tod",
+   "spieler": "Snaker666",
+   "text": "hit the ground too hard"
+  },
+  {
+   "t": "2026-12-19T10:03:30Z",
+   "typ": "tod",
+   "spieler": "Snaker666",
+   "text": "was slain by Zombie"
+  },
+  {
+   "t": "2026-12-19T09:59:15Z",
+   "typ": "tod",
+   "spieler": "Snaker666",
+   "text": "was slain by Devolos2358"
+  },
+  {
+   "t": "2026-12-19T09:49:23Z",
+   "typ": "tod",
+   "spieler": "Snaker666",
+   "text": "was smashed by King313131"
+  },
+  {
+   "t": "2026-12-19T09:48:46Z",
+   "typ": "tod",
+   "spieler": "Snaker666",
+   "text": "was smashed by King313131"
+  },
+  {
+   "t": "2026-12-19T09:46:12Z",
+   "typ": "tod",
+   "spieler": "Snaker666",
+   "text": "was blown up by Creeper"
   },
   {
    "t": "2026-12-18T15:04:33Z",
@@ -1459,564 +2076,6 @@
    "typ": "tod",
    "spieler": "TheRealDmseife",
    "text": "was doomed to fall"
-  },
-  {
-   "t": "2026-11-04T12:18:00Z",
-   "typ": "tod",
-   "spieler": "BobBobinson007",
-   "text": "was slain by Warden"
-  },
-  {
-   "t": "2026-11-04T12:17:12Z",
-   "typ": "tod",
-   "spieler": "BobBobinson007",
-   "text": "was slain by Warden"
-  },
-  {
-   "t": "2026-11-04T12:16:50Z",
-   "typ": "tod",
-   "spieler": "BobBobinson007",
-   "text": "was slain by Warden"
-  },
-  {
-   "t": "2026-11-04T12:16:29Z",
-   "typ": "tod",
-   "spieler": "BobBobinson007",
-   "text": "was obliterated by a sonically-charged shriek"
-  },
-  {
-   "t": "2026-11-04T12:12:58Z",
-   "typ": "tod",
-   "spieler": "BobBobinson007",
-   "text": "was slain by Warden"
-  },
-  {
-   "t": "2026-11-04T12:06:07Z",
-   "typ": "tod",
-   "spieler": "BobBobinson007",
-   "text": "was obliterated by a sonically-charged shriek"
-  },
-  {
-   "t": "2026-11-04T12:02:33Z",
-   "typ": "tod",
-   "spieler": "BobBobinson007",
-   "text": "was obliterated by a sonically-charged shriek"
-  },
-  {
-   "t": "2026-11-04T12:01:08Z",
-   "typ": "tod",
-   "spieler": "BobBobinson007",
-   "text": "was slain by Warden"
-  },
-  {
-   "t": "2026-11-04T12:00:56Z",
-   "typ": "tod",
-   "spieler": "TheRealDmseife",
-   "text": "was obliterated by a sonically-charged shriek"
-  },
-  {
-   "t": "2026-11-04T12:00:35Z",
-   "typ": "tod",
-   "spieler": "BobBobinson007",
-   "text": "was obliterated by a sonically-charged shriek"
-  },
-  {
-   "t": "2026-11-04T12:00:02Z",
-   "typ": "tod",
-   "spieler": "BobBobinson007",
-   "text": "was slain by Warden"
-  },
-  {
-   "t": "2026-11-04T11:59:45Z",
-   "typ": "tod",
-   "spieler": "BobBobinson007",
-   "text": "was slain by Warden"
-  },
-  {
-   "t": "2026-11-04T11:59:18Z",
-   "typ": "tod",
-   "spieler": "BobBobinson007",
-   "text": "was obliterated by a sonically-charged shriek"
-  },
-  {
-   "t": "2026-11-04T11:58:43Z",
-   "typ": "tod",
-   "spieler": "BobBobinson007",
-   "text": "was slain by Warden"
-  },
-  {
-   "t": "2026-11-04T11:56:31Z",
-   "typ": "tod",
-   "spieler": "TheRealDmseife",
-   "text": "was obliterated by a sonically-charged shriek"
-  },
-  {
-   "t": "2026-11-04T11:56:00Z",
-   "typ": "tod",
-   "spieler": "BobBobinson007",
-   "text": "was obliterated by a sonically-charged shriek"
-  },
-  {
-   "t": "2026-11-04T11:55:01Z",
-   "typ": "tod",
-   "spieler": "BobBobinson007",
-   "text": "was slain by Warden"
-  },
-  {
-   "t": "2026-11-04T11:52:39Z",
-   "typ": "tod",
-   "spieler": "BobBobinson007",
-   "text": "was obliterated by a sonically-charged shriek"
-  },
-  {
-   "t": "2026-11-04T11:50:26Z",
-   "typ": "advancement",
-   "spieler": "TheRealDmseife",
-   "text": "adventure - avoid vibration"
-  },
-  {
-   "t": "2026-11-04T11:00:27Z",
-   "typ": "tod",
-   "spieler": "TheRealDmseife",
-   "text": "was smashed by [Owner] BobBobinson007"
-  },
-  {
-   "t": "2026-11-04T10:58:37Z",
-   "typ": "tod",
-   "spieler": "TheRealDmseife",
-   "text": "was slain by [Owner] BobBobinson007"
-  },
-  {
-   "t": "2026-11-03T19:57:07Z",
-   "typ": "advancement",
-   "spieler": "TheRealDmseife",
-   "text": "adventure - totem of undying"
-  },
-  {
-   "t": "2026-11-02T16:29:46Z",
-   "typ": "advancement",
-   "spieler": "TheRealDmseife",
-   "text": "nether - obtain ancient debris"
-  },
-  {
-   "t": "2026-11-02T15:50:50Z",
-   "typ": "advancement",
-   "spieler": "TheRealDmseife",
-   "text": "adventure - lighten up"
-  },
-  {
-   "t": "2026-11-01T16:35:36Z",
-   "typ": "advancement",
-   "spieler": "TheRealDmseife",
-   "text": "husbandry - wax off"
-  },
-  {
-   "t": "2026-10-26T14:03:27Z",
-   "typ": "advancement",
-   "spieler": "BobBobinson007",
-   "text": "husbandry - breed an animal"
-  },
-  {
-   "t": "2026-10-26T13:37:33Z",
-   "typ": "advancement",
-   "spieler": "BobBobinson007",
-   "text": "story - lava bucket"
-  },
-  {
-   "t": "2026-10-26T09:41:12Z",
-   "typ": "tod",
-   "spieler": "BobBobinson007",
-   "text": "was slain by [Player] 1carlito"
-  },
-  {
-   "t": "2026-10-24T18:44:19Z",
-   "typ": "tod",
-   "spieler": "TheRealDmseife",
-   "text": "was slain by [Owner] BobBobinson007"
-  },
-  {
-   "t": "2026-10-24T14:22:16Z",
-   "typ": "advancement",
-   "spieler": "TheRealDmseife",
-   "text": "nether - obtain blaze rod"
-  },
-  {
-   "t": "2026-10-24T14:02:54Z",
-   "typ": "advancement",
-   "spieler": "TheRealDmseife",
-   "text": "nether - find fortress"
-  },
-  {
-   "t": "2026-10-24T12:56:10Z",
-   "typ": "advancement",
-   "spieler": "TheRealDmseife",
-   "text": "nether - obtain crying obsidian"
-  },
-  {
-   "t": "2026-10-24T12:29:17Z",
-   "typ": "tod",
-   "spieler": "BobBobinson007",
-   "text": "was slain by [VIP] WerferHades19"
-  },
-  {
-   "t": "2026-10-24T12:28:04Z",
-   "typ": "tod",
-   "spieler": "BobBobinson007",
-   "text": "was slain by [VIP] WerferHades19"
-  },
-  {
-   "t": "2026-10-24T12:26:05Z",
-   "typ": "tod",
-   "spieler": "BobBobinson007",
-   "text": "was slain by [VIP] WerferHades19"
-  },
-  {
-   "t": "2026-10-23T22:29:30Z",
-   "typ": "advancement",
-   "spieler": "TheRealDmseife",
-   "text": "husbandry - plant seed"
-  },
-  {
-   "t": "2026-10-23T15:43:53Z",
-   "typ": "tod",
-   "spieler": "TheRealDmseife",
-   "text": "was slain by Ravager"
-  },
-  {
-   "t": "2026-10-23T13:26:46Z",
-   "typ": "advancement",
-   "spieler": "TheRealDmseife",
-   "text": "story - mine diamond"
-  },
-  {
-   "t": "2026-10-23T13:26:40Z",
-   "typ": "advancement",
-   "spieler": "TheRealDmseife",
-   "text": "adventure - under lock and key"
-  },
-  {
-   "t": "2026-10-23T13:13:23Z",
-   "typ": "tod",
-   "spieler": "TheRealDmseife",
-   "text": "was slain by Zombie"
-  },
-  {
-   "t": "2026-10-23T13:12:29Z",
-   "typ": "tod",
-   "spieler": "TheRealDmseife",
-   "text": "was slain by Zombie"
-  },
-  {
-   "t": "2026-10-23T13:04:50Z",
-   "typ": "tod",
-   "spieler": "BobBobinson007",
-   "text": "was slain by [VIP] WerferHades19"
-  },
-  {
-   "t": "2026-10-23T13:04:43Z",
-   "typ": "advancement",
-   "spieler": "BobBobinson007",
-   "text": "adventure - totem of undying"
-  },
-  {
-   "t": "2026-10-23T12:43:13Z",
-   "typ": "advancement",
-   "spieler": "TheRealDmseife",
-   "text": "nether - create beacon"
-  },
-  {
-   "t": "2026-10-23T12:43:13Z",
-   "typ": "advancement",
-   "spieler": "TheRealDmseife",
-   "text": "nether - create full beacon"
-  },
-  {
-   "t": "2026-10-22T20:08:01Z",
-   "typ": "advancement",
-   "spieler": "TheRealDmseife",
-   "text": "adventure - hero of the village"
-  },
-  {
-   "t": "2026-10-22T19:36:04Z",
-   "typ": "advancement",
-   "spieler": "TheRealDmseife",
-   "text": "end - root"
-  },
-  {
-   "t": "2026-10-22T19:36:04Z",
-   "typ": "advancement",
-   "spieler": "TheRealDmseife",
-   "text": "story - enter the end"
-  },
-  {
-   "t": "2026-10-22T18:46:59Z",
-   "typ": "advancement",
-   "spieler": "BobBobinson007",
-   "text": "adventure - hero of the village"
-  },
-  {
-   "t": "2026-10-22T11:47:47Z",
-   "typ": "advancement",
-   "spieler": "TheRealDmseife",
-   "text": "adventure - voluntary exile"
-  },
-  {
-   "t": "2026-10-22T11:39:34Z",
-   "typ": "advancement",
-   "spieler": "TheRealDmseife",
-   "text": "adventure - trade"
-  },
-  {
-   "t": "2026-10-21T13:12:16Z",
-   "typ": "advancement",
-   "spieler": "BobBobinson007",
-   "text": "husbandry - tame an animal"
-  },
-  {
-   "t": "2026-10-20T15:02:20Z",
-   "typ": "advancement",
-   "spieler": "BobBobinson007",
-   "text": "end - find end city"
-  },
-  {
-   "t": "2026-10-20T14:15:01Z",
-   "typ": "advancement",
-   "spieler": "TheRealDmseife",
-   "text": "story - follow ender eye"
-  },
-  {
-   "t": "2026-10-20T13:56:50Z",
-   "typ": "advancement",
-   "spieler": "TheRealDmseife",
-   "text": "story - form obsidian"
-  },
-  {
-   "t": "2026-10-20T12:40:36Z",
-   "typ": "advancement",
-   "spieler": "TheRealDmseife",
-   "text": "story - enter the nether"
-  },
-  {
-   "t": "2026-10-20T12:40:36Z",
-   "typ": "advancement",
-   "spieler": "TheRealDmseife",
-   "text": "nether - root"
-  },
-  {
-   "t": "2026-10-20T12:31:00Z",
-   "typ": "advancement",
-   "spieler": "BobBobinson007",
-   "text": "adventure - who needs rockets"
-  },
-  {
-   "t": "2026-10-20T12:26:32Z",
-   "typ": "advancement",
-   "spieler": "TheRealDmseife",
-   "text": "adventure - revaulting"
-  },
-  {
-   "t": "2026-10-20T12:18:10Z",
-   "typ": "advancement",
-   "spieler": "TheRealDmseife",
-   "text": "adventure - minecraft trials edition"
-  },
-  {
-   "t": "2026-10-20T12:11:59Z",
-   "typ": "tod",
-   "spieler": "TheRealDmseife",
-   "text": "fell from a high place"
-  },
-  {
-   "t": "2026-10-20T12:08:47Z",
-   "typ": "advancement",
-   "spieler": "TheRealDmseife",
-   "text": "story - deflect arrow"
-  },
-  {
-   "t": "2026-10-20T11:49:26Z",
-   "typ": "advancement",
-   "spieler": "TheRealDmseife",
-   "text": "nether - netherite armor"
-  },
-  {
-   "t": "2026-10-20T11:33:55Z",
-   "typ": "advancement",
-   "spieler": "TheRealDmseife",
-   "text": "story - mine stone"
-  },
-  {
-   "t": "2026-10-20T11:22:33Z",
-   "typ": "advancement",
-   "spieler": "TheRealDmseife",
-   "text": "end - elytra"
-  },
-  {
-   "t": "2026-10-19T22:13:29Z",
-   "typ": "advancement",
-   "spieler": "TheRealDmseife",
-   "text": "adventure - honey block slide"
-  },
-  {
-   "t": "2026-10-19T22:09:25Z",
-   "typ": "advancement",
-   "spieler": "TheRealDmseife",
-   "text": "adventure - sleep in bed"
-  },
-  {
-   "t": "2026-10-19T22:06:39Z",
-   "typ": "advancement",
-   "spieler": "TheRealDmseife",
-   "text": "story - iron tools"
-  },
-  {
-   "t": "2026-10-19T22:03:46Z",
-   "typ": "advancement",
-   "spieler": "TheRealDmseife",
-   "text": "story - obtain armor"
-  },
-  {
-   "t": "2026-10-19T22:03:40Z",
-   "typ": "advancement",
-   "spieler": "TheRealDmseife",
-   "text": "story - smelt iron"
-  },
-  {
-   "t": "2026-10-19T21:28:02Z",
-   "typ": "advancement",
-   "spieler": "TheRealDmseife",
-   "text": "story - root"
-  },
-  {
-   "t": "2026-10-19T21:25:02Z",
-   "typ": "advancement",
-   "spieler": "TheRealDmseife",
-   "text": "husbandry - root"
-  },
-  {
-   "t": "2026-10-19T21:24:35Z",
-   "typ": "advancement",
-   "spieler": "TheRealDmseife",
-   "text": "adventure - root"
-  },
-  {
-   "t": "2026-10-19T21:24:35Z",
-   "typ": "advancement",
-   "spieler": "TheRealDmseife",
-   "text": "adventure - kill a mob"
-  },
-  {
-   "t": "2026-10-19T21:22:01Z",
-   "typ": "advancement",
-   "spieler": "TheRealDmseife",
-   "text": "story - shiny gear"
-  },
-  {
-   "t": "2026-10-19T14:18:55Z",
-   "typ": "advancement",
-   "spieler": "BobBobinson007",
-   "text": "nether - summon wither"
-  },
-  {
-   "t": "2026-10-19T14:17:47Z",
-   "typ": "advancement",
-   "spieler": "BobBobinson007",
-   "text": "end - root"
-  },
-  {
-   "t": "2026-10-19T14:17:47Z",
-   "typ": "advancement",
-   "spieler": "BobBobinson007",
-   "text": "story - enter the end"
-  },
-  {
-   "t": "2026-10-19T14:17:26Z",
-   "typ": "advancement",
-   "spieler": "BobBobinson007",
-   "text": "story - follow ender eye"
-  },
-  {
-   "t": "2026-10-17T13:06:49Z",
-   "typ": "advancement",
-   "spieler": "BobBobinson007",
-   "text": "adventure - voluntary exile"
-  },
-  {
-   "t": "2026-10-16T22:24:25Z",
-   "typ": "advancement",
-   "spieler": "BobBobinson007",
-   "text": "adventure - trim with any armor pattern"
-  },
-  {
-   "t": "2026-10-16T21:40:54Z",
-   "typ": "tod",
-   "spieler": "BobBobinson007",
-   "text": "was slain by Zombie"
-  },
-  {
-   "t": "2026-10-16T21:39:30Z",
-   "typ": "advancement",
-   "spieler": "BobBobinson007",
-   "text": "adventure - revaulting"
-  },
-  {
-   "t": "2026-10-16T19:13:24Z",
-   "typ": "tod",
-   "spieler": "BobBobinson007",
-   "text": "fell from a high place"
-  },
-  {
-   "t": "2026-10-16T15:17:20Z",
-   "typ": "advancement",
-   "spieler": "BobBobinson007",
-   "text": "nether - obtain ancient debris"
-  },
-  {
-   "t": "2026-10-16T15:11:58Z",
-   "typ": "advancement",
-   "spieler": "BobBobinson007",
-   "text": "adventure - trade"
-  },
-  {
-   "t": "2026-10-16T15:05:18Z",
-   "typ": "advancement",
-   "spieler": "BobBobinson007",
-   "text": "story - shiny gear"
-  },
-  {
-   "t": "2026-10-16T15:04:57Z",
-   "typ": "advancement",
-   "spieler": "BobBobinson007",
-   "text": "story - mine diamond"
-  },
-  {
-   "t": "2026-10-16T15:04:36Z",
-   "typ": "advancement",
-   "spieler": "BobBobinson007",
-   "text": "story - form obsidian"
-  },
-  {
-   "t": "2026-10-16T15:03:24Z",
-   "typ": "advancement",
-   "spieler": "BobBobinson007",
-   "text": "story - iron tools"
-  },
-  {
-   "t": "2026-10-15T13:14:16Z",
-   "typ": "advancement",
-   "spieler": "BobBobinson007",
-   "text": "husbandry - plant seed"
-  },
-  {
-   "t": "2026-10-15T11:55:17Z",
-   "typ": "tod",
-   "spieler": "BobBobinson007",
-   "text": "fell from a high place"
-  },
-  {
-   "t": "2026-10-14T15:05:25Z",
-   "typ": "advancement",
-   "spieler": "BobBobinson007",
-   "text": "story - root"
   }
  ],
  "server": {
@@ -2024,6 +2083,6 @@
   "ram_gb": 11.7,
   "welt_aktuell_gb": 19.7,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-26 19:00 UTC"
+  "wann": "2026-12-26 19:30 UTC"
  }
 }
