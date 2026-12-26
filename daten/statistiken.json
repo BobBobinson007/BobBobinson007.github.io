@@ -1,30 +1,30 @@
 {
- "aktualisiert": "2026-12-26 14:00 UTC",
+ "aktualisiert": "2026-12-26 14:30 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
    "name": "BobBobinson007",
    "stats": {
-    "playtime_h": 421.5,
-    "deaths": 210,
+    "playtime_h": 422.0,
+    "deaths": 211,
     "mob_kills": 64549,
-    "distance_km": 3425.1,
-    "mined": 206467,
+    "distance_km": 3427.5,
+    "mined": 213743,
     "crafted": 177704,
     "distanz": {
-     "fuss": 903.9,
+     "fuss": 906.3,
      "elytra": 2457.8,
      "schwimmen": 35.7,
      "boot": 23.5,
      "minecart": 1.8,
      "pferd": 2.4
     },
-    "jumps": 279116,
-    "damage_taken": 454570,
+    "jumps": 279426,
+    "damage_taken": 455058,
     "damage_dealt": 1446951,
     "fish_caught": 129,
     "enchanted": 0,
-    "drops": 10229,
+    "drops": 10249,
     "trades": 0,
     "totems": 0,
     "player_kills": 69,
@@ -62,7 +62,7 @@
      ],
      [
       "netherrack",
-      21538
+      28364
      ],
      [
       "sand",
@@ -112,26 +112,26 @@
   {
    "name": "TheRealDmseife",
    "stats": {
-    "playtime_h": 146.6,
+    "playtime_h": 147.1,
     "deaths": 78,
-    "mob_kills": 21537,
-    "distance_km": 1549.1,
-    "mined": 66118,
-    "crafted": 153155,
+    "mob_kills": 21584,
+    "distance_km": 1551.4,
+    "mined": 66510,
+    "crafted": 153221,
     "distanz": {
-     "fuss": 394.6,
+     "fuss": 396.9,
      "elytra": 1125.2,
      "schwimmen": 10.2,
      "boot": 8.1,
      "minecart": 1.2,
      "pferd": 9.9
     },
-    "jumps": 103829,
-    "damage_taken": 197944,
-    "damage_dealt": 774982,
+    "jumps": 104765,
+    "damage_taken": 199936,
+    "damage_dealt": 782198,
     "fish_caught": 6,
     "enchanted": 0,
-    "drops": 4216,
+    "drops": 4231,
     "trades": 0,
     "totems": 0,
     "player_kills": 67,
@@ -165,7 +165,7 @@
     "top_mined": [
      [
       "netherrack",
-      29435
+      29623
      ],
      [
       "stone",
@@ -2024,6 +2024,6 @@
   "ram_gb": 11.7,
   "welt_aktuell_gb": 19.7,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-26 14:00 UTC"
+  "wann": "2026-12-26 14:30 UTC"
  }
 }
