@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-26 17:00 UTC",
+ "aktualisiert": "2026-12-26 17:30 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
@@ -112,26 +112,26 @@
   {
    "name": "TheRealDmseife",
    "stats": {
-    "playtime_h": 148.8,
+    "playtime_h": 149.2,
     "deaths": 78,
-    "mob_kills": 21684,
-    "distance_km": 1559.3,
-    "mined": 68016,
-    "crafted": 154241,
+    "mob_kills": 21728,
+    "distance_km": 1561.2,
+    "mined": 68212,
+    "crafted": 155136,
     "distanz": {
-     "fuss": 403.6,
+     "fuss": 405.0,
      "elytra": 1125.2,
-     "schwimmen": 10.2,
+     "schwimmen": 10.7,
      "boot": 9.2,
      "minecart": 1.2,
      "pferd": 9.9
     },
-    "jumps": 106500,
-    "damage_taken": 201541,
-    "damage_dealt": 788994,
+    "jumps": 107102,
+    "damage_taken": 201825,
+    "damage_dealt": 795440,
     "fish_caught": 6,
     "enchanted": 0,
-    "drops": 4262,
+    "drops": 4281,
     "trades": 0,
     "totems": 0,
     "player_kills": 67,
@@ -165,11 +165,11 @@
     "top_mined": [
      [
       "netherrack",
-      29703
+      29705
      ],
      [
       "stone",
-      5703
+      5709
      ],
      [
       "oak leaves",
@@ -191,7 +191,7 @@
     "top_crafted": [
      [
       "paper",
-      42411
+      43290
      ],
      [
       "gold nugget",
@@ -2024,6 +2024,6 @@
   "ram_gb": 11.7,
   "welt_aktuell_gb": 19.7,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-26 17:00 UTC"
+  "wann": "2026-12-26 17:30 UTC"
  }
 }
