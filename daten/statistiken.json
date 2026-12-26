@@ -1,30 +1,30 @@
 {
- "aktualisiert": "2026-12-26 13:30 UTC",
+ "aktualisiert": "2026-12-26 14:00 UTC",
  "hinweis": "Öffentliche Serverstatistiken. Nur freigegebene Felder. Keine Koordinaten, keine IPs. Alte und aktuelle Welt sind pro Spieler zusammengeführt.",
  "spieler": [
   {
    "name": "BobBobinson007",
    "stats": {
-    "playtime_h": 421.1,
+    "playtime_h": 421.5,
     "deaths": 210,
-    "mob_kills": 64501,
-    "distance_km": 3423.8,
-    "mined": 206386,
+    "mob_kills": 64549,
+    "distance_km": 3425.1,
+    "mined": 206467,
     "crafted": 177704,
     "distanz": {
-     "fuss": 902.7,
+     "fuss": 903.9,
      "elytra": 2457.8,
-     "schwimmen": 35.5,
+     "schwimmen": 35.7,
      "boot": 23.5,
      "minecart": 1.8,
      "pferd": 2.4
     },
-    "jumps": 278123,
-    "damage_taken": 452427,
-    "damage_dealt": 1438290,
+    "jumps": 279116,
+    "damage_taken": 454570,
+    "damage_dealt": 1446951,
     "fish_caught": 129,
     "enchanted": 0,
-    "drops": 10224,
+    "drops": 10229,
     "trades": 0,
     "totems": 0,
     "player_kills": 69,
@@ -62,7 +62,7 @@
      ],
      [
       "netherrack",
-      21513
+      21538
      ],
      [
       "sand",
@@ -70,7 +70,7 @@
      ],
      [
       "dirt",
-      16500
+      16501
      ],
      [
       "sandstone",
@@ -112,23 +112,23 @@
   {
    "name": "TheRealDmseife",
    "stats": {
-    "playtime_h": 146.1,
+    "playtime_h": 146.6,
     "deaths": 78,
-    "mob_kills": 21534,
-    "distance_km": 1548.6,
-    "mined": 65975,
-    "crafted": 153146,
+    "mob_kills": 21537,
+    "distance_km": 1549.1,
+    "mined": 66118,
+    "crafted": 153155,
     "distanz": {
-     "fuss": 394.1,
+     "fuss": 394.6,
      "elytra": 1125.2,
      "schwimmen": 10.2,
      "boot": 8.1,
      "minecart": 1.2,
      "pferd": 9.9
     },
-    "jumps": 103568,
-    "damage_taken": 197910,
-    "damage_dealt": 774582,
+    "jumps": 103829,
+    "damage_taken": 197944,
+    "damage_dealt": 774982,
     "fish_caught": 6,
     "enchanted": 0,
     "drops": 4216,
@@ -165,7 +165,7 @@
     "top_mined": [
      [
       "netherrack",
-      29334
+      29435
      ],
      [
       "stone",
@@ -218,6 +218,12 @@
   }
  ],
  "ereignisse": [
+  {
+   "t": "2026-12-26T13:41:28Z",
+   "typ": "advancement",
+   "spieler": "BobBobinson007",
+   "text": "husbandry - place dried ghast in water"
+  },
   {
    "t": "2026-12-23T22:17:58Z",
    "typ": "tod",
@@ -2011,12 +2017,6 @@
    "typ": "advancement",
    "spieler": "BobBobinson007",
    "text": "story - root"
-  },
-  {
-   "t": "2026-10-13T11:24:16Z",
-   "typ": "tod",
-   "spieler": "BobBobinson007",
-   "text": "experienced kinetic energy while trying to escape Zombie"
   }
  ],
  "server": {
@@ -2024,6 +2024,6 @@
   "ram_gb": 11.7,
   "welt_aktuell_gb": 19.7,
   "welt_alt_gb": 1.6,
-  "wann": "2026-12-26 13:30 UTC"
+  "wann": "2026-12-26 14:00 UTC"
  }
 }
