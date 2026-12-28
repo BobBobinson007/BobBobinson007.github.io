@@ -78,7 +78,7 @@
 
   /* ---------- Hero mit Hintergrundbild ---------- */
   .hero{padding:96px 0 60px;text-align:center;border-bottom:2px solid var(--line);position:relative;overflow:hidden}
-  .hero .herobg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;
+  .hero .herobg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity 1.6s ease-in-out;
     filter:grayscale(1) contrast(1.08) brightness(.85);opacity:.30;pointer-events:none}
   .hero .veil{position:absolute;inset:0;pointer-events:none;
     background:linear-gradient(180deg,rgba(10,10,10,.45) 0%,rgba(10,10,10,.82) 78%,var(--bg) 100%)}
@@ -230,6 +230,12 @@
   .uptsparklegend{display:flex;gap:18px;margin-top:8px;font-size:.74rem;color:var(--dimmer);font-family:var(--mono)}
   .uptsparklegend i{display:inline-block;width:10px;height:10px;background:var(--white);vertical-align:middle;margin-right:6px}
   .uptsparklegend i.down{background:var(--dimmer)}
+  .uptextra{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:16px}
+  .uptextra .uptcard{text-align:left}
+  .uptchartwrap{background:var(--panel);border:1px solid var(--line);padding:14px;margin-bottom:8px}
+  .uptchartwrap svg{display:block;width:100%;height:130px}
+  .uptraw{display:flex;justify-content:space-between;gap:10px;font-family:var(--mono);font-size:.72rem;color:var(--dimmer);margin-bottom:10px;flex-wrap:wrap}
+  @media(max-width:720px){.uptextra{grid-template-columns:repeat(2,1fr)}}
 
   /* ---------- Mehr Animationen + VIP-Plus ---------- */
   @keyframes fadeUp{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
@@ -299,6 +305,8 @@
 
   /* ---------- Server ---------- */
   .srvgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(215px,1fr));gap:12px}
+  .bilanz{display:grid;grid-template-columns:repeat(auto-fit,minmax(215px,1fr));gap:12px;margin-top:26px;
+    padding-top:18px;border-top:2px solid var(--line)}
   .srv{background:var(--panel);border:2px solid var(--line);padding:18px}
   .srv:hover{border-color:var(--white)}
   .srv .slbl{font-family:var(--mono);font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--dimmer)}
@@ -408,7 +416,6 @@
   <div class="wrap">
     <div class="logo">❄ MINX<span>_</span></div>
     <nav>
-      <a href="#minxmes" id="navMinxmes">Minx-MES</a>
       <a href="#beitreten" id="navBeitreten">Beitreten</a>
       <a href="#statistiken">Statistiken</a>
       <a href="#uptime">Uptime</a>
@@ -424,7 +431,7 @@
 </header>
 
 <div class="hero" id="ip">
-  <img class="herobg" src="galerie/ZickZackBoss_Base.png" alt="" onerror="this.remove()">
+  <img class="herobg" id="herobg" src="galerie/ZickZackBoss_Base.png" alt="" onerror="this.remove()">
   <div class="veil"></div>
   <div class="wrap">
     <h1>MINX</h1>
@@ -441,16 +448,6 @@
   </div>
 </div>
 
-<section id="minxmes">
-  <div class="wrap">
-    <h2>Minx-MES Questkalender</h2>
-    <p class="sub">24 Tage, 24 Tages-Quests im Spiel. Ziehungen mit Belohnungen laufen direkt im Spiel - Belohnungs-Code im Chat, Gewinn ins Inventar.</p>
-    <p class="acnote"><a href="/minx/spieler/" style="border-bottom:1px solid var(--dimmer)">✳ Minx Wrapped – der persönliche Rückblick pro Spieler →</a></p>
-  </div>
-</section>
-
-
-
 <div class="strip" id="strip"></div>
 
 <section id="statistiken">
@@ -459,7 +456,9 @@
     <p class="sub">Beide Welten in einem Profil. Klick auf einen Spieler öffnet sein Dashboard.</p>
     <div class="podium" id="podium"></div>
     <div class="cards" id="cards"></div>
+    <div class="bilanz" id="bilanz"></div>
     <div class="board" id="board"></div>
+    <p class="acnote" style="margin-top:18px"><a href="/minx/spieler/" style="border-bottom:1px solid var(--dimmer)">✳ Minx Wrapped – der persönliche Rückblick pro Spieler →</a></p>
     <div class="updated" id="updated"></div>
   </div>
 </section>
@@ -501,6 +500,9 @@
   <div class="wrap">
     <h2>Uptime</h2>
     <div class="uptgrid" id="uptgrid"></div>
+    <div class="uptextra" id="uptextra"></div>
+    <div class="uptchartwrap" id="uptchartwrap"></div>
+    <div class="uptraw" id="uptraw"></div>
     <div class="uptspark" id="uptspark"></div>
     <div class="updated" id="uptupdated"></div>
   </div>
@@ -968,6 +970,30 @@ function render(){
   cardsEl.querySelectorAll('.card .num').forEach((el,i)=>countUp(el, cards[i][0], cards[i][2]));
 
   renderServer();
+  renderBilanz();
+}
+
+
+/* ================= Server-Bilanz (Summen über alle Spieler) ================= */
+
+function renderBilanz(){
+  const el = document.getElementById('bilanz');
+  if(!el) return;
+  const ps = (daten && daten.spieler) ? daten.spieler : [];
+  const sum = k => ps.reduce((a,p)=>a+((p.stats||{})[k]||0), 0);
+  const werte = [
+    {v: fmtW(sum('playtime_h'),0) + ' h', l: 'gemeinsame Spielzeit'},
+    {v: fmtW(sum('mined'),0), l: 'Blöcke abgebaut'},
+    {v: fmtW(sum('crafted'),0), l: 'Items gecraftet'},
+    {v: fmtW(sum('distance_km'),0) + ' km', l: 'gereiste Strecke'},
+    {v: fmtW(sum('jumps'),0), l: 'Sprünge'},
+    {v: fmtW(sum('mob_kills'),0), l: 'Monster besiegt'},
+    {v: fmtW(sum('damage_taken'),0), l: 'erlittener Schaden'},
+    {v: fmtW(sum('deaths'),0), l: 'Tode'}
+  ];
+  el.innerHTML = werte.map(c=>
+    '<div class="srv"><div class="slbl">'+c.v+'</div><div class="sdet">'+c.l+'</div></div>'
+  ).join('');
 }
 
 /* ================= Server-Stats ================= */
@@ -1278,6 +1304,40 @@ async function uptimeHolen(){
       '<div class="uptms">'+(f[i].ms!==null?'\u2300 '+f[i].ms+' ms Ping':'')+'</div></div>'
     ).join('');
     const rec = d.recent||[];
+    // Extra-Kennzahlen: Streak, Ping min/avg/max, Ausfälle im Fenster
+    const oks = rec.filter(s=>s.ok);
+    let streak = 0;
+    for(let i = rec.length-1; i >= 0; i--){ if(rec[i].ok) streak++; else break; }
+    const pings = oks.map(s=>s.ms).filter(m=>m!==null&&m!==undefined);
+    const pAvg = pings.length ? Math.round(pings.reduce((a,b)=>a+b,0)/pings.length) : null;
+    const pMin = pings.length ? Math.min(...pings) : null;
+    const pMax = pings.length ? Math.max(...pings) : null;
+    const downs = rec.filter(s=>!s.ok).length;
+    const zeit = t => (t||'').replace('T',' ').replace('Z','').slice(0,16);
+    const erster = rec.length ? zeit(rec[0].t) : '-', letzter = rec.length ? zeit(rec[rec.length-1].t) : '-';
+    document.getElementById('uptextra').innerHTML = [
+      {v: streak + ' / ' + rec.length, l: 'Streak (in Folge online)'},
+      {v: (pMin!==null? pMin+' \u2013 '+pMax+' ms' : '\u2013'), l: 'Ping-Band (min\u2013max)'},
+      {v: (pAvg!==null? pAvg+' ms' : '\u2013'), l: 'Ø Ping (' + pings.length + ' Messungen)'},
+      {v: downs + ' / ' + rec.length, l: 'Ausfälle im Fenster'}
+    ].map(c=>'<div class="uptcard"><div class="uptnum">'+c.v+'</div><div class="uptlabel">'+c.l+'</div></div>').join('');
+    // SVG-Latenz-Chart: Weiß = Ping-Linie, graue Punkte unten = Ausfälle
+    const W = 1000, H = 130, PAD = 8;
+    const xs = i => PAD + (rec.length > 1 ? i * (W - 2*PAD) / (rec.length - 1) : (W-PAD)/2);
+    const mx = Math.max(...pings, 1);
+    const ys = ms => H - PAD - Math.max(2, (ms / mx) * (H - 2*PAD));
+    let linie = '', punkte = '', totPkt = '';
+    oks.forEach(s=>{ const j = rec.indexOf(s); linie += (linie?' L':'M') + xs(j).toFixed(1) + ' ' + ys(s.ms).toFixed(1); });
+    oks.forEach(s=>{ const j = rec.indexOf(s); punkte += '<circle cx="'+xs(j).toFixed(1)+'" cy="'+ys(s.ms).toFixed(1)+'" r="2" fill="#fff" opacity=".85"/>'; });
+    rec.forEach((s,j)=>{ if(!s.ok) totPkt += '<rect x="'+(xs(j)-1.5).toFixed(1)+'" y="'+(H-PAD-6)+'" width="3" height="6" fill="#666"/>'; });
+    document.getElementById('uptchartwrap').innerHTML =
+      '<svg viewBox="0 0 '+W+' '+H+'" preserveAspectRatio="none" role="img" aria-label="Ping-Verlauf">'+
+      '<line x1="'+PAD+'" y1="'+(H-PAD)+'" x2="'+(W-PAD)+'" y2="'+(H-PAD)+'" stroke="#333" stroke-width="1"/>'+
+      '<line x1="'+PAD+'" y1="'+(H/2)+'" x2="'+(W-PAD)+'" y2="'+(H/2)+'" stroke="#1c1c1c" stroke-width="1"/>'+
+      '<path d="'+linie+'" fill="none" stroke="#fff" stroke-width="2"/>'+ punkte + totPkt +'</svg>';
+    document.getElementById('uptraw').innerHTML =
+      '<span>' + rec.length + ' Proben · alle 5 Min · ' + erster + ' → ' + letzter + ' UTC</span>' +
+      '<span>Skala max ' + mx + ' ms · grauer Balken unten = Ausfall</span>';
     spark.innerHTML = rec.map(s=>
       '<i class="'+(s.ok?'up':'down')+'" title="'+s.t.replace('T',' ').replace('Z',' UTC')+' | '+(s.ok?('erreichbar'+(s.ms!==null?' \u00b7 '+s.ms+' ms':'')):'NICHT erreichbar')+'"></i>'
     ).join('');
@@ -1289,6 +1349,33 @@ async function uptimeHolen(){
     spark.innerHTML = '';
   }
 }
+
+
+/* ================= Hero-Bilderkarussell (galerie/hintergrund) ================= */
+const HERO_BILDER = [
+  'galerie/hintergrund/1carlito_Base.jpg',
+  'galerie/hintergrund/TheRealDmseife_Home.jpg',
+  'galerie/hintergrund/ZickZackBoss_Base.jpg',
+  'galerie/hintergrund/Farming-Center.jpg',
+  'galerie/hintergrund/Meetingroom.jpg',
+  'galerie/hintergrund/Wemmbuuufaker_Base-at-Night.jpg',
+  'galerie/hintergrund/Jaki_03_Home.jpg',
+  'galerie/hintergrund/Wemmbuuufaker_Base.jpg'
+];
+(function heroKarussell(){
+  const el = document.getElementById('herobg');
+  if(!el || HERO_BILDER.length < 2) return;
+  let i = 0;
+  setInterval(()=>{
+    i = (i+1) % HERO_BILDER.length;
+    el.style.opacity = '0';
+    setTimeout(()=>{
+      el.src = HERO_BILDER[i] + '?v=' + Date.now();
+      el.onload = ()=>{ el.style.opacity = '.30'; };
+      setTimeout(()=>{ el.style.opacity = '.30'; }, 2200); // Fallback, falls onload feuert nicht
+    }, 1700);
+  }, 11000);
+})();
 
 /* ================= Status + Online-Hover ================= */
 
