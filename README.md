@@ -24,17 +24,3 @@ Inhalt:
 Die JSON-Dateien in `daten/` werden vom Exporter auf dem Server erzeugt
 (lokal auf dem Server) und automatisch gepusht.
 Nur freigegebene Felder, keine Koordinaten, keine IPs. Details: SCHNITTSTELLE.md.
-
-## Redesign (2026-12)
-
-- Die Server-Seite liegt unter `minx/index.html`, Wrapped-Übersicht und -Stories
-  unter `minx/spieler/`. Quest-Kalender, Schutz, Uptime und Filmstreifen sind
-  von der Seite entfernt; die Galerie-Bilder laufen als Graustufen-Hintergrund.
-- **Wrapped bauen:** `python3 scripts/wrapped_bauen.py` erzeugt aus
-  `daten/statistiken.json` alle Story-Seiten (Vorlage `minx/wrapped-vorlage.html`)
-  und die Übersicht. Der Exporter sollte das nach jedem Export aufrufen.
-- **Ton:** `audio/ton.js` – Effekte aus Kenney „Interface Sounds“ (CC0,
-  `audio/KENNEY-LICENSE.txt`). Musik läuft als eingebetteter Player der
-  offiziellen C418-Uploads auf YouTube, nichts wird mitgeliefert.
-- In `minx/index.html` aktualisiert der Exporter weiterhin den Block zwischen
-  `/*DATEN-BEGIN*/` und `/*DATEN-END*/`.

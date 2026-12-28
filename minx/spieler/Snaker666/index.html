@@ -4,196 +4,219 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Snaker666 – Minx Wrapped</title>
-<meta name="description" content="Das persönliche Wrapped von Snaker666 auf dem Minx Server als Story: Spielzeit, Blöcke, gereiste Kilometer.">
+<meta name="description" content="Das persönliche Wrapped von Snaker666 auf dem Minx Server als Story: Spielzeit, Blöcke, Quest-Züge.">
 <meta name="robots" content="index, follow">
-<meta name="theme-color" content="#000000">
 <link rel="canonical" href="https://bobbobinson007.github.io/minx/spieler/Snaker666/">
-<meta property="og:type" content="website">
 <meta property="og:title" content="Snaker666 – Minx Wrapped">
-<meta property="og:description" content="13,9 Stunden auf dem Minx Server">
-<meta property="og:image" content="https://mc-heads.net/avatar/Snaker666/400">
+<meta property="og:image" content="https://mc-heads.net/avatar/Snaker666/200">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
 <style>
-  :root{--schwarz:#0a0a0a;--weiss:#fff;--grau:#9a9a9a;--linie:rgba(255,255,255,.22);
-    --sans:"Inter",ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;
-    --serif:"Instrument Serif","Times New Roman",Georgia,serif}
-  *{box-sizing:border-box;margin:0;padding:0}
-  html,body{height:100%;overflow:hidden;background:#000;color:var(--weiss);font-family:var(--sans);-webkit-font-smoothing:antialiased}
-  a{color:inherit;text-decoration:none}
-  button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
-  :focus-visible{outline:1px solid var(--weiss);outline-offset:5px}
-
-  /* Hintergrund: Bauwerk in Graustufen, wechselt pro Karte */
-  .bg{position:absolute;inset:0;background:#000}
-  .bg img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:grayscale(1) brightness(.55) contrast(1.05);opacity:0;transition:opacity 1.4s ease;transform-origin:50% 50%;animation:zoom 14s linear forwards}
-  .bg img.an{opacity:1}
-  .bg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.35),rgba(0,0,0,.55) 60%,rgba(0,0,0,.8))}
-  @keyframes zoom{to{transform:scale(1.07)}}
-
-  .top{position:fixed;inset:0 0 auto;z-index:5;display:flex;align-items:center;gap:20px;padding:18px var(--rand,22px)}
-  .brand{font-family:var(--serif);font-style:italic;font-size:26px;line-height:1}
-  .brand small{font-family:var(--sans);font-style:normal;font-size:12px;color:var(--grau);margin-left:10px;letter-spacing:.06em}
-  .prog{flex:1;display:flex;gap:4px}
-  .prog i{flex:1;height:2px;background:var(--linie);overflow:hidden}
-  .prog i::after{content:"";display:block;height:100%;background:#fff;transform:scaleX(0);transform-origin:left}
-  .prog i.fertig::after{transform:scaleX(1);opacity:.45}
-  .prog i.aktiv::after{transform:scaleX(1);animation:lauf var(--dauer) linear forwards}
-  @keyframes lauf{from{transform:scaleX(0)}to{transform:scaleX(1)}}
-  .pausiert .prog i.aktiv::after{animation-play-state:paused}
-  .zug{position:fixed;top:0;right:0;bottom:0;width:34%;z-index:6}      /* rechts: weiter  */
-  .zur{position:fixed;top:0;left:0;bottom:0;width:34%;z-index:6}       /* links: zurück   */
-  .zug:hover,.zur:hover{background:rgba(255,255,255,.04)}
-  .zug::after,.zur::after{content:"";position:absolute;top:50%;width:22px;height:22px;border-top:1px solid rgba(255,255,255,.55);border-right:1px solid rgba(255,255,255,.55);opacity:0;transition:opacity .3s}
-  .zug::after{right:22px;transform:translateY(-50%) rotate(45deg)}
-  .zur::after{left:22px;transform:translateY(-50%) rotate(-135deg)}
-  .zug:hover::after,.zur:hover::after{opacity:1}
-  .mitte{position:fixed;top:90px;left:34%;right:34%;bottom:80px;z-index:6}
-
-  .deck{position:fixed;inset:0;z-index:4}
-  .karte{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:90px 24px 96px;opacity:0;visibility:hidden;transition:opacity .5s ease}
-  .karte.aktiv{opacity:1;visibility:visible}
-  .label{font-size:13px;font-weight:500;letter-spacing:.28em;text-transform:uppercase;color:var(--grau);margin-bottom:22px}
-  .zahl{font-family:var(--serif);font-weight:400;font-size:clamp(88px,17vw,260px);line-height:.85;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
-  .zahl em{font-family:var(--serif);font-style:italic;font-size:.3em;letter-spacing:0;margin-left:.12em;color:var(--grau)}
-  .unter{font-family:var(--serif);font-size:clamp(26px,4.2vw,44px);line-height:1.05;margin-top:18px;letter-spacing:-.01em}
-  .detail{font-size:15px;color:var(--grau);margin-top:16px;max-width:460px;line-height:1.6}
-  .head{width:128px;height:128px;image-rendering:pixelated;margin-bottom:30px;box-shadow:0 0 0 1px var(--linie)}
-  .kopf-nr{font-family:var(--serif);font-size:22px;color:var(--grau);margin-bottom:10px}
-
-  .balken{width:min(480px,86vw);margin-top:38px;text-align:left}
-  .zeile{display:grid;grid-template-columns:1fr auto;gap:4px 18px;padding:11px 0;border-top:1px solid var(--linie);font-size:14px}
-  .zeile:last-child{border-bottom:1px solid var(--linie)}
-  .zeile .n{color:#e6e6e6}
-  .zeile .w{font-variant-numeric:tabular-nums}
-  .zeile .t{grid-column:1/3;height:2px;background:rgba(255,255,255,.14)}
-  .zeile .t i{display:block;height:100%;background:#fff;width:0;transition:width 1s cubic-bezier(.2,.8,.2,1)}
-  .spalten{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;background:var(--linie);border:1px solid var(--linie);margin-top:36px;width:min(640px,88vw)}
-  .spalte{background:rgba(0,0,0,.6);padding:20px 22px 22px;text-align:left}
-  .spalte .k{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--grau)}
-  .spalte .g{font-family:var(--serif);font-size:clamp(30px,4.4vw,48px);line-height:1.1;margin-top:6px;font-variant-numeric:tabular-nums}
-  .spalte .g em{font-style:italic;font-size:.6em;color:var(--grau)}
-
-  .ende{font-family:var(--serif);font-size:clamp(34px,7vw,92px);line-height:.95;letter-spacing:-.02em}
-  .ende em{font-style:italic;display:block;font-size:.42em;letter-spacing:0;margin-top:20px;color:#e6e6e6}
-
-  .bottom{position:fixed;inset:auto 0 0;z-index:7;display:flex;align-items:center;justify-content:space-between;gap:14px;padding:16px var(--rand,22px);font-size:13px;color:var(--grau)}
-  .bottom .pill{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--linie);border-radius:999px;padding:8px 14px;color:#fff;transition:background .2s,color .2s}
-  .bottom .pill:hover{background:#fff;color:#000}
-  .bottom .pill.an{background:#fff;color:#000}
-  .bottom .pill{max-width:180px;white-space:nowrap}
-  .bottom .pill .musik-titel{overflow:hidden;text-overflow:ellipsis}
-  .bottom .pfeile{display:flex;gap:6px}
-  .bottom .pfeile button{width:38px;height:38px;border:1px solid var(--linie);border-radius:50%;display:grid;place-items:center;transition:background .2s,color .2s}
-  .bottom .pfeile button:hover{background:#fff;color:#000}
-  .hinweis{position:fixed;bottom:78px;left:0;right:0;z-index:7;text-align:center;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--grau);animation:pu 2s ease-in-out infinite}
-  @keyframes pu{50%{opacity:.35}}
-  @media(max-width:640px){
-    .spalten{grid-template-columns:1fr}
-    .bottom .name-link{display:none}
-    .hinweis{bottom:86px}
-  }
-  @media(prefers-reduced-motion:reduce){
-    *{animation:none!important;transition:none!important}
-    .prog i.aktiv::after{transform:scaleX(1)}
-  }
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%;overflow:hidden;background:#0a0a0a;color:#f5f5f5;
+ font-family:'Segoe UI',system-ui,sans-serif;-webkit-user-select:none;user-select:none}
+:root{--g:#00FF41;--gold:#ffd700;--line:#2e2e2e;--mono:'DejaVu Sans Mono','JetBrains Mono',Consolas,'Segoe UI Emoji','Noto Color Emoji',monospace}
+#bg{position:fixed;inset:0;z-index:0;background:linear-gradient(180deg,#1a0420 0%,#0d0d1a 35%,#04140a 70%,#0a0a0a 100%)}
+#px{position:fixed;inset:0;z-index:1}
+header{position:fixed;top:0;left:0;right:0;z-index:30;padding:10px 12px;display:flex;gap:10px;align-items:center}
+.seg{flex:1;display:flex;gap:4px}
+.seg i{flex:1;height:3px;background:rgba(255,255,255,.25);border-radius:2px;overflow:hidden;position:relative}
+.seg i::after{content:'';position:absolute;inset:0;background:#fff;transform:scaleX(0);transform-origin:left}
+.seg i.on::after{transform:scaleX(1)}
+.seg i.seen::after{opacity:.55}
+.seg i.run::after{transition:transform 5.2s linear}
+#nav{display:flex;gap:8px;z-index:31}
+#nav button{background:rgba(0,0,0,.55);border:1px solid var(--line);color:#fff;border-radius:10px;
+ width:36px;height:36px;font-size:14px;cursor:pointer;font-family:var(--mono)}
+#nav button:hover{border-color:var(--g)}
+#deck{position:fixed;inset:0;z-index:10}
+.slide{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;
+ text-align:center;padding:70px 24px 70px;opacity:0;pointer-events:none;transition:opacity .35s,transform .35s;transform:scale(.94)}
+.slide.act{opacity:1;pointer-events:auto;transform:scale(1)}
+.ueber{font-family:var(--mono);font-size:.78rem;letter-spacing:.35em;text-transform:uppercase;color:var(--g);margin-bottom:18px}
+.zahl{font-family:var(--mono);font-weight:700;font-size:clamp(2.8rem,12vw,5.2rem);line-height:1;
+ text-shadow:0 0 30px rgba(0,255,65,.45);word-break:break-word}
+.zahl .sfx{font-size:.4em;color:var(--g)}
+.unter{font-size:clamp(1.2rem,4.5vw,1.6rem);font-weight:300;margin-top:10px;letter-spacing:.06em}
+.detail{color:#9a9a9a;font-family:var(--mono);font-size:.82rem;margin-top:16px;max-width:460px;line-height:1.7}
+.emo{font-size:clamp(2.6rem,9vw,3.6rem);margin-bottom:22px;filter:drop-shadow(0 6px 14px rgba(0,255,65,.3))}
+.head{width:112px;height:112px;border-radius:14px;border:3px solid var(--g);image-rendering:pixelated;
+ box-shadow:0 0 50px rgba(0,255,65,.4);margin-bottom:26px}
+.fakten{display:flex;flex-direction:column;gap:10px;margin-top:26px}
+.fakten span{font-family:var(--mono);font-size:.9rem;color:#d9d9d9;
+ border:1px solid var(--line);background:rgba(20,20,20,.7);border-radius:12px;padding:8px 20px}
+.fakten b{color:var(--g)}
+.zeilen{display:flex;flex-direction:column;gap:12px;margin-top:22px;width:min(440px,88vw)}
+.zeilen div{display:flex;justify-content:space-between;align-items:center;gap:16px;
+ border:1px solid var(--line);background:rgba(20,20,20,.7);border-radius:12px;padding:12px 18px}
+.zeilen .l{display:flex;align-items:center;gap:12px;font-size:.95rem}
+.zeilen b{font-family:var(--mono);color:var(--g);font-size:1.15rem}
+.balken{width:min(460px,90vw);margin-top:26px;display:flex;flex-direction:column;gap:9px}
+.balken div{display:grid;grid-template-columns:1fr auto;gap:4px;font-family:var(--mono);font-size:.8rem}
+.balken div span{color:#9a9a9a;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.balken div b{color:#fff}
+.balken div i{grid-column:1/3;height:8px;border-radius:4px;background:var(--g);display:block;width:0;
+ transition:width .9s cubic-bezier(.2,.7,.3,1)}
+.lgold i{background:var(--gold)!important}
+.legend{margin-top:26px;display:flex;flex-wrap:wrap;gap:8px;justify-content:center;max-width:440px}
+.legend span{font-family:var(--mono);font-size:.78rem;color:var(--gold);
+ border:1px solid rgba(255,215,0,.4);border-radius:999px;padding:5px 14px;background:rgba(255,215,0,.08)}
+footer{position:fixed;bottom:0;left:0;right:0;z-index:30;display:flex;justify-content:space-between;
+ align-items:center;padding:12px 18px;font-family:var(--mono);font-size:.72rem;color:#6b6b6b}
+footer a{color:#9a9a9a;text-decoration:none}footer a:hover{color:var(--g)}
+.hinweis{position:fixed;bottom:48px;left:0;right:0;text-align:center;z-index:29;color:#6b6b6b;
+ font-family:var(--mono);font-size:.72rem;animation:pu 1.6s infinite}
+@keyframes pu{0%,100%{opacity:.4}50%{opacity:1}}
+#mnote{position:fixed;bottom:68px;left:0;right:0;text-align:center;z-index:28;color:#7a7a7a;
+ font-family:var(--mono);font-size:.66rem;animation:pu 2s infinite}
 </style>
 </head>
 <body>
-<div class="bg" id="bg"></div>
-<div class="deck" id="deck"></div>
-
-<header class="top">
-  <a class="brand" href="/minx/">minx<small>Wrapped</small></a>
-  <div class="prog" id="prog"></div>
+<div id="bg"></div><canvas id="px"></canvas>
+<header>
+ <div class="seg" id="seg"></div>
+ <div id="nav">
+  <button id="bMusik" title="Musik an/aus">♪</button>
+  <button id="bPause" title="Pause">⏸</button>
+ </div>
 </header>
-
-<button class="zur" type="button" data-ton data-keinton aria-label="Zurück" title="Zurück"></button>
-<button class="zug" type="button" data-ton data-keinton aria-label="Weiter" title="Weiter"></button>
-<button class="mitte" type="button" data-keinton aria-label="Pause" title="Pause"></button>
-
-<div class="hinweis" id="hinweis">Tippen startet die Geschichte mit Musik</div>
-<footer class="bottom">
-  <span id="cnt">1 / 7</span>
-  <a class="name-link" href="/minx/spieler/">Alle Spieler</a>
-  <div class="pfeile">
-    <button type="button" data-musik class="pill" aria-pressed="false" title="Minecraft-Musik von C418 an/aus"><span class="musik-titel">Musik</span> ♫</button>
-    <button type="button" id="prev" aria-label="Zurück">←</button>
-    <button type="button" id="next" aria-label="Weiter">→</button>
-  </div>
-</footer>
-
-<script>window.__WRAPPED__ = {"name": "Snaker666", "karten": [{"html": "<img class=\"head\" src=\"https://mc-heads.net/avatar/Snaker666/200\" alt=\"\"><div class=\"label\">Minx Wrapped</div><div class=\"zahl\"><b data-wert=\"13.9\" data-dec=\"1\">0</b><em>Stunden</em></div><div class=\"unter\">auf dem Server</div><div class=\"detail\">138,8 km gereist &middot; 8.574 Blöcke abgebaut &middot; 946 Mobs besiegt</div>"}, {"html": "<div class=\"label\">Abgebaut</div><div class=\"zahl\"><b data-wert=\"8574\" data-dec=\"0\">0</b></div><div class=\"unter\">Blöcke</div><div class=\"detail\">616,8 pro Stunde</div><div class=\"balken\"><div class=\"zeile\"><span class=\"n\">Bamboo</span><span class=\"w\">4.625</span><span class=\"t\"><i data-w=\"100.0\"></i></span></div><div class=\"zeile\"><span class=\"n\">Erde</span><span class=\"w\">1.142</span><span class=\"t\"><i data-w=\"24.7\"></i></span></div><div class=\"zeile\"><span class=\"n\">Clay</span><span class=\"w\">468</span><span class=\"t\"><i data-w=\"10.1\"></i></span></div><div class=\"zeile\"><span class=\"n\">Stein</span><span class=\"w\">303</span><span class=\"t\"><i data-w=\"6.6\"></i></span></div></div>"}, {"html": "<div class=\"label\">Gereist</div><div class=\"zahl\"><b data-wert=\"138.8\" data-dec=\"1\">0</b></div><div class=\"unter\">Kilometer</div><div class=\"detail\">Am liebsten zu Fuß &ndash; 26,2 km</div><div class=\"balken\"><div class=\"zeile\"><span class=\"n\">zu Fuß</span><span class=\"w\">26,2</span><span class=\"t\"><i data-w=\"25.0\"></i></span></div><div class=\"zeile\"><span class=\"n\">Schwimmen</span><span class=\"w\">5,8</span><span class=\"t\"><i data-w=\"5.5\"></i></span></div><div class=\"zeile\"><span class=\"n\">Elytra</span><span class=\"w\">104,8</span><span class=\"t\"><i data-w=\"100.0\"></i></span></div><div class=\"zeile\"><span class=\"n\">Boot</span><span class=\"w\">2,1</span><span class=\"t\"><i data-w=\"3.0\"></i></span></div></div>"}, {"html": "<div class=\"label\">Besiegt</div><div class=\"zahl\"><b data-wert=\"946\" data-dec=\"0\">0</b></div><div class=\"unter\">Mobs</div><div class=\"detail\">bei 1 eigenen Toden</div><div class=\"balken\"><div class=\"zeile\"><span class=\"n\">Spieler</span><span class=\"w\">1</span><span class=\"t\"><i data-w=\"100.0\"></i></span></div></div>"}, {"html": "<div class=\"label\">Gecraftet</div><div class=\"zahl\"><b data-wert=\"8474\" data-dec=\"0\">0</b></div><div class=\"unter\">Items</div><div class=\"detail\">Liebling: Bamboo block</div><div class=\"balken\"><div class=\"zeile\"><span class=\"n\">Bamboo block</span><span class=\"w\">3.543</span><span class=\"t\"><i data-w=\"100.0\"></i></span></div><div class=\"zeile\"><span class=\"n\">Bamboo planks</span><span class=\"w\">1.456</span><span class=\"t\"><i data-w=\"41.1\"></i></span></div><div class=\"zeile\"><span class=\"n\">Eichenbretter</span><span class=\"w\">774</span><span class=\"t\"><i data-w=\"21.8\"></i></span></div><div class=\"zeile\"><span class=\"n\">Feuerwerksrakete</span><span class=\"w\">631</span><span class=\"t\"><i data-w=\"17.8\"></i></span></div></div>"}, {"html": "<div class=\"label\">Weiter auch</div><div class=\"spalten\"><div class=\"spalte\"><div class=\"k\">Sprünge</div><div class=\"g\"><b data-wert=\"6996\" data-dec=\"0\">0</b></div></div><div class=\"spalte\"><div class=\"k\">Spieler besiegt</div><div class=\"g\"><b data-wert=\"0\" data-dec=\"0\">0</b></div></div><div class=\"spalte\"><div class=\"k\">Fische gefangen</div><div class=\"g\"><b data-wert=\"0\" data-dec=\"0\">0</b></div></div><div class=\"spalte\"><div class=\"k\">Totems verbraucht</div><div class=\"g\"><b data-wert=\"0\" data-dec=\"0\">0</b></div></div></div>"}, {"html": "<div class=\"label\">Das war&rsquo;s</div><div class=\"ende\">Snaker666<em>13,9 h &middot; 8.574 Blöcke &middot; 138,8 km</em></div><div class=\"detail\">Stand 2026-12-28 22:00 UTC &middot; <a href=\"/minx/spieler/\" style=\"border-bottom:1px solid #fff\">Alle Spieler</a></div>"}]};</script>
-<script src="/audio/ton.js"></script>
+<div id="deck"></div>
+<div class="hinweis" id="hinweis">▶ tippen zum weiter</div>
+<div id="mnote">♪ erster Tippen auf ♪ startet die Musik (8-Bit-Loop, selbst generiert – lizenzfrei)</div>
+<footer><span id="cnt"></span><a href="/minx/spieler/">alle Spieler</a> · <a href="/minx/">minx</a></footer>
 <script>
-(() => {
-  const D = window.__WRAPPED__, DAUER = 6500;
-  const bg = document.getElementById('bg'), deck = document.getElementById('deck');
-  let cur = -1, timer = null, pausiert = false;
-
-  const HG = ['ZickZackBoss_Base','Wemmbuuufaker_Base-at-Night','Farming-Center','Meetingroom','Jaki_03_Home','TheRealDmseife_Home','Wemmbuuufaker_Base'];
-  const bgs = HG.map(n => { const i = new Image(); i.src = '/galerie/hintergrund/' + n + '.jpg'; i.alt = ''; bg.appendChild(i); return i; });
-  D.karten.forEach((k, i) => {
-    const el = document.createElement('section'); el.className = 'karte';
-    el.innerHTML = k.html; el.dataset.bg = i % bgs.length; deck.appendChild(el);
-    document.getElementById('prog').insertAdjacentHTML('beforeend', '<i></i>');
+const D = {"name": "Snaker666", "slides": [{"t": "intro", "ueber": "Minx Wrapped", "wert": 13.9, "fx": 1, "sfx": " h", "unter": "auf dem Server", "fakten": ["138,8 km gereist", "0 Quest-Züge", "8 574 Blöcke abgebaut"]}, {"t": "zahl", "emoji": "⛏️", "ueber": "Abgebaut", "wert": 8574, "fx": 0, "sfx": "", "unter": "Blöcke", "detail": "das sind 616,8 pro Stunde", "balken": [["Bamboo", 4625], ["Erde", 1142], ["Clay", 468], ["Stein", 303]]}, {"t": "zahl", "emoji": "🛫", "ueber": "Gereist", "wert": 138.8, "fx": 1, "sfx": " km", "unter": "Distanz", "detail": "Lieblingsart: mit Elytra – 104,8 km", "balken": [["mit Elytra", 104.8], ["zu Fuß", 26.2], ["schwimmend", 5.8], ["per Boot", 2.1]]}, {"t": "zahl", "emoji": "⚔️", "ueber": "Besiegt", "wert": 946, "fx": 0, "sfx": "", "unter": "Mobs", "detail": "bei 1 eigenen Toden · 22 573 Schaden ausgeteilt", "balken": []}, {"t": "zahl", "emoji": "🔨", "ueber": "Gefertigt", "wert": 8474, "fx": 0, "sfx": "", "unter": "Items", "detail": "Liebling: Bamboo block", "balken": [["Bamboo block", 3543], ["Bamboo planks", 1456], ["Oak planks", 774], ["Firework rocket", 631]]}, {"t": "zahlen", "ueber": "Weiter auch", "zeilen": [["🦘", "Sprünge", 6996], ["🛡️", "Spieler besiegt", 0], ["🎣", "Fische gefangen", 0], ["💀", "Totems verbraucht", 0]]}, {"t": "zahlen", "ueber": "Minx-MES Kalender", "zeilen": [["🎟️", "Quest-Züge", 0], ["🏆", "Legendäre Züge", 0], ["🎁", "Gewonnene Items", 0]], "balken": []}, {"t": "outro", "ueber": "Dein Wrapped, Snaker666", "unter": "13,9 h · 8 574 Blöcke · 138,8 km", "legend": [], "stand": "2026-12-28 22:00 UTC"}]};
+const PAUSE_MS = 5200;
+const deck = document.getElementById('deck'), seg = document.getElementById('seg');
+let cur = -1, paused = false, timer = null;
+D.slides.forEach((s, i) => seg.insertAdjacentHTML('beforeend', '<i></i>'));
+const segs = [...seg.children];
+function bar(b, max) {
+  if (!b || !b.length) return '';
+  return '<div class="balken">' + b.map(([n, v]) => {
+    const gold = n === 'Legendär' || n === 'LEGENDÄR';
+    return `<div class="${gold ? 'lgold' : ''}"><span>${n}</span><b>${v}</b><i data-w="${Math.max(6, Math.round(100 * v / max))}"></i></div>`;
+  }).join('') + '</div>';
+}
+function slideNode(s) {
+  const d = document.createElement('div'); d.className = 'slide';
+  if (s.t === 'intro') d.innerHTML = `<img class="head" src="https://mc-heads.net/avatar/${encodeURIComponent(D.name)}/200" alt="head">
+   <div class="ueber">${s.ueber}</div>
+   <div class="zahl"><span data-wert="${s.wert}" data-fx="${s.fx}">0</span><span class="sfx">${s.sfx}</span></div>
+   <div class="unter">${s.unter}</div>
+   <div class="fakten">${s.fakten.map(f => '<span>◆ ' + f + '</span>').join('')}</div>`;
+  else if (s.t === 'zahl') d.innerHTML = `<div class="emo">${s.emoji}</div><div class="ueber">${s.ueber}</div>
+   <div class="zahl"><span data-wert="${s.wert}" data-fx="${s.fx}">0</span><span class="sfx">${s.sfx}</span></div>
+   <div class="unter">${s.unter}</div><div class="detail">${s.detail || ''}</div>
+   ${bar(s.balken, Math.max(...(s.balken || [[0, 1]]).map(x => x[1])))}`;
+  else if (s.t === 'zahlen') d.innerHTML = `<div class="ueber">${s.ueber}</div>
+   <div class="zeilen">${s.zeilen.map(([e, l, v]) => `<div><span class="l"><span style="font-size:1.3rem">${e}</span>${l}</span><b data-wert="${v}" data-fx="0">0</b></div>`).join('')}</div>
+   ${bar(s.balken, s.balken ? Math.max(...s.balken.map(x => x[1])) : 0)}`;
+  else if (s.t === 'outro') d.innerHTML = `<div class="ueber">Das war's</div>
+   <div class="zahl" style="font-size:clamp(1.8rem,7vw,3rem);color:var(--g)">◆ ${s.ueber}</div>
+   <div class="unter" style="font-family:var(--mono);font-size:.85rem;color:#9a9a9a">${s.unter}</div>
+   ${s.legend.length ? '<div class="legend">' + s.legend.map(([i, v]) => `<span>${i} ×${v}</span>`).join('') + '</div>' :
+     '<div class="detail">Zieh bei Minx-MES weiter – die legendären Slots warten auf dich.</div>'}
+   <div class="fakten"><span>◆ Stand: ${s.stand}</span></div>`;
+  return d;
+}
+deck.innerHTML = '';
+D.slides.forEach((s, i) => { const n = slideNode(s); n.dataset.i = i; deck.appendChild(n); });
+const slides = [...deck.children];
+function countUp(scope) {
+  scope.querySelectorAll('[data-wert]').forEach(n => {
+    const v = parseFloat(n.dataset.wert), fx = n.dataset.fx === '1';
+    const t0 = performance.now(), dur = 1500;
+    const step = t => {
+      const p = Math.min(1, (t - t0) / dur), e = 1 - Math.pow(1 - p, 3), c = v * e;
+      n.textContent = fx ? c.toFixed(1).replace('.', ',') : Math.round(c).toLocaleString('de-DE');
+      if (p < 1) requestAnimationFrame(step);
+    };
+    requestAnimationFrame(step);
   });
-  const karten = [...deck.children], segs = [...document.getElementById('prog').children];
-
-  const fmt = n => Math.round(n).toLocaleString('de-DE');
-  const fmt1 = n => n.toLocaleString('de-DE', { minimumFractionDigits: 1, maximumFractionDigits: 1 });
-  function zaehlen(ziel, dec) {
-    const dur = 1700, t0 = performance.now();
-    if (window.SFX) SFX.zahl(dur);
-    (function schritt(t) {
-      const p = Math.min(1, (t - t0) / dur), e = 1 - Math.pow(1 - p, 3), v = ziel * e;
-      this.textContent = dec ? fmt1(v) : fmt(v);
-      if (p < 1) requestAnimationFrame(schritt.bind(this));
-    }).call(this, t0);
-  }
-
-  function zeigen(i) {
-    if (i < 0 || i >= karten.length) return;
-    const zurueck = i < cur;
-    if (karten[cur]) karten[cur].classList.remove('aktiv');
-    cur = i;
-    if (window.SFX) SFX.wisch(0.6, zurueck ? 1.15 : 0.85);
-    const k = karten[cur]; k.classList.add('aktiv');
-    bgs.forEach((b, x) => { if (x === +k.dataset.bg) { b.classList.remove('an'); void b.offsetWidth; b.style.animation = 'none'; void b.offsetWidth; b.style.animation = ''; b.classList.add('an'); } else b.classList.remove('an'); });
-    segs.forEach((s, x) => { s.classList.toggle('fertig', x < i); s.classList.toggle('aktiv', x === i); });
-    segs[i].style.setProperty('--dauer', DAUER + 'ms');
-    k.querySelectorAll('.zahl b').forEach(el => zaehlen.call(el, +el.dataset.wert, el.dataset.dec === '1'));
-    k.querySelectorAll('.t i').forEach(el => { el.style.width = '0'; setTimeout(() => el.style.width = el.dataset.w + '%', 150); });
-    document.getElementById('cnt').textContent = (i + 1) + ' / ' + karten.length;
-    document.getElementById('hinweis').style.display = (i === 0 && !gestartet) ? '' : 'none';
-    arm();
-  }
-  function arm() { clearTimeout(timer); if (!pausiert && cur < karten.length - 1) timer = setTimeout(() => zeigen(cur + 1), DAUER); }
-
-  let gestartet = false;
-  function erst(es) { if (!gestartet) { gestartet = true; if (window.Musik) Musik.toggle(); } }
-  document.addEventListener('pointerdown', erst, { once: true });
-  document.addEventListener('keydown', erst, { once: true });
-
-  document.querySelector('.zug').onclick = () => zeigen(cur + 1);
-  document.querySelector('.zur').onclick = () => zeigen(cur - 1);
-  document.getElementById('next').onclick = () => zeigen(cur + 1);
-  document.getElementById('prev').onclick = () => zeigen(cur - 1);
-  document.querySelector('.mitte').onclick = pause;
-  function pause() { pausiert = !pausiert; if (pausiert) clearTimeout(timer); else arm(); document.body.classList.toggle('pausiert', pausiert); document.querySelector('.mitte').title = pausiert ? 'Weiter' : 'Pause'; }
-  addEventListener('keydown', e => {
-    if (e.key === 'ArrowRight' || e.key === ' ') zeigen(cur + 1);
-    else if (e.key === 'ArrowLeft') zeigen(cur - 1);
-    else if (e.key === 'm') Musik.toggle();
-    else if (e.key === 'p') pause();
-    if (['ArrowRight',' ','ArrowLeft'].includes(e.key)) e.preventDefault();
-  });
-  addEventListener('visibilitychange', () => { if (document.hidden) clearTimeout(timer); else arm(); });
-
-  zeigen(0);
+}
+function show(i) {
+  if (i >= slides.length || i < 0) return;
+  if (slides[cur]) slides[cur].classList.remove('act');
+  cur = i;
+  segs.forEach((s, x) => { s.classList.toggle('on', x <= i); s.classList.toggle('seen', x < i); s.classList.toggle('run', x === i); });
+  const n = slides[cur]; n.classList.add('act');
+  n.querySelectorAll('.balken i').forEach(b => { b.style.width = '0'; setTimeout(() => b.style.width = b.dataset.w + '%', 80); });
+  countUp(n);
+  document.getElementById('cnt').textContent = (cur + 1) + ' / ' + slides.length;
+  const last = cur >= slides.length - 1;
+  document.getElementById('hinweis').style.display = last ? 'none' : '';
+  if (last) jingle();
+  arm();
+}
+function arm() { clearTimeout(timer); if (paused) return; timer = setTimeout(() => show(cur + 1), PAUSE_MS); }
+deck.addEventListener('click', e => {
+  const x = e.clientX;
+  if (x > innerWidth * 0.62) show(cur + 1);
+  else if (x < innerWidth * 0.38) show(cur - 1);
+  else togglePause();
+});
+addEventListener('keydown', e => {
+  if (e.key === 'ArrowRight' || e.key === ' ') show(cur + 1);
+  else if (e.key === 'ArrowLeft') show(cur - 1);
+  else if (e.key === 'm') bMusik.click(); else if (e.key === 'p') togglePause();
+});
+function togglePause() {
+  paused = !paused;
+  document.getElementById('bPause').textContent = paused ? '▶' : '⏸';
+  paused ? clearTimeout(timer) : arm();
+}
+document.getElementById('bPause').onclick = togglePause;
+/* Pixel-Partikel: fallende Minecraft-Pixel (Grün/Schneeweiß) */
+const cv = document.getElementById('px'), cx = cv.getContext('2d'); let parts = [];
+function resize() { cv.width = innerWidth; cv.height = innerHeight; }
+resize(); addEventListener('resize', resize);
+const FARB = ['#00FF41', '#1fae3d', '#ffffff', '#0e6b24', '#2ecc71'];
+for (let i = 0; i < 80; i++) parts.push({ x: Math.random() * cv.width, y: Math.random() * cv.height,
+  v: .3 + Math.random() * .9, s: 2 + Math.random() * 6, f: FARB[Math.random() * FARB.length | 0],
+  w: Math.random() * Math.PI * 2, a: .25 + Math.random() * .5 });
+(function loop() {
+  cx.clearRect(0, 0, cv.width, cv.height);
+  if (parts.length < 95 && Math.random() < .3) parts.push({ x: Math.random() * cv.width, y: -12,
+    v: .3 + Math.random() * .9, s: 2 + Math.random() * 6, f: FARB[Math.random() * FARB.length | 0],
+    w: Math.random() * Math.PI * 2, a: .25 + Math.random() * .5 });
+  parts.forEach(p => { p.y += p.v; p.x += Math.sin(p.w + p.y * .01) * .4;
+    cx.globalAlpha = p.a; cx.fillStyle = p.f; cx.fillRect(p.x | 0, p.y | 0, p.s, p.s); });
+  parts = parts.filter(p => p.y < cv.height + 20); cx.globalAlpha = 1; requestAnimationFrame(loop);
 })();
+/* 8-Bit Chiptune-Loop per WebAudio – eigene Melodie, lizenzfrei */
+let ac, mGain, playing = false, mTimer = null, step = 0;
+const MELODY = [0, 4, 7, 9, 7, 4, 0, 4, 2, 5, 9, 11, 9, 5, 2, 5, -3, 0, 4, 7, 4, 0, -3, 0, 2, 5, 9, 5, 7, 4, 2, 0];
+const BASS = [0, -2, -3, -5];
+function bl(f, t, d, type, v) {
+  const o = ac.createOscillator(), g = ac.createGain(); o.type = type; o.frequency.value = f;
+  g.gain.setValueAtTime(v, t); g.gain.exponentialRampToValueAtTime(.001, t + d);
+  o.connect(g); g.connect(mGain); o.start(t); o.stop(t + d);
+}
+function hz(st) { return 220 * Math.pow(2, st / 12); }
+function tick() {
+  const t = ac.currentTime + .05;
+  for (let i = 0; i < 8; i++) {
+    const m = MELODY[(step + i) % MELODY.length];
+    bl(hz(m), t + i * .14, .12, 'square', .045);
+    bl(hz(BASS[Math.floor((step + i) / 8) % BASS.length]) / 2, t + i * .14, .1, 'triangle', .06);
+    if (i % 4 === 0) bl(900, t + i * .14, .03, 'square', .012);
+    if (i % 4 === 2) bl(200, t + i * .14, .04, 'triangle', .02);
+  }
+  step = (step + 8) % MELODY.length;
+}
+function jingle() { if (!playing) return; const t = ac.currentTime + .1; [0, 4, 7, 12, 16].forEach((s, i) => bl(hz(s), t + i * .09, .25, 'square', .06)); }
+const bMusik = document.getElementById('bMusik');
+function startMusik() {
+  if (!ac) { ac = new (window.AudioContext || window.webkitAudioContext)();
+    mGain = ac.createGain(); mGain.gain.value = .5; mGain.connect(ac.destination); }
+  ac.resume(); playing = true;
+  clearInterval(mTimer); mTimer = setInterval(tick, 8 * 140);
+  bMusik.textContent = '♪';
+  document.getElementById('mnote').style.display = 'none';
+}
+function stopMusik() { playing = false; clearInterval(mTimer); bMusik.textContent = '♪̶'; }
+bMusik.onclick = () => playing ? stopMusik() : startMusik();
+show(0);
 </script>
 </body>
 </html>
