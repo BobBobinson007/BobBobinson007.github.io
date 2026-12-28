@@ -4,28 +4,56 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Minx Wrapped – alle Spieler</title>
-<meta name="description" content="Wrapped-Stories aller Spieler auf dem Minx Minecraft-Server: Spielzeit, Blöcke, Quest-Züge.">
+<meta name="description" content="Wrapped-Stories aller Spieler auf dem Minx Minecraft-Server: Spielzeit, Blöcke, gereiste Kilometer.">
 <link rel="canonical" href="https://bobbobinson007.github.io/minx/spieler/">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#000000">
 <meta name="robots" content="index, follow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#0a0a0a;--panel:#141414;--line:#2e2e2e;--text:#f5f5f5;--dim:#9a9a9a;--mmxgreen:#00FF41;--mono:'DejaVu Sans Mono',Consolas,monospace}
-*{box-sizing:border-box;margin:0;padding:0}a{color:var(--text);text-decoration:none}a:hover{color:var(--mmxgreen)}
-body{background:var(--bg);color:var(--text);font-family:system-ui,sans-serif;line-height:1.6;
- background-image:repeating-linear-gradient(0deg,transparent 0 23px,rgba(255,255,255,.015) 23px 24px)}
-.wrap{max-width:640px;margin:0 auto;padding:50px 20px}
-h1{font-family:var(--mono);color:var(--mmxgreen);margin-bottom:6px}
-p.sub{color:var(--dim);font-family:var(--mono);font-size:.85rem;margin-bottom:30px}
-.wcard{display:flex;align-items:center;gap:14px;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:12px 18px;margin-bottom:10px}
-.hh{width:40px;height:40px;border-radius:8px;image-rendering:pixelated;border:1px solid var(--mmxgreen)}
-.wcard strong{font-family:var(--mono);font-size:1.05rem}
-.pt{margin-left:auto;color:var(--dim);font-family:var(--mono);font-size:.78rem;text-align:right}
-footer{margin-top:40px;text-align:center;color:#6b6b6b;font-size:.8rem;font-family:var(--mono)}
+  :root{--weiss:#fff;--grau:#9a9a9a;--linie:rgba(255,255,255,.18);--sans:"Inter",ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;
+    --serif:"Instrument Serif","Times New Roman",Georgia,serif}
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{background:#000}
+  body{background:#000;color:var(--weiss);font-family:var(--sans);-webkit-font-smoothing:antialiashed}
+  body{background:#000 center/cover fixed no-repeat}
+  body::before{content:"";position:fixed;inset:0;background:rgba(0,0,0,.72)}
+  .wrap{position:relative;max-width:1100px;margin:0 auto;padding:40px clamp(20px,5vw,64px) 60px;min-height:100vh;display:flex;flex-direction:column}
+  a{color:inherit;text-decoration:none}
+  .brand{font-family:var(--serif);font-style:italic;font-size:28px;line-height:1}
+  .brand small{font-family:var(--sans);font-style:normal;font-size:12px;color:var(--grau);margin-left:10px;letter-spacing:.06em}
+  .kopf{margin:clamp(40px,10vh,110px) 0 48px;display:grid;grid-template-columns:1fr auto;gap:24px;align-items:end}
+  h1{font-family:var(--serif);font-weight:400;font-size:clamp(52px,10vw,132px);line-height:.9;letter-spacing:-.02em}
+  h1 em{display:block;font-size:.36em;margin-top:18px;color:#e6e6e6}
+  .kopf p{color:var(--grau);font-size:15px;max-width:300px}
+  .liste{border-top:1px solid var(--weiss)}
+  .z{display:grid;grid-template-columns:52px 72px 1fr auto 28px;gap:20px;align-items:center;padding:14px 4px;border-bottom:1px solid var(--linie);transition:background .2s,padding-left .25s}
+  .z:hover{background:rgba(255,255,255,.07);padding-left:16px}
+  .z .r{color:var(--grau);font-variant-numeric:tabular-nums}
+  .z img{width:64px;height:64px;image-rendering:pixelated;filter:grayscale(1);transition:filter .35s}
+  .z:hover img{filter:none}
+  .z .n{font-size:clamp(20px,2.6vw,30px);font-weight:500;word-break:break-word}
+  .z .w{font-family:var(--serif);font-size:clamp(24px,3vw,36px);text-align:right}
+  .z .w small{font-family:var(--sans);font-size:12px;color:var(--grau);display:block}
+  .z .pfeil{opacity:0;transition:opacity .2s,transform .25s}
+  .z:hover .pfeil{opacity:1;transform:translateX(6px)}
+  footer{margin-top:auto;padding-top:48px;display:flex;flex-wrap:wrap;gap:12px 26px;justify-content:space-between;font-size:13px;color:var(--grau)}
+  footer a:hover{color:#fff}
+  @media(max-width:640px){.z{grid-template-columns:48px 1fr auto 24px}.z .r{display:none}}
 </style>
 </head>
-<body><div class="wrap">
-<h1>◆ Minx Wrapped</h1>
-<p class="sub">Story-Rückblick pro Spieler · durchklopfen wie ein Status · Stand: 2026-12-28 22:00 UTC</p>
-<a class="wcard" href="/minx/spieler/BobBobinson007/"><img src="https://mc-heads.net/avatar/BobBobinson007/48" alt="" class="hh"><strong>BobBobinson007</strong><span class="pt">426,9 h · Story öffnen ▶</span></a><a class="wcard" href="/minx/spieler/TheRealDmseife/"><img src="https://mc-heads.net/avatar/TheRealDmseife/48" alt="" class="hh"><strong>TheRealDmseife</strong><span class="pt">154,3 h · Story öffnen ▶</span></a><a class="wcard" href="/minx/spieler/the_carlito_/"><img src="https://mc-heads.net/avatar/the_carlito_/48" alt="" class="hh"><strong>the_carlito_</strong><span class="pt">101,5 h · Story öffnen ▶</span></a><a class="wcard" href="/minx/spieler/Snaker666/"><img src="https://mc-heads.net/avatar/Snaker666/48" alt="" class="hh"><strong>Snaker666</strong><span class="pt">13,9 h · Story öffnen ▶</span></a><a class="wcard" href="/minx/spieler/King313131/"><img src="https://mc-heads.net/avatar/King313131/48" alt="" class="hh"><strong>King313131</strong><span class="pt">12,2 h · Story öffnen ▶</span></a><a class="wcard" href="/minx/spieler/Bommel723/"><img src="https://mc-heads.net/avatar/Bommel723/48" alt="" class="hh"><strong>Bommel723</strong><span class="pt">4,2 h · Story öffnen ▶</span></a><a class="wcard" href="/minx/spieler/Manumel12/"><img src="https://mc-heads.net/avatar/Manumel12/48" alt="" class="hh"><strong>Manumel12</strong><span class="pt">2,9 h · Story öffnen ▶</span></a>
-<footer><a href="/minx/">← zurück zum Server</a></footer>
-</div></body></html>
+<body style="background-image:url('/galerie/hintergrund/ZickZackBoss_Base.jpg')">
+<div class="wrap">
+  <a class="brand" href="/minx/">minx<small>Wrapped</small></a>
+  <div class="kopf">
+    <h1>Wrapped<em>Jeder Spieler, sein Jahr auf minx – als Story mit Musik.</em></h1>
+    <p>Zeile anklicken öffnet die Story.<br>Stand 2026-12-28 22:00 UTC</p>
+  </div>
+  <div class="liste"><a class="z" href="/minx/spieler/BobBobinson007/"><span class="r">01</span><img src="https://mc-heads.net/avatar/BobBobinson007/96" alt="" loading="lazy"><span class="n">BobBobinson007</span><span class="w">426,9<small>Stunden</small></span><span class="pfeil">&rarr;</span></a><a class="z" href="/minx/spieler/TheRealDmseife/"><span class="r">02</span><img src="https://mc-heads.net/avatar/TheRealDmseife/96" alt="" loading="lazy"><span class="n">TheRealDmseife</span><span class="w">154,3<small>Stunden</small></span><span class="pfeil">&rarr;</span></a><a class="z" href="/minx/spieler/the_carlito_/"><span class="r">03</span><img src="https://mc-heads.net/avatar/the_carlito_/96" alt="" loading="lazy"><span class="n">the_carlito_</span><span class="w">101,5<small>Stunden</small></span><span class="pfeil">&rarr;</span></a><a class="z" href="/minx/spieler/Snaker666/"><span class="r">04</span><img src="https://mc-heads.net/avatar/Snaker666/96" alt="" loading="lazy"><span class="n">Snaker666</span><span class="w">13,9<small>Stunden</small></span><span class="pfeil">&rarr;</span></a><a class="z" href="/minx/spieler/King313131/"><span class="r">05</span><img src="https://mc-heads.net/avatar/King313131/96" alt="" loading="lazy"><span class="n">King313131</span><span class="w">12,2<small>Stunden</small></span><span class="pfeil">&rarr;</span></a><a class="z" href="/minx/spieler/Bommel723/"><span class="r">06</span><img src="https://mc-heads.net/avatar/Bommel723/96" alt="" loading="lazy"><span class="n">Bommel723</span><span class="w">4,2<small>Stunden</small></span><span class="pfeil">&rarr;</span></a><a class="z" href="/minx/spieler/Manumel12/"><span class="r">07</span><img src="https://mc-heads.net/avatar/Manumel12/96" alt="" loading="lazy"><span class="n">Manumel12</span><span class="w">2,9<small>Stunden</small></span><span class="pfeil">&rarr;</span></a></div>
+  <footer><span>minx – Vanilla Survival</span><a href="/minx/">&larr; zurück zum Server</a></footer>
+</div>
+<script src="/audio/ton.js"></script>
+</body>
+</html>
