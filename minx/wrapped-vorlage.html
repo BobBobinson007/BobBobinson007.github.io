@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>__NAME__ – Minx Wrapped</title>
+<meta name="description" content="Das persönliche Wrapped von __NAME__ auf dem Minx Server als Story: Spielzeit, Blöcke, gereiste Kilometer.">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#000000">
+<link rel="canonical" href="https://bobbobinson007.github.io/minx/spieler/__NAME_URL__/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="__NAME__ – Minx Wrapped">
+<meta property="og:description" content="__SUMMARY__">
+<meta property="og:image" content="https://mc-heads.net/avatar/__NAME__/400">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<style>
+  :root{--schwarz:#0a0a0a;--weiss:#fff;--grau:#9a9a9a;--linie:rgba(255,255,255,.22);
+    --sans:"Inter",ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;
+    --serif:"Instrument Serif","Times New Roman",Georgia,serif}
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{height:100%;overflow:hidden;background:#000;color:var(--weiss);font-family:var(--sans);-webkit-font-smoothing:antialiased}
+  a{color:inherit;text-decoration:none}
+  button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+  :focus-visible{outline:1px solid var(--weiss);outline-offset:5px}
+
+  /* Hintergrund: Bauwerk in Graustufen, wechselt pro Karte */
+  .bg{position:absolute;inset:0;background:#000}
+  .bg img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:grayscale(1) brightness(.55) contrast(1.05);opacity:0;transition:opacity 1.4s ease;transform-origin:50% 50%;animation:zoom 14s linear forwards}
+  .bg img.an{opacity:1}
+  .bg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.35),rgba(0,0,0,.55) 60%,rgba(0,0,0,.8))}
+  @keyframes zoom{to{transform:scale(1.07)}}
+
+  .top{position:fixed;inset:0 0 auto;z-index:5;display:flex;align-items:center;gap:20px;padding:18px var(--rand,22px)}
+  .brand{font-family:var(--serif);font-style:italic;font-size:26px;line-height:1}
+  .brand small{font-family:var(--sans);font-style:normal;font-size:12px;color:var(--grau);margin-left:10px;letter-spacing:.06em}
+  .prog{flex:1;display:flex;gap:4px}
+  .prog i{flex:1;height:2px;background:var(--linie);overflow:hidden}
+  .prog i::after{content:"";display:block;height:100%;background:#fff;transform:scaleX(0);transform-origin:left}
+  .prog i.fertig::after{transform:scaleX(1);opacity:.45}
+  .prog i.aktiv::after{transform:scaleX(1);animation:lauf var(--dauer) linear forwards}
+  @keyframes lauf{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+  .pausiert .prog i.aktiv::after{animation-play-state:paused}
+  .zug{position:fixed;top:0;right:0;bottom:0;width:34%;z-index:6}      /* rechts: weiter  */
+  .zur{position:fixed;top:0;left:0;bottom:0;width:34%;z-index:6}       /* links: zurück   */
+  .zug:hover,.zur:hover{background:rgba(255,255,255,.04)}
+  .zug::after,.zur::after{content:"";position:absolute;top:50%;width:22px;height:22px;border-top:1px solid rgba(255,255,255,.55);border-right:1px solid rgba(255,255,255,.55);opacity:0;transition:opacity .3s}
+  .zug::after{right:22px;transform:translateY(-50%) rotate(45deg)}
+  .zur::after{left:22px;transform:translateY(-50%) rotate(-135deg)}
+  .zug:hover::after,.zur:hover::after{opacity:1}
+  .mitte{position:fixed;top:90px;left:34%;right:34%;bottom:80px;z-index:6}
+
+  .deck{position:fixed;inset:0;z-index:4}
+  .karte{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:90px 24px 96px;opacity:0;visibility:hidden;transition:opacity .5s ease}
+  .karte.aktiv{opacity:1;visibility:visible}
+  .label{font-size:13px;font-weight:500;letter-spacing:.28em;text-transform:uppercase;color:var(--grau);margin-bottom:22px}
+  .zahl{font-family:var(--serif);font-weight:400;font-size:clamp(88px,17vw,260px);line-height:.85;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+  .zahl em{font-family:var(--serif);font-style:italic;font-size:.3em;letter-spacing:0;margin-left:.12em;color:var(--grau)}
+  .unter{font-family:var(--serif);font-size:clamp(26px,4.2vw,44px);line-height:1.05;margin-top:18px;letter-spacing:-.01em}
+  .detail{font-size:15px;color:var(--grau);margin-top:16px;max-width:460px;line-height:1.6}
+  .head{width:128px;height:128px;image-rendering:pixelated;margin-bottom:30px;box-shadow:0 0 0 1px var(--linie)}
+  .kopf-nr{font-family:var(--serif);font-size:22px;color:var(--grau);margin-bottom:10px}
+
+  .balken{width:min(480px,86vw);margin-top:38px;text-align:left}
+  .zeile{display:grid;grid-template-columns:1fr auto;gap:4px 18px;padding:11px 0;border-top:1px solid var(--linie);font-size:14px}
+  .zeile:last-child{border-bottom:1px solid var(--linie)}
+  .zeile .n{color:#e6e6e6}
+  .zeile .w{font-variant-numeric:tabular-nums}
+  .zeile .t{grid-column:1/3;height:2px;background:rgba(255,255,255,.14)}
+  .zeile .t i{display:block;height:100%;background:#fff;width:0;transition:width 1s cubic-bezier(.2,.8,.2,1)}
+  .spalten{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;background:var(--linie);border:1px solid var(--linie);margin-top:36px;width:min(640px,88vw)}
+  .spalte{background:rgba(0,0,0,.6);padding:20px 22px 22px;text-align:left}
+  .spalte .k{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--grau)}
+  .spalte .g{font-family:var(--serif);font-size:clamp(30px,4.4vw,48px);line-height:1.1;margin-top:6px;font-variant-numeric:tabular-nums}
+  .spalte .g em{font-style:italic;font-size:.6em;color:var(--grau)}
+
+  .ende{font-family:var(--serif);font-size:clamp(34px,7vw,92px);line-height:.95;letter-spacing:-.02em}
+  .ende em{font-style:italic;display:block;font-size:.42em;letter-spacing:0;margin-top:20px;color:#e6e6e6}
+
+  .bottom{position:fixed;inset:auto 0 0;z-index:7;display:flex;align-items:center;justify-content:space-between;gap:14px;padding:16px var(--rand,22px);font-size:13px;color:var(--grau)}
+  .bottom .pill{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--linie);border-radius:999px;padding:8px 14px;color:#fff;transition:background .2s,color .2s}
+  .bottom .pill:hover{background:#fff;color:#000}
+  .bottom .pill.an{background:#fff;color:#000}
+  .bottom .pill{max-width:180px;white-space:nowrap}
+  .bottom .pill .musik-titel{overflow:hidden;text-overflow:ellipsis}
+  .bottom .pfeile{display:flex;gap:6px}
+  .bottom .pfeile button{width:38px;height:38px;border:1px solid var(--linie);border-radius:50%;display:grid;place-items:center;transition:background .2s,color .2s}
+  .bottom .pfeile button:hover{background:#fff;color:#000}
+  .hinweis{position:fixed;bottom:78px;left:0;right:0;z-index:7;text-align:center;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--grau);animation:pu 2s ease-in-out infinite}
+  @keyframes pu{50%{opacity:.35}}
+  @media(max-width:640px){
+    .spalten{grid-template-columns:1fr}
+    .bottom .name-link{display:none}
+    .hinweis{bottom:86px}
+  }
+  @media(prefers-reduced-motion:reduce){
+    *{animation:none!important;transition:none!important}
+    .prog i.aktiv::after{transform:scaleX(1)}
+  }
+</style>
+</head>
+<body>
+<div class="bg" id="bg"></div>
+<div class="deck" id="deck"></div>
+
+<header class="top">
+  <a class="brand" href="/minx/">minx<small>Wrapped</small></a>
+  <div class="prog" id="prog"></div>
+</header>
+
+<button class="zur" type="button" data-ton data-keinton aria-label="Zurück" title="Zurück"></button>
+<button class="zug" type="button" data-ton data-keinton aria-label="Weiter" title="Weiter"></button>
+<button class="mitte" type="button" data-keinton aria-label="Pause" title="Pause"></button>
+
+<div class="hinweis" id="hinweis">Tippen startet die Geschichte mit Musik</div>
+<footer class="bottom">
+  <span id="cnt">1 / 7</span>
+  <a class="name-link" href="/minx/spieler/">Alle Spieler</a>
+  <div class="pfeile">
+    <button type="button" data-musik class="pill" aria-pressed="false" title="Minecraft-Musik von C418 an/aus"><span class="musik-titel">Musik</span> ♫</button>
+    <button type="button" id="prev" aria-label="Zurück">←</button>
+    <button type="button" id="next" aria-label="Weiter">→</button>
+  </div>
+</footer>
+
+<script>window.__WRAPPED__ = __DATA__;</script>
+<script src="/audio/ton.js"></script>
+<script>
+(() => {
+  const D = window.__WRAPPED__, DAUER = 6500;
+  const bg = document.getElementById('bg'), deck = document.getElementById('deck');
+  let cur = -1, timer = null, pausiert = false;
+
+  const HG = ['ZickZackBoss_Base','Wemmbuuufaker_Base-at-Night','Farming-Center','Meetingroom','Jaki_03_Home','TheRealDmseife_Home','Wemmbuuufaker_Base'];
+  const bgs = HG.map(n => { const i = new Image(); i.src = '/galerie/hintergrund/' + n + '.jpg'; i.alt = ''; bg.appendChild(i); return i; });
+  D.karten.forEach((k, i) => {
+    const el = document.createElement('section'); el.className = 'karte';
+    el.innerHTML = k.html; el.dataset.bg = i % bgs.length; deck.appendChild(el);
+    document.getElementById('prog').insertAdjacentHTML('beforeend', '<i></i>');
+  });
+  const karten = [...deck.children], segs = [...document.getElementById('prog').children];
+
+  const fmt = n => Math.round(n).toLocaleString('de-DE');
+  const fmt1 = n => n.toLocaleString('de-DE', { minimumFractionDigits: 1, maximumFractionDigits: 1 });
+  function zaehlen(ziel, dec) {
+    const dur = 1700, t0 = performance.now();
+    if (window.SFX) SFX.zahl(dur);
+    (function schritt(t) {
+      const p = Math.min(1, (t - t0) / dur), e = 1 - Math.pow(1 - p, 3), v = ziel * e;
+      this.textContent = dec ? fmt1(v) : fmt(v);
+      if (p < 1) requestAnimationFrame(schritt.bind(this));
+    }).call(this, t0);
+  }
+
+  function zeigen(i) {
+    if (i < 0 || i >= karten.length) return;
+    const zurueck = i < cur;
+    if (karten[cur]) karten[cur].classList.remove('aktiv');
+    cur = i;
+    if (window.SFX) SFX.wisch(0.6, zurueck ? 1.15 : 0.85);
+    const k = karten[cur]; k.classList.add('aktiv');
+    bgs.forEach((b, x) => { if (x === +k.dataset.bg) { b.classList.remove('an'); void b.offsetWidth; b.style.animation = 'none'; void b.offsetWidth; b.style.animation = ''; b.classList.add('an'); } else b.classList.remove('an'); });
+    segs.forEach((s, x) => { s.classList.toggle('fertig', x < i); s.classList.toggle('aktiv', x === i); });
+    segs[i].style.setProperty('--dauer', DAUER + 'ms');
+    k.querySelectorAll('.zahl b').forEach(el => zaehlen.call(el, +el.dataset.wert, el.dataset.dec === '1'));
+    k.querySelectorAll('.t i').forEach(el => { el.style.width = '0'; setTimeout(() => el.style.width = el.dataset.w + '%', 150); });
+    document.getElementById('cnt').textContent = (i + 1) + ' / ' + karten.length;
+    document.getElementById('hinweis').style.display = (i === 0 && !gestartet) ? '' : 'none';
+    arm();
+  }
+  function arm() { clearTimeout(timer); if (!pausiert && cur < karten.length - 1) timer = setTimeout(() => zeigen(cur + 1), DAUER); }
+
+  let gestartet = false;
+  function erst(es) { if (!gestartet) { gestartet = true; if (window.Musik) Musik.toggle(); } }
+  document.addEventListener('pointerdown', erst, { once: true });
+  document.addEventListener('keydown', erst, { once: true });
+
+  document.querySelector('.zug').onclick = () => zeigen(cur + 1);
+  document.querySelector('.zur').onclick = () => zeigen(cur - 1);
+  document.getElementById('next').onclick = () => zeigen(cur + 1);
+  document.getElementById('prev').onclick = () => zeigen(cur - 1);
+  document.querySelector('.mitte').onclick = pause;
+  function pause() { pausiert = !pausiert; if (pausiert) clearTimeout(timer); else arm(); document.body.classList.toggle('pausiert', pausiert); document.querySelector('.mitte').title = pausiert ? 'Weiter' : 'Pause'; }
+  addEventListener('keydown', e => {
+    if (e.key === 'ArrowRight' || e.key === ' ') zeigen(cur + 1);
+    else if (e.key === 'ArrowLeft') zeigen(cur - 1);
+    else if (e.key === 'm') Musik.toggle();
+    else if (e.key === 'p') pause();
+    if (['ArrowRight',' ','ArrowLeft'].includes(e.key)) e.preventDefault();
+  });
+  addEventListener('visibilitychange', () => { if (document.hidden) clearTimeout(timer); else arm(); });
+
+  zeigen(0);
+})();
+</script>
+</body>
+</html>
