@@ -213,8 +213,6 @@
   .updated{color:var(--dimmer);font-size:.8rem;margin-top:14px;font-family:var(--mono)}
 
   /* ---------- Weihnachts-Schnee ---------- */
-  #xsnow{position:fixed;inset:0;pointer-events:none;z-index:60;display:block}
-  @media(prefers-reduced-motion:reduce){#xsnow{display:none}}
 
   /* ---------- Uptime ---------- */
   .uptgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-bottom:16px}
@@ -410,8 +408,6 @@
         async src="//gc.zgo.at/count.js"></script>
 </head>
 <body>
-<canvas id="xsnow" aria-hidden="true"></canvas>
-
 <header>
   <div class="wrap">
     <div class="logo">❄ MINX<span>_</span></div>
@@ -431,7 +427,7 @@
 </header>
 
 <div class="hero" id="ip">
-  <img class="herobg" id="herobg" src="galerie/ZickZackBoss_Base.png" alt="" onerror="this.remove()">
+  <img class="herobg" id="herobg" src="/galerie/ZickZackBoss_Base.png" alt="" onerror="this.remove()">
   <div class="veil"></div>
   <div class="wrap">
     <h1>MINX</h1>
@@ -740,6 +736,8 @@ function sortierteListe(){
     el.style.display = 'none';
     return;
   }
+  const ausRoot = p => (p.startsWith('/') || p.startsWith('http')) ? p : '/'+p;
+  bilder.forEach(b=>{ b.datei = ausRoot(b.datei); });
   lbListe = bilder.map(b=>({src:b.datei, titel:b.titel||''}));
   const fig = (b,i)=>
     '<figure data-i="'+i+'">'+
@@ -1353,14 +1351,14 @@ async function uptimeHolen(){
 
 /* ================= Hero-Bilderkarussell (galerie/hintergrund) ================= */
 const HERO_BILDER = [
-  'galerie/hintergrund/1carlito_Base.jpg',
-  'galerie/hintergrund/TheRealDmseife_Home.jpg',
-  'galerie/hintergrund/ZickZackBoss_Base.jpg',
-  'galerie/hintergrund/Farming-Center.jpg',
-  'galerie/hintergrund/Meetingroom.jpg',
-  'galerie/hintergrund/Wemmbuuufaker_Base-at-Night.jpg',
-  'galerie/hintergrund/Jaki_03_Home.jpg',
-  'galerie/hintergrund/Wemmbuuufaker_Base.jpg'
+  '/galerie/hintergrund/1carlito_Base.jpg',
+  '/galerie/hintergrund/TheRealDmseife_Home.jpg',
+  '/galerie/hintergrund/ZickZackBoss_Base.jpg',
+  '/galerie/hintergrund/Farming-Center.jpg',
+  '/galerie/hintergrund/Meetingroom.jpg',
+  '/galerie/hintergrund/Wemmbuuufaker_Base-at-Night.jpg',
+  '/galerie/hintergrund/Jaki_03_Home.jpg',
+  '/galerie/hintergrund/Wemmbuuufaker_Base.jpg'
 ];
 (function heroKarussell(){
   const el = document.getElementById('herobg');
@@ -1505,41 +1503,6 @@ laden();
   });
 })();
 
-/* ================= Weihnachts-Schnee ================= */
-(function(){
-  const cv = document.getElementById('xsnow');
-  if(!cv || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-  const ctx = cv.getContext('2d');
-  let W, H, flakes = [];
-  function resize(){
-    W = cv.width = innerWidth; H = cv.height = innerHeight;
-    const n = Math.min(140, Math.floor(W/9));
-    flakes = Array.from({length:n}, ()=>({
-      x: Math.random()*W, y: Math.random()*H,
-      r: 1 + Math.random()*2.6,
-      v: 0.4 + Math.random()*1.1,
-      d: Math.random()*Math.PI*2,          // Phase fuer seitliches Taumeln
-      s: 0.4 + Math.random()*1.2           // Taumel-Geschwindigkeit
-    }));
-  }
-  resize(); addEventListener('resize', resize);
-  function tick(){
-    ctx.clearRect(0,0,W,H);
-    ctx.fillStyle = 'rgba(255,255,255,.85)';
-    for(const f of flakes){
-      f.d += 0.008*f.s*60/60;
-      f.y += f.v;
-      f.x += Math.sin(f.d)*0.6;
-      if(f.y > H+4){ f.y = -4; f.x = Math.random()*W; }
-      if(f.x < -4) f.x = W+4; else if(f.x > W+4) f.x = -4;
-      ctx.globalAlpha = 0.35 + f.r/4;
-      ctx.beginPath(); ctx.arc(f.x, f.y, f.r, 0, Math.PI*2); ctx.fill();
-    }
-    ctx.globalAlpha = 1;
-    requestAnimationFrame(tick);
-  }
-  tick();
-})();
 </script>
 
 
